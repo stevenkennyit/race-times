@@ -1,0 +1,18 @@
+# Temporary probe: which verification sources answer from GitHub's runners.
+name: Probe sources
+on:
+  push:
+    branches: [claude/sweet-feynman-fd79bg]
+    paths: [scripts/probe-sources.js, .github/workflows/probe-sources.yml]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node scripts/probe-sources.js
