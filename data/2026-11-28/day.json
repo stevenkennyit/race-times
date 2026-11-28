@@ -85,6 +85,32 @@
     }
   },
   "pages": {
+    "946554": {
+      "file": "newbury-1500.html",
+      "csv": "newbury-1500.csv",
+      "course": "Newbury",
+      "time": "15:00",
+      "distance": "3m 1f 214y",
+      "name": "Coral Gold Cup Handicap Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)",
+      "runners": 17,
+      "nonRunners": [],
+      "rows": 102,
+      "generated": "28 Nov 2026, 11:47"
+    },
+    "948728": {
+      "file": "newbury-1420.html",
+      "csv": "newbury-1420.csv",
+      "course": "Newbury",
+      "time": "14:20",
+      "distance": "2m 69y",
+      "name": "Coral Racing Club Intermediate Handicap Hurdle (Reg' As The Gerry Feilden) (Premier Handicap) (GBB Race)",
+      "runners": 8,
+      "nonRunners": [
+        "The Mighty Celt"
+      ],
+      "rows": 45,
+      "generated": "28 Nov 2026, 11:46"
+    },
     "950790": {
       "file": "newbury-1200.html",
       "csv": "newbury-1200.csv",
@@ -111,6 +137,49 @@
       ],
       "rows": 39,
       "generated": "28 Nov 2026, 11:40"
+    },
+    "950792": {
+      "file": "newbury-1310.html",
+      "csv": "newbury-1310.csv",
+      "course": "Newbury",
+      "time": "13:10",
+      "distance": "2m 6f 93y",
+      "name": "Coral Sir Peter O'Sullevan Memorial Handicap Chase (GBB Race)",
+      "runners": 17,
+      "nonRunners": [
+        "Barlovento"
+      ],
+      "rows": 102,
+      "generated": "28 Nov 2026, 11:43"
+    },
+    "950793": {
+      "file": "newbury-1340.html",
+      "csv": "newbury-1340.csv",
+      "course": "Newbury",
+      "time": "13:40",
+      "distance": "2m 4f 118y",
+      "name": "Coral 'Bet10 Get50 Sign Up Offer' Handicap Hurdle (GBB Race)",
+      "runners": 17,
+      "nonRunners": [
+        "Issam"
+      ],
+      "rows": 102,
+      "generated": "28 Nov 2026, 11:45"
+    },
+    "950794": {
+      "file": "newbury-1538.html",
+      "csv": "newbury-1538.csv",
+      "course": "Newbury",
+      "time": "15:38",
+      "distance": "2m 92y",
+      "name": "Coral 'Pipped-At-The-Post' And Win Handicap Chase (GBB Race)",
+      "runners": 11,
+      "nonRunners": [
+        "Largy Belter",
+        "Daytime Dreaming"
+      ],
+      "rows": 66,
+      "generated": "28 Nov 2026, 11:49"
     }
   }
 }
