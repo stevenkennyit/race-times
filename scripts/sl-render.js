@@ -1,0 +1,674 @@
+#!/usr/bin/env node
+// tools/sl-render.js — read a sl-times.js CSV and write an interactive HTML
+// page (sortable table, filter chips, speed-bar on the inferred-time cell).
+// The HTML is self-contained (no network loads except Google Fonts) so it
+// can be published as a Claude Artifact or opened locally.
+//
+//   node tools/sl-render.js <csv>
+//        [--race YYYY-MM-DD:slRaceId]   fetch race header from SL
+//        [--title "..."]                override the page title
+//        [--out out.html]               defaults to <csv>.html
+
+const fs = require('fs');
+const path = require('path');
+
+
+// Minimal CSV parser: quoted cells may contain commas and newlines; double
+// quotes inside a quoted cell are "". Matches what sl-times.js emits.
+function parseCSV(text) {
+  const rows = [];
+  let row = [], cell = '', inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (inQ) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; continue; }
+      if (c === '"') { inQ = false; continue; }
+      cell += c;
+    } else {
+      if (c === '"') { inQ = true; continue; }
+      if (c === ',') { row.push(cell); cell = ''; continue; }
+      if (c === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; continue; }
+      if (c === '\r') continue;
+      cell += c;
+    }
+  }
+  if (cell.length || row.length) { row.push(cell); rows.push(row); }
+  return rows.filter((r) => r.some((c) => c.length));
+}
+
+async function fetchRaceCtx(dateRaceId) {
+  const m = String(dateRaceId).match(/^(\d{4}-\d{2}-\d{2}):(\d+)$/);
+  if (!m) throw new Error('--race must be YYYY-MM-DD:slRaceId');
+  const [, date, raceId] = m;
+  const res = await fetch(`https://www.sportinglife.com/racing/racecards/${date}/x/racecard/${raceId}/x`, {
+    headers: { 'User-Agent': 'horse-agent/1.0 (personal race analysis)' },
+  });
+  if (!res.ok) throw new Error(`SL -> HTTP ${res.status}`);
+  const html = await res.text();
+  const nd = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  const d = JSON.parse(nd[1]).props.pageProps.race;
+  const s = d.race_summary;
+  // The racecard page also carries the whole meeting's race list; the site
+  // builder uses it for the race-day page.
+  const mtg = (JSON.parse(nd[1]).props.pageProps.meeting || [])[0];
+  return {
+    raceId: +raceId,
+    meetingGoing: mtg && mtg.meeting_summary ? mtg.meeting_summary.going : s.going,
+    meetingRaces: mtg ? (mtg.races || []).filter((r) => !r.hidden).map((r) => ({
+      id: r.race_summary_reference.id,
+      time: String(r.time).slice(0, 5),
+      name: r.name,
+      distance: r.distance,
+      raceClass: r.race_class || '',
+      handicap: !!r.has_handicap,
+      declared: r.ride_count,
+      stage: r.race_stage,
+      winningTime: r.winning_time || '',
+    })) : [],
+    course: s.course_name,
+    time: String(s.time).slice(0, 5),
+    date: s.date,
+    distance: s.distance,
+    going: s.going,
+    raceClass: s.race_class,
+    raceName: s.name,
+    winningTime: s.winning_time || '',
+    stage: s.race_stage,
+    runners: d.rides.filter((x) => x.ride_status === 'RUNNER').length,
+    nonRunners: d.rides.filter((x) => x.ride_status !== 'RUNNER').map((x) => x.horse.name),
+    // Today's weight carried per horse id: card weight minus the jockey's
+    // claim (SL's `handicap` is pre-claim). Overweight isn't known until
+    // raceday, so it isn't included.
+    today: Object.fromEntries(d.rides.filter((x) => x.ride_status === 'RUNNER').map((x) => {
+      const m = String(x.handicap || '').match(/^(\d+)-(\d+)$/);
+      const claim = +x.jockey_claim || 0;
+      return [String(x.horse.horse_reference.id), {
+        carried: m ? +m[1] * 14 + +m[2] - claim : null,
+        claim,
+        or: x.official_rating ?? null,
+      }];
+    })),
+  };
+}
+
+function htmlEsc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
+  }[c]));
+}
+
+// Read a sl-times.js CSV into row objects with numeric columns as numbers.
+function loadCsv(csvPath) {
+  const text = fs.readFileSync(csvPath, 'utf8');
+  const rows = parseCSV(text);
+  const header = rows[0];
+  const data = rows.slice(1).map((r) => Object.fromEntries(header.map((h, i) => [h, r[i]])));
+  const NUMERIC = ['distance_yards', 'position', 'field_size', 'btn_winner_lengths',
+    'winner_time_sec', 'est_horse_time_sec', 'official_rating', 'weight_lb',
+    'claim_lb', 'overweight_lb', 'ir_time_sec',
+    'class', 'race_id'];
+  for (const d of data) {
+    for (const k of NUMERIC) {
+      if (d[k] !== undefined && d[k] !== '') {
+        const v = parseFloat(d[k]);
+        d[k] = isNaN(v) ? null : v;
+      }
+    }
+  }
+  return data;
+}
+
+async function main() {
+  const args = process.argv.slice(2);
+  const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 ? args[i + 1] : d; };
+  const VALUED = ['--race', '--title', '--out'];
+  const pos = args.filter((a, i) => !a.startsWith('--') && !VALUED.includes(args[i - 1]));
+  if (!pos.length) {
+    console.error('usage: sl-render.js <csv> [--race YYYY-MM-DD:slRaceId] [--title "..."] [--out out.html]');
+    process.exit(2);
+  }
+  const csvPath = pos[0];
+  const raceArg = opt('race');
+  const outPath = opt('out', csvPath.replace(/\.csv$/, '.html'));
+  const data = loadCsv(csvPath);
+
+  let ctx = null, title = opt('title');
+  if (raceArg) {
+    try { ctx = await fetchRaceCtx(raceArg); }
+    catch (e) { console.error(`race ctx failed: ${e.message}`); }
+    if (!title && ctx) title = `${ctx.course} ${ctx.time} — ${ctx.distance}`;
+  }
+  if (!title) title = path.basename(csvPath, '.csv');
+
+  const html = renderHtml({ title, ctx, data });
+  fs.writeFileSync(outPath, html);
+  console.log(`wrote ${outPath} (${data.length} rows${ctx ? `, race ctx ${ctx.course} ${ctx.time}` : ''})`);
+}
+
+// A full HTML document around a body; shared by race, day and home pages.
+function htmlDoc({ title, head = '', body }) {
+  return [
+    '<!doctype html>',
+    '<html lang="en">',
+    '<head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+    '<title>' + htmlEsc(title) + '</title>',
+    '<link rel="preconnect" href="https://fonts.googleapis.com">',
+    '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">',
+    STYLE,
+    head,
+    '</head>',
+    '<body>',
+    body,
+    '</body>',
+    '</html>',
+  ].join('\n');
+}
+
+// crumbs: [{ href, label }] — last one is the current page (no href).
+function crumbsHtml(crumbs) {
+  if (!crumbs || !crumbs.length) return '';
+  return '  <nav class="crumbs">' + crumbs.map((c) => c.href
+    ? `<a href="${htmlEsc(c.href)}">${htmlEsc(c.label)}</a>`
+    : `<span>${htmlEsc(c.label)}</span>`).join(' <span class="sep">›</span> ') + '</nav>';
+}
+
+
+function yardsForDistance(distStr) {
+  const m = String(distStr || '').match(/(?:(\d+)m)?\s*(?:(\d+)f)?\s*(?:(\d+)y)?/);
+  return m ? (+m[1] || 0) * 1760 + (+m[2] || 0) * 220 + (+m[3] || 0) : 0;
+}
+
+function renderHtml({ title, ctx, data, crumbs, generated }) {
+  const targetYards = ctx ? yardsForDistance(ctx.distance) : null;
+  const today = ctx ? ctx.today : null;
+  const payload = JSON.stringify({ data, targetYards, today }).replace(/</g, '\\u003c');
+  const metaCtx = ctx ? `
+      <span><strong>${htmlEsc(ctx.course)}</strong> · ${htmlEsc(ctx.date)} ${htmlEsc(ctx.time)}</span>
+      <span>${htmlEsc(ctx.distance)} · ${htmlEsc(ctx.going)} · Class ${htmlEsc(ctx.raceClass || '-')}</span>
+      <span>${ctx.runners} runners${ctx.nonRunners.length ? ` · <span class="nr">NR: ${htmlEsc(ctx.nonRunners.join(', '))}</span>` : ''}</span>
+      <span class="race-name">${htmlEsc(ctx.raceName)}</span>` : '';
+
+  const body = [
+    '<main>',
+    crumbsHtml(crumbs),
+    '  <h1>' + htmlEsc(title) + '</h1>',
+    '  <div class="meta">' + metaCtx + '<span>' + data.length + ' past runs</span>' +
+      (ctx && ctx.winningTime ? '<span>Won in ' + htmlEsc(ctx.winningTime) + '</span>' : '') + '</div>',
+    '  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>',
+    filterBar(ctx),
+    '  <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>',
+    generated ? '  <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched ' + htmlEsc(generated) + '. Times other than IR are estimates from beaten lengths.</footer>' : '',
+    '</main>',
+    '<script type="application/json" id="payload">' + payload + '</script>',
+    '<script>' + CLIENT_JS + '</script>',
+  ].join('\n');
+  return htmlDoc({ title, body });
+}
+
+function filterBar(ctx) {
+  const nearChip = ctx
+    ? `<span class="chip" data-val="near">Near today ±2f</span>`
+    : '';
+  return `<div class="filters">
+  <input id="q" type="search" placeholder="Search horse, course, jockey, race">
+  <span class="chip-group" data-field="race_type">
+    <span class="chip-group-label">Code</span>
+    <span class="chip on" data-val="">All</span>
+    <span class="chip" data-val="F">Flat</span>
+    <span class="chip" data-val="H">Hurdle</span>
+    <span class="chip" data-val="C">Chase</span>
+    <span class="chip" data-val="B">Bumper</span>
+  </span>
+  <span class="chip-group" data-field="going_band">
+    <span class="chip-group-label">Going</span>
+    <span class="chip on" data-val="">Any</span>
+    <span class="chip" data-val="Fast">Fast</span>
+    <span class="chip" data-val="Good">Good</span>
+    <span class="chip" data-val="Soft">Soft</span>
+    <span class="chip" data-val="Std">Standard</span>
+  </span>
+  <span class="chip-group" data-field="distance">
+    <span class="chip-group-label">Distance</span>
+    <span class="chip on" data-val="">Any</span>
+    ${nearChip}
+    <span class="chip" data-val="0-1649">Sprint &lt;1m</span>
+    <span class="chip" data-val="1650-3519">1 mile</span>
+    <span class="chip" data-val="3520-5279">2 mile</span>
+    <span class="chip" data-val="5280-7039">3 mile</span>
+    <span class="chip" data-val="7040-99999">4 mile+</span>
+  </span>
+  <span class="chip-group" data-field="position">
+    <span class="chip-group-label">Position</span>
+    <span class="chip on" data-val="">Any</span>
+    <span class="chip" data-val="won">Won</span>
+    <span class="chip" data-val="placed">Placed 1-3</span>
+    <span class="chip" data-val="top6">Top 6</span>
+    <span class="chip" data-val="dnf">DNF</span>
+  </span>
+  ${ctx ? `<span class="chip-group" data-field="wtvs">
+    <span class="chip-group-label">Weight vs today</span>
+    <span class="chip on" data-val="">Any</span>
+    <span class="chip" data-val="more">Carried more</span>
+    <span class="chip" data-val="same">Same</span>
+    <span class="chip" data-val="less">Carried less</span>
+    <span class="chip" data-val="near">Within 3lb</span>
+  </span>` : ''}
+  <details class="colmenu" id="colmenu">
+    <summary class="chip">Columns</summary>
+    <div class="colpanel">
+      <div id="colpanel"></div>
+      <div class="colpanel-actions"><span class="chip" id="coldefault">Default</span><span class="chip" id="colall">Show all</span></div>
+    </div>
+  </details>
+  <span class="count" id="count"></span>
+</div>`;
+}
+
+const STYLE = `<style>
+  /* Paper-ground + racing green. Light/dark via :root tokens. */
+  :root {
+    --bg: #F7F4EC;
+    --fg: #1C2321;
+    --fg-muted: #5F685F;
+    --line: #E1DBCC;
+    --surface: #FFFFFF;
+    --surface-alt: #F1ECDE;
+    --accent: #1E5631;
+    --accent-soft: #D6E4D9;
+    --fast: #A8C6AE;
+    --gold: #C8A95C;
+    --silver: #B8B7B1;
+    --bronze: #B3824E;
+    --warn: #B23A48;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10130E;
+      --fg: #EDE7D4;
+      --fg-muted: #90938A;
+      --line: #262A1F;
+      --surface: #171A14;
+      --surface-alt: #1E221A;
+      --accent: #7BC18D;
+      --accent-soft: #223126;
+      --fast: #2E4530;
+      --gold: #DDBB6D;
+      --silver: #BFBEB7;
+      --bronze: #C58D58;
+      --warn: #E07784;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #10130E;
+    --fg: #EDE7D4;
+    --fg-muted: #90938A;
+    --line: #262A1F;
+    --surface: #171A14;
+    --surface-alt: #1E221A;
+    --accent: #7BC18D;
+    --accent-soft: #223126;
+    --fast: #2E4530;
+    --gold: #DDBB6D;
+    --silver: #BFBEB7;
+    --bronze: #C58D58;
+    --warn: #E07784;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); margin: 0;
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { padding-block: 24px; max-width: 1400px; margin: 0 auto; }
+  h1 {
+    font: 600 26px/1.15 "Space Grotesk", Inter, system-ui, sans-serif;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--fg-muted); font-size: 13px;
+    display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline;
+    margin-bottom: 18px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .meta .race-name { font-style: italic; }
+  .meta .nr { color: var(--warn); }
+  .filters {
+    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+    margin-bottom: 14px;
+  }
+  .filters input[type="search"] {
+    padding: 7px 12px; min-width: 220px;
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--surface); color: var(--fg);
+    font: inherit;
+  }
+  .filters input[type="search"]:focus {
+    outline: 2px solid var(--accent); outline-offset: -1px;
+    border-color: var(--accent);
+  }
+  .chip-group { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; max-width: 100%; }
+  .chip { white-space: nowrap; }
+  .chip-group-label { font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 4px; }
+  .chip {
+    padding: 5px 11px; font-size: 12px; font-weight: 500;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--fg-muted);
+    cursor: pointer; user-select: none;
+    transition: background 120ms, color 120ms, border-color 120ms;
+  }
+  .chip:hover { color: var(--fg); }
+  .chip.on {
+    background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+  }
+  .count { font-size: 12px; color: var(--fg-muted); margin-left: auto; }
+  .tablewrap {
+    overflow-x: auto;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 7px 11px; font-size: 13px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap; text-align: left;
+  }
+  thead th {
+    background: var(--surface); position: sticky; top: 0;
+    font-weight: 500; color: var(--fg-muted); cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid var(--line);
+  }
+  thead th:hover { color: var(--fg); }
+  thead th.sorted { color: var(--fg); }
+  thead th.sorted::after { content: " ↓"; font-weight: 400; opacity: 0.6; }
+  thead th.sorted.asc::after { content: " ↑"; font-weight: 400; opacity: 0.6; }
+  tbody tr:nth-child(even) { background: var(--surface-alt); }
+  td.num { text-align: right; }
+  td.pos-1 { background: color-mix(in srgb, var(--gold) 30%, transparent); font-weight: 600; }
+  td.pos-2 { background: color-mix(in srgb, var(--silver) 30%, transparent); font-weight: 500; }
+  td.pos-3 { background: color-mix(in srgb, var(--bronze) 25%, transparent); font-weight: 500; }
+  td.inferred { position: relative; }
+  td.inferred .bar {
+    position: absolute; inset: 0 auto 0 0;
+    background: color-mix(in srgb, var(--fast) 55%, transparent);
+    z-index: 0;
+  }
+  td.inferred span { position: relative; z-index: 1; }
+  .horse { font-weight: 600; color: var(--fg); }
+  td.wt-more { color: var(--warn); font-weight: 600; }
+  td.wt-less { color: var(--accent); font-weight: 600; }
+  td.wt-same { color: var(--fg-muted); }
+  a { color: var(--accent); }
+  .crumbs { font-size: 13px; color: var(--fg-muted); margin-bottom: 10px; }
+  .crumbs a { text-decoration: none; font-weight: 500; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs .sep { margin: 0 4px; opacity: 0.6; }
+  .foot { margin-top: 14px; font-size: 12px; color: var(--fg-muted); }
+  /* Index pages (home, race day) */
+  .lede { color: var(--fg-muted); margin: 0 0 20px; max-width: 70ch; }
+  h2 { font: 600 18px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 26px 0 8px; }
+  h2 .sub { font: 400 13px Inter, system-ui, sans-serif; color: var(--fg-muted); margin-left: 8px; }
+  table.idx thead th { cursor: default; }
+  table.idx tr.off td { color: var(--fg-muted); }
+  table.idx td.go a { font-weight: 600; text-decoration: none; }
+  table.idx td.go a:hover { text-decoration: underline; }
+  table.idx td.wrap { white-space: normal; min-width: 220px; }
+  /* Shown only on a phone held upright. */
+  .rotate-hint { display: none; }
+  @media (orientation: portrait) and (max-width: 640px) {
+    .rotate-hint {
+      display: block; margin: 0 0 12px; padding: 8px 12px; font-size: 13px;
+      background: var(--accent-soft); color: var(--fg); border-radius: 8px;
+    }
+    .rotate-hint::before { content: "\\21BB  "; color: var(--accent); font-weight: 600; }
+  }
+  .empty { color: var(--fg-muted); font-size: 13px; margin: 4px 0 0; }
+  [hidden] { display: none !important; }
+  .daylist:empty { display: none; }
+  .daylist { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .daycard {
+    display: block; padding: 14px 16px; text-decoration: none; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  }
+  .daycard:hover { border-color: var(--accent); }
+  .daycard .d { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; }
+  .daycard .m { font-size: 13px; color: var(--fg-muted); margin-top: 4px; }
+  .colmenu { position: relative; }
+  .colmenu > summary { list-style: none; display: inline-block; }
+  .colmenu > summary::-webkit-details-marker { display: none; }
+  .colmenu[open] > summary { color: var(--fg); border-color: var(--fg-muted); }
+  .colpanel {
+    position: absolute; z-index: 5; top: calc(100% + 6px); left: 0;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    min-width: 180px; max-height: 60vh; overflow-y: auto;
+  }
+  #colpanel { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; }
+  #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  #colpanel input { accent-color: var(--accent); }
+  .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  @media (max-width: 640px) {
+    h1 { font-size: 22px; }
+    .meta { font-size: 12px; gap: 10px; }
+    .chip-group-label { display: none; }
+  }
+</style>`;
+
+const FILTER_BAR = `<div class="filters">
+  <input id="q" type="search" placeholder="Search horse, course, jockey, race">
+  <span class="chip-group" data-field="race_type">
+    <span class="chip-group-label">Code</span>
+    <span class="chip on" data-val="">All</span>
+    <span class="chip" data-val="F">Flat</span>
+    <span class="chip" data-val="H">Hurdle</span>
+    <span class="chip" data-val="C">Chase</span>
+    <span class="chip" data-val="B">Bumper</span>
+  </span>
+  <span class="chip-group" data-field="going_band">
+    <span class="chip-group-label">Going</span>
+    <span class="chip on" data-val="">Any</span>
+    <span class="chip" data-val="Fast">Fast</span>
+    <span class="chip" data-val="Good">Good</span>
+    <span class="chip" data-val="Soft">Soft</span>
+    <span class="chip" data-val="Std">Standard</span>
+  </span>
+  <span class="count" id="count"></span>
+</div>`;
+
+// Client-side script. Kept in one string with regular concatenation so no
+// backtick escaping is needed when embedded inside the page template.
+const CLIENT_JS = [
+  "(function(){",
+  "  var payload = JSON.parse(document.getElementById('payload').textContent);",
+  "  var data = payload.data;",
+  "  var targetYards = payload.targetYards;",
+  "  var GOING_BAND = {",
+  "    GF:'Fast', Firm:'Fast', 'Good to Firm':'Fast',",
+  "    Gd:'Good', Good:'Good', GS:'Good', 'Good to Soft':'Good',",
+  "    Sft:'Soft', Soft:'Soft', Hvy:'Soft', Heavy:'Soft',",
+  "    Std:'Std', Standard:'Std', 'Std/Slow':'Std', Slow:'Std'",
+  "  };",
+  "  var today = payload.today || null;",
+  "  function st(v){ return Math.floor(v/14) + '-' + (v%14); }",
+  "  data.forEach(function(r){",
+  "    r.going_band = GOING_BAND[r.going_code] || GOING_BAND[r.going] || '';",
+  // wt_vs_today: lb carried in that run minus lb carried today (+ = more then).
+  "    var t = today && today[String(r.horse_id)];",
+  "    r.today_wt = t && typeof t.carried === 'number' ? t.carried : null;",
+  "    r.wt_vs_today = (r.today_wt != null && typeof r.weight_lb === 'number' && r.weight_lb > 0) ? r.weight_lb - r.today_wt : null;",
+  "  });",
+  "  function esc(s){ return String(s==null?'':s).replace(/[&<>\"']/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',\"'\":'&#39;'}[c];}); }",
+  "  function num(v, d){ return (v==null || isNaN(v)) ? '' : (d==null ? v : Number(v).toFixed(d)); }",
+  "  var cols = [",
+  "    { k:'horse_name', label:'Horse', fmt:function(v){return '<span class=\"horse\">'+esc(v)+'</span>';} },",
+  "    { k:'date', label:'Date' },",
+  "    { k:'course_code', label:'Crs' },",
+  "    { k:'race_type', label:'Type' },",
+  "    { k:'distance', label:'Dist' },",
+  "    { k:'distance_yards', label:'Yds', num:true },",
+  "    { k:'going_code', label:'Going' },",
+  "    { k:'class', label:'Cl', num:true },",
+  "    { k:'handicap', label:'Hcp' },",
+  "    { k:'position', label:'Pos', num:true, fmt:function(v,r){ if(!v) return ''; return v + '/' + (r.field_size||''); }, cellClass:function(r){ return r.position===1?'pos-1':r.position===2?'pos-2':r.position===3?'pos-3':''; } },",
+  "    { k:'btn_winner_lengths', label:'Btn L', num:true, fmt:function(v){return num(v,2);} },",
+  "    { k:'winner_time_sec', label:'Winner s', num:true, fmt:function(v){return num(v,2);} },",
+  "    { k:'est_horse_time_sec', label:'Inferred s', num:true, inferred:true, fmt:function(v){return num(v,2);} },",
+  "    { k:'est_horse_time_str', label:'Inferred' },",
+  "    { k:'ir_time_sec', label:'IR s', num:true, fmt:function(v){return num(v,2);} },",
+  "    { k:'weight_lb', label:'Wt', num:true, fmt:function(v){ if (typeof v !== 'number' || isNaN(v) || v <= 0) return ''; return Math.floor(v/14) + '-' + (v%14); } },",
+  "  ].concat(today ? [",
+  "    { k:'wt_vs_today', label:'vs today', num:true,",
+  "      fmt:function(v,r){ if (v==null) return ''; var s = v>0 ? '+'+v : v<0 ? '\\u2212'+(-v) : '='; return '<span title=\"' + st(r.weight_lb) + ' then, ' + st(r.today_wt) + ' today\">' + s + '</span>'; },",
+  "      cellClass:function(r){ var v=r.wt_vs_today; return v==null ? '' : v>0 ? 'wt-more' : v<0 ? 'wt-less' : 'wt-same'; } }",
+  "  ] : []).concat([",
+  "    { k:'official_rating', label:'OR', num:true },",
+  "    { k:'jockey', label:'Jockey', fmt:function(v,r){ return esc(v) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : ''); } }",
+  "  ]);",
+  "  var sortKey = 'est_horse_time_sec', sortDir = 1;",
+  "  var q = '', race_type = '', going_band = '', distance = '', position = '', wtvs = '';",
+  "  function inWtVs(r){",
+  "    if (!wtvs) return true;",
+  "    var v = r.wt_vs_today; if (v == null) return false;",
+  "    if (wtvs === 'more') return v > 0;",
+  "    if (wtvs === 'less') return v < 0;",
+  "    if (wtvs === 'same') return v === 0;",
+  "    if (wtvs === 'near') return Math.abs(v) <= 3;",
+  "    return true;",
+  "  }",
+  "  var hdr = document.getElementById('hdr');",
+  "  cols.forEach(function(c){",
+  "    var th = document.createElement('th');",
+  "    th.textContent = c.label;",
+  "    if (c.num) th.className = 'num';",
+  "    th.dataset.key = c.k;",
+  "    hdr.appendChild(th);",
+  "  });",
+  // Column show/hide: a generated <style> hides nth-child cells; choice kept per browser.
+  // Default view is phone-friendly; anything else can be ticked back on.
+  "  var DEFAULT_COLS = ['horse_name','date','course_code','distance','going_code','position','est_horse_time_sec','weight_lb','wt_vs_today'];",
+  "  function defaultHidden(){ var h = {}; cols.forEach(function(c){ if (DEFAULT_COLS.indexOf(c.k) < 0) h[c.k] = 1; }); return h; }",
+  "  var HIDE_KEY = 'sl-render-hidden-cols-v2', hidden = null;",
+  "  try { var saved = localStorage.getItem(HIDE_KEY); if (saved) hidden = JSON.parse(saved); } catch (e) {}",
+  "  if (!hidden || typeof hidden !== 'object') hidden = defaultHidden();",
+  "  var hideStyle = document.createElement('style'); document.head.appendChild(hideStyle);",
+  "  var panel = document.getElementById('colpanel');",
+  "  function applyHidden(){",
+  "    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'thead th:nth-child(' + (i+1) + '), tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');",
+  "    Array.prototype.forEach.call(panel.querySelectorAll('input'), function(cb){ cb.checked = !hidden[cb.value]; });",
+  "    try { localStorage.setItem(HIDE_KEY, JSON.stringify(hidden)); } catch (e) {}",
+  "  }",
+  "  panel.innerHTML = cols.map(function(c){ return '<label><input type=\"checkbox\" value=\"' + c.k + '\"> ' + esc(c.label) + '</label>'; }).join('');",
+  "  panel.addEventListener('change', function(e){ var cb = e.target; if (cb.value) { if (cb.checked) delete hidden[cb.value]; else hidden[cb.value] = 1; applyHidden(); } });",
+  "  document.getElementById('colall').addEventListener('click', function(){ hidden = {}; applyHidden(); });",
+  "  document.getElementById('coldefault').addEventListener('click', function(){ hidden = defaultHidden(); applyHidden(); });",
+  "  document.addEventListener('click', function(e){ var m = document.getElementById('colmenu'); if (m.open && !m.contains(e.target)) m.open = false; });",
+  "  applyHidden();",
+  "  function cmp(a,b){",
+  "    var va = a[sortKey], vb = b[sortKey];",
+  "    var ea = (va==null||va===''), eb = (vb==null||vb==='');",
+  "    if (ea && eb) return 0;",
+  "    if (ea) return 1;",
+  "    if (eb) return -1;",
+  "    if (typeof va === 'number' && typeof vb === 'number') return (va - vb) * sortDir;",
+  "    return String(va).localeCompare(String(vb)) * sortDir;",
+  "  }",
+  "  function inDistance(r){",
+  "    if (!distance) return true;",
+  "    var y = r.distance_yards;",
+  "    if (typeof y !== 'number' || isNaN(y)) return false;",
+  "    if (distance === 'near') {",
+  "      if (targetYards == null) return true;",
+  "      return Math.abs(y - targetYards) <= 440;",   // 2f = 440 yards
+  "    }",
+  "    var parts = distance.split('-');",
+  "    var lo = parseFloat(parts[0]), hi = parseFloat(parts[1]);",
+  "    return y >= lo && y <= hi;",
+  "  }",
+  "  function inPosition(r){",
+  "    if (!position) return true;",
+  "    var p = r.position, hasP = (typeof p === 'number' && !isNaN(p) && p > 0);",
+  "    if (position === 'dnf') return !hasP;",
+  "    if (!hasP) return false;",
+  "    if (position === 'won') return p === 1;",
+  "    if (position === 'placed') return p <= 3;",
+  "    if (position === 'top6') return p <= 6;",
+  "    return true;",
+  "  }",
+  "  function filtered(){",
+  "    var ql = q.toLowerCase();",
+  "    return data.filter(function(r){",
+  "      if (race_type && r.race_type !== race_type) return false;",
+  "      if (going_band && r.going_band !== going_band) return false;",
+  "      if (!inDistance(r)) return false;",
+  "      if (!inPosition(r)) return false;",
+  "      if (!inWtVs(r)) return false;",
+  "      if (!ql) return true;",
+  "      return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });",
+  "    });",
+  "  }",
+  "  function render(){",
+  "    var rows = filtered().slice().sort(cmp);",
+  "    var times = [];",
+  "    rows.forEach(function(r){ var v = r.est_horse_time_sec; if (typeof v === 'number' && !isNaN(v)) times.push(v); });",
+  "    var tmin = Math.min.apply(null, times), tmax = Math.max.apply(null, times);",
+  "    var span = Math.max(0.0001, tmax - tmin);",
+  "    var html = rows.map(function(r){",
+  "      return '<tr>' + cols.map(function(c){",
+  "        var v = r[c.k];",
+  "        var inner = c.fmt ? c.fmt(v, r) : esc(v);",
+  "        var cls = c.num ? 'num' : '';",
+  "        if (c.cellClass) { var extra = c.cellClass(r); if (extra) cls += (cls?' ':'') + extra; }",
+  "        if (c.inferred && typeof v === 'number' && !isNaN(v) && times.length > 1) {",
+  "          var pct = 1 - (v - tmin) / span;",
+  "          var w = (pct * 100).toFixed(1) + '%';",
+  "          return '<td class=\"' + cls + ' inferred\"><div class=\"bar\" style=\"width:' + w + '\"></div><span>' + inner + '</span></td>';",
+  "        }",
+  "        return '<td class=\"' + cls + '\">' + inner + '</td>';",
+  "      }).join('') + '</tr>';",
+  "    }).join('');",
+  "    document.getElementById('tbody').innerHTML = html;",
+  "    document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';",
+  "    Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){",
+  "      var on = (th.dataset.key === sortKey);",
+  "      th.className = (th.classList.contains('num') ? 'num' : '') + (on ? ' sorted' + (sortDir === 1 ? ' asc' : '') : '');",
+  "    });",
+  "  }",
+  "  hdr.addEventListener('click', function(e){",
+  "    var th = e.target.closest('th'); if (!th) return;",
+  "    var k = th.dataset.key;",
+  "    if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }",
+  "    render();",
+  "  });",
+  "  document.getElementById('q').addEventListener('input', function(e){ q = e.target.value; render(); });",
+  "  Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(group){",
+  "    group.addEventListener('click', function(e){",
+  "      var chip = e.target.closest('.chip'); if (!chip) return;",
+  "      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });",
+  "      chip.classList.add('on');",
+  "      var field = group.dataset.field, val = chip.dataset.val;",
+  "      if (field === 'race_type') race_type = val;",
+  "      if (field === 'going_band') going_band = val;",
+  "      if (field === 'distance') distance = val;",
+  "      if (field === 'position') position = val;",
+  "      if (field === 'wtvs') wtvs = val;",
+  "      render();",
+  "    });",
+  "  });",
+  "  render();",
+  "})();",
+].join('\n');
+
+module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance };
+
+if (require.main === module) {
+  main().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); });
+}

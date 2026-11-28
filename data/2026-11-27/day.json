@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-27",
+  "meetings": {
+    "Dundalk": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 950751,
+          "time": "17:30",
+          "name": "BAR 1 Casino Claiming Race",
+          "distance": "7f",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 9,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 27.72s"
+        },
+        {
+          "id": 950752,
+          "time": "18:00",
+          "name": "Irish Stallion Farms EBF Fillies Maiden",
+          "distance": "6f",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 14,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 14.01s"
+        },
+        {
+          "id": 950753,
+          "time": "18:30",
+          "name": "Campbell & Haughey Solicitors Nursery Handicap (0-60)",
+          "distance": "6f",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 14.38s"
+        },
+        {
+          "id": 950754,
+          "time": "19:00",
+          "name": "Killowen Contracts Handicap",
+          "distance": "6f",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 13,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 12.92s"
+        },
+        {
+          "id": 950755,
+          "time": "19:30",
+          "name": "BAR 1 Betting 'Bet 10 Get 50' Handicap",
+          "distance": "2m",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 9,
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 26.06s"
+        },
+        {
+          "id": 950756,
+          "time": "20:00",
+          "name": "BAR 1 Betting 'Weekly Rewards' Apprentice Handicap (0-60)",
+          "distance": "5f",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 11,
+          "stage": "WEIGHEDIN",
+          "winningTime": "59.93s"
+        },
+        {
+          "id": 950757,
+          "time": "20:30",
+          "name": "Saddle Cocktail Bar At Dundalk Stadium Handicap",
+          "distance": "1m 2f 150y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 14,
+          "stage": "WEIGHEDIN",
+          "winningTime": "2m 18.66s"
+        }
+      ]
+    }
+  },
+  "pages": {
+    "950755": {
+      "file": "dundalk-1930.html",
+      "csv": "dundalk-1930.csv",
+      "course": "Dundalk",
+      "time": "19:30",
+      "distance": "2m",
+      "name": "BAR 1 Betting 'Bet 10 Get 50' Handicap",
+      "runners": 9,
+      "nonRunners": [
+        "Mister Adam"
+      ],
+      "rows": 54,
+      "generated": "27 Nov 2026, 19:37"
+    },
+    "950756": {
+      "file": "dundalk-2000.html",
+      "csv": "dundalk-2000.csv",
+      "course": "Dundalk",
+      "time": "20:00",
+      "distance": "5f",
+      "name": "BAR 1 Betting 'Weekly Rewards' Apprentice Handicap (0-60)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 64,
+      "generated": "27 Nov 2026, 19:13"
+    },
+    "950757": {
+      "file": "dundalk-2030.html",
+      "csv": "dundalk-2030.csv",
+      "course": "Dundalk",
+      "time": "20:30",
+      "distance": "1m 2f 150y",
+      "name": "Saddle Cocktail Bar At Dundalk Stadium Handicap",
+      "runners": 14,
+      "nonRunners": [
+        "Rosanella"
+      ],
+      "rows": 80,
+      "generated": "27 Nov 2026, 19:40"
+    }
+  }
+}

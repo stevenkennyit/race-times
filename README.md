@@ -1,0 +1,201 @@
+# sl-times
+
+Node scripts that scrape Sporting Life's public pages (no login, no key),
+compute each horse's finishing time for every recent run, and publish the
+results as a small static site (GitHub Pages, from `docs/`).
+
+## Layout
+
+```
+scripts/
+  race.js        one command per race: times -> race page -> rebuild indexes
+  sl-times.js    past runs + times for a field, to CSV
+  sl-render.js   CSV -> interactive race page (also shared page shell/styles)
+  sl-site.js     rebuilds docs/index.html and docs/<date>/index.html
+  sl.js          racecards, results, profiles on the command line
+  serve.js       local preview of docs/ at http://localhost:8765/
+data/<date>/
+  <course>-<HHMM>.csv   one CSV per analysed race (opens in Excel)
+  day.json              the day's meetings, race lists, analysed races
+docs/                   the published site (generated; don't hand-edit)
+  index.html            home: every race day, newest first
+  <date>/index.html     race day: each meeting's races, linked when analysed
+  <date>/<course>-<HHMM>.html   single race
+```
+
+## Everyday use
+
+```bash
+# Find race ids:
+node scripts/sl.js meetings 2026-11-28 --uk
+
+# Analyse one or more races (writes CSV + page, rebuilds home/day pages):
+node scripts/race.js 2026-11-28:950800 2026-11-28:950801
+
+# Re-render from the existing CSV (e.g. after a page design change):
+node scripts/race.js 2026-11-27:950757 --skip-times
+
+# Rebuild just the home and day pages:
+node scripts/sl-site.js
+
+# Preview locally, then open http://localhost:8765/
+node scripts/serve.js
+```
+
+## Publishing (GitHub Pages)
+
+Commit and push, then on GitHub: Settings → Pages → Build and deployment →
+Source "Deploy from a branch", Branch `main`, folder `/docs`. The site is
+at `https://<user>.github.io/<repo>/`. Pages sites are public even when the
+repo is private (on paid plans), so everything in `docs/` is visible to anyone.
+
+## Requirements
+
+Node.js 18 or newer. `fetch` is built in; there are no npm dependencies.
+
+```bash
+node --version   # must be >= 18
+```
+
+## Scripts in detail
+
+### `sl.js` — racecards, results, profiles
+
+```bash
+# Meetings for a date (UK/Ireland only):
+node scripts/sl.js meetings 2026-11-27 --uk
+
+# One race card (the Horse column includes the SL horse id):
+node scripts/sl.js card 2026-11-27 950489
+
+# Full result once a race has run:
+node scripts/sl.js result 2026-11-27 950489
+
+# One horse's career, one line per past run:
+node scripts/sl.js profile 1207109 --on 2026-11-27
+
+# A whole card + every runner's full profile to a Markdown file:
+node scripts/sl.js pack 2026-11-27 950489 --out newbury-1500.md
+```
+
+### `sl-times.js` — estimated finishing times (CSV)
+
+```bash
+# Most common: --verify auto-populates the field from SL and cross-checks
+# against Racing Post, then writes a CSV sorted by inferred time ascending.
+node scripts/sl-times.js --verify 2026-11-27:950489 --n 6 --out newbury-1500.csv
+
+# Or pass horse IDs explicitly:
+node scripts/sl-times.js 1207109 1191706 1119345 --n 6 --out horses.csv
+```
+
+CSV columns (relevant ones):
+
+```
+horse_id, horse_name, date, course, course_code, race_type,
+distance, distance_yards, going, going_code, class, handicap,
+position, field_size, btn_winner_lengths,
+winner_time_sec, inferred__time_sec, est_horse_time_sec,
+winner_time_str, est_horse_time_str,
+official_rating, weight_lb, weight_st, jockey, race_id, race_name, note
+```
+
+- `inferred__time_sec` is an **Excel formula** (`=P2+O2/6` for Flat/Bumper,
+  `/5` for Hurdle, `/4` for Chase). Click it in Excel to see the derivation
+  and tweak the divisor per row if you want.
+- `est_horse_time_sec` is the precomputed numeric copy for tools that
+  don't evaluate formulas.
+- `weight_lb` is the weight **carried**, in total pounds (integer,
+  Excel-safe); `weight_st` is the same as "11st 7" (no hyphen, so Excel
+  doesn't read it as a date). Sporting Life's own weight is the weight
+  allotted *before* the jockey's claim, so the script computes
+  carried = SL weight − `claim_lb` + `overweight_lb`. The claim comes from
+  the SL result page; overweight comes from IrishRacing (SL has no
+  overweight field). If IrishRacing's carried weight disagrees, `note` says so.
+- `claim_lb`, `overweight_lb`, `ir_time_sec` are appended after `note` so
+  the formula column letters (O, P) don't move.
+- `ir_time_sec` is the horse's own finishing time from IrishRacing.com,
+  available for Irish races (turf and AW). UK races are blank. Prefer it over
+  `est_horse_time_sec` when present, especially for horses beaten a long
+  way, where the lengths-to-seconds estimate drifts by 0.2–1.7s.
+- Rows are sorted globally by inferred time ascending (fastest first);
+  DNF rows sink to the bottom.
+
+### `sl-render.js` — turn a CSV into an interactive HTML page
+
+```bash
+# The --race flag pulls the race header (course, time, distance, going,
+# runners/NR) and enables the "Near today ±2f" distance chip.
+node scripts/sl-render.js newbury-1500.csv --race 2026-11-27:950489 --out newbury-1500.html
+```
+
+The page has:
+- Text search across horse / course / jockey / race name
+- Chip filters: Code (F/H/C/B), Going (Fast/Good/Soft/Standard),
+  Distance (Sprint <1m, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
+  when `--race` is supplied), Position (Won, Placed 1-3, Top 6, DNF)
+- Weight vs today (needs `--race`): a "vs today" column (lb carried in that
+  run minus lb carried today; red = carried more then, green = less; hover
+  for both weights) and chips "Carried more / Same / Carried less / Within
+  3lb". Today's weight is the card weight minus today's jockey claim;
+  overweight isn't declared until raceday, so it isn't included.
+- Sortable columns (click a header; default: inferred time ascending)
+- "Columns" menu to hide/show columns. Default view (phone-friendly):
+  Horse, Date, Crs, Dist, Going, Pos, Inferred s, Wt, vs today. Tick others
+  back on, or use "Show all" / "Default"; the choice is remembered in that
+  browser across pages
+- Speed-bar overlay on the inferred-time cell, rescaled per filtered view
+- Medal shading on positions 1/2/3
+- Light + dark theme via `prefers-color-scheme`
+
+## IrishRacing lookup
+
+For each past run the script also fetches
+`irishracing.com/raceresults/<Wed-11th-Nov-2026>/<Course>/<HHMM>` (about
+3 requests a second at most, cached per run). SL race times are UTC, so they're converted
+to Irish local time before matching. A failed lookup (UK race, course name
+spelled differently, site change) just leaves the IR columns blank.
+
+## How times are computed
+
+Sporting Life only stores the winner's time. For every other horse the
+script fetches the race result, sums the between-horses beaten distances
+from the winner down to the target horse, and converts to seconds using
+the standard BHA rates:
+
+| Code | L per second | Seconds per length |
+|------|-------------:|-------------------:|
+| Flat | 6.0          | 0.167              |
+| Bumper | 6.0        | 0.167              |
+| Hurdle | 5.0        | 0.200              |
+| Chase | 4.0         | 0.250              |
+
+`est_horse_time_sec = winner_time_sec + (btn_winner_lengths / L-per-s)`
+
+These are estimates — the real time depends on how each horse ran out the
+finish — but they're comparable across a field on the same day and a
+useful speed figure across similar races.
+
+## The `--verify` flag
+
+Pass `--verify YYYY-MM-DD:slRaceId` to `sl-times.js` and it will:
+
+1. Pull the SL card and auto-populate the horse list with the RUNNER
+   entries (so you don't need to type horse IDs).
+2. Hit Racing Post's listing for the same date and compare the live
+   runner count.
+3. If those disagree, fall back to RP's own per-race page as a
+   tiebreaker (RP's listing can lag reserve promotions and late NRs).
+4. Print a verify banner on stderr with the outcome.
+
+If the two sources still disagree after the tiebreaker, the banner says
+`*** MISMATCH ***` — cross-check the field with another source before
+trusting the CSV.
+
+## Finding a horse's or race's ID
+
+- **Horse id**: `Get An Attitude (1207109)` in `sl.js card` output, or in
+  a Sporting Life profile URL:
+  `https://www.sportinglife.com/racing/profiles/horse/1207109`.
+- **Race id**: in `sl.js meetings` output, e.g.
+  `15:00 950489 3m 57y C1 Coral Long Distance Hurdle`.

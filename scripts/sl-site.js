@@ -1,0 +1,144 @@
+#!/usr/bin/env node
+// scripts/sl-site.js — rebuild the static site's index pages from data/.
+//
+//   docs/index.html               home: every race day, newest first
+//   docs/<date>/index.html        race day: each meeting's races, linked
+//                                 to the analysis page where one exists
+//   docs/<date>/<course-HHMM>.html  single race (written by race.js)
+//
+// The race-day manifest is data/<date>/day.json, which race.js keeps up to
+// date. This script makes no network requests.
+//
+//   node scripts/sl-site.js
+
+const fs = require('fs');
+const path = require('path');
+const { htmlDoc, crumbsHtml, htmlEsc } = require('./sl-render.js');
+
+const ROOT = path.resolve(__dirname, '..');
+const DATA = path.join(ROOT, 'data');
+const DOCS = path.join(ROOT, 'docs');
+const SITE_TITLE = 'Race times';
+
+function longDate(iso) {
+  return new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+  });
+}
+
+function readDays() {
+  if (!fs.existsSync(DATA)) return [];
+  return fs.readdirSync(DATA)
+    .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d) && fs.existsSync(path.join(DATA, d, 'day.json')))
+    .sort().reverse()
+    .map((d) => JSON.parse(fs.readFileSync(path.join(DATA, d, 'day.json'), 'utf8')));
+}
+
+function dayPage(day) {
+  const pages = day.pages || {};
+  const courses = Object.keys(day.meetings || {}).sort();
+  const sections = courses.map((course) => {
+    const m = day.meetings[course];
+    const rows = (m.races || []).slice().sort((a, b) => a.time.localeCompare(b.time)).map((r) => {
+      const p = pages[String(r.id)];
+      const runners = p ? `${p.runners}${p.nonRunners && p.nonRunners.length ? ` <span title="${htmlEsc(p.nonRunners.join(', '))}">(${p.nonRunners.length} NR)</span>` : ''}` : htmlEsc(r.declared ?? '');
+      return `<tr class="${p ? '' : 'off'}">` +
+        `<td>${htmlEsc(r.time)}</td>` +
+        `<td class="wrap">${htmlEsc(r.name)}</td>` +
+        `<td>${htmlEsc(r.distance)}</td>` +
+        `<td>${htmlEsc(r.raceClass ? 'C' + r.raceClass : '')}${r.handicap ? ' Hcp' : ''}</td>` +
+        `<td class="num">${runners}</td>` +
+        `<td>${htmlEsc(r.winningTime || '')}</td>` +
+        `<td class="go">${p ? `<a href="${htmlEsc(p.file)}">Analysis →</a>` : ''}</td>` +
+        '</tr>';
+    }).join('\n');
+    const done = (m.races || []).filter((r) => pages[String(r.id)]).length;
+    return `  <h2>${htmlEsc(course)}<span class="sub">${htmlEsc(m.going || '')} · ${done} of ${(m.races || []).length} races analysed</span></h2>
+  <div class="tablewrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th></th></tr></thead>
+    <tbody>
+${rows}
+    </tbody>
+  </table></div>`;
+  }).join('\n');
+
+  const title = longDate(day.date);
+  const body = [
+    '<main>',
+    crumbsHtml([{ href: '../index.html', label: SITE_TITLE }, { label: title }]),
+    `  <h1>${htmlEsc(title)}</h1>`,
+    `  <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>`,
+    sections,
+    '</main>',
+  ].join('\n');
+  return htmlDoc({ title: `${title} · ${SITE_TITLE}`, body });
+}
+
+// Today's date in UK/Irish racing time, as YYYY-MM-DD.
+function ukToday() {
+  return new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+}
+
+// Home page: Upcoming (today and later, soonest first) and Ran (newest
+// first). The split is done at build time and redone in the browser with
+// the viewer's own date, so a page built yesterday still sorts correctly.
+function homePage(days) {
+  const card = (day) => {
+    const n = Object.keys(day.pages || {}).length;
+    const courses = Object.keys(day.meetings || {}).sort().join(', ');
+    return `    <a class="daycard" data-date="${day.date}" href="${day.date}/index.html"><div class="d">${htmlEsc(longDate(day.date))}</div>` +
+      `<div class="m">${htmlEsc(courses)} · ${n} race${n === 1 ? '' : 's'} analysed</div></a>`;
+  };
+  const today = ukToday();
+  const upcoming = days.filter((d) => d.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+  const ran = days.filter((d) => d.date < today).sort((a, b) => b.date.localeCompare(a.date));
+  const section = (id, title, list, empty) => [
+    `  <section id="${id}">`,
+    `  <h2>${title}<span class="sub" data-count>${list.length}</span></h2>`,
+    `  <div class="daylist">\n${list.map(card).join('\n')}\n  </div>`,
+    `  <p class="empty"${list.length ? ' hidden' : ''}>${empty}</p>`,
+    '  </section>',
+  ].join('\n');
+  const script = `<script>
+(function(){
+  var today = new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.daycard'));
+  function fill(id, list){
+    var sec = document.getElementById(id), box = sec.querySelector('.daylist');
+    list.forEach(function(c){ box.appendChild(c); });
+    sec.querySelector('[data-count]').textContent = list.length;
+    sec.querySelector('.empty').hidden = list.length > 0;
+  }
+  var up = cards.filter(function(c){ return c.dataset.date >= today; }).sort(function(a,b){ return a.dataset.date < b.dataset.date ? -1 : 1; });
+  var ran = cards.filter(function(c){ return c.dataset.date < today; }).sort(function(a,b){ return a.dataset.date < b.dataset.date ? 1 : -1; });
+  fill('upcoming', up); fill('ran', ran);
+})();
+</script>`;
+  const body = [
+    '<main>',
+    `  <h1>${SITE_TITLE}</h1>`,
+    `  <p class="lede">Each runner's recent form, ranked by finishing time. Times come from IrishRacing.com where it has them (Irish races); otherwise they are estimated from the winner's time and the distance beaten.</p>`,
+    section('upcoming', 'Upcoming', upcoming, 'No upcoming race days analysed yet.'),
+    section('ran', 'Ran', ran, 'No past race days yet.'),
+    '</main>',
+    script,
+  ].join('\n');
+  return htmlDoc({ title: SITE_TITLE, body });
+}
+
+function buildSite() {
+  const days = readDays();
+  fs.mkdirSync(DOCS, { recursive: true });
+  // .nojekyll: serve files as-is on GitHub Pages.
+  fs.writeFileSync(path.join(DOCS, '.nojekyll'), '');
+  for (const day of days) {
+    fs.mkdirSync(path.join(DOCS, day.date), { recursive: true });
+    fs.writeFileSync(path.join(DOCS, day.date, 'index.html'), dayPage(day));
+  }
+  fs.writeFileSync(path.join(DOCS, 'index.html'), homePage(days));
+  console.log(`site: ${days.length} day${days.length === 1 ? '' : 's'}, ${days.reduce((a, d) => a + Object.keys(d.pages || {}).length, 0)} race pages -> ${path.relative(process.cwd(), DOCS) || '.'}`);
+}
+
+module.exports = { buildSite, ROOT, DATA, DOCS, SITE_TITLE, longDate };
+
+if (require.main === module) buildSite();
