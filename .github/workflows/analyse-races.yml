@@ -23,6 +23,10 @@ on:
         description: 'flat or jumps; names the artifacts and the commit'
         type: string
         required: true
+      commit:
+        description: 'false = build everything but do not commit (test run)'
+        type: boolean
+        default: true
 
 jobs:
   race:
@@ -75,6 +79,13 @@ jobs:
           dirs=(artifacts/*-race-*)
           if [ ${#dirs[@]} -eq 0 ]; then echo "No races succeeded."; exit 1; fi
           node scripts/merge-races.js "${{ inputs.date }}" "${dirs[@]}"
+      - name: Show what would be committed (test run)
+        if: ${{ !inputs.commit }}
+        run: |
+          git add data docs
+          git status --short
+          echo "Test run: not committing."
       - name: Commit and push
+        if: ${{ inputs.commit }}
         run: |
           bash scripts/ci-commit.sh "Race day ${{ inputs.date }}: ${{ inputs.label }} races"

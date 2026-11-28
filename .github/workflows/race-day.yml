@@ -28,6 +28,13 @@ on:
       courses:
         description: 'Only these meetings, comma-separated (blank = all UK & IRE)'
         required: false
+      max_races:
+        description: 'At most this many races, flat first (blank = all); for testing'
+        required: false
+      commit:
+        description: 'Commit and publish the results (untick for a test run)'
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -59,6 +66,7 @@ jobs:
           SCHEDULE: ${{ github.event.schedule }}
           DAY: ${{ inputs.date }}
           COURSES: ${{ inputs.courses }}
+          MAX: ${{ inputs.max_races }}
         run: |
           if [ "$EVENT" = schedule ]; then
             # Only the cron that is 9am in Dublin today goes ahead.
@@ -73,6 +81,9 @@ jobs:
           set -- "${DAY:-today}" --json
           [ -n "$COURSES" ] && set -- "$@" --courses "$COURSES"
           node scripts/day.js "$@" > plan.json
+          if [ -n "$MAX" ]; then
+            jq --argjson n "$MAX" '.flat |= .[:$n] | (.flat | length) as $f | .jumps |= .[:([0, $n - $f] | max)]' plan.json > plan.tmp && mv plan.tmp plan.json
+          fi
           {
             echo "date=$(jq -r .date plan.json)"
             echo "flat=$(jq -c .flat plan.json)"
@@ -97,6 +108,7 @@ jobs:
       date: ${{ needs.plan.outputs.date }}
       races: ${{ needs.plan.outputs.flat }}
       label: flat
+      commit: ${{ github.event_name == 'schedule' || inputs.commit }}
 
   jumps:
     needs: [plan, flat]
@@ -107,3 +119,4 @@ jobs:
       date: ${{ needs.plan.outputs.date }}
       races: ${{ needs.plan.outputs.jumps }}
       label: jumps
+      commit: ${{ github.event_name == 'schedule' || inputs.commit }}
