@@ -196,6 +196,17 @@
   #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
   #colpanel input { accent-color: var(--accent); }
   .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
   @media (max-width: 640px) {
     h1 { font-size: 22px; }
     .meta { font-size: 12px; gap: 10px; }
@@ -212,7 +223,7 @@
       <span><strong>Fairyhouse</strong> · 2026-11-28 13:30</span>
       <span>2m · Yielding · Class 1</span>
       <span>4 runners</span>
-      <span class="race-name">Mullinam Hurdle (Grade 3)</span><span>22 past runs</span></div>
+      <span class="race-name">Mullinam Hurdle (Grade 3)</span><span>22 past runs</span><span>Won in 3m 55.80s</span></div>
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <input id="q" type="search" placeholder="Search horse, course, jockey, race">
@@ -268,7 +279,17 @@
   <span class="count" id="count"></span>
 </div>
   <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>
-  <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched 28 Nov 2026, 12:48. Times other than IR are estimates from beaten lengths.</footer>
+  <section class="pivot">
+    <div class="pivot-head">
+      <h2>Summary</h2>
+      <label>Rows <select id="pvRow"><option value="horse_name">Horse</option><option value="course">Course</option><option value="jockey">Jockey</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="class">Class</option><option value="year">Year</option></select></label>
+      <label>Split by <select id="pvCol"><option value="">Nothing (stats)</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="pos_band">Result</option><option value="class">Class</option><option value="year">Year</option><option value="course">Course</option></select></label>
+      <span class="count" id="pvCount"></span>
+    </div>
+    <div class="tablewrap"><table class="pv"><thead><tr id="pvHdr"></tr></thead><tbody id="pvBody"></tbody><tfoot id="pvFoot"></tfoot></table></div>
+    <p class="empty">Counts the runs that match the filters above. Click a header to sort.</p>
+  </section>
+  <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched 28 Nov 2026, 15:17. Times other than IR are estimates from beaten lengths.</footer>
 </main>
 <script type="application/json" id="payload">{"data":[{"horse_id":"1192689","horse_name":"Ole Ole","date":"2026-08-29","course":"Curragh","course_code":"CUR","race_type":"F","distance":"1m 4f","distance_yards":2640,"going":"Yielding","going_code":"Yld","class":"","handicap":"","position":7,"field_size":19,"btn_winner_lengths":13.25,"winner_time_sec":157.9,"inferred__time_sec":"=P2+O2/6","est_horse_time_sec":160.11,"winner_time_str":"2m 37.90s","est_horse_time_str":"2m 40.11s","official_rating":"","weight_lb":171,"weight_st":"12st 3","jockey":"Orla McKenna","race_id":935855,"race_name":"Pat Smullen Cancer Trials Ireland Charity Race Supported By Ballylinch Stud","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":160.2},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2025-10-16","course":"Curragh","course_code":"CUR","race_type":"F","distance":"1m 4f","distance_yards":2640,"going":"Yielding","going_code":"Yld","class":"","handicap":"","position":5,"field_size":12,"btn_winner_lengths":6.25,"winner_time_sec":161.97,"inferred__time_sec":"=P3+O3/6","est_horse_time_sec":163.01,"winner_time_str":"2m 41.97s","est_horse_time_str":"2m 43.01s","official_rating":"","weight_lb":134,"weight_st":"9st 8","jockey":"Nathan Crosse","race_id":884408,"race_name":"Final Furlong Podcast With 1xbet.ie Maiden","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":163.13},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2026-09-01","course":"Gowran Park","course_code":"GOW","race_type":"F","distance":"1m 6f","distance_yards":3080,"going":"Yielding (Soft in places)","going_code":"Yld","class":"","handicap":"","position":7,"field_size":13,"btn_winner_lengths":6,"winner_time_sec":187.21,"inferred__time_sec":"=P4+O4/6","est_horse_time_sec":188.21,"winner_time_str":"3m 7.21s","est_horse_time_str":"3m 8.21s","official_rating":76,"weight_lb":135,"weight_st":"9st 9","jockey":"Billy Lee","race_id":936211,"race_name":"Racing Again September 19th Maiden","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":188.18},{"horse_id":"1152131","horse_name":"Saratoga","date":"2025-10-18","course":"Ascot","course_code":"ASC","race_type":"F","distance":"1m 7f 209y","distance_yards":3509,"going":"Good","going_code":"Gd","class":1,"handicap":"","position":5,"field_size":5,"btn_winner_lengths":34.5,"winner_time_sec":202.29,"inferred__time_sec":"=P5+O5/6","est_horse_time_sec":208.04,"winner_time_str":"3m 22.29s","est_horse_time_str":"3m 28.04s","official_rating":92,"weight_lb":128,"weight_st":"9st 2","jockey":"Wayne Lordan","race_id":872904,"race_name":"Qipco British Champions Long Distance Cup (Group 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2026-11-08","course":"Naas","course_code":"NAA","race_type":"H","distance":"2m","distance_yards":3520,"going":"Good to Yielding","going_code":"Gd","class":"","handicap":"","position":2,"field_size":4,"btn_winner_lengths":15,"winner_time_sec":230.3,"inferred__time_sec":"=P6+O6/5","est_horse_time_sec":233.3,"winner_time_str":"3m 50.30s","est_horse_time_str":"3m 53.30s","official_rating":141,"weight_lb":160,"weight_st":"11st 6","jockey":"Ricky Doyle","race_id":947662,"race_name":"Overlander Fishery Lane Novice Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":233.2},{"horse_id":"1152131","horse_name":"Saratoga","date":"2026-03-10","course":"Cheltenham","course_code":"CHL","race_type":"H","distance":"2m 87y","distance_yards":3607,"going":"Good to Soft","going_code":"GS","class":1,"handicap":"Hcp","position":1,"field_size":22,"btn_winner_lengths":0,"winner_time_sec":236.83,"inferred__time_sec":"=P7+O7/5","est_horse_time_sec":236.83,"winner_time_str":"3m 56.83s","est_horse_time_str":"3m 56.83s","official_rating":130,"weight_lb":160,"weight_st":"11st 6","jockey":"Mark Walsh","race_id":899041,"race_name":"McCoy Contractors Juvenile Handicap Hurdle (Premier Handicap) (Fred Winter Juvenile Hurdle) (GBB Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1192689","horse_name":"Ole Ole","date":"2025-12-27","course":"Leopardstown","course_code":"LEO","race_type":"H","distance":"2m","distance_yards":3520,"going":"Yielding (Good to Yielding in places)","going_code":"Yld","class":"","handicap":"","position":2,"field_size":19,"btn_winner_lengths":0.2,"winner_time_sec":237,"inferred__time_sec":"=P8+O8/5","est_horse_time_sec":237.04,"winner_time_str":"3m 57.00s","est_horse_time_str":"3m 57.04s","official_rating":"","weight_lb":155,"weight_st":"11st 1","jockey":"Keith Donoghue","race_id":895110,"race_name":"Paddy Power I Have No Idea What Day It Is 3-Y-O Maiden Hurdle","note":"","claim_lb":"","overweight_lb":1,"ir_time_sec":237.1},{"horse_id":"1152131","horse_name":"Saratoga","date":"2026-05-02","course":"Punchestown","course_code":"PUN","race_type":"H","distance":"2m","distance_yards":3520,"going":"Yielding","going_code":"Yld","class":1,"handicap":"","position":1,"field_size":12,"btn_winner_lengths":0,"winner_time_sec":237.1,"inferred__time_sec":"=P9+O9/5","est_horse_time_sec":237.1,"winner_time_str":"3m 57.10s","est_horse_time_str":"3m 57.10s","official_rating":140,"weight_lb":154,"weight_st":"11st 0","jockey":"Mark Walsh","race_id":912715,"race_name":"Ballymore Champion Four Year Old Hurdle (Grade 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":237.1},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2026-05-02","course":"Punchestown","course_code":"PUN","race_type":"H","distance":"2m","distance_yards":3520,"going":"Yielding","going_code":"Yld","class":1,"handicap":"","position":2,"field_size":12,"btn_winner_lengths":3.75,"winner_time_sec":237.1,"inferred__time_sec":"=P10+O10/5","est_horse_time_sec":237.85,"winner_time_str":"3m 57.10s","est_horse_time_str":"3m 57.85s","official_rating":"","weight_lb":154,"weight_st":"11st 0","jockey":"Ricky Doyle","race_id":912715,"race_name":"Ballymore Champion Four Year Old Hurdle (Grade 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":237.8},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2025-12-27","course":"Leopardstown","course_code":"LEO","race_type":"H","distance":"2m","distance_yards":3520,"going":"Yielding (Good to Yielding in places)","going_code":"Yld","class":"","handicap":"","position":4,"field_size":19,"btn_winner_lengths":6.7,"winner_time_sec":237,"inferred__time_sec":"=P11+O11/5","est_horse_time_sec":238.34,"winner_time_str":"3m 57.00s","est_horse_time_str":"3m 58.34s","official_rating":"","weight_lb":154,"weight_st":"11st 0","jockey":"Ricky Doyle","race_id":895110,"race_name":"Paddy Power I Have No Idea What Day It Is 3-Y-O Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":238.4},{"horse_id":"1192689","horse_name":"Ole Ole","date":"2026-09-24","course":"Listowel","course_code":"LIS","race_type":"H","distance":"2m","distance_yards":3520,"going":"Good (Good to Yielding in places)","going_code":"Gd","class":1,"handicap":"Hcp","position":8,"field_size":13,"btn_winner_lengths":9.75,"winner_time_sec":241.6,"inferred__time_sec":"=P12+O12/5","est_horse_time_sec":243.55,"winner_time_str":"4m 1.60s","est_horse_time_str":"4m 3.55s","official_rating":123,"weight_lb":156,"weight_st":"11st 2","jockey":"Mark Walsh","race_id":939769,"race_name":"Listowel Races Supporters Club Lartigue Hurdle (Handicap) In Memory Of John Molyneaux (Listed)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":243.4},{"horse_id":"1152131","horse_name":"Saratoga","date":"2026-02-07","course":"Naas","course_code":"NAA","race_type":"H","distance":"1m 7f 158y","distance_yards":3458,"going":"Soft to Heavy (Heavy in places )","going_code":"Sft","class":"","handicap":"","position":2,"field_size":5,"btn_winner_lengths":0.75,"winner_time_sec":244.3,"inferred__time_sec":"=P13+O13/5","est_horse_time_sec":244.45,"winner_time_str":"4m 4.30s","est_horse_time_str":"4m 4.45s","official_rating":"","weight_lb":154,"weight_st":"11st 0","jockey":"Mark Walsh","race_id":901921,"race_name":"SR Ventilation Supporting Kill GAA Rated Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":244.5},{"horse_id":"1197085","horse_name":"Bartholomew","date":"2026-04-05","course":"Cork","course_code":"CRK","race_type":"H","distance":"2m 70y","distance_yards":3590,"going":"Yielding (Good to Yielding in places)","going_code":"Yld","class":"","handicap":"","position":1,"field_size":15,"btn_winner_lengths":0,"winner_time_sec":246,"inferred__time_sec":"=P14+O14/5","est_horse_time_sec":246,"winner_time_str":"4m 6.00s","est_horse_time_str":"4m 6.00s","official_rating":"","weight_lb":161,"weight_st":"11st 7","jockey":"Ricky Doyle","race_id":910724,"race_name":"Dermot Casey Tree Care Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":246},{"horse_id":"1210981","horse_name":"Huntin Boots","date":"2026-11-07","course":"Gowran Park","course_code":"GOW","race_type":"H","distance":"2m 20y","distance_yards":3540,"going":"Good to Yielding","going_code":"Gd","class":"","handicap":"","position":1,"field_size":12,"btn_winner_lengths":0,"winner_time_sec":246.2,"inferred__time_sec":"=P15+O15/5","est_horse_time_sec":246.2,"winner_time_str":"4m 6.20s","est_horse_time_str":"4m 6.20s","official_rating":"","weight_lb":161,"weight_st":"11st 7","jockey":"Sam Ewing","race_id":947655,"race_name":"PRL Group Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":246.2},{"horse_id":"1210981","horse_name":"Huntin Boots","date":"2026-04-28","course":"Punchestown","course_code":"PUN","race_type":"B","distance":"2m 132y","distance_yards":3652,"going":"Yielding","going_code":"Yld","class":"","handicap":"","position":5,"field_size":19,"btn_winner_lengths":12,"winner_time_sec":244.8,"inferred__time_sec":"=P16+O16/6","est_horse_time_sec":246.8,"winner_time_str":"4m 4.80s","est_horse_time_str":"4m 6.80s","official_rating":"","weight_lb":164,"weight_st":"11st 10","jockey":"Mr H C Swan","race_id":912704,"race_name":"Goffs Defender Bumper","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":247.1},{"horse_id":"1192689","horse_name":"Ole Ole","date":"2026-04-18","course":"Bellewstown","course_code":"BLL","race_type":"H","distance":"2m 1f 30y","distance_yards":3770,"going":"Yielding (Good to Yielding in places)","going_code":"Yld","class":"","handicap":"","position":1,"field_size":16,"btn_winner_lengths":0,"winner_time_sec":250.8,"inferred__time_sec":"=P17+O17/5","est_horse_time_sec":250.8,"winner_time_str":"4m 10.80s","est_horse_time_str":"4m 10.80s","official_rating":123,"weight_lb":153,"weight_st":"10st 13","jockey":"Keith Donoghue","race_id":912919,"race_name":"Byrne Marquees Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":250.8},{"horse_id":"1152131","horse_name":"Saratoga","date":"2025-12-31","course":"Punchestown","course_code":"PUN","race_type":"H","distance":"2m 105y","distance_yards":3625,"going":"Yielding (Yielding to Soft in places)","going_code":"Yld","class":"","handicap":"","position":3,"field_size":13,"btn_winner_lengths":6.25,"winner_time_sec":253.9,"inferred__time_sec":"=P18+O18/5","est_horse_time_sec":255.15,"winner_time_str":"4m 13.90s","est_horse_time_str":"4m 15.15s","official_rating":"","weight_lb":154,"weight_st":"11st 0","jockey":"Mark Walsh","race_id":895761,"race_name":"Celebrate The New Year With Tote 3-Y-O Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":255.1},{"horse_id":"1152131","horse_name":"Saratoga","date":"2026-01-25","course":"Naas","course_code":"NAA","race_type":"H","distance":"1m 7f 190y","distance_yards":3490,"going":"Heavy","going_code":"Hvy","class":"","handicap":"","position":3,"field_size":12,"btn_winner_lengths":2.75,"winner_time_sec":259.5,"inferred__time_sec":"=P19+O19/5","est_horse_time_sec":260.05,"winner_time_str":"4m 19.50s","est_horse_time_str":"4m 20.05s","official_rating":"","weight_lb":161,"weight_st":"11st 7","jockey":"Mark Walsh","race_id":900347,"race_name":"Nursery Of Champions Maiden Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":260.1},{"horse_id":"1210981","horse_name":"Huntin Boots","date":"2026-01-22","course":"Gowran Park","course_code":"GOW","race_type":"B","distance":"2m","distance_yards":3520,"going":"Heavy","going_code":"Hvy","class":"","handicap":"","position":2,"field_size":4,"btn_winner_lengths":6,"winner_time_sec":275.9,"inferred__time_sec":"=P20+O20/6","est_horse_time_sec":276.9,"winner_time_str":"4m 35.90s","est_horse_time_str":"4m 36.90s","official_rating":"","weight_lb":164,"weight_st":"11st 10","jockey":"Mr H C Swan","race_id":899226,"race_name":"P.J. Foley Memorial Flat Race","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":277.2},{"horse_id":"1192689","horse_name":"Ole Ole","date":"2026-10-25","course":"Galway","course_code":"GAL","race_type":"H","distance":"2m 4f 156y","distance_yards":4556,"going":"Soft","going_code":"Sft","class":"","handicap":"","position":1,"field_size":5,"btn_winner_lengths":0,"winner_time_sec":352.3,"inferred__time_sec":"=P21+O21/5","est_horse_time_sec":352.3,"winner_time_str":"5m 52.30s","est_horse_time_str":"5m 52.30s","official_rating":123,"weight_lb":159,"weight_st":"11st 5","jockey":"Keith Donoghue","race_id":945371,"race_name":"Supermac's Rated Novice Hurdle","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":352.3},{"horse_id":"1210981","horse_name":"Huntin Boots","date":"2026-10-25","course":"Wexford","course_code":"WEX","race_type":"H","distance":"2m 4f 90y","distance_yards":4490,"going":"Soft","going_code":"Sft","class":"","handicap":"","position":"","field_size":11,"btn_winner_lengths":"","winner_time_sec":"","inferred__time_sec":"","est_horse_time_sec":"","winner_time_str":"","est_horse_time_str":"","official_rating":"","weight_lb":153,"weight_st":"10st 13","jockey":"Jack Kennedy","race_id":945364,"race_name":"Bet With Tote On Racing & Sports Maiden Hurdle","note":"Refused","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1192689","horse_name":"Ole Ole","date":"2026-03-10","course":"Cheltenham","course_code":"CHL","race_type":"H","distance":"2m 87y","distance_yards":3607,"going":"Good to Soft","going_code":"GS","class":1,"handicap":"Hcp","position":"","field_size":22,"btn_winner_lengths":"","winner_time_sec":"","inferred__time_sec":"","est_horse_time_sec":"","winner_time_str":"","est_horse_time_str":"","official_rating":128,"weight_lb":158,"weight_st":"11st 4","jockey":"Keith Donoghue","race_id":899041,"race_name":"McCoy Contractors Juvenile Handicap Hurdle (Premier Handicap) (Fred Winter Juvenile Hurdle) (GBB Race)","note":"Fell","claim_lb":"","overweight_lb":"","ir_time_sec":""}],"targetYards":3520,"today":{"1152131":{"carried":166,"claim":0,"or":146},"1192689":{"carried":157,"claim":0,"or":125},"1197085":{"carried":153,"claim":0,"or":141},"1210981":{"carried":153,"claim":0,"or":null}}}</script>
 <script>(function(){
@@ -343,7 +364,7 @@
   var hideStyle = document.createElement('style'); document.head.appendChild(hideStyle);
   var panel = document.getElementById('colpanel');
   function applyHidden(){
-    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'thead th:nth-child(' + (i+1) + '), tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');
+    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'table.runs thead th:nth-child(' + (i+1) + '), table.runs tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');
     Array.prototype.forEach.call(panel.querySelectorAll('input'), function(cb){ cb.checked = !hidden[cb.value]; });
     try { localStorage.setItem(HIDE_KEY, JSON.stringify(hidden)); } catch (e) {}
   }
@@ -396,6 +417,125 @@
       return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });
     });
   }
+  // ---- Pivot summary: group the filtered runs by one field, optionally split by another.
+  var CODE = {F:'Flat', H:'Hurdle', C:'Chase', B:'Bumper'};
+  var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};
+  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1650 ? 'Sprint <1m' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }
+  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }
+  var DIMS = {
+    horse_name: { label:'Horse', get:function(r){ return r.horse_name; } },
+    course: { label:'Course', get:function(r){ return r.course; } },
+    jockey: { label:'Jockey', get:function(r){ return r.jockey; } },
+    race_type: { label:'Code', get:function(r){ return CODE[r.race_type] || r.race_type; }, order:['Flat','Hurdle','Chase','Bumper'] },
+    going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },
+    dist_band: { label:'Distance', get:distBand, order:['Sprint <1m','1 mile','2 mile','3 mile','4 mile+'] },
+    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },
+    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },
+    year: { label:'Year', get:function(r){ return String(r.date || '').slice(0, 4); } }
+  };
+  // Every horse in the field, so horses with no matching runs still show as 0.
+  var allHorses = [];
+  data.forEach(function(r){ if (r.horse_name && allHorses.indexOf(r.horse_name) < 0) allHorses.push(r.horse_name); });
+  var pvRow = 'horse_name', pvCol = '', pvSort = 'runs', pvDir = -1;
+  function blank(){ return { runs:0, wins:0, placed:0, posSum:0, posN:0, best:null, last:'', split:{} }; }
+  function addRun(g, r, sv){
+    g.runs++;
+    var p = r.position;
+    if (typeof p === 'number' && p > 0) { g.posSum += p; g.posN++; if (p === 1) g.wins++; if (p <= 3) g.placed++; }
+    var t = r.est_horse_time_sec;
+    if (typeof t === 'number' && !isNaN(t) && (g.best == null || t < g.best)) g.best = t;
+    if (r.date && r.date > g.last) g.last = r.date;
+    if (sv != null) g.split[sv] = (g.split[sv] || 0) + 1;
+  }
+  function pct(a, b){ return b ? Math.round(100 * a / b) + '%' : ''; }
+  function renderPivot(rows){
+    var rd = DIMS[pvRow], cd = pvCol ? DIMS[pvCol] : null;
+    var groups = {}, total = blank(), splitVals = [];
+    if (pvRow === 'horse_name') allHorses.forEach(function(h){ groups[h] = blank(); });
+    rows.forEach(function(r){
+      var k = rd.get(r) || '(none)';
+      var sv = cd ? (cd.get(r) || '(none)') : null;
+      if (sv != null && splitVals.indexOf(sv) < 0) splitVals.push(sv);
+      if (!groups[k]) groups[k] = blank();
+      addRun(groups[k], r, sv); addRun(total, r, sv);
+    });
+    if (cd) splitVals.sort(function(a, b){
+      var o = cd.order || [], ia = o.indexOf(a), ib = o.indexOf(b);
+      if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+      return a === '(none)' ? 1 : b === '(none)' ? -1 : String(a).localeCompare(String(b));
+    });
+    var pcols = [{ k:'key', label:rd.label }, { k:'runs', label:'Runs', num:true }];
+    if (cd) {
+      splitVals.forEach(function(v){ pcols.push({ k:'s:' + v, label:v, num:true, split:v }); });
+    } else {
+      pcols = pcols.concat([
+        { k:'wins', label:'Wins', num:true }, { k:'placed', label:'Placed 1-3', num:true },
+        { k:'winpct', label:'Win %', num:true }, { k:'placepct', label:'Place %', num:true },
+        { k:'avgpos', label:'Avg pos', num:true }, { k:'best', label:'Best inferred s', num:true }, { k:'last', label:'Last run' }
+      ]);
+    }
+    function val(k, g, key){
+      if (k === 'key') return key;
+      if (k.indexOf('s:') === 0) return g.split[k.slice(2)] || 0;
+      if (k === 'winpct') return g.runs ? g.wins / g.runs : null;
+      if (k === 'placepct') return g.runs ? g.placed / g.runs : null;
+      if (k === 'avgpos') return g.posN ? g.posSum / g.posN : null;
+      if (k === 'last') return g.last || null;
+      return g[k];
+    }
+    function show(k, g, key){
+      var v = val(k, g, key);
+      if (k === 'key') return pvRow === 'horse_name' ? '<span class="horse">' + esc(v) + '</span>' : esc(v);
+      if (k === 'winpct') return pct(g.wins, g.runs);
+      if (k === 'placepct') return pct(g.placed, g.runs);
+      if (k === 'avgpos') return v == null ? '' : v.toFixed(1);
+      if (k === 'best') return num(v, 2);
+      return v == null ? '' : esc(v);
+    }
+    if (!pcols.some(function(c){ return c.k === pvSort; })) { pvSort = 'runs'; pvDir = -1; }
+    var keys = Object.keys(groups).sort(function(a, b){
+      var va = val(pvSort, groups[a], a), vb = val(pvSort, groups[b], b);
+      var ea = va == null || va === '', eb = vb == null || vb === '';
+      if (ea && eb) return a.localeCompare(b);
+      if (ea) return 1;
+      if (eb) return -1;
+      var c = (typeof va === 'number' && typeof vb === 'number') ? va - vb : String(va).localeCompare(String(vb));
+      return c * pvDir || a.localeCompare(b);
+    });
+    var maxSplit = 0;
+    if (cd) keys.forEach(function(k){ splitVals.forEach(function(v){ maxSplit = Math.max(maxSplit, groups[k].split[v] || 0); }); });
+    function cells(g, key, isTotal){
+      return pcols.map(function(c){
+        if (isTotal && c.k === 'key') return '<td>Total</td>';
+        if (isTotal && c.k === 'last') return '<td></td>';
+        var cls = c.num ? 'num' : '', style = '';
+        if (c.split != null) {
+          var n = g.split[c.split] || 0;
+          if (!n) cls += ' zero';
+          else if (!isTotal && maxSplit) style = ' style="background:color-mix(in srgb, var(--accent) ' + Math.round(8 + 32 * n / maxSplit) + '%, transparent)"';
+        }
+        return '<td class="' + cls + '"' + style + '>' + show(c.k, g, key) + '</td>';
+      }).join('');
+    }
+    document.getElementById('pvHdr').innerHTML = pcols.map(function(c){
+      var on = c.k === pvSort;
+      return '<th data-key="' + esc(c.k) + '" class="' + (c.num ? 'num' : '') + (on ? ' sorted' + (pvDir === 1 ? ' asc' : '') : '') + '">' + esc(c.label) + '</th>';
+    }).join('');
+    document.getElementById('pvBody').innerHTML = keys.map(function(k){
+      return '<tr' + (groups[k].runs ? '' : ' class="none"') + '>' + cells(groups[k], k) + '</tr>';
+    }).join('');
+    document.getElementById('pvFoot').innerHTML = '<tr>' + cells(total, '', true) + '</tr>';
+    var withRuns = keys.filter(function(k){ return groups[k].runs; }).length;
+    document.getElementById('pvCount').textContent = withRuns + ' of ' + keys.length + ' with matching runs';
+  }
+  document.getElementById('pvHdr').addEventListener('click', function(e){
+    var th = e.target.closest('th'); if (!th) return;
+    var k = th.dataset.key;
+    if (pvSort === k) pvDir = -pvDir; else { pvSort = k; pvDir = (k === 'key' || k === 'avgpos' || k === 'best') ? 1 : -1; }
+    renderPivot(filtered());
+  });
+  document.getElementById('pvRow').addEventListener('change', function(e){ pvRow = e.target.value; renderPivot(filtered()); });
+  document.getElementById('pvCol').addEventListener('change', function(e){ pvCol = e.target.value; renderPivot(filtered()); });
   function render(){
     var rows = filtered().slice().sort(cmp);
     var times = [];
@@ -418,6 +558,7 @@
     }).join('');
     document.getElementById('tbody').innerHTML = html;
     document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';
+    renderPivot(rows);
     Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){
       var on = (th.dataset.key === sortKey);
       th.className = (th.classList.contains('num') ? 'num' : '') + (on ? ' sorted' + (sortDir === 1 ? ' asc' : '') : '');

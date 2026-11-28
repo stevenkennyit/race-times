@@ -196,6 +196,17 @@
   #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
   #colpanel input { accent-color: var(--accent); }
   .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
   @media (max-width: 640px) {
     h1 { font-size: 22px; }
     .meta { font-size: 12px; gap: 10px; }
@@ -215,11 +226,11 @@
     <tbody>
 <tr class=""><td>11:45</td><td class="wrap">SIS Supporting Irish Racing Beginners Chase</td><td>2m 5f 55y</td><td></td><td class="num">13</td><td>5m 24.10s</td><td class="go"><a href="fairyhouse-1145.html">Analysis →</a></td></tr>
 <tr class=""><td>12:20</td><td class="wrap">Activ8 Solar Energies Irish EBF Mares Handicap Chase</td><td>2m 4f</td><td> Hcp</td><td class="num">8</td><td>5m 7.10s</td><td class="go"><a href="fairyhouse-1220.html">Analysis →</a></td></tr>
-<tr class=""><td>12:55</td><td class="wrap">EASYFIX Equine Handicap Chase (Listed)</td><td>2m 1f</td><td>C1 Hcp</td><td class="num">11 <span title="Wingmen">(1 NR)</span></td><td></td><td class="go"><a href="fairyhouse-1255.html">Analysis →</a></td></tr>
-<tr class=""><td>13:30</td><td class="wrap">Mullinam Hurdle (Grade 3)</td><td>2m</td><td>C1</td><td class="num">4</td><td></td><td class="go"><a href="fairyhouse-1330.html">Analysis →</a></td></tr>
-<tr class=""><td>14:05</td><td class="wrap">Close Brothers Rated Novice Hurdle</td><td>2m 4f</td><td></td><td class="num">8</td><td></td><td class="go"><a href="fairyhouse-1405.html">Analysis →</a></td></tr>
-<tr class=""><td>14:40</td><td class="wrap">Kettles Country House Hotel Maiden Hurdle</td><td>2m</td><td></td><td class="num">25 <span title="Robber Barron, View The Stars, Kaspar Des Bordes">(3 NR)</span></td><td></td><td class="go"><a href="fairyhouse-1440.html">Analysis →</a></td></tr>
-<tr class=""><td>15:13</td><td class="wrap">Francis McGee Memorial Handicap Hurdle</td><td>2m 4f</td><td> Hcp</td><td class="num">19 <span title="Yeah Man">(1 NR)</span></td><td></td><td class="go"><a href="fairyhouse-1513.html">Analysis →</a></td></tr>
+<tr class=""><td>12:55</td><td class="wrap">EASYFIX Equine Handicap Chase (Listed)</td><td>2m 1f</td><td>C1 Hcp</td><td class="num">11 <span title="Wingmen">(1 NR)</span></td><td>4m 15.80s</td><td class="go"><a href="fairyhouse-1255.html">Analysis →</a></td></tr>
+<tr class=""><td>13:30</td><td class="wrap">Mullinam Hurdle (Grade 3)</td><td>2m</td><td>C1</td><td class="num">4</td><td>3m 55.80s</td><td class="go"><a href="fairyhouse-1330.html">Analysis →</a></td></tr>
+<tr class=""><td>14:05</td><td class="wrap">Close Brothers Rated Novice Hurdle</td><td>2m 4f</td><td></td><td class="num">8</td><td>4m 57.10s</td><td class="go"><a href="fairyhouse-1405.html">Analysis →</a></td></tr>
+<tr class=""><td>14:40</td><td class="wrap">Kettles Country House Hotel Maiden Hurdle</td><td>2m</td><td></td><td class="num">25 <span title="Robber Barron, View The Stars, Kaspar Des Bordes">(3 NR)</span></td><td>3m 56.20s</td><td class="go"><a href="fairyhouse-1440.html">Analysis →</a></td></tr>
+<tr class=""><td>15:13</td><td class="wrap">Francis McGee Memorial Handicap Hurdle</td><td>2m 4f</td><td> Hcp</td><td class="num">18 <span title="Yeah Man, Nelson County">(2 NR)</span></td><td></td><td class="go"><a href="fairyhouse-1513.html">Analysis →</a></td></tr>
 <tr class=""><td>15:43</td><td class="wrap">Willie Elliott Memorial (Pro/Am) Flat Race</td><td>2m</td><td></td><td class="num">11</td><td></td><td class="go"><a href="fairyhouse-1543.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
@@ -228,11 +239,11 @@
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th></th></tr></thead>
     <tbody>
 <tr class=""><td>12:00</td><td class="wrap">Coral &#39;Daily Rewards Shaker&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 4f 118y</td><td>C3</td><td class="num">13</td><td>5m 9.01s</td><td class="go"><a href="newbury-1200.html">Analysis →</a></td></tr>
-<tr class=""><td>12:35</td><td class="wrap">Play Coral &#39;Racing-Super-Series&#39; Mares&#39; Novices&#39; Hurdle (Listed) (GBB Race)</td><td>2m 69y</td><td>C1</td><td class="num">10 <span title="Mythical Bird, The Flaggy Shore">(2 NR)</span></td><td></td><td class="go"><a href="newbury-1235.html">Analysis →</a></td></tr>
-<tr class=""><td>13:10</td><td class="wrap">Coral Sir Peter O&#39;Sullevan Memorial Handicap Chase (GBB Race)</td><td>2m 6f 93y</td><td>C2 Hcp</td><td class="num">17 <span title="Barlovento">(1 NR)</span></td><td></td><td class="go"><a href="newbury-1310.html">Analysis →</a></td></tr>
-<tr class=""><td>13:40</td><td class="wrap">Coral &#39;Bet10 Get50 Sign Up Offer&#39; Handicap Hurdle (GBB Race)</td><td>2m 4f 118y</td><td>C2 Hcp</td><td class="num">17 <span title="Issam">(1 NR)</span></td><td></td><td class="go"><a href="newbury-1340.html">Analysis →</a></td></tr>
-<tr class=""><td>14:20</td><td class="wrap">Coral Racing Club Intermediate Handicap Hurdle (Reg&#39; As The Gerry Feilden) (Premier Handicap) (GBB Race)</td><td>2m 69y</td><td>C1 Hcp</td><td class="num">8 <span title="The Mighty Celt">(1 NR)</span></td><td></td><td class="go"><a href="newbury-1420.html">Analysis →</a></td></tr>
-<tr class=""><td>15:00</td><td class="wrap">Coral Gold Cup Handicap Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)</td><td>3m 1f 214y</td><td>C1 Hcp</td><td class="num">17</td><td></td><td class="go"><a href="newbury-1500.html">Analysis →</a></td></tr>
+<tr class=""><td>12:35</td><td class="wrap">Play Coral &#39;Racing-Super-Series&#39; Mares&#39; Novices&#39; Hurdle (Listed) (GBB Race)</td><td>2m 69y</td><td>C1</td><td class="num">10 <span title="Mythical Bird, The Flaggy Shore">(2 NR)</span></td><td>4m 4.66s</td><td class="go"><a href="newbury-1235.html">Analysis →</a></td></tr>
+<tr class=""><td>13:10</td><td class="wrap">Coral Sir Peter O&#39;Sullevan Memorial Handicap Chase (GBB Race)</td><td>2m 6f 93y</td><td>C2 Hcp</td><td class="num">17 <span title="Barlovento">(1 NR)</span></td><td>5m 37.82s</td><td class="go"><a href="newbury-1310.html">Analysis →</a></td></tr>
+<tr class=""><td>13:40</td><td class="wrap">Coral &#39;Bet10 Get50 Sign Up Offer&#39; Handicap Hurdle (GBB Race)</td><td>2m 4f 118y</td><td>C2 Hcp</td><td class="num">17 <span title="Issam">(1 NR)</span></td><td>5m 14.00s</td><td class="go"><a href="newbury-1340.html">Analysis →</a></td></tr>
+<tr class=""><td>14:20</td><td class="wrap">Coral Racing Club Intermediate Handicap Hurdle (Reg&#39; As The Gerry Feilden) (Premier Handicap) (GBB Race)</td><td>2m 69y</td><td>C1 Hcp</td><td class="num">8 <span title="The Mighty Celt">(1 NR)</span></td><td>4m 5.74s</td><td class="go"><a href="newbury-1420.html">Analysis →</a></td></tr>
+<tr class=""><td>15:00</td><td class="wrap">Coral Gold Cup Handicap Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)</td><td>3m 1f 214y</td><td>C1 Hcp</td><td class="num">16 <span title="Masaccio">(1 NR)</span></td><td></td><td class="go"><a href="newbury-1500.html">Analysis →</a></td></tr>
 <tr class=""><td>15:38</td><td class="wrap">Coral &#39;Pipped-At-The-Post&#39; And Win Handicap Chase (GBB Race)</td><td>2m 92y</td><td>C3 Hcp</td><td class="num">11 <span title="Largy Belter, Daytime Dreaming">(2 NR)</span></td><td></td><td class="go"><a href="newbury-1538.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>

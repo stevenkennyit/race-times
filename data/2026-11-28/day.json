@@ -23,8 +23,8 @@
           "raceClass": "1",
           "handicap": false,
           "declared": 10,
-          "stage": "ATTHEPOST",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 4.66s"
         },
         {
           "id": 950792,
@@ -34,8 +34,8 @@
           "raceClass": "2",
           "handicap": true,
           "declared": 17,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 37.82s"
         },
         {
           "id": 950793,
@@ -45,8 +45,8 @@
           "raceClass": "2",
           "handicap": true,
           "declared": 17,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 14.00s"
         },
         {
           "id": 948728,
@@ -56,8 +56,8 @@
           "raceClass": "1",
           "handicap": true,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 5.74s"
         },
         {
           "id": 946554,
@@ -66,8 +66,8 @@
           "distance": "3m 1f 214y",
           "raceClass": "1",
           "handicap": true,
-          "declared": 17,
-          "stage": "DORMANT",
+          "declared": 16,
+          "stage": "RESULT",
           "winningTime": ""
         },
         {
@@ -116,8 +116,8 @@
           "raceClass": "1",
           "handicap": true,
           "declared": 11,
-          "stage": "OFF",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 15.80s"
         },
         {
           "id": 950955,
@@ -127,8 +127,8 @@
           "raceClass": "1",
           "handicap": false,
           "declared": 4,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 55.80s"
         },
         {
           "id": 950956,
@@ -138,8 +138,8 @@
           "raceClass": "",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 57.10s"
         },
         {
           "id": 950957,
@@ -149,8 +149,8 @@
           "raceClass": "",
           "handicap": false,
           "declared": 25,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 56.20s"
         },
         {
           "id": 950958,
@@ -159,8 +159,8 @@
           "distance": "2m 4f",
           "raceClass": "",
           "handicap": true,
-          "declared": 19,
-          "stage": "DORMANT",
+          "declared": 18,
+          "stage": "OFF",
           "winningTime": ""
         },
         {
@@ -289,10 +289,12 @@
       "time": "15:00",
       "distance": "3m 1f 214y",
       "name": "Coral Gold Cup Handicap Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)",
-      "runners": 17,
-      "nonRunners": [],
+      "runners": 16,
+      "nonRunners": [
+        "Masaccio"
+      ],
       "rows": 102,
-      "generated": "28 Nov 2026, 12:32"
+      "generated": "28 Nov 2026, 15:17"
     },
     "948728": {
       "file": "newbury-1420.html",
@@ -306,7 +308,7 @@
         "The Mighty Celt"
       ],
       "rows": 45,
-      "generated": "28 Nov 2026, 12:16"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950782": {
       "file": "southwell-1700.html",
@@ -320,7 +322,7 @@
         "Javelot"
       ],
       "rows": 58,
-      "generated": "28 Nov 2026, 14:52"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950783": {
       "file": "southwell-1730.html",
@@ -332,7 +334,7 @@
       "runners": 12,
       "nonRunners": [],
       "rows": 72,
-      "generated": "28 Nov 2026, 14:55"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950784": {
       "file": "southwell-1800.html",
@@ -346,7 +348,7 @@
         "Regal Desire"
       ],
       "rows": 54,
-      "generated": "28 Nov 2026, 14:57"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950785": {
       "file": "southwell-1830.html",
@@ -358,7 +360,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 5,
-      "generated": "28 Nov 2026, 14:57"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950786": {
       "file": "southwell-1900.html",
@@ -370,7 +372,7 @@
       "runners": 9,
       "nonRunners": [],
       "rows": 40,
-      "generated": "28 Nov 2026, 14:58"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950787": {
       "file": "southwell-1930.html",
@@ -382,7 +384,7 @@
       "runners": 6,
       "nonRunners": [],
       "rows": 36,
-      "generated": "28 Nov 2026, 14:59"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950788": {
       "file": "southwell-2000.html",
@@ -396,7 +398,7 @@
         "Call Margot"
       ],
       "rows": 41,
-      "generated": "28 Nov 2026, 15:01"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950789": {
       "file": "southwell-2030.html",
@@ -410,7 +412,7 @@
         "Ghaiyya"
       ],
       "rows": 42,
-      "generated": "28 Nov 2026, 15:02"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950790": {
       "file": "newbury-1200.html",
@@ -422,7 +424,7 @@
       "runners": 13,
       "nonRunners": [],
       "rows": 35,
-      "generated": "28 Nov 2026, 12:36"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950791": {
       "file": "newbury-1235.html",
@@ -437,7 +439,7 @@
         "The Flaggy Shore"
       ],
       "rows": 39,
-      "generated": "28 Nov 2026, 12:27"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950792": {
       "file": "newbury-1310.html",
@@ -451,7 +453,7 @@
         "Barlovento"
       ],
       "rows": 102,
-      "generated": "28 Nov 2026, 12:30"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950793": {
       "file": "newbury-1340.html",
@@ -465,7 +467,7 @@
         "Issam"
       ],
       "rows": 102,
-      "generated": "28 Nov 2026, 12:15"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950794": {
       "file": "newbury-1538.html",
@@ -480,7 +482,7 @@
         "Daytime Dreaming"
       ],
       "rows": 66,
-      "generated": "28 Nov 2026, 12:34"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950952": {
       "file": "fairyhouse-1145.html",
@@ -492,7 +494,7 @@
       "runners": 13,
       "nonRunners": [],
       "rows": 54,
-      "generated": "28 Nov 2026, 12:55"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950953": {
       "file": "fairyhouse-1220.html",
@@ -504,7 +506,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 48,
-      "generated": "28 Nov 2026, 12:56"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950954": {
       "file": "fairyhouse-1255.html",
@@ -518,7 +520,7 @@
         "Wingmen"
       ],
       "rows": 66,
-      "generated": "28 Nov 2026, 12:47"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950955": {
       "file": "fairyhouse-1330.html",
@@ -530,7 +532,7 @@
       "runners": 4,
       "nonRunners": [],
       "rows": 22,
-      "generated": "28 Nov 2026, 12:48"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950956": {
       "file": "fairyhouse-1405.html",
@@ -542,7 +544,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 37,
-      "generated": "28 Nov 2026, 12:49"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950957": {
       "file": "fairyhouse-1440.html",
@@ -558,7 +560,7 @@
         "Kaspar Des Bordes"
       ],
       "rows": 69,
-      "generated": "28 Nov 2026, 12:51"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950958": {
       "file": "fairyhouse-1513.html",
@@ -567,12 +569,13 @@
       "time": "15:13",
       "distance": "2m 4f",
       "name": "Francis McGee Memorial Handicap Hurdle",
-      "runners": 19,
+      "runners": 18,
       "nonRunners": [
-        "Yeah Man"
+        "Yeah Man",
+        "Nelson County"
       ],
       "rows": 106,
-      "generated": "28 Nov 2026, 12:53"
+      "generated": "28 Nov 2026, 15:17"
     },
     "950959": {
       "file": "fairyhouse-1543.html",
@@ -584,7 +587,7 @@
       "runners": 11,
       "nonRunners": [],
       "rows": 7,
-      "generated": "28 Nov 2026, 12:54"
+      "generated": "28 Nov 2026, 15:17"
     },
     "951161": {
       "file": "southwell-1630.html",
@@ -596,7 +599,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 18,
-      "generated": "28 Nov 2026, 14:50"
+      "generated": "28 Nov 2026, 15:17"
     }
   }
 }

@@ -199,6 +199,7 @@ function renderHtml({ title, ctx, data, crumbs, generated }) {
     '  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>',
     filterBar(ctx),
     '  <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>',
+    pivotSection(),
     generated ? '  <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched ' + htmlEsc(generated) + '. Times other than IR are estimates from beaten lengths.</footer>' : '',
     '</main>',
     '<script type="application/json" id="payload">' + payload + '</script>',
@@ -264,6 +265,23 @@ function filterBar(ctx) {
   </details>
   <span class="count" id="count"></span>
 </div>`;
+}
+
+// Pivot summary under the runs table; uses the same filters as the table.
+function pivotSection() {
+  const opts = (list) => list.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
+  return `  <section class="pivot">
+    <div class="pivot-head">
+      <h2>Summary</h2>
+      <label>Rows <select id="pvRow">${opts([['horse_name', 'Horse'], ['course', 'Course'], ['jockey', 'Jockey'],
+        ['race_type', 'Code'], ['going_band', 'Going'], ['dist_band', 'Distance'], ['class', 'Class'], ['year', 'Year']])}</select></label>
+      <label>Split by <select id="pvCol">${opts([['', 'Nothing (stats)'], ['race_type', 'Code'], ['going_band', 'Going'],
+        ['dist_band', 'Distance'], ['pos_band', 'Result'], ['class', 'Class'], ['year', 'Year'], ['course', 'Course']])}</select></label>
+      <span class="count" id="pvCount"></span>
+    </div>
+    <div class="tablewrap"><table class="pv"><thead><tr id="pvHdr"></tr></thead><tbody id="pvBody"></tbody><tfoot id="pvFoot"></tfoot></table></div>
+    <p class="empty">Counts the runs that match the filters above. Click a header to sort.</p>
+  </section>`;
 }
 
 const STYLE = `<style>
@@ -456,6 +474,17 @@ const STYLE = `<style>
   #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
   #colpanel input { accent-color: var(--accent); }
   .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
   @media (max-width: 640px) {
     h1 { font-size: 22px; }
     .meta { font-size: 12px; gap: 10px; }
@@ -562,7 +591,7 @@ const CLIENT_JS = [
   "  var hideStyle = document.createElement('style'); document.head.appendChild(hideStyle);",
   "  var panel = document.getElementById('colpanel');",
   "  function applyHidden(){",
-  "    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'thead th:nth-child(' + (i+1) + '), tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');",
+  "    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'table.runs thead th:nth-child(' + (i+1) + '), table.runs tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');",
   "    Array.prototype.forEach.call(panel.querySelectorAll('input'), function(cb){ cb.checked = !hidden[cb.value]; });",
   "    try { localStorage.setItem(HIDE_KEY, JSON.stringify(hidden)); } catch (e) {}",
   "  }",
@@ -615,6 +644,125 @@ const CLIENT_JS = [
   "      return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });",
   "    });",
   "  }",
+  "  // ---- Pivot summary: group the filtered runs by one field, optionally split by another.",
+  "  var CODE = {F:'Flat', H:'Hurdle', C:'Chase', B:'Bumper'};",
+  "  var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};",
+  "  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1650 ? 'Sprint <1m' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }",
+  "  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }",
+  "  var DIMS = {",
+  "    horse_name: { label:'Horse', get:function(r){ return r.horse_name; } },",
+  "    course: { label:'Course', get:function(r){ return r.course; } },",
+  "    jockey: { label:'Jockey', get:function(r){ return r.jockey; } },",
+  "    race_type: { label:'Code', get:function(r){ return CODE[r.race_type] || r.race_type; }, order:['Flat','Hurdle','Chase','Bumper'] },",
+  "    going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },",
+  "    dist_band: { label:'Distance', get:distBand, order:['Sprint <1m','1 mile','2 mile','3 mile','4 mile+'] },",
+  "    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },",
+  "    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },",
+  "    year: { label:'Year', get:function(r){ return String(r.date || '').slice(0, 4); } }",
+  "  };",
+  "  // Every horse in the field, so horses with no matching runs still show as 0.",
+  "  var allHorses = [];",
+  "  data.forEach(function(r){ if (r.horse_name && allHorses.indexOf(r.horse_name) < 0) allHorses.push(r.horse_name); });",
+  "  var pvRow = 'horse_name', pvCol = '', pvSort = 'runs', pvDir = -1;",
+  "  function blank(){ return { runs:0, wins:0, placed:0, posSum:0, posN:0, best:null, last:'', split:{} }; }",
+  "  function addRun(g, r, sv){",
+  "    g.runs++;",
+  "    var p = r.position;",
+  "    if (typeof p === 'number' && p > 0) { g.posSum += p; g.posN++; if (p === 1) g.wins++; if (p <= 3) g.placed++; }",
+  "    var t = r.est_horse_time_sec;",
+  "    if (typeof t === 'number' && !isNaN(t) && (g.best == null || t < g.best)) g.best = t;",
+  "    if (r.date && r.date > g.last) g.last = r.date;",
+  "    if (sv != null) g.split[sv] = (g.split[sv] || 0) + 1;",
+  "  }",
+  "  function pct(a, b){ return b ? Math.round(100 * a / b) + '%' : ''; }",
+  "  function renderPivot(rows){",
+  "    var rd = DIMS[pvRow], cd = pvCol ? DIMS[pvCol] : null;",
+  "    var groups = {}, total = blank(), splitVals = [];",
+  "    if (pvRow === 'horse_name') allHorses.forEach(function(h){ groups[h] = blank(); });",
+  "    rows.forEach(function(r){",
+  "      var k = rd.get(r) || '(none)';",
+  "      var sv = cd ? (cd.get(r) || '(none)') : null;",
+  "      if (sv != null && splitVals.indexOf(sv) < 0) splitVals.push(sv);",
+  "      if (!groups[k]) groups[k] = blank();",
+  "      addRun(groups[k], r, sv); addRun(total, r, sv);",
+  "    });",
+  "    if (cd) splitVals.sort(function(a, b){",
+  "      var o = cd.order || [], ia = o.indexOf(a), ib = o.indexOf(b);",
+  "      if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);",
+  "      return a === '(none)' ? 1 : b === '(none)' ? -1 : String(a).localeCompare(String(b));",
+  "    });",
+  "    var pcols = [{ k:'key', label:rd.label }, { k:'runs', label:'Runs', num:true }];",
+  "    if (cd) {",
+  "      splitVals.forEach(function(v){ pcols.push({ k:'s:' + v, label:v, num:true, split:v }); });",
+  "    } else {",
+  "      pcols = pcols.concat([",
+  "        { k:'wins', label:'Wins', num:true }, { k:'placed', label:'Placed 1-3', num:true },",
+  "        { k:'winpct', label:'Win %', num:true }, { k:'placepct', label:'Place %', num:true },",
+  "        { k:'avgpos', label:'Avg pos', num:true }, { k:'best', label:'Best inferred s', num:true }, { k:'last', label:'Last run' }",
+  "      ]);",
+  "    }",
+  "    function val(k, g, key){",
+  "      if (k === 'key') return key;",
+  "      if (k.indexOf('s:') === 0) return g.split[k.slice(2)] || 0;",
+  "      if (k === 'winpct') return g.runs ? g.wins / g.runs : null;",
+  "      if (k === 'placepct') return g.runs ? g.placed / g.runs : null;",
+  "      if (k === 'avgpos') return g.posN ? g.posSum / g.posN : null;",
+  "      if (k === 'last') return g.last || null;",
+  "      return g[k];",
+  "    }",
+  "    function show(k, g, key){",
+  "      var v = val(k, g, key);",
+  "      if (k === 'key') return pvRow === 'horse_name' ? '<span class=\"horse\">' + esc(v) + '</span>' : esc(v);",
+  "      if (k === 'winpct') return pct(g.wins, g.runs);",
+  "      if (k === 'placepct') return pct(g.placed, g.runs);",
+  "      if (k === 'avgpos') return v == null ? '' : v.toFixed(1);",
+  "      if (k === 'best') return num(v, 2);",
+  "      return v == null ? '' : esc(v);",
+  "    }",
+  "    if (!pcols.some(function(c){ return c.k === pvSort; })) { pvSort = 'runs'; pvDir = -1; }",
+  "    var keys = Object.keys(groups).sort(function(a, b){",
+  "      var va = val(pvSort, groups[a], a), vb = val(pvSort, groups[b], b);",
+  "      var ea = va == null || va === '', eb = vb == null || vb === '';",
+  "      if (ea && eb) return a.localeCompare(b);",
+  "      if (ea) return 1;",
+  "      if (eb) return -1;",
+  "      var c = (typeof va === 'number' && typeof vb === 'number') ? va - vb : String(va).localeCompare(String(vb));",
+  "      return c * pvDir || a.localeCompare(b);",
+  "    });",
+  "    var maxSplit = 0;",
+  "    if (cd) keys.forEach(function(k){ splitVals.forEach(function(v){ maxSplit = Math.max(maxSplit, groups[k].split[v] || 0); }); });",
+  "    function cells(g, key, isTotal){",
+  "      return pcols.map(function(c){",
+  "        if (isTotal && c.k === 'key') return '<td>Total</td>';",
+  "        if (isTotal && c.k === 'last') return '<td></td>';",
+  "        var cls = c.num ? 'num' : '', style = '';",
+  "        if (c.split != null) {",
+  "          var n = g.split[c.split] || 0;",
+  "          if (!n) cls += ' zero';",
+  "          else if (!isTotal && maxSplit) style = ' style=\"background:color-mix(in srgb, var(--accent) ' + Math.round(8 + 32 * n / maxSplit) + '%, transparent)\"';",
+  "        }",
+  "        return '<td class=\"' + cls + '\"' + style + '>' + show(c.k, g, key) + '</td>';",
+  "      }).join('');",
+  "    }",
+  "    document.getElementById('pvHdr').innerHTML = pcols.map(function(c){",
+  "      var on = c.k === pvSort;",
+  "      return '<th data-key=\"' + esc(c.k) + '\" class=\"' + (c.num ? 'num' : '') + (on ? ' sorted' + (pvDir === 1 ? ' asc' : '') : '') + '\">' + esc(c.label) + '</th>';",
+  "    }).join('');",
+  "    document.getElementById('pvBody').innerHTML = keys.map(function(k){",
+  "      return '<tr' + (groups[k].runs ? '' : ' class=\"none\"') + '>' + cells(groups[k], k) + '</tr>';",
+  "    }).join('');",
+  "    document.getElementById('pvFoot').innerHTML = '<tr>' + cells(total, '', true) + '</tr>';",
+  "    var withRuns = keys.filter(function(k){ return groups[k].runs; }).length;",
+  "    document.getElementById('pvCount').textContent = withRuns + ' of ' + keys.length + ' with matching runs';",
+  "  }",
+  "  document.getElementById('pvHdr').addEventListener('click', function(e){",
+  "    var th = e.target.closest('th'); if (!th) return;",
+  "    var k = th.dataset.key;",
+  "    if (pvSort === k) pvDir = -pvDir; else { pvSort = k; pvDir = (k === 'key' || k === 'avgpos' || k === 'best') ? 1 : -1; }",
+  "    renderPivot(filtered());",
+  "  });",
+  "  document.getElementById('pvRow').addEventListener('change', function(e){ pvRow = e.target.value; renderPivot(filtered()); });",
+  "  document.getElementById('pvCol').addEventListener('change', function(e){ pvCol = e.target.value; renderPivot(filtered()); });",
   "  function render(){",
   "    var rows = filtered().slice().sort(cmp);",
   "    var times = [];",
@@ -637,6 +785,7 @@ const CLIENT_JS = [
   "    }).join('');",
   "    document.getElementById('tbody').innerHTML = html;",
   "    document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';",
+  "    renderPivot(rows);",
   "    Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){",
   "      var on = (th.dataset.key === sortKey);",
   "      th.className = (th.classList.contains('num') ? 'num' : '') + (on ? ' sorted' + (sortDir === 1 ? ' asc' : '') : '');",

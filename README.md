@@ -146,6 +146,12 @@ The page has:
   browser across pages
 - Speed-bar overlay on the inferred-time cell, rescaled per filtered view
 - Medal shading on positions 1/2/3
+- Summary (pivot) table under the runs, using the same filters: rows by
+  Horse / Course / Jockey / Code / Going / Distance / Class / Year. With
+  "Split by: Nothing" it shows runs, wins, placed, win/place %, avg position,
+  best inferred time and last run; pick a split (Code, Going, Distance,
+  Result, Class, Year, Course) for a count grid with heat shading. Every horse
+  in the field is listed, so horses with no matching runs show as 0
 - Light + dark theme via `prefers-color-scheme`
 
 ## IrishRacing lookup
