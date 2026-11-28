@@ -231,8 +231,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 8,
-          "stage": "PARADING",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 29.90s"
         },
         {
           "id": 950786,
@@ -242,8 +242,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 14.74s"
         },
         {
           "id": 950787,
@@ -253,8 +253,8 @@
           "raceClass": "2",
           "handicap": true,
           "declared": 6,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "57.73s"
         },
         {
           "id": 950788,
@@ -264,8 +264,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 7,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "58.92s"
         },
         {
           "id": 950789,
@@ -274,9 +274,9 @@
           "distance": "1m 4f 14y",
           "raceClass": "2",
           "handicap": true,
-          "declared": 7,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 6,
+          "stage": "WEIGHEDIN",
+          "winningTime": "2m 35.78s"
         }
       ]
     }
@@ -361,7 +361,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 5,
-      "generated": "28 Nov 2026, 15:17"
+      "generated": "28 Nov 2026, 20:44"
     },
     "950786": {
       "file": "southwell-1900.html",
@@ -408,8 +408,9 @@
       "time": "20:30",
       "distance": "1m 4f 14y",
       "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
-      "runners": 7,
+      "runners": 6,
       "nonRunners": [
+        "Castle Cove",
         "Ghaiyya"
       ],
       "rows": 42,

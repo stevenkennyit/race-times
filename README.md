@@ -9,6 +9,7 @@ results as a small static site (GitHub Pages, from `docs/`).
 ```
 scripts/
   race.js        one command per race: times -> race page -> rebuild indexes
+  day.js         a whole day: every UK & IRE race, or --refresh winning times
   sl-times.js    past runs + times for a field, to CSV
   sl-render.js   CSV -> interactive race page (also shared page shell/styles)
   sl-site.js     rebuilds docs/index.html and docs/<date>/index.html
@@ -40,6 +41,30 @@ node scripts/sl-site.js
 
 # Preview locally, then open http://localhost:8765/
 node scripts/serve.js
+```
+
+## Scheduled runs (GitHub Actions)
+
+`.github/workflows/race-day.yml` runs `scripts/day.js` and commits the
+results to `main`, which republishes the site:
+
+- **07:17 UTC daily**: analyse every UK & Irish race that day (skips races
+  that already have a page).
+- **Every 30 min, 11:00–22:30 UTC**: `--refresh` re-renders analysed races
+  that are past their off time and have no winning time yet, which fills in
+  the race-day page's winning times. Does nothing when nothing is pending.
+
+UK time is UTC in winter and an hour ahead in summer. Run it by hand from the
+repo's Actions tab → "Race day" → "Run workflow" (choose analyse/refresh, a
+date, or only some courses).
+
+The same thing locally:
+
+```bash
+node scripts/day.js today --dry-run                      # list what it would do
+node scripts/day.js today                                # analyse all UK & IRE races
+node scripts/day.js 2026-11-29 --courses "Carlisle,Fairyhouse"
+node scripts/day.js today --refresh                      # winning times only
 ```
 
 ## Publishing (GitHub Pages)
