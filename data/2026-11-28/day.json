@@ -175,6 +175,110 @@
           "winningTime": ""
         }
       ]
+    },
+    "Southwell": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 951161,
+          "time": "16:30",
+          "name": "ARC All Weather Bonus Is Back Novice Stakes (GBB Race)",
+          "distance": "1m 13y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950782,
+          "time": "17:00",
+          "name": "All-Weather Championship Is Back Nursery",
+          "distance": "7f 14y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950783,
+          "time": "17:30",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 1)",
+          "distance": "7f 14y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950784,
+          "time": "18:00",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 2)",
+          "distance": "7f 14y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950785,
+          "time": "18:30",
+          "name": "AWC Season 14 Has Begun EBF Fillies' Novice Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950786,
+          "time": "19:00",
+          "name": "AWC Finals Day At Newcastle 26th March Nursery",
+          "distance": "6f 16y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950787,
+          "time": "19:30",
+          "name": "Midnite Built Different Handicap",
+          "distance": "4f 214y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950788,
+          "time": "20:00",
+          "name": "Midnite: Built For 2027 Not 2007 Handicap",
+          "distance": "4f 214y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950789,
+          "time": "20:30",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "distance": "1m 4f 14y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
@@ -203,6 +307,110 @@
       ],
       "rows": 45,
       "generated": "28 Nov 2026, 12:16"
+    },
+    "950782": {
+      "file": "southwell-1700.html",
+      "csv": "southwell-1700.csv",
+      "course": "Southwell",
+      "time": "17:00",
+      "distance": "7f 14y",
+      "name": "All-Weather Championship Is Back Nursery",
+      "runners": 13,
+      "nonRunners": [
+        "Javelot"
+      ],
+      "rows": 58,
+      "generated": "28 Nov 2026, 14:52"
+    },
+    "950783": {
+      "file": "southwell-1730.html",
+      "csv": "southwell-1730.csv",
+      "course": "Southwell",
+      "time": "17:30",
+      "distance": "7f 14y",
+      "name": "Midnite A Next Generation Betting App Handicap (Div 1)",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 72,
+      "generated": "28 Nov 2026, 14:55"
+    },
+    "950784": {
+      "file": "southwell-1800.html",
+      "csv": "southwell-1800.csv",
+      "course": "Southwell",
+      "time": "18:00",
+      "distance": "7f 14y",
+      "name": "Midnite A Next Generation Betting App Handicap (Div 2)",
+      "runners": 10,
+      "nonRunners": [
+        "Regal Desire"
+      ],
+      "rows": 54,
+      "generated": "28 Nov 2026, 14:57"
+    },
+    "950785": {
+      "file": "southwell-1830.html",
+      "csv": "southwell-1830.csv",
+      "course": "Southwell",
+      "time": "18:30",
+      "distance": "7f 14y",
+      "name": "AWC Season 14 Has Begun EBF Fillies' Novice Stakes (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 5,
+      "generated": "28 Nov 2026, 14:57"
+    },
+    "950786": {
+      "file": "southwell-1900.html",
+      "csv": "southwell-1900.csv",
+      "course": "Southwell",
+      "time": "19:00",
+      "distance": "6f 16y",
+      "name": "AWC Finals Day At Newcastle 26th March Nursery",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 40,
+      "generated": "28 Nov 2026, 14:58"
+    },
+    "950787": {
+      "file": "southwell-1930.html",
+      "csv": "southwell-1930.csv",
+      "course": "Southwell",
+      "time": "19:30",
+      "distance": "4f 214y",
+      "name": "Midnite Built Different Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "28 Nov 2026, 14:59"
+    },
+    "950788": {
+      "file": "southwell-2000.html",
+      "csv": "southwell-2000.csv",
+      "course": "Southwell",
+      "time": "20:00",
+      "distance": "4f 214y",
+      "name": "Midnite: Built For 2027 Not 2007 Handicap",
+      "runners": 7,
+      "nonRunners": [
+        "Call Margot"
+      ],
+      "rows": 41,
+      "generated": "28 Nov 2026, 15:01"
+    },
+    "950789": {
+      "file": "southwell-2030.html",
+      "csv": "southwell-2030.csv",
+      "course": "Southwell",
+      "time": "20:30",
+      "distance": "1m 4f 14y",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "runners": 7,
+      "nonRunners": [
+        "Ghaiyya"
+      ],
+      "rows": 42,
+      "generated": "28 Nov 2026, 15:02"
     },
     "950790": {
       "file": "newbury-1200.html",
@@ -377,6 +585,18 @@
       "nonRunners": [],
       "rows": 7,
       "generated": "28 Nov 2026, 12:54"
+    },
+    "951161": {
+      "file": "southwell-1630.html",
+      "csv": "southwell-1630.csv",
+      "course": "Southwell",
+      "time": "16:30",
+      "distance": "1m 13y",
+      "name": "ARC All Weather Bonus Is Back Novice Stakes (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "28 Nov 2026, 14:50"
     }
   }
 }
