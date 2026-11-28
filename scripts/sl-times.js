@@ -195,15 +195,16 @@ async function irRunner(date, course, hhmm, horseName) {
   const html = await irText(`/raceresults/${day}/${raceSlug}/${best}`);
   // The per-horse time is optional: UK results on IR carry the weight but
   // no time, and still need the weight/overweight check.
-  const re = /<a href="\/horse\/[^"]+"[^>]*font-weight:bold;[^>]*>([^<]+)<\/a>\s*<strong>([^<]*)<\/strong>(?:[^<]*<br \/>\s*\(([\d:.]+)\))?/g;
+  const re = /<a href="\/horse\/[^"]+"[^>]*font-weight:bold;[^>]*>([^<]+)<\/a>\s*<strong>([^<]*)<\/strong>(?:[^<]*<br \/>\s*\(([\d:.]+))?/g;
+  // A horse can appear more than once (winners also show in a summary
+  // without the time), so prefer the entry that carries a time.
   const want_n = normName(horseName);
-  for (const m of html.matchAll(re)) {
-    if (normName(m[1]) !== want_n) continue;
-    const w = m[2].match(/(\d+-\d+)(?:\s*\(Incl (\d+)lbs? overweight\))?/);
-    const t = m[3] ? m[3].split(':').reduce((a, b) => a * 60 + +b, 0) : NaN;
-    return { timeSec: isNaN(t) ? null : t, weightLb: w ? stToLb(w[1]) : null, overweightLb: w && w[2] ? +w[2] : 0 };
-  }
-  return null;
+  const hits = [...html.matchAll(re)].filter((m) => normName(m[1]) === want_n);
+  const m = hits.find((h) => h[3]) || hits[0];
+  if (!m) return null;
+  const w = m[2].match(/(\d+-\d+)(?:\s*\(Incl (\d+)lbs? overweight\))?/);
+  const t = m[3] ? m[3].split(':').reduce((a, b) => a * 60 + +b, 0) : NaN;
+  return { timeSec: isNaN(t) ? null : t, weightLb: w ? stToLb(w[1]) : null, overweightLb: w && w[2] ? +w[2] : 0 };
 }
 
 // Minimal RFC-4180-ish CSV cell quoting: quote if the value has a comma,
