@@ -12,8 +12,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 9.01s"
         },
         {
           "id": 950791,
@@ -23,7 +23,7 @@
           "raceClass": "1",
           "handicap": false,
           "declared": 10,
-          "stage": "DORMANT",
+          "stage": "ATTHEPOST",
           "winningTime": ""
         },
         {
@@ -95,7 +95,7 @@
       "runners": 17,
       "nonRunners": [],
       "rows": 102,
-      "generated": "28 Nov 2026, 11:47"
+      "generated": "28 Nov 2026, 12:32"
     },
     "948728": {
       "file": "newbury-1420.html",
@@ -109,7 +109,7 @@
         "The Mighty Celt"
       ],
       "rows": 45,
-      "generated": "28 Nov 2026, 11:46"
+      "generated": "28 Nov 2026, 12:16"
     },
     "950790": {
       "file": "newbury-1200.html",
@@ -121,7 +121,7 @@
       "runners": 13,
       "nonRunners": [],
       "rows": 35,
-      "generated": "28 Nov 2026, 11:17"
+      "generated": "28 Nov 2026, 12:36"
     },
     "950791": {
       "file": "newbury-1235.html",
@@ -136,7 +136,7 @@
         "The Flaggy Shore"
       ],
       "rows": 39,
-      "generated": "28 Nov 2026, 11:40"
+      "generated": "28 Nov 2026, 12:27"
     },
     "950792": {
       "file": "newbury-1310.html",
@@ -150,7 +150,7 @@
         "Barlovento"
       ],
       "rows": 102,
-      "generated": "28 Nov 2026, 11:43"
+      "generated": "28 Nov 2026, 12:30"
     },
     "950793": {
       "file": "newbury-1340.html",
@@ -164,7 +164,7 @@
         "Issam"
       ],
       "rows": 102,
-      "generated": "28 Nov 2026, 11:45"
+      "generated": "28 Nov 2026, 12:15"
     },
     "950794": {
       "file": "newbury-1538.html",
@@ -179,7 +179,7 @@
         "Daytime Dreaming"
       ],
       "rows": 66,
-      "generated": "28 Nov 2026, 11:49"
+      "generated": "28 Nov 2026, 12:34"
     }
   }
 }

@@ -239,11 +239,15 @@ function stoneStr(s) {
   return m ? `${m[1]}st ${m[2]}` : (s || '');
 }
 
-async function runsFor(horseId, since, n) {
+// `before` (the analysed race's date) drops that day's and later runs, so a
+// race re-run after the off still shows only its pre-race form.
+async function runsFor(horseId, since, n, before) {
   const prof = await page(`/racing/profiles/horse/${horseId}`);
   const p = prof.profile;
   const all = (p.previous_results || []).filter((r) => r.date);
-  const picked = all.filter((r) => !since || r.date >= since).slice(0, n || all.length);
+  const picked = all
+    .filter((r) => (!since || r.date >= since) && (!before || r.date < before))
+    .slice(0, n || all.length);
   const rows = [];
   for (const r of picked) {
     const ty = code(r.run_type_shortcode, r.run_type);
@@ -532,7 +536,7 @@ async function run() {
   const errorRows = []; // profile-fetch-failed rows go at the bottom of the CSV
   for (const horseId of pos) {
     let bundle;
-    try { bundle = await runsFor(horseId, since, n); }
+    try { bundle = await runsFor(horseId, since, n, verifyInfo && verifyInfo.date); }
     catch (e) {
       if (csv) {
         const cells = new Array(CSV_HEADER.length).fill('');
