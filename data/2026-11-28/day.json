@@ -22,7 +22,7 @@
           "distance": "2m 69y",
           "raceClass": "1",
           "handicap": false,
-          "declared": 11,
+          "declared": 10,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -104,12 +104,13 @@
       "time": "12:35",
       "distance": "2m 69y",
       "name": "Play Coral 'Racing-Super-Series' Mares' Novices' Hurdle (Listed) (GBB Race)",
-      "runners": 11,
+      "runners": 10,
       "nonRunners": [
+        "Mythical Bird",
         "The Flaggy Shore"
       ],
-      "rows": 45,
-      "generated": "28 Nov 2026, 11:22"
+      "rows": 39,
+      "generated": "28 Nov 2026, 11:40"
     }
   }
 }

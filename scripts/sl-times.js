@@ -157,10 +157,23 @@ function localHHMM(date, hhmm) {
   return d.toLocaleTimeString('en-GB', { timeZone: 'Europe/Dublin', hour: '2-digit', minute: '2-digit', hour12: false }).replace(':', '');
 }
 
+// SL course name -> IR URL segment. IR's paths are case-sensitive and
+// capitalise every hyphenated word ("Bangor-On-Dee"), and IR files the
+// Royal meeting under plain Ascot.
+const IR_COURSE_ALIAS = { 'royal ascot': 'Ascot' };
+function irCourse(course) {
+  const name = String(course || '').trim();
+  const alias = IR_COURSE_ALIAS[name.toLowerCase()];
+  return (alias || name)
+    .split(/[\s-]+/).filter(Boolean)
+    .map((w) => w[0].toUpperCase() + w.slice(1))
+    .join('-');
+}
+
 // -> { timeSec, weightLb, overweightLb } for one horse, or null.
 async function irRunner(date, course, hhmm, horseName) {
   const day = irDate(date);
-  const crs = String(course || '').trim().replace(/\s+/g, '-');
+  const crs = irCourse(course);
   if (!crs || !hhmm) return null;
   const listing = await irText(`/raceresults/${day}/${crs}`);
   const times = [...new Set([...listing.matchAll(new RegExp(`/raceresults/${day}/${crs}/(\\d{4})"`, 'g'))].map((m) => m[1]))];
