@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-28",
+  "meetings": {
+    "Newbury": {
+      "going": "Chase: good-good to soft in places; hurdle: good to soft-good in places",
+      "races": [
+        {
+          "id": 950790,
+          "time": "12:00",
+          "name": "Coral 'Daily Rewards Shaker' Novices' Hurdle (GBB Race)",
+          "distance": "2m 4f 118y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950791,
+          "time": "12:35",
+          "name": "Play Coral 'Racing-Super-Series' Mares' Novices' Hurdle (Listed) (GBB Race)",
+          "distance": "2m 69y",
+          "raceClass": "1",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950792,
+          "time": "13:10",
+          "name": "Coral Sir Peter O'Sullevan Memorial Handicap Chase (GBB Race)",
+          "distance": "2m 6f 93y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 17,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950793,
+          "time": "13:40",
+          "name": "Coral 'Bet10 Get50 Sign Up Offer' Handicap Hurdle (GBB Race)",
+          "distance": "2m 4f 118y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 17,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 948728,
+          "time": "14:20",
+          "name": "Coral Racing Club Intermediate Handicap Hurdle (Reg' As The Gerry Feilden) (Premier Handicap) (GBB Race)",
+          "distance": "2m 69y",
+          "raceClass": "1",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 946554,
+          "time": "15:00",
+          "name": "Coral Gold Cup Handicap Chase (Registered As The Newbury Gold Cup) (Premier Handicap) (GBB Race)",
+          "distance": "3m 1f 214y",
+          "raceClass": "1",
+          "handicap": true,
+          "declared": 17,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950794,
+          "time": "15:38",
+          "name": "Coral 'Pipped-At-The-Post' And Win Handicap Chase (GBB Race)",
+          "distance": "2m 92y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "950790": {
+      "file": "newbury-1200.html",
+      "csv": "newbury-1200.csv",
+      "course": "Newbury",
+      "time": "12:00",
+      "distance": "2m 4f 118y",
+      "name": "Coral 'Daily Rewards Shaker' Novices' Hurdle (GBB Race)",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 35,
+      "generated": "28 Nov 2026, 11:17"
+    }
+  }
+}
