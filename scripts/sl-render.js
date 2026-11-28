@@ -235,6 +235,8 @@ function filterBar(ctx) {
     <span class="chip on" data-val="">Any</span>
     ${nearChip}
     <span class="chip" data-val="0-1649">Sprint &lt;1m</span>
+    <span class="chip" data-val="1210-1429">6f</span>
+    <span class="chip" data-val="1430-1649">7f</span>
     <span class="chip" data-val="1650-3519">1 mile</span>
     <span class="chip" data-val="3520-5279">2 mile</span>
     <span class="chip" data-val="5280-7039">3 mile</span>
@@ -648,7 +650,7 @@ const CLIENT_JS = [
   "  // ---- Pivot summary: group the filtered runs by one field, optionally split by another.",
   "  var CODE = {F:'Flat', H:'Hurdle', C:'Chase', B:'Bumper'};",
   "  var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};",
-  "  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1650 ? 'Sprint <1m' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }",
+  "  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1210 ? '5f or less' : y < 1430 ? '6f' : y < 1650 ? '7f' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }",
   "  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }",
   // Time blocks: pace (inferred seconds per furlong) behind the fastest pace in the filtered view.
   "  var pvFastest = null;",
@@ -665,7 +667,7 @@ const CLIENT_JS = [
   "    jockey: { label:'Jockey', get:function(r){ return r.jockey; } },",
   "    race_type: { label:'Code', get:function(r){ return CODE[r.race_type] || r.race_type; }, order:['Flat','Hurdle','Chase','Bumper'] },",
   "    going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },",
-  "    dist_band: { label:'Distance', get:distBand, order:['Sprint <1m','1 mile','2 mile','3 mile','4 mile+'] },",
+  "    dist_band: { label:'Distance', get:distBand, order:['5f or less','6f','7f','1 mile','2 mile','3 mile','4 mile+'] },",
   "    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },",
   "    time_band: { label:'Time', get:timeBand, order:TIME_ORDER },",
   "    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },",

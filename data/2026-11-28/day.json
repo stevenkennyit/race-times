@@ -68,7 +68,7 @@
           "handicap": true,
           "declared": 16,
           "stage": "WEIGHEDIN",
-          "winningTime": ""
+          "winningTime": "6m 47.59s"
         },
         {
           "id": 950794,
@@ -78,8 +78,8 @@
           "raceClass": "3",
           "handicap": true,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 12.79s"
         }
       ]
     },
@@ -160,8 +160,8 @@
           "raceClass": "",
           "handicap": true,
           "declared": 18,
-          "stage": "RESULT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 4.00s"
         },
         {
           "id": 950959,
@@ -171,8 +171,8 @@
           "raceClass": "",
           "handicap": false,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 2.30s"
         }
       ]
     },
@@ -187,8 +187,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 40.83s"
         },
         {
           "id": 950782,

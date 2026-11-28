@@ -132,7 +132,7 @@ node scripts/sl-render.js newbury-1500.csv --race 2026-11-27:950489 --out newbur
 The page has:
 - Text search across horse / course / jockey / race name
 - Chip filters: Code (F/H/C/B), Going (Fast/Good/Soft/Standard),
-  Distance (Sprint <1m, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
+  Distance (Sprint <1m, 6f, 7f, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
   when `--race` is supplied), Position (Won, Placed 1-3, Top 6, DNF)
 - Weight vs today (needs `--race`): a "vs today" column (lb carried in that
   run minus lb carried today; red = carried more then, green = less; hover
@@ -147,7 +147,8 @@ The page has:
 - Speed-bar overlay on the inferred-time cell, rescaled per filtered view
 - Medal shading on positions 1/2/3
 - Summary (pivot) table under the runs, using the same filters: rows by
-  Horse / Course / Jockey / Code / Going / Distance / Class / Year. With
+  Horse / Course / Jockey / Code / Going / Distance (5f or less, 6f, 7f,
+  then mile bands) / Class / Year. With
   "Split by: Nothing" it shows runs, wins, placed, win/place %, avg position,
   best inferred time and last run; pick a split (Code, Going, Distance,
   Result, Pace vs fastest, Class, Year, Course) for a count grid. "Pace vs
