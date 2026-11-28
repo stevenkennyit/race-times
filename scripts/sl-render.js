@@ -209,7 +209,7 @@ function renderHtml({ title, ctx, data, crumbs, generated }) {
 
 function filterBar(ctx) {
   const nearChip = ctx
-    ? `<span class="chip" data-val="near">Near today +2/-2</span>`
+    ? `<span class="chip" data-val="near">Near today ±2f</span>`
     : '';
   return `<div class="filters">
   <input id="q" type="search" placeholder="Search horse, course, jockey, race">
