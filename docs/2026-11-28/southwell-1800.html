@@ -283,10 +283,11 @@
     <div class="pivot-head">
       <h2>Summary</h2>
       <label>Rows <select id="pvRow"><option value="horse_name">Horse</option><option value="course">Course</option><option value="jockey">Jockey</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="class">Class</option><option value="year">Year</option></select></label>
-      <label>Split by <select id="pvCol"><option value="">Nothing (stats)</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="pos_band">Result</option><option value="class">Class</option><option value="year">Year</option><option value="course">Course</option></select></label>
+      <label>Split by <select id="pvCol"><option value="">Nothing (stats)</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="pos_band">Result</option><option value="time_band">Pace vs fastest (s/f)</option><option value="class">Class</option><option value="year">Year</option><option value="course">Course</option></select></label>
       <span class="count" id="pvCount"></span>
     </div>
     <div class="tablewrap"><table class="pv"><thead><tr id="pvHdr"></tr></thead><tbody id="pvBody"></tbody><tfoot id="pvFoot"></tfoot></table></div>
+    <p class="empty" id="pvNote" hidden></p>
     <p class="empty">Counts the runs that match the filters above. Click a header to sort.</p>
   </section>
   <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched 28 Nov 2026, 15:17. Times other than IR are estimates from beaten lengths.</footer>
@@ -422,6 +423,14 @@
   var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};
   function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1650 ? 'Sprint <1m' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }
   function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }
+  var pvFastest = null;
+  var TIME_ORDER = ['Top (≤0.25)','0.25-0.5','0.5-1','1-1.5','1.5+','No time'];
+  function pace(r){ var t = r.est_horse_time_sec, y = r.distance_yards; return (typeof t === 'number' && !isNaN(t) && typeof y === 'number' && y > 0) ? t / (y / 220) : null; }
+  function timeBand(r){
+    var v = pace(r); if (v == null || pvFastest == null) return 'No time';
+    var d = v - pvFastest;
+    return d <= 0.25 ? TIME_ORDER[0] : d <= 0.5 ? '0.25-0.5' : d <= 1 ? '0.5-1' : d <= 1.5 ? '1-1.5' : '1.5+';
+  }
   var DIMS = {
     horse_name: { label:'Horse', get:function(r){ return r.horse_name; } },
     course: { label:'Course', get:function(r){ return r.course; } },
@@ -430,6 +439,7 @@
     going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },
     dist_band: { label:'Distance', get:distBand, order:['Sprint <1m','1 mile','2 mile','3 mile','4 mile+'] },
     pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },
+    time_band: { label:'Time', get:timeBand, order:TIME_ORDER },
     'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },
     year: { label:'Year', get:function(r){ return String(r.date || '').slice(0, 4); } }
   };
@@ -450,6 +460,11 @@
   function pct(a, b){ return b ? Math.round(100 * a / b) + '%' : ''; }
   function renderPivot(rows){
     var rd = DIMS[pvRow], cd = pvCol ? DIMS[pvCol] : null;
+    pvFastest = null;
+    rows.forEach(function(r){ var v = pace(r); if (v != null && (pvFastest == null || v < pvFastest)) pvFastest = v; });
+    var note = document.getElementById('pvNote');
+    note.hidden = pvCol !== 'time_band';
+    if (pvCol === 'time_band') note.textContent = 'Time blocks are pace (inferred seconds per furlong) behind the fastest pace in this view' + (pvFastest != null ? ' (' + pvFastest.toFixed(2) + 's/f)' : '') + '. Going and trip still affect pace, so filters such as Going and Near today make it fairer.';
     var groups = {}, total = blank(), splitVals = [];
     if (pvRow === 'horse_name') allHorses.forEach(function(h){ groups[h] = blank(); });
     rows.forEach(function(r){

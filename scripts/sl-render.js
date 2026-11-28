@@ -276,10 +276,11 @@ function pivotSection() {
       <label>Rows <select id="pvRow">${opts([['horse_name', 'Horse'], ['course', 'Course'], ['jockey', 'Jockey'],
         ['race_type', 'Code'], ['going_band', 'Going'], ['dist_band', 'Distance'], ['class', 'Class'], ['year', 'Year']])}</select></label>
       <label>Split by <select id="pvCol">${opts([['', 'Nothing (stats)'], ['race_type', 'Code'], ['going_band', 'Going'],
-        ['dist_band', 'Distance'], ['pos_band', 'Result'], ['class', 'Class'], ['year', 'Year'], ['course', 'Course']])}</select></label>
+        ['dist_band', 'Distance'], ['pos_band', 'Result'], ['time_band', 'Pace vs fastest (s/f)'], ['class', 'Class'], ['year', 'Year'], ['course', 'Course']])}</select></label>
       <span class="count" id="pvCount"></span>
     </div>
     <div class="tablewrap"><table class="pv"><thead><tr id="pvHdr"></tr></thead><tbody id="pvBody"></tbody><tfoot id="pvFoot"></tfoot></table></div>
+    <p class="empty" id="pvNote" hidden></p>
     <p class="empty">Counts the runs that match the filters above. Click a header to sort.</p>
   </section>`;
 }
@@ -649,6 +650,15 @@ const CLIENT_JS = [
   "  var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};",
   "  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1650 ? 'Sprint <1m' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }",
   "  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }",
+  // Time blocks: pace (inferred seconds per furlong) behind the fastest pace in the filtered view.
+  "  var pvFastest = null;",
+  "  var TIME_ORDER = ['Top (\u22640.25)','0.25-0.5','0.5-1','1-1.5','1.5+','No time'];",
+  "  function pace(r){ var t = r.est_horse_time_sec, y = r.distance_yards; return (typeof t === 'number' && !isNaN(t) && typeof y === 'number' && y > 0) ? t / (y / 220) : null; }",
+  "  function timeBand(r){",
+  "    var v = pace(r); if (v == null || pvFastest == null) return 'No time';",
+  "    var d = v - pvFastest;",
+  "    return d <= 0.25 ? TIME_ORDER[0] : d <= 0.5 ? '0.25-0.5' : d <= 1 ? '0.5-1' : d <= 1.5 ? '1-1.5' : '1.5+';",
+  "  }",
   "  var DIMS = {",
   "    horse_name: { label:'Horse', get:function(r){ return r.horse_name; } },",
   "    course: { label:'Course', get:function(r){ return r.course; } },",
@@ -657,6 +667,7 @@ const CLIENT_JS = [
   "    going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },",
   "    dist_band: { label:'Distance', get:distBand, order:['Sprint <1m','1 mile','2 mile','3 mile','4 mile+'] },",
   "    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },",
+  "    time_band: { label:'Time', get:timeBand, order:TIME_ORDER },",
   "    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },",
   "    year: { label:'Year', get:function(r){ return String(r.date || '').slice(0, 4); } }",
   "  };",
@@ -677,6 +688,11 @@ const CLIENT_JS = [
   "  function pct(a, b){ return b ? Math.round(100 * a / b) + '%' : ''; }",
   "  function renderPivot(rows){",
   "    var rd = DIMS[pvRow], cd = pvCol ? DIMS[pvCol] : null;",
+  "    pvFastest = null;",
+  "    rows.forEach(function(r){ var v = pace(r); if (v != null && (pvFastest == null || v < pvFastest)) pvFastest = v; });",
+  "    var note = document.getElementById('pvNote');",
+  "    note.hidden = pvCol !== 'time_band';",
+  "    if (pvCol === 'time_band') note.textContent = 'Time blocks are pace (inferred seconds per furlong) behind the fastest pace in this view' + (pvFastest != null ? ' (' + pvFastest.toFixed(2) + 's/f)' : '') + '. Going and trip still affect pace, so filters such as Going and Near today make it fairer.';",
   "    var groups = {}, total = blank(), splitVals = [];",
   "    if (pvRow === 'horse_name') allHorses.forEach(function(h){ groups[h] = blank(); });",
   "    rows.forEach(function(r){",

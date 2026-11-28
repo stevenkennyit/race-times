@@ -67,7 +67,7 @@
           "raceClass": "1",
           "handicap": true,
           "declared": 16,
-          "stage": "RESULT",
+          "stage": "WEIGHEDIN",
           "winningTime": ""
         },
         {
@@ -160,7 +160,7 @@
           "raceClass": "",
           "handicap": true,
           "declared": 18,
-          "stage": "OFF",
+          "stage": "RESULT",
           "winningTime": ""
         },
         {

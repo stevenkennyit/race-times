@@ -150,7 +150,10 @@ The page has:
   Horse / Course / Jockey / Code / Going / Distance / Class / Year. With
   "Split by: Nothing" it shows runs, wins, placed, win/place %, avg position,
   best inferred time and last run; pick a split (Code, Going, Distance,
-  Result, Class, Year, Course) for a count grid with heat shading. Every horse
+  Result, Pace vs fastest, Class, Year, Course) for a count grid. "Pace vs
+  fastest" buckets each run by inferred seconds per furlong behind the
+  fastest pace in the filtered view (≤0.25, 0.25-0.5, 0.5-1, 1-1.5, 1.5+),
+  to show how often a horse ran fast with heat shading. Every horse
   in the field is listed, so horses with no matching runs show as 0
 - Light + dark theme via `prefers-color-scheme`
 
