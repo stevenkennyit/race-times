@@ -82,6 +82,99 @@
           "winningTime": ""
         }
       ]
+    },
+    "Fairyhouse": {
+      "going": "Hurdle: yielding-good to yielding in places; chase: good to yielding-yielding in places",
+      "races": [
+        {
+          "id": 950952,
+          "time": "11:45",
+          "name": "SIS Supporting Irish Racing Beginners Chase",
+          "distance": "2m 5f 55y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 13,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 24.10s"
+        },
+        {
+          "id": 950953,
+          "time": "12:20",
+          "name": "Activ8 Solar Energies Irish EBF Mares Handicap Chase",
+          "distance": "2m 4f",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 7.10s"
+        },
+        {
+          "id": 950954,
+          "time": "12:55",
+          "name": "EASYFIX Equine Handicap Chase (Listed)",
+          "distance": "2m 1f",
+          "raceClass": "1",
+          "handicap": true,
+          "declared": 11,
+          "stage": "PARADING",
+          "winningTime": ""
+        },
+        {
+          "id": 950955,
+          "time": "13:30",
+          "name": "Mullinam Hurdle (Grade 3)",
+          "distance": "2m",
+          "raceClass": "1",
+          "handicap": false,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950956,
+          "time": "14:05",
+          "name": "Close Brothers Rated Novice Hurdle",
+          "distance": "2m 4f",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950957,
+          "time": "14:40",
+          "name": "Kettles Country House Hotel Maiden Hurdle",
+          "distance": "2m",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 25,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950958,
+          "time": "15:13",
+          "name": "Francis McGee Memorial Handicap Hurdle",
+          "distance": "2m 4f",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 19,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950959,
+          "time": "15:43",
+          "name": "Willie Elliott Memorial (Pro/Am) Flat Race",
+          "distance": "2m",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
@@ -180,6 +273,20 @@
       ],
       "rows": 66,
       "generated": "28 Nov 2026, 12:34"
+    },
+    "950954": {
+      "file": "fairyhouse-1255.html",
+      "csv": "fairyhouse-1255.csv",
+      "course": "Fairyhouse",
+      "time": "12:55",
+      "distance": "2m 1f",
+      "name": "EASYFIX Equine Handicap Chase (Listed)",
+      "runners": 11,
+      "nonRunners": [
+        "Wingmen"
+      ],
+      "rows": 66,
+      "generated": "28 Nov 2026, 12:47"
     }
   }
 }
