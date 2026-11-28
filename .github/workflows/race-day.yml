@@ -1,26 +1,25 @@
-# Runs the race-day scripts on a schedule and commits the results, so
-# GitHub Pages republishes the site.
+# Analyse a race day, one job per race, then publish.
 #
-#   07:17 UTC     analyse every UK & Irish race today (scripts/day.js)
-#   every 30 min  11:00-22:30 UTC: fill in winning times (day.js --refresh)
+#   plan     which UK & Irish races are on today (scripts/day.js --json);
+#            listed in the run's summary
+#   race     one job per race (scripts/race.js), a few at a time; each
+#            uploads its CSV and race page
+#   publish  merges every race's output (scripts/merge-races.js), rebuilds
+#            the index pages and commits once to main, which republishes
+#            the site. Runs even if some races failed.
 #
-# UK time is UTC in winter and UTC+1 in summer, so in summer these run an
-# hour later by the UK clock. The date used is always today's UK date.
-# Run it by hand from the Actions tab ("Run workflow").
+# Runs daily at 07:17 UTC (UK time in winter; 08:17 UK in summer). Run it by
+# hand from the Actions tab ("Run workflow") for another date or only some
+# meetings. Races that already have a page are skipped.
+# Winning times are filled in later by results.yml.
 
 name: Race day
 
 on:
   schedule:
     - cron: '17 7 * * *'
-    - cron: '*/30 11-22 * * *'
   workflow_dispatch:
     inputs:
-      mode:
-        description: 'analyse = new race pages; refresh = winning times only'
-        type: choice
-        options: [analyse, refresh]
-        default: analyse
       date:
         description: 'YYYY-MM-DD (blank = today, UK date)'
         required: false
@@ -31,48 +30,94 @@ on:
 permissions:
   contents: write
 
-# One run at a time, so two runs never push over each other.
+# Shared with results.yml so only one workflow writes to main at a time.
 concurrency:
-  group: race-day
+  group: race-site
   cancel-in-progress: false
 
 jobs:
-  race-day:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 10
+    outputs:
+      date: ${{ steps.plan.outputs.date }}
+      races: ${{ steps.plan.outputs.races }}
+      count: ${{ steps.plan.outputs.count }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-
-      - name: Run day.js
+      - name: Find today's races
+        id: plan
         env:
-          MODE: ${{ github.event_name == 'schedule' && (github.event.schedule == '17 7 * * *' && 'analyse' || 'refresh') || inputs.mode }}
           DAY: ${{ inputs.date }}
           COURSES: ${{ inputs.courses }}
         run: |
-          set -- "${DAY:-today}"
-          [ "$MODE" = refresh ] && set -- "$@" --refresh
+          set -- "${DAY:-today}" --json
           [ -n "$COURSES" ] && set -- "$@" --courses "$COURSES"
-          echo "node scripts/day.js $*"
-          node scripts/day.js "$@"
+          node scripts/day.js "$@" > plan.json
+          echo "date=$(jq -r .date plan.json)" >> "$GITHUB_OUTPUT"
+          echo "races=$(jq -c .races plan.json)" >> "$GITHUB_OUTPUT"
+          echo "count=$(jq '.races | length' plan.json)" >> "$GITHUB_OUTPUT"
+          {
+            echo "### $(jq -r .date plan.json): $(jq '.races | length' plan.json) race(s) to analyse"
+            echo
+            echo "| Course | Time | Race | Id |"
+            echo "|---|---|---|---|"
+            jq -r '.races[] | "| \(.course) | \(.time) | \(.name) | \(.id) |"' plan.json
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat "$GITHUB_STEP_SUMMARY"
 
+  race:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    name: ${{ matrix.race.course }} ${{ matrix.race.time }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      # Keeps the load on Sporting Life polite.
+      max-parallel: 3
+      matrix:
+        race: ${{ fromJSON(needs.plan.outputs.races) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Analyse race
+        run: node scripts/race.js "${{ needs.plan.outputs.date }}:${{ matrix.race.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: race-${{ matrix.race.id }}
+          path: |
+            data/${{ needs.plan.outputs.date }}/
+            docs/${{ needs.plan.outputs.date }}/
+          retention-days: 3
+
+  publish:
+    needs: [plan, race]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: race-*
+          path: artifacts
+      - name: Merge races and rebuild site
+        run: |
+          shopt -s nullglob
+          dirs=(artifacts/race-*)
+          if [ ${#dirs[@]} -eq 0 ]; then echo "No races succeeded."; exit 1; fi
+          node scripts/merge-races.js "${{ needs.plan.outputs.date }}" "${dirs[@]}"
       - name: Commit and push
         run: |
-          git add data docs
-          if git diff --cached --quiet; then
-            echo "No changes."
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Race day ${MODE}: $(TZ=Europe/London date +%F\ %H:%M) UK"
-          for i in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
-            sleep $((i * 10))
-          done
-          exit 1
-        env:
-          MODE: ${{ github.event_name == 'schedule' && (github.event.schedule == '17 7 * * *' && 'analyse' || 'refresh') || inputs.mode }}
+          bash scripts/ci-commit.sh "Race day ${{ needs.plan.outputs.date }}: analyse races"

@@ -17,6 +17,8 @@
 // requests when nothing is pending.
 //
 // --dry-run lists the races it would run, without running them.
+// --json (analyse only) prints {date, races:[{id, course, time, name}]}
+// instead of running them; the GitHub Action's plan job uses it.
 //
 // "today" is the date in the UK. Exits 0 even if some races fail, so the
 // races that worked still get committed; failures are listed at the end.
@@ -71,12 +73,13 @@ function analyse() {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'sl.js'), 'meetings', date, '--uk'], { encoding: 'utf8' });
   if (r.status !== 0) {
     console.error(r.stderr || r.stdout);
+    if (flag('json')) { console.log(JSON.stringify({ date, races: [] })); return; }
     console.log(`no UK/IRE meetings found for ${date}`);
     return;
   }
   const only = opt('courses') ? opt('courses').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean) : null;
   const done = readDay().pages || {};
-  const ids = [];
+  const ids = [], races = [];
   let course = '';
   for (const line of r.stdout.split('\n')) {
     const h = line.match(/^## (.+?) — /);
@@ -85,7 +88,10 @@ function analyse() {
     if (!m || done[m[1]]) continue;
     if (only && !only.includes(course.toLowerCase())) continue;
     ids.push(m[1]);
+    const t = line.match(/^\s+(\d\d:\d\d) \d+ \S+(?: \S+)*? C\S+ (.*?) \[[^\]]*\]\s*$/);
+    races.push({ id: m[1], course, time: line.trim().slice(0, 5), name: t ? t[2] : '' });
   }
+  if (flag('json')) { console.log(JSON.stringify({ date, races })); return; }
   console.log(`${date}: ${ids.length} race(s) to analyse` + (Object.keys(done).length ? ` (${Object.keys(done).length} already done)` : ''));
   if (ids.length) raceAll(ids, []);
 }

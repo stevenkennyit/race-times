@@ -10,6 +10,8 @@ results as a small static site (GitHub Pages, from `docs/`).
 scripts/
   race.js        one command per race: times -> race page -> rebuild indexes
   day.js         a whole day: every UK & IRE race, or --refresh winning times
+  merge-races.js combine per-race outputs from parallel CI jobs
+  ci-commit.sh   commit + push from the workflows
   sl-times.js    past runs + times for a field, to CSV
   sl-render.js   CSV -> interactive race page (also shared page shell/styles)
   sl-site.js     rebuilds docs/index.html and docs/<date>/index.html
@@ -45,18 +47,28 @@ node scripts/serve.js
 
 ## Scheduled runs (GitHub Actions)
 
-`.github/workflows/race-day.yml` runs `scripts/day.js` and commits the
-results to `main`, which republishes the site:
+Two workflows commit to `main`, which republishes the site. Both can also be
+run by hand from the repo's Actions tab ("Run workflow").
 
-- **07:17 UTC daily**: analyse every UK & Irish race that day (skips races
-  that already have a page).
-- **Every 30 min, 11:00–22:30 UTC**: `--refresh` re-renders analysed races
-  that are past their off time and have no winning time yet, which fills in
-  the race-day page's winning times. Does nothing when nothing is pending.
+**Race day** (`.github/workflows/race-day.yml`), daily at 07:17 UTC:
 
-UK time is UTC in winter and an hour ahead in summer. Run it by hand from the
-repo's Actions tab → "Race day" → "Run workflow" (choose analyse/refresh, a
-date, or only some courses).
+1. `plan`: lists today's UK & Irish races (`day.js --json`); the run's
+   summary page shows them as a table. Races that already have a page are
+   skipped.
+2. `race`: one job per race (`race.js`), three at a time. Each uploads its
+   CSV and race page.
+3. `publish`: merges them (`merge-races.js`), rebuilds the index pages and
+   commits once. Runs even if some races failed.
+
+Run by hand, it takes a date and/or a comma-separated list of courses.
+
+**Results** (`.github/workflows/results.yml`), every 30 min 11:00–22:30
+UTC: `day.js --refresh` re-renders analysed races that are past their off
+time and have no winning time yet, filling in the race-day page's winning
+times. Commits nothing when no race is waiting.
+
+UK time is UTC in winter and an hour ahead in summer. The two workflows share
+a concurrency group, so only one writes to `main` at a time.
 
 The same thing locally:
 
