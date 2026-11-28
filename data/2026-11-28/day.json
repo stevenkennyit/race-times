@@ -96,6 +96,20 @@
       "nonRunners": [],
       "rows": 35,
       "generated": "28 Nov 2026, 11:17"
+    },
+    "950791": {
+      "file": "newbury-1235.html",
+      "csv": "newbury-1235.csv",
+      "course": "Newbury",
+      "time": "12:35",
+      "distance": "2m 69y",
+      "name": "Play Coral 'Racing-Super-Series' Mares' Novices' Hurdle (Listed) (GBB Race)",
+      "runners": 11,
+      "nonRunners": [
+        "The Flaggy Shore"
+      ],
+      "rows": 45,
+      "generated": "28 Nov 2026, 11:22"
     }
   }
 }
