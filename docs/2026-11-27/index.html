@@ -78,6 +78,14 @@
   .meta strong { color: var(--fg); font-weight: 600; }
   .meta .race-name { font-style: italic; }
   .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
   .filters {
     display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
     margin-bottom: 14px;
@@ -222,15 +230,15 @@
   <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
   <h2>Dundalk<span class="sub">Standard · 3 of 7 races analysed</span></h2>
   <div class="tablewrap"><table class="idx">
-    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th></th></tr></thead>
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class="off"><td>17:30</td><td class="wrap">BAR 1 Casino Claiming Race</td><td>7f</td><td></td><td class="num">9</td><td>1m 27.72s</td><td class="go"></td></tr>
-<tr class="off"><td>18:00</td><td class="wrap">Irish Stallion Farms EBF Fillies Maiden</td><td>6f</td><td></td><td class="num">14</td><td>1m 14.01s</td><td class="go"></td></tr>
-<tr class="off"><td>18:30</td><td class="wrap">Campbell &amp; Haughey Solicitors Nursery Handicap (0-60)</td><td>6f</td><td> Hcp</td><td class="num">8</td><td>1m 14.38s</td><td class="go"></td></tr>
-<tr class="off"><td>19:00</td><td class="wrap">Killowen Contracts Handicap</td><td>6f</td><td> Hcp</td><td class="num">13</td><td>1m 12.92s</td><td class="go"></td></tr>
-<tr class=""><td>19:30</td><td class="wrap">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</td><td>2m</td><td> Hcp</td><td class="num">9 <span title="Mister Adam">(1 NR)</span></td><td>3m 26.06s</td><td class="go"><a href="dundalk-1930.html">Analysis →</a></td></tr>
-<tr class=""><td>20:00</td><td class="wrap">BAR 1 Betting &#39;Weekly Rewards&#39; Apprentice Handicap (0-60)</td><td>5f</td><td> Hcp</td><td class="num">11</td><td>59.93s</td><td class="go"><a href="dundalk-2000.html">Analysis →</a></td></tr>
-<tr class=""><td>20:30</td><td class="wrap">Saddle Cocktail Bar At Dundalk Stadium Handicap</td><td>1m 2f 150y</td><td> Hcp</td><td class="num">14 <span title="Rosanella">(1 NR)</span></td><td>2m 18.66s</td><td class="go"><a href="dundalk-2030.html">Analysis →</a></td></tr>
+<tr class="off"><td>17:30</td><td class="wrap">BAR 1 Casino Claiming Race</td><td>7f</td><td></td><td class="num">9</td><td>1m 27.72s</td><td></td><td class="go"></td></tr>
+<tr class="off"><td>18:00</td><td class="wrap">Irish Stallion Farms EBF Fillies Maiden</td><td>6f</td><td></td><td class="num">14</td><td>1m 14.01s</td><td></td><td class="go"></td></tr>
+<tr class="off"><td>18:30</td><td class="wrap">Campbell &amp; Haughey Solicitors Nursery Handicap (0-60)</td><td>6f</td><td> Hcp</td><td class="num">8</td><td>1m 14.38s</td><td></td><td class="go"></td></tr>
+<tr class="off"><td>19:00</td><td class="wrap">Killowen Contracts Handicap</td><td>6f</td><td> Hcp</td><td class="num">13</td><td>1m 12.92s</td><td></td><td class="go"></td></tr>
+<tr class=""><td>19:30</td><td class="wrap">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</td><td>2m</td><td> Hcp</td><td class="num">9 <span title="Mister Adam">(1 NR)</span></td><td>3m 26.06s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-1930.html">Analysis →</a></td></tr>
+<tr class=""><td>20:00</td><td class="wrap">BAR 1 Betting &#39;Weekly Rewards&#39; Apprentice Handicap (0-60)</td><td>5f</td><td> Hcp</td><td class="num">11</td><td>59.93s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2000.html">Analysis →</a></td></tr>
+<tr class=""><td>20:30</td><td class="wrap">Saddle Cocktail Bar At Dundalk Stadium Handicap</td><td>1m 2f 150y</td><td> Hcp</td><td class="num">14 <span title="Rosanella">(1 NR)</span></td><td>2m 18.66s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2030.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
 </main>

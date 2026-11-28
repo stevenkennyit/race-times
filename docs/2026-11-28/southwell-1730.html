@@ -78,6 +78,14 @@
   .meta strong { color: var(--fg); font-weight: 600; }
   .meta .race-name { font-style: italic; }
   .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
   .filters {
     display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
     margin-bottom: 14px;
@@ -223,7 +231,8 @@
       <span><strong>Southwell</strong> · 2026-11-28 17:30</span>
       <span>7f 14y · Standard · Class 5</span>
       <span>12 runners</span>
-      <span class="race-name">Midnite A Next Generation Betting App Handicap (Div 1)</span><span>72 past runs</span><span>Won in 1m 28.87s</span></div>
+      <span class="race-name">Midnite A Next Generation Betting App Handicap (Div 1)</span><span>72 past runs</span><span>Won in 1m 28.87s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (28 Nov, 21:50 UK)">✓ Field confirmed by result · 28 Nov, 21:50</span></div>
+
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <input id="q" type="search" placeholder="Search horse, course, jockey, race">

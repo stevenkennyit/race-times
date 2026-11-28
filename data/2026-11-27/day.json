@@ -97,7 +97,30 @@
         "Mister Adam"
       ],
       "rows": 54,
-      "generated": "28 Nov 2026, 11:16"
+      "generated": "28 Nov 2026, 11:16",
+      "field": [
+        "Spicy Margarita",
+        "Pillar Of Hope",
+        "Star Harbour",
+        "Glenroyal",
+        "Not Just Any Eagle",
+        "Zoffman",
+        "Murat",
+        "Delta",
+        "Tatateo"
+      ],
+      "fieldRecorded": false,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-28T21:50:49.580Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
     },
     "950756": {
       "file": "dundalk-2000.html",
@@ -109,7 +132,32 @@
       "runners": 11,
       "nonRunners": [],
       "rows": 64,
-      "generated": "28 Nov 2026, 11:16"
+      "generated": "28 Nov 2026, 11:16",
+      "field": [
+        "Bye Bye Now",
+        "One Cool Bear",
+        "The Love Machine",
+        "Gaineamh Min",
+        "Star Allure",
+        "Hasiyna",
+        "Astute Power",
+        "Phil's Dream",
+        "The Cosy Corner",
+        "Shamanka",
+        "Prince Andorra"
+      ],
+      "fieldRecorded": false,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-28T21:50:50.315Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
     },
     "950757": {
       "file": "dundalk-2030.html",
@@ -123,7 +171,35 @@
         "Rosanella"
       ],
       "rows": 80,
-      "generated": "28 Nov 2026, 11:16"
+      "generated": "28 Nov 2026, 11:16",
+      "field": [
+        "Wild Berries",
+        "Movin And Groovin",
+        "Usuario Amigo",
+        "Isthatrightkatie",
+        "Anightaway",
+        "Flame Of Forest",
+        "Riyazanka",
+        "Emily Estherfaye",
+        "Flying Fortress",
+        "Satono Chevalier",
+        "A Pretty Penny",
+        "Afloat",
+        "Tribal Moon",
+        "Love Orchid"
+      ],
+      "fieldRecorded": false,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-28T21:50:51.055Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
     }
   }
 }

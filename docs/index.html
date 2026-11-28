@@ -78,6 +78,14 @@
   .meta strong { color: var(--fg); font-weight: 600; }
   .meta .race-name { font-style: italic; }
   .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
   .filters {
     display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
     margin-bottom: 14px;

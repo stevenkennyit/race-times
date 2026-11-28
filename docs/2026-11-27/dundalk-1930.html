@@ -78,6 +78,14 @@
   .meta strong { color: var(--fg); font-weight: 600; }
   .meta .race-name { font-style: italic; }
   .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
   .filters {
     display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
     margin-bottom: 14px;
@@ -223,7 +231,8 @@
       <span><strong>Dundalk</strong> · 2026-11-27 19:30</span>
       <span>2m · Standard · Class -</span>
       <span>9 runners · <span class="nr">NR: Mister Adam</span></span>
-      <span class="race-name">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</span><span>54 past runs</span><span>Won in 3m 26.06s</span></div>
+      <span class="race-name">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</span><span>54 past runs</span><span>Won in 3m 26.06s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (28 Nov, 21:50 UK)">✓ Field confirmed by result · 28 Nov, 21:50</span></div>
+
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <input id="q" type="search" placeholder="Search horse, course, jockey, race">
