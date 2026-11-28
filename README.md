@@ -9,7 +9,8 @@ results as a small static site (GitHub Pages, from `docs/`).
 ```
 scripts/
   race.js        one command per race: times -> race page -> rebuild indexes
-  day.js         a whole day: every UK & IRE race, or --refresh winning times
+  day.js         a whole day: every UK & IRE race, or --refresh field checks + results
+  verify.js      is the analysed field the one that runs? (SL, IrishRacing, result)
   merge-races.js combine per-race outputs from parallel CI jobs (analyse-races.yml)
   ci-commit.sh   commit + push from the workflows
   sl-times.js    past runs + times for a field, to CSV
@@ -70,9 +71,12 @@ test run, set "max races" (e.g. 1) and untick "commit": everything runs,
 including the merge and site rebuild, but nothing is committed.
 
 **Results** (`.github/workflows/results.yml`), every 30 min 11:00–22:30
-UTC: `day.js --refresh` re-renders analysed races that are past their off
-time and have no winning time yet, filling in the race-day page's winning
-times. Commits nothing when no race is waiting.
+UTC: `day.js --refresh` re-checks the field of every race within 3 hours of
+the off, and of races that are over but not yet confirmed by the official
+result (see "Field checks" below). A race whose field changed is
+re-analysed in full; one whose result came in or whose status changed is
+re-rendered, which also fills in the race-day page's winning times.
+Commits nothing when nothing changed.
 
 UK time is UTC in winter and an hour ahead in summer. The two workflows share
 a concurrency group, so only one writes to `main` at a time.
@@ -83,7 +87,8 @@ The same thing locally:
 node scripts/day.js today --dry-run                      # list what it would do
 node scripts/day.js today                                # all UK & IRE races, flat first
 node scripts/day.js 2026-11-29 --courses "Carlisle,Fairyhouse"
-node scripts/day.js today --refresh                      # winning times only
+node scripts/day.js today --refresh                      # field checks + winning times
+node scripts/verify.js 2026-11-29:950796                 # check one race's field
 ```
 
 ## Publishing (GitHub Pages)
@@ -230,7 +235,36 @@ These are estimates — the real time depends on how each horse ran out the
 finish — but they're comparable across a field on the same day and a
 useful speed figure across similar races.
 
-## The `--verify` flag
+## Field checks
+
+A race page is only as good as its field: a horse withdrawn after the
+analysis, or a reserve that came in, makes the page wrong. `race.js`
+records the exact horses it analysed (`pages[id].field` in `day.json`) and
+`scripts/verify.js` checks them against:
+
+1. **Sporting Life's current card**: has SL's own field changed since?
+2. **IrishRacing.com's card**: the independent source (UK and Irish
+   meetings; non-runners struck through), compared horse by horse.
+3. **The official result** (Sporting Life), once the race is over: the
+   final word.
+
+Racing Post isn't used for this: it blocks automated requests from cloud
+servers such as GitHub's, and the pages are built there.
+
+Each race page shows the outcome next to the race details, and the race-day
+page has a "Field" column (hover for details):
+
+| Status | Meaning |
+|---|---|
+| ✓ Field confirmed by result | the horses that ran are exactly the ones analysed |
+| ✓ Field checked against IrishRacing | SL and IrishRacing both list exactly the analysed horses |
+| ⚠ Field mismatch | a source disagrees; the note names the horses. Don't trust the page until it's re-checked |
+| ? Field not checked | no independent source could be read (the note says why) |
+
+When SL's card or the result differs from the analysed field, the
+scheduled refresh re-analyses the race (at most twice), which fixes the page.
+
+## The `--verify` flag (sl-times.js)
 
 Pass `--verify YYYY-MM-DD:slRaceId` to `sl-times.js` and it will:
 
@@ -244,7 +278,9 @@ Pass `--verify YYYY-MM-DD:slRaceId` to `sl-times.js` and it will:
 
 If the two sources still disagree after the tiebreaker, the banner says
 `*** MISMATCH ***` — cross-check the field with another source before
-trusting the CSV.
+trusting the CSV. Racing Post refuses requests from GitHub's servers, so in
+the scheduled runs this banner says "RP lookup failed"; the field checks
+above are what those runs rely on.
 
 ## Finding a horse's or race's ID
 

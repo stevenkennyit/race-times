@@ -76,6 +76,8 @@ async function fetchRaceCtx(dateRaceId) {
     stage: s.race_stage,
     runners: d.rides.filter((x) => x.ride_status === 'RUNNER').length,
     nonRunners: d.rides.filter((x) => x.ride_status !== 'RUNNER').map((x) => x.horse.name),
+    // The field as SL has it now; race.js analyses exactly these horses.
+    field: d.rides.filter((x) => x.ride_status === 'RUNNER').map((x) => ({ id: String(x.horse.horse_reference.id), name: x.horse.name })),
     // Today's weight carried per horse id: card weight minus the jockey's
     // claim (SL's `handicap` is pre-claim). Overweight isn't known until
     // raceday, so it isn't included.
@@ -180,7 +182,17 @@ function yardsForDistance(distStr) {
   return m ? (+m[1] || 0) * 1760 + (+m[2] || 0) * 220 + (+m[3] || 0) : 0;
 }
 
-function renderHtml({ title, ctx, data, crumbs, generated }) {
+// The field-check status (scripts/verify.js) as a short badge.
+const VERIFY_LABEL = { confirmed: '✓ Field confirmed by result', checked: '✓ Field checked', mismatch: '⚠ Field mismatch', unchecked: '? Field not checked' };
+function verifyBadge(v) {
+  if (!v) return '';
+  const when = v.at ? new Date(v.at).toLocaleString('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+  const title = (v.text || '') + (when ? ` (${when} UK)` : '');
+  return `<span class="vf vf-${htmlEsc(v.status)}" title="${htmlEsc(title)}">${htmlEsc(VERIFY_LABEL[v.status] || v.status)}` +
+    (v.status === 'checked' && v.source ? ` against ${htmlEsc(v.source)}` : '') + (when ? ` · ${htmlEsc(when)}` : '') + '</span>';
+}
+
+function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
   const targetYards = ctx ? yardsForDistance(ctx.distance) : null;
   const today = ctx ? ctx.today : null;
   const payload = JSON.stringify({ data, targetYards, today }).replace(/</g, '\\u003c');
@@ -195,7 +207,8 @@ function renderHtml({ title, ctx, data, crumbs, generated }) {
     crumbsHtml(crumbs),
     '  <h1>' + htmlEsc(title) + '</h1>',
     '  <div class="meta">' + metaCtx + '<span>' + data.length + ' past runs</span>' +
-      (ctx && ctx.winningTime ? '<span>Won in ' + htmlEsc(ctx.winningTime) + '</span>' : '') + '</div>',
+      (ctx && ctx.winningTime ? '<span>Won in ' + htmlEsc(ctx.winningTime) + '</span>' : '') + verifyBadge(verify) + '</div>',
+    verify && verify.status === 'mismatch' ? '  <p class="vf-note">' + htmlEsc(verify.text || '') + '. Treat these times with care until the field is re-checked.</p>' : '',
     '  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>',
     filterBar(ctx),
     '  <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>',
@@ -361,6 +374,14 @@ const STYLE = `<style>
   .meta strong { color: var(--fg); font-weight: 600; }
   .meta .race-name { font-style: italic; }
   .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
   .filters {
     display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
     margin-bottom: 14px;
@@ -836,7 +857,7 @@ const CLIENT_JS = [
   "})();",
 ].join('\n');
 
-module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance };
+module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL };
 
 if (require.main === module) {
   main().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); });

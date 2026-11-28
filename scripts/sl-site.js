@@ -15,6 +15,14 @@ const fs = require('fs');
 const path = require('path');
 const { htmlDoc, crumbsHtml, htmlEsc } = require('./sl-render.js');
 
+// Field-check status for the race-day table (full text on hover).
+const FIELD_SHORT = { confirmed: '✓ Result', checked: '✓ Checked', mismatch: '⚠ Mismatch', unchecked: '? Not checked' };
+function fieldCell(p) {
+  const v = p && p.verify;
+  if (!v) return '<td></td>';
+  return `<td class="vf vf-${htmlEsc(v.status)}" title="${htmlEsc(v.text || '')}">${htmlEsc(FIELD_SHORT[v.status] || v.status)}</td>`;
+}
+
 const ROOT = path.resolve(__dirname, '..');
 const DATA = path.join(ROOT, 'data');
 const DOCS = path.join(ROOT, 'docs');
@@ -49,13 +57,14 @@ function dayPage(day) {
         `<td>${htmlEsc(r.raceClass ? 'C' + r.raceClass : '')}${r.handicap ? ' Hcp' : ''}</td>` +
         `<td class="num">${runners}</td>` +
         `<td>${htmlEsc(r.winningTime || '')}</td>` +
+        fieldCell(p) +
         `<td class="go">${p ? `<a href="${htmlEsc(p.file)}">Analysis →</a>` : ''}</td>` +
         '</tr>';
     }).join('\n');
     const done = (m.races || []).filter((r) => pages[String(r.id)]).length;
     return `  <h2>${htmlEsc(course)}<span class="sub">${htmlEsc(m.going || '')} · ${done} of ${(m.races || []).length} races analysed</span></h2>
   <div class="tablewrap"><table class="idx">
-    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th></th></tr></thead>
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
 ${rows}
     </tbody>

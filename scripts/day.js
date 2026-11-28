@@ -10,11 +10,15 @@
 // already have a page are skipped, so it is safe to run again.
 // --courses limits it to those meetings (comma-separated course names).
 //
-// --refresh: fill in results. For each analysed race that is past its off
-// time and has no winning time yet, re-render it from its CSV
-// (race.js --skip-times). That refetches the racecard, which also updates
-// the race-day page's winning times for the whole meeting. Makes no
-// requests when nothing is pending.
+// --refresh: keep each analysed race's field checked (scripts/verify.js)
+// and fill in results. Races within 3 hours of the off, or already off and
+// not yet confirmed by the official result, are checked:
+//   field changed (SL card or result differs from the analysed horses)
+//     -> re-analyse the race in full (race.js --reanalyse; at most twice)
+//   result now in, or the check's status changed
+//     -> re-render it (race.js --skip-times), which also updates the
+//        race-day page's winning times for the whole meeting
+// Races confirmed by the result are left alone.
 //
 // --dry-run lists the races it would run, without running them.
 // --json (analyse only) prints {date, flat:[...], jumps:[...]} (each race
@@ -110,19 +114,36 @@ function analyse() {
   if (ids.length) raceAll(ids, []);
 }
 
-function refresh() {
+// How far before the off the refresh starts re-checking a race's field.
+const RECHECK_MIN = 180;
+// Full re-analyses allowed per race when its field keeps changing.
+const MAX_REANALYSE = 2;
+
+async function refresh() {
+  const { verifyRace, describe, localHHMM } = require('./verify.js');
+  const { loadCsv } = require('./sl-render.js');
   const day = readDay();
-  const pending = [];
+  const toMin = (t) => +t.slice(0, 2) * 60 + +t.slice(2);
+  const nowMin = toMin(now.time.replace(':', ''));
+  const full = [], rerender = [];
   for (const [id, p] of Object.entries(day.pages || {})) {
-    const m = (day.meetings || {})[p.course];
-    const r = m && (m.races || []).find((x) => String(x.id) === id);
-    if (r && r.winningTime) continue;
-    // Race times are UK local, so compare like with like (past days: all due).
-    if (date === now.date && p.time > now.time) continue;
-    pending.push(id);
+    const was = p.verify && p.verify.status;
+    if (was === 'confirmed') continue; // settled by the official result
+    if (date > now.date) continue; // checked again on the day
+    // p.time is Sporting Life's (UTC); compare in UK/Irish local time.
+    const off = localHHMM(date, p.time);
+    if (date === now.date && off && toMin(off) - nowMin > RECHECK_MIN) continue;
+    const field = p.field || [...new Set(loadCsv(path.join(ROOT, 'data', date, p.csv)).map((r) => r.horse_name).filter(Boolean))];
+    let v;
+    try { v = await verifyRace({ date, raceId: id, field }); } catch (e) { console.log(`${p.course} ${p.time}: check failed (${e.message})`); continue; }
+    const changed = v.fieldChanged;
+    console.log(`${p.course} ${p.time}: ${describe(v)}${changed ? ' -> re-analyse' : ''}`);
+    if (changed && (p.reanalysed || 0) < MAX_REANALYSE) full.push(id);
+    else if (v.status !== was || v.source === 'result') rerender.push(id);
   }
-  console.log(`${date}: ${pending.length} race(s) waiting for a result`);
-  if (pending.length) raceAll(pending, ['--skip-times']);
+  console.log(`${date}: ${full.length} race(s) to re-analyse (field changed), ${rerender.length} to re-render (status or result changed)`);
+  if (full.length) raceAll(full, ['--reanalyse']);
+  if (rerender.length) raceAll(rerender, ['--skip-times']);
 }
 
-if (flag('refresh')) refresh(); else analyse();
+if (flag('refresh')) refresh().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); }); else analyse();
