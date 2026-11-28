@@ -65,7 +65,9 @@ A meeting counts as flat if its going is all-weather (Standard/Slow) or most
 of its races are flat by name (not hurdle, chase, NH flat, bumper or
 "flat race"). GitHub schedules are UTC only, so it is scheduled at 08:00 and
 09:00 UTC and only goes ahead on the one that is 9am in Dublin that day.
-Run by hand, it takes a date and/or a comma-separated list of courses.
+Run by hand, it takes a date and/or a comma-separated list of courses. For a
+test run, set "max races" (e.g. 1) and untick "commit": everything runs,
+including the merge and site rebuild, but nothing is committed.
 
 **Results** (`.github/workflows/results.yml`), every 30 min 11:00–22:30
 UTC: `day.js --refresh` re-renders analysed races that are past their off
