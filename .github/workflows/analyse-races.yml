@@ -40,13 +40,13 @@ jobs:
       matrix:
         race: ${{ fromJSON(inputs.races) }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 24
       - name: Analyse race
         run: node scripts/race.js "${{ inputs.date }}:${{ matrix.race.id }}"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: ${{ inputs.label }}-race-${{ matrix.race.id }}
           path: |
@@ -62,14 +62,14 @@ jobs:
     steps:
       # The branch tip, not the run's starting commit, so the jumps publish
       # builds on the flat one.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
-          node-version: 20
-      - uses: actions/download-artifact@v4
+          node-version: 24
+      - uses: actions/download-artifact@v8
         with:
           pattern: ${{ inputs.label }}-race-*
           path: artifacts
