@@ -132,7 +132,7 @@ node scripts/sl-render.js newbury-1500.csv --race 2026-11-27:950489 --out newbur
 The page has:
 - Text search across horse / course / jockey / race name
 - Chip filters: Code (F/H/C/B), Going (Fast/Good/Soft/Standard),
-  Distance (Sprint <1m, 6f, 7f, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
+  Distance (Sprint <1m, 6f, 7f, 1 mile, 1m 2f, 1m 4f, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
   when `--race` is supplied), Position (Won, Placed 1-3, Top 6, DNF)
 - Weight vs today (needs `--race`): a "vs today" column (lb carried in that
   run minus lb carried today; red = carried more then, green = less; hover

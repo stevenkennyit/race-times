@@ -197,9 +197,9 @@
           "distance": "7f 14y",
           "raceClass": "5",
           "handicap": true,
-          "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 12,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 28.40s"
         },
         {
           "id": 950783,
@@ -209,8 +209,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 12,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 28.87s"
         },
         {
           "id": 950784,
@@ -220,8 +220,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 30.07s"
         },
         {
           "id": 950785,
@@ -231,7 +231,7 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
+          "stage": "PARADING",
           "winningTime": ""
         },
         {
@@ -317,9 +317,10 @@
       "time": "17:00",
       "distance": "7f 14y",
       "name": "All-Weather Championship Is Back Nursery",
-      "runners": 13,
+      "runners": 12,
       "nonRunners": [
-        "Javelot"
+        "Javelot",
+        "Jeepers Fortune"
       ],
       "rows": 58,
       "generated": "28 Nov 2026, 15:17"
