@@ -125,14 +125,14 @@ official_rating, weight_lb, weight_st, jockey, race_id, race_name, note
 
 ```bash
 # The --race flag pulls the race header (course, time, distance, going,
-# runners/NR) and enables the "Near today ±2f" distance chip.
+# runners/NR) and enables the "Near today +2/-2" distance chip.
 node scripts/sl-render.js newbury-1500.csv --race 2026-11-27:950489 --out newbury-1500.html
 ```
 
 The page has:
 - Text search across horse / course / jockey / race name
 - Chip filters: Code (F/H/C/B), Going (Fast/Good/Soft/Standard),
-  Distance (Sprint <1m, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today ±2f"
+  Distance (Sprint <1m, 1 mile, 2 mile, 3 mile, 4 mile+, plus "Near today +2/-2"
   when `--race` is supplied), Position (Won, Placed 1-3, Top 6, DNF)
 - Weight vs today (needs `--race`): a "vs today" column (lb carried in that
   run minus lb carried today; red = carried more then, green = less; hover
