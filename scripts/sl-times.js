@@ -157,9 +157,9 @@ function localHHMM(date, hhmm) {
   return d.toLocaleTimeString('en-GB', { timeZone: 'Europe/Dublin', hour: '2-digit', minute: '2-digit', hour12: false }).replace(':', '');
 }
 
-// SL course name -> IR URL segment. IR's paths are case-sensitive and
-// capitalise every hyphenated word ("Bangor-On-Dee"), and IR files the
-// Royal meeting under plain Ascot.
+// SL course name -> IR URL segment (a best guess; irRunner then takes the
+// exact case-sensitive slug from IR's day index). IR files the Royal
+// meeting under plain Ascot.
 const IR_COURSE_ALIAS = { 'royal ascot': 'Ascot' };
 function irCourse(course) {
   const name = String(course || '').trim();
@@ -173,22 +173,34 @@ function irCourse(course) {
 // -> { timeSec, weightLb, overweightLb } for one horse, or null.
 async function irRunner(date, course, hhmm, horseName) {
   const day = irDate(date);
-  const crs = irCourse(course);
-  if (!crs || !hhmm) return null;
+  const want_c = irCourse(course);
+  if (!want_c || !hhmm) return null;
+  // IR spells a course differently from place to place: the day index has
+  // "Bangor-on-Dee" (or "Bangor-On-Dee"), the race links "BangoronDee".
+  // So compare letters only, and follow the race links' own spelling.
+  const key = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const index = await irText(`/raceresults/${day}`);
+  const slugs = [...new Set([...index.matchAll(new RegExp(`/raceresults/${day}/([^"/]+)"`, 'g'))].map((m) => m[1]))];
+  const crs = slugs.find((s) => key(s) === key(want_c)) || want_c;
   const listing = await irText(`/raceresults/${day}/${crs}`);
-  const times = [...new Set([...listing.matchAll(new RegExp(`/raceresults/${day}/${crs}/(\\d{4})"`, 'g'))].map((m) => m[1]))];
+  const links = [...listing.matchAll(new RegExp(`/raceresults/${day}/([^"/]+)/(\\d{4})"`, 'g'))]
+    .filter((m) => key(m[1]) === key(want_c));
+  const raceSlug = links.length ? links[0][1] : crs;
+  const times = [...new Set(links.map((m) => m[2]))];
   if (!times.length) return null;
   const toMin = (t) => +t.slice(0, 2) * 60 + +t.slice(2);
   const want = toMin(hhmm);
   const best = times.sort((a, b) => Math.abs(toMin(a) - want) - Math.abs(toMin(b) - want))[0];
   if (Math.abs(toMin(best) - want) > 15) return null;
-  const html = await irText(`/raceresults/${day}/${crs}/${best}`);
-  const re = /<a href="\/horse\/[^"]+"[^>]*font-weight:bold;[^>]*>([^<]+)<\/a>\s*<strong>([^<]*)<\/strong>[^<]*<br \/>\s*\(([\d:.]+)/g;
+  const html = await irText(`/raceresults/${day}/${raceSlug}/${best}`);
+  // The per-horse time is optional: UK results on IR carry the weight but
+  // no time, and still need the weight/overweight check.
+  const re = /<a href="\/horse\/[^"]+"[^>]*font-weight:bold;[^>]*>([^<]+)<\/a>\s*<strong>([^<]*)<\/strong>(?:[^<]*<br \/>\s*\(([\d:.]+)\))?/g;
   const want_n = normName(horseName);
   for (const m of html.matchAll(re)) {
     if (normName(m[1]) !== want_n) continue;
     const w = m[2].match(/(\d+-\d+)(?:\s*\(Incl (\d+)lbs? overweight\))?/);
-    const t = m[3].split(':').reduce((a, b) => a * 60 + +b, 0);
+    const t = m[3] ? m[3].split(':').reduce((a, b) => a * 60 + +b, 0) : NaN;
     return { timeSec: isNaN(t) ? null : t, weightLb: w ? stToLb(w[1]) : null, overweightLb: w && w[2] ? +w[2] : 0 };
   }
   return null;
