@@ -116,7 +116,7 @@
           "raceClass": "1",
           "handicap": true,
           "declared": 11,
-          "stage": "PARADING",
+          "stage": "OFF",
           "winningTime": ""
         },
         {
@@ -274,6 +274,30 @@
       "rows": 66,
       "generated": "28 Nov 2026, 12:34"
     },
+    "950952": {
+      "file": "fairyhouse-1145.html",
+      "csv": "fairyhouse-1145.csv",
+      "course": "Fairyhouse",
+      "time": "11:45",
+      "distance": "2m 5f 55y",
+      "name": "SIS Supporting Irish Racing Beginners Chase",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "28 Nov 2026, 12:55"
+    },
+    "950953": {
+      "file": "fairyhouse-1220.html",
+      "csv": "fairyhouse-1220.csv",
+      "course": "Fairyhouse",
+      "time": "12:20",
+      "distance": "2m 4f",
+      "name": "Activ8 Solar Energies Irish EBF Mares Handicap Chase",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "28 Nov 2026, 12:56"
+    },
     "950954": {
       "file": "fairyhouse-1255.html",
       "csv": "fairyhouse-1255.csv",
@@ -287,6 +311,72 @@
       ],
       "rows": 66,
       "generated": "28 Nov 2026, 12:47"
+    },
+    "950955": {
+      "file": "fairyhouse-1330.html",
+      "csv": "fairyhouse-1330.csv",
+      "course": "Fairyhouse",
+      "time": "13:30",
+      "distance": "2m",
+      "name": "Mullinam Hurdle (Grade 3)",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 22,
+      "generated": "28 Nov 2026, 12:48"
+    },
+    "950956": {
+      "file": "fairyhouse-1405.html",
+      "csv": "fairyhouse-1405.csv",
+      "course": "Fairyhouse",
+      "time": "14:05",
+      "distance": "2m 4f",
+      "name": "Close Brothers Rated Novice Hurdle",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 37,
+      "generated": "28 Nov 2026, 12:49"
+    },
+    "950957": {
+      "file": "fairyhouse-1440.html",
+      "csv": "fairyhouse-1440.csv",
+      "course": "Fairyhouse",
+      "time": "14:40",
+      "distance": "2m",
+      "name": "Kettles Country House Hotel Maiden Hurdle",
+      "runners": 25,
+      "nonRunners": [
+        "Robber Barron",
+        "View The Stars",
+        "Kaspar Des Bordes"
+      ],
+      "rows": 69,
+      "generated": "28 Nov 2026, 12:51"
+    },
+    "950958": {
+      "file": "fairyhouse-1513.html",
+      "csv": "fairyhouse-1513.csv",
+      "course": "Fairyhouse",
+      "time": "15:13",
+      "distance": "2m 4f",
+      "name": "Francis McGee Memorial Handicap Hurdle",
+      "runners": 19,
+      "nonRunners": [
+        "Yeah Man"
+      ],
+      "rows": 106,
+      "generated": "28 Nov 2026, 12:53"
+    },
+    "950959": {
+      "file": "fairyhouse-1543.html",
+      "csv": "fairyhouse-1543.csv",
+      "course": "Fairyhouse",
+      "time": "15:43",
+      "distance": "2m",
+      "name": "Willie Elliott Memorial (Pro/Am) Flat Race",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 7,
+      "generated": "28 Nov 2026, 12:54"
     }
   }
 }
