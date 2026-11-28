@@ -10,7 +10,7 @@ results as a small static site (GitHub Pages, from `docs/`).
 scripts/
   race.js        one command per race: times -> race page -> rebuild indexes
   day.js         a whole day: every UK & IRE race, or --refresh winning times
-  merge-races.js combine per-race outputs from parallel CI jobs
+  merge-races.js combine per-race outputs from parallel CI jobs (analyse-races.yml)
   ci-commit.sh   commit + push from the workflows
   sl-times.js    past runs + times for a field, to CSV
   sl-render.js   CSV -> interactive race page (also shared page shell/styles)
@@ -50,16 +50,21 @@ node scripts/serve.js
 Two workflows commit to `main`, which republishes the site. Both can also be
 run by hand from the repo's Actions tab ("Run workflow").
 
-**Race day** (`.github/workflows/race-day.yml`), daily at 07:17 UTC:
+**Race day** (`.github/workflows/race-day.yml`), daily at 9am Irish time:
 
-1. `plan`: lists today's UK & Irish races (`day.js --json`); the run's
-   summary page shows them as a table. Races that already have a page are
-   skipped.
-2. `race`: one job per race (`race.js`), three at a time. Each uploads its
-   CSV and race page.
-3. `publish`: merges them (`merge-races.js`), rebuilds the index pages and
-   commits once. Runs even if some races failed.
+1. `plan`: lists today's UK & Irish races (`day.js --json`), split into flat
+   and jumps meetings; the run's summary page shows them as a table. Races
+   that already have a page are skipped.
+2. `flat`, then `jumps`: each runs `analyse-races.yml`, which has one job per
+   race (`race.js`, three at a time, each uploading its CSV and page), then
+   `publish`: merges them (`merge-races.js`), rebuilds the index pages and
+   commits. Flat meetings are published before jumps work starts. Publishing
+   still runs if some races failed.
 
+A meeting counts as flat if its going is all-weather (Standard/Slow) or most
+of its races are flat by name (not hurdle, chase, NH flat, bumper or
+"flat race"). GitHub schedules are UTC only, so it is scheduled at 08:00 and
+09:00 UTC and only goes ahead on the one that is 9am in Dublin that day.
 Run by hand, it takes a date and/or a comma-separated list of courses.
 
 **Results** (`.github/workflows/results.yml`), every 30 min 11:00–22:30
@@ -74,7 +79,7 @@ The same thing locally:
 
 ```bash
 node scripts/day.js today --dry-run                      # list what it would do
-node scripts/day.js today                                # analyse all UK & IRE races
+node scripts/day.js today                                # all UK & IRE races, flat first
 node scripts/day.js 2026-11-29 --courses "Carlisle,Fairyhouse"
 node scripts/day.js today --refresh                      # winning times only
 ```

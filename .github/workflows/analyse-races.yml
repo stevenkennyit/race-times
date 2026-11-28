@@ -1,0 +1,80 @@
+# Reusable: analyse a list of races (one job each) and publish them.
+# Called by race-day.yml, once for flat meetings and then for jumps.
+#
+#   race     one job per race (scripts/race.js), three at a time; each
+#            uploads its CSV and race page
+#   publish  merges them (scripts/merge-races.js) onto the latest main,
+#            rebuilds the index pages and commits once. Runs even if some
+#            races failed.
+
+name: Analyse races
+
+on:
+  workflow_call:
+    inputs:
+      date:
+        type: string
+        required: true
+      races:
+        description: 'JSON list of {id, course, time, name, code}'
+        type: string
+        required: true
+      label:
+        description: 'flat or jumps; names the artifacts and the commit'
+        type: string
+        required: true
+
+jobs:
+  race:
+    name: ${{ matrix.race.course }} ${{ matrix.race.time }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      # Keeps the load on Sporting Life polite.
+      max-parallel: 3
+      matrix:
+        race: ${{ fromJSON(inputs.races) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Analyse race
+        run: node scripts/race.js "${{ inputs.date }}:${{ matrix.race.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.label }}-race-${{ matrix.race.id }}
+          path: |
+            data/${{ inputs.date }}/
+            docs/${{ inputs.date }}/
+          retention-days: 3
+
+  publish:
+    needs: race
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The branch tip, not the run's starting commit, so the jumps publish
+      # builds on the flat one.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ${{ inputs.label }}-race-*
+          path: artifacts
+      - name: Merge races and rebuild site
+        run: |
+          shopt -s nullglob
+          dirs=(artifacts/*-race-*)
+          if [ ${#dirs[@]} -eq 0 ]; then echo "No races succeeded."; exit 1; fi
+          node scripts/merge-races.js "${{ inputs.date }}" "${dirs[@]}"
+      - name: Commit and push
+        run: |
+          bash scripts/ci-commit.sh "Race day ${{ inputs.date }}: ${{ inputs.label }} races"

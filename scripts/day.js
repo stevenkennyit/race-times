@@ -17,8 +17,11 @@
 // requests when nothing is pending.
 //
 // --dry-run lists the races it would run, without running them.
-// --json (analyse only) prints {date, races:[{id, course, time, name}]}
-// instead of running them; the GitHub Action's plan job uses it.
+// --json (analyse only) prints {date, flat:[...], jumps:[...]} (each race
+// {id, course, time, name, code}) instead of running them; the GitHub
+// Action's plan job uses it.
+//
+// Flat meetings go first: flat races are analysed before jumps races.
 //
 // "today" is the date in the UK. Exits 0 even if some races fail, so the
 // races that worked still get committed; failures are listed at the end.
@@ -69,30 +72,41 @@ function raceAll(ids, extra) {
     (failed.length ? `; failed: ${failed.join(', ')}` : ''));
 }
 
+// A race is jumps if its name says so (same rule as sl.js pack; Irish
+// bumpers are "Flat Race"). A meeting is flat when most of its races are,
+// or its going is all-weather (Standard / Slow).
+const JUMPS = /hurdle|chase|nh flat|national hunt flat|bumper|flat race|point-to-point/i;
+
 function analyse() {
   const r = spawnSync(process.execPath, [path.join(__dirname, 'sl.js'), 'meetings', date, '--uk'], { encoding: 'utf8' });
   if (r.status !== 0) {
     console.error(r.stderr || r.stdout);
-    if (flag('json')) { console.log(JSON.stringify({ date, races: [] })); return; }
+    if (flag('json')) { console.log(JSON.stringify({ date, flat: [], jumps: [] })); return; }
     console.log(`no UK/IRE meetings found for ${date}`);
     return;
   }
   const only = opt('courses') ? opt('courses').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean) : null;
   const done = readDay().pages || {};
-  const ids = [], races = [];
-  let course = '';
+  const meetings = [];
   for (const line of r.stdout.split('\n')) {
-    const h = line.match(/^## (.+?) — /);
-    if (h) { course = h[1]; continue; }
-    const m = line.match(/^\s+\d\d:\d\d (\d+) /);
-    if (!m || done[m[1]]) continue;
-    if (only && !only.includes(course.toLowerCase())) continue;
-    ids.push(m[1]);
-    const t = line.match(/^\s+(\d\d:\d\d) \d+ \S+(?: \S+)*? C\S+ (.*?) \[[^\]]*\]\s*$/);
-    races.push({ id: m[1], course, time: line.trim().slice(0, 5), name: t ? t[2] : '' });
+    const h = line.match(/^## (.+?) — going: (.*?) \(meeting/);
+    if (h) { meetings.push({ course: h[1], going: h[2], races: [] }); continue; }
+    const m = line.match(/^\s+(\d\d:\d\d) (\d+) .*? C\S+ (.*?) \[[^\]]*\]\s*$/);
+    if (m && meetings.length) meetings[meetings.length - 1].races.push({ id: m[2], time: m[1], name: m[3] });
   }
-  if (flag('json')) { console.log(JSON.stringify({ date, races })); return; }
-  console.log(`${date}: ${ids.length} race(s) to analyse` + (Object.keys(done).length ? ` (${Object.keys(done).length} already done)` : ''));
+  const out = { date, flat: [], jumps: [] };
+  for (const mt of meetings) {
+    if (only && !only.includes(mt.course.toLowerCase())) continue;
+    const flatRaces = mt.races.filter((x) => !JUMPS.test(x.name)).length;
+    const code = /standard|slow/i.test(mt.going) || flatRaces * 2 > mt.races.length ? 'flat' : 'jumps';
+    for (const x of mt.races) {
+      if (!done[x.id]) out[code].push({ id: x.id, course: mt.course, time: x.time, name: x.name, code });
+    }
+  }
+  if (flag('json')) { console.log(JSON.stringify(out)); return; }
+  const ids = out.flat.concat(out.jumps).map((x) => x.id);
+  console.log(`${date}: ${ids.length} race(s) to analyse, flat meetings first (${out.flat.length} flat, ${out.jumps.length} jumps)` +
+    (Object.keys(done).length ? `; ${Object.keys(done).length} already done` : ''));
   if (ids.length) raceAll(ids, []);
 }
 

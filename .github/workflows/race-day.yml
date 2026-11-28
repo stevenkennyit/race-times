@@ -1,27 +1,29 @@
-# Analyse a race day, one job per race, then publish.
+# Analyse a race day at 9am Irish time, flat meetings first.
 #
-#   plan     which UK & Irish races are on today (scripts/day.js --json);
-#            listed in the run's summary
-#   race     one job per race (scripts/race.js), a few at a time; each
-#            uploads its CSV and race page
-#   publish  merges every race's output (scripts/merge-races.js), rebuilds
-#            the index pages and commits once to main, which republishes
-#            the site. Runs even if some races failed.
+#   plan    which UK & Irish races are on today (scripts/day.js --json),
+#           split into flat and jumps meetings; listed in the run's summary
+#   flat    analyse-races.yml for the flat meetings: one job per race, then
+#           publish (commit to main, which republishes the site)
+#   jumps   the same for jumps meetings, after flat has published
 #
-# Runs daily at 07:17 UTC (UK time in winter; 08:17 UK in summer). Run it by
-# hand from the Actions tab ("Run workflow") for another date or only some
-# meetings. Races that already have a page are skipped.
-# Winning times are filled in later by results.yml.
+# GitHub's schedule is UTC only, and 9am in Ireland is 09:00 UTC in winter
+# but 08:00 UTC in summer, so it is scheduled at both and the plan only goes
+# ahead on the one that is 9am in Dublin that day.
+#
+# Run it by hand from the Actions tab ("Run workflow") for another date or
+# only some meetings. Races that already have a page are skipped. Winning
+# times are filled in later by results.yml.
 
 name: Race day
 
 on:
   schedule:
-    - cron: '17 7 * * *'
+    - cron: '0 8 * * *'   # 9am Irish summer time (IST, UTC+1)
+    - cron: '0 9 * * *'   # 9am Irish winter time (GMT)
   workflow_dispatch:
     inputs:
       date:
-        description: 'YYYY-MM-DD (blank = today, UK date)'
+        description: 'YYYY-MM-DD (blank = today, UK/Irish date)'
         required: false
       courses:
         description: 'Only these meetings, comma-separated (blank = all UK & IRE)'
@@ -41,8 +43,10 @@ jobs:
     timeout-minutes: 10
     outputs:
       date: ${{ steps.plan.outputs.date }}
-      races: ${{ steps.plan.outputs.races }}
-      count: ${{ steps.plan.outputs.count }}
+      flat: ${{ steps.plan.outputs.flat }}
+      jumps: ${{ steps.plan.outputs.jumps }}
+      flat_count: ${{ steps.plan.outputs.flat_count }}
+      jumps_count: ${{ steps.plan.outputs.jumps_count }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,73 +55,55 @@ jobs:
       - name: Find today's races
         id: plan
         env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
           DAY: ${{ inputs.date }}
           COURSES: ${{ inputs.courses }}
         run: |
+          if [ "$EVENT" = schedule ]; then
+            # Only the cron that is 9am in Dublin today goes ahead.
+            want=+0000; [ "$SCHEDULE" = '0 8 * * *' ] && want=+0100
+            if [ "$(TZ=Europe/Dublin date +%z)" != "$want" ]; then
+              echo "Not 9am in Ireland on this schedule today; nothing to do."
+              echo "flat_count=0" >> "$GITHUB_OUTPUT"
+              echo "jumps_count=0" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
           set -- "${DAY:-today}" --json
           [ -n "$COURSES" ] && set -- "$@" --courses "$COURSES"
           node scripts/day.js "$@" > plan.json
-          echo "date=$(jq -r .date plan.json)" >> "$GITHUB_OUTPUT"
-          echo "races=$(jq -c .races plan.json)" >> "$GITHUB_OUTPUT"
-          echo "count=$(jq '.races | length' plan.json)" >> "$GITHUB_OUTPUT"
           {
-            echo "### $(jq -r .date plan.json): $(jq '.races | length' plan.json) race(s) to analyse"
+            echo "date=$(jq -r .date plan.json)"
+            echo "flat=$(jq -c .flat plan.json)"
+            echo "jumps=$(jq -c .jumps plan.json)"
+            echo "flat_count=$(jq '.flat | length' plan.json)"
+            echo "jumps_count=$(jq '.jumps | length' plan.json)"
+          } >> "$GITHUB_OUTPUT"
+          {
+            echo "### $(jq -r .date plan.json): $(jq '.flat | length' plan.json) flat and $(jq '.jumps | length' plan.json) jumps race(s) to analyse"
             echo
-            echo "| Course | Time | Race | Id |"
-            echo "|---|---|---|---|"
-            jq -r '.races[] | "| \(.course) | \(.time) | \(.name) | \(.id) |"' plan.json
+            echo "| Type | Course | Time | Race | Id |"
+            echo "|---|---|---|---|---|"
+            jq -r '(.flat + .jumps)[] | "| \(.code) | \(.course) | \(.time) | \(.name) | \(.id) |"' plan.json
           } >> "$GITHUB_STEP_SUMMARY"
           cat "$GITHUB_STEP_SUMMARY"
 
-  race:
+  flat:
     needs: plan
-    if: needs.plan.outputs.count != '0'
-    name: ${{ matrix.race.course }} ${{ matrix.race.time }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    strategy:
-      fail-fast: false
-      # Keeps the load on Sporting Life polite.
-      max-parallel: 3
-      matrix:
-        race: ${{ fromJSON(needs.plan.outputs.races) }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Analyse race
-        run: node scripts/race.js "${{ needs.plan.outputs.date }}:${{ matrix.race.id }}"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: race-${{ matrix.race.id }}
-          path: |
-            data/${{ needs.plan.outputs.date }}/
-            docs/${{ needs.plan.outputs.date }}/
-          retention-days: 3
+    if: needs.plan.outputs.flat_count != '0'
+    uses: ./.github/workflows/analyse-races.yml
+    with:
+      date: ${{ needs.plan.outputs.date }}
+      races: ${{ needs.plan.outputs.flat }}
+      label: flat
 
-  publish:
-    needs: [plan, race]
-    if: always() && needs.plan.result == 'success' && needs.plan.outputs.count != '0'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: race-*
-          path: artifacts
-      - name: Merge races and rebuild site
-        run: |
-          shopt -s nullglob
-          dirs=(artifacts/race-*)
-          if [ ${#dirs[@]} -eq 0 ]; then echo "No races succeeded."; exit 1; fi
-          node scripts/merge-races.js "${{ needs.plan.outputs.date }}" "${dirs[@]}"
-      - name: Commit and push
-        run: |
-          bash scripts/ci-commit.sh "Race day ${{ needs.plan.outputs.date }}: analyse races"
+  jumps:
+    needs: [plan, flat]
+    # After flat has published (or was skipped / partly failed).
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.jumps_count != '0'
+    uses: ./.github/workflows/analyse-races.yml
+    with:
+      date: ${{ needs.plan.outputs.date }}
+      races: ${{ needs.plan.outputs.jumps }}
+      label: jumps
