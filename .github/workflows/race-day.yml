@@ -36,8 +36,10 @@ on:
         type: boolean
         default: true
 
+# Read-only by default; only the flat/jumps publish steps get write access
+# (to commit to main), granted on those jobs below.
 permissions:
-  contents: write
+  contents: read
 
 # Shared with results.yml so only one workflow writes to main at a time.
 concurrency:
@@ -56,6 +58,8 @@ jobs:
       jumps_count: ${{ steps.plan.outputs.jumps_count }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -102,6 +106,8 @@ jobs:
 
   flat:
     needs: plan
+    permissions:
+      contents: write
     if: needs.plan.outputs.flat_count != '0'
     uses: ./.github/workflows/analyse-races.yml
     with:
@@ -112,6 +118,8 @@ jobs:
 
   jumps:
     needs: [plan, flat]
+    permissions:
+      contents: write
     # After flat has published (or was skipped / partly failed).
     if: always() && needs.plan.result == 'success' && needs.plan.outputs.jumps_count != '0'
     uses: ./.github/workflows/analyse-races.yml

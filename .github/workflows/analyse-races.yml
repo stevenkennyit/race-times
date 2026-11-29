@@ -29,9 +29,13 @@ on:
         default: true
 
 jobs:
+  # The race jobs fetch and parse other sites' pages, so they get a
+  # read-only token that isn't kept in the checkout; only publish can push.
   race:
     name: ${{ matrix.race.course }} ${{ matrix.race.time }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     timeout-minutes: 30
     strategy:
       fail-fast: false
@@ -41,6 +45,8 @@ jobs:
         race: ${{ fromJSON(inputs.races) }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -58,6 +64,8 @@ jobs:
     needs: race
     if: always()
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 10
     steps:
       # The branch tip, not the run's starting commit, so the jumps publish
