@@ -73,15 +73,20 @@ async function doRace(arg) {
   }
 
   const data = loadCsv(csv);
-  const generated = ukTime(fs.statSync(csv).mtime);
+  // When the runs were fetched. On a --skip-times re-render keep the stored
+  // time: in a fresh clone (CI, cloud sessions) the CSV's mtime is the
+  // checkout time, not the fetch time.
+  const generated = (!fresh && prev.generated) || ukTime(fs.statSync(csv).mtime);
 
   // The analysed field: recorded when the runs were fetched. Pages made
   // before this was recorded fall back to the CSV's horses, which leaves out
   // horses with no past runs; if a source then disagrees, the refresh
-  // re-analyses the race, which records the field properly.
+  // re-analyses the race, which records the field properly. The fallback is
+  // saved as field too, so fieldRecorded is carried forward rather than
+  // inferred from field being present.
   const field = fresh ? ctx.field.map((h) => h.name)
     : prev.field || [...new Set(data.map((r) => r.horse_name).filter(Boolean))];
-  const fieldRecorded = fresh || !!prev.field;
+  const fieldRecorded = fresh || ('fieldRecorded' in prev ? !!prev.fieldRecorded : !!prev.field);
   let verify;
   try { verify = await verifyRace({ date, raceId: ctx.raceId, field }); }
   catch (e) { verify = { status: 'unchecked', at: new Date().toISOString(), missing: [], extra: [], note: e.message }; }
