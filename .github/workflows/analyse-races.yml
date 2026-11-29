@@ -85,6 +85,9 @@ jobs:
         run: |
           shopt -s nullglob
           dirs=(artifacts/*-race-*)
+          # With a single artifact, download-artifact unpacks it straight
+          # into artifacts/ rather than artifacts/<name>/.
+          if [ ${#dirs[@]} -eq 0 ] && [ -d artifacts/data ]; then dirs=(artifacts); fi
           if [ ${#dirs[@]} -eq 0 ]; then echo "No races succeeded."; exit 1; fi
           node scripts/merge-races.js "${{ inputs.date }}" "${dirs[@]}"
       - name: Show what would be committed (test run)
