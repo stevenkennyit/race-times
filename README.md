@@ -64,13 +64,17 @@ run by hand from the repo's Actions tab ("Run workflow").
 
 A meeting counts as flat if its going is all-weather (Standard/Slow) or most
 of its races are flat by name (not hurdle, chase, NH flat, bumper or
-"flat race"). GitHub schedules are UTC only, so it is scheduled at 08:00 and
-09:00 UTC and only goes ahead on the one that is 9am in Dublin that day.
+"flat race"). GitHub delays, and at busy times drops, scheduled runs at the
+start of the hour, so it runs at :07. Schedules are UTC only, so it fires
+hourly 08:07–11:07 UTC and a run only goes ahead from 9am Dublin time; the
+later runs are catch-ups if one was dropped (finished races are skipped, so
+they normally do nothing). If no run has appeared by about 09:30, start one
+from the Actions tab.
 Run by hand, it takes a date and/or a comma-separated list of courses. For a
 test run, set "max races" (e.g. 1) and untick "commit": everything runs,
 including the merge and site rebuild, but nothing is committed.
 
-**Results** (`.github/workflows/results.yml`), every 30 min 11:00–22:30
+**Results** (`.github/workflows/results.yml`), every 30 min 11:07–22:37
 UTC: `day.js --refresh` re-checks the field of every race within 3 hours of
 the off, and of races that are over but not yet confirmed by the official
 result (see "Field checks" below). A race whose field changed is
