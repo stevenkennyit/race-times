@@ -395,7 +395,7 @@
     { k:'jockey', label:'Jockey', fmt:function(v,r){ return esc(v) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : ''); } }
   ]);
   var sortKey = 'est_horse_time_sec', sortDir = 1;
-  var q = '', F = { race_type:'', going:'', distance:'', position:'', wtvs:'' };
+  var q = '', F = { race_type:[], going:[], distance:[], position:[], wtvs:[] };
   var MATCH = {
     race_type: function(r, v){ return r.race_type === v; },
     going: function(r, v){
@@ -418,7 +418,7 @@
     }
   };
   function passes(r, skip){
-    for (var k in F) if (k !== skip && F[k] && !MATCH[k](r, F[k])) return false;
+    for (var k in F) if (k !== skip && F[k].length && !F[k].some(function(v){ return MATCH[k](r, v); })) return false;
     if (!q) return true;
     var ql = q.toLowerCase();
     return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });
@@ -633,15 +633,18 @@
   Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(group){
     group.addEventListener('click', function(e){
       var chip = e.target.closest('.chip'); if (!chip) return;
-      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });
-      chip.classList.add('on');
       var field = group.dataset.field, val = chip.dataset.val;
-      F[field] = val;
+      if (!val) F[field] = [];
+      else if (F[field].indexOf(val) >= 0) F[field].splice(F[field].indexOf(val), 1);
+      else F[field].push(val);
+      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(c){
+        c.classList.toggle('on', c.dataset.val ? F[field].indexOf(c.dataset.val) >= 0 : !F[field].length);
+      });
       render();
     });
   });
   document.getElementById('reset').addEventListener('click', function(){
-    for (var k in F) F[k] = '';
+    for (var k in F) F[k] = [];
     q = ''; document.getElementById('q').value = '';
     Array.prototype.forEach.call(document.querySelectorAll('.chip-group .chip'), function(c){ c.classList.toggle('on', c.dataset.val === ''); });
     render();
@@ -665,7 +668,7 @@
         chip.classList.toggle('none', !n && !chip.classList.contains('on'));
       });
     });
-    var any = !!q; for (var k in F) if (F[k]) any = true;
+    var any = !!q; for (var k in F) if (F[k].length) any = true;
     document.getElementById('reset').hidden = !any;
   }
   render();
