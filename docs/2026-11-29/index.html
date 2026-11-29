@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sunday, 29 November 2026 · Race times</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+  /* Paper-ground + racing green. Light/dark via :root tokens. */
+  :root {
+    --bg: #F7F4EC;
+    --fg: #1C2321;
+    --fg-muted: #5F685F;
+    --line: #E1DBCC;
+    --surface: #FFFFFF;
+    --surface-alt: #F1ECDE;
+    --accent: #1E5631;
+    --accent-soft: #D6E4D9;
+    --fast: #A8C6AE;
+    --gold: #C8A95C;
+    --silver: #B8B7B1;
+    --bronze: #B3824E;
+    --warn: #B23A48;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10130E;
+      --fg: #EDE7D4;
+      --fg-muted: #90938A;
+      --line: #262A1F;
+      --surface: #171A14;
+      --surface-alt: #1E221A;
+      --accent: #7BC18D;
+      --accent-soft: #223126;
+      --fast: #2E4530;
+      --gold: #DDBB6D;
+      --silver: #BFBEB7;
+      --bronze: #C58D58;
+      --warn: #E07784;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #10130E;
+    --fg: #EDE7D4;
+    --fg-muted: #90938A;
+    --line: #262A1F;
+    --surface: #171A14;
+    --surface-alt: #1E221A;
+    --accent: #7BC18D;
+    --accent-soft: #223126;
+    --fast: #2E4530;
+    --gold: #DDBB6D;
+    --silver: #BFBEB7;
+    --bronze: #C58D58;
+    --warn: #E07784;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); margin: 0;
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { padding-block: 24px; max-width: 1400px; margin: 0 auto; }
+  h1 {
+    font: 600 26px/1.15 "Space Grotesk", Inter, system-ui, sans-serif;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--fg-muted); font-size: 13px;
+    display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline;
+    margin-bottom: 18px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .meta .race-name { font-style: italic; }
+  .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
+  .filters {
+    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
+    margin-bottom: 14px;
+  }
+  .filters input[type="search"] {
+    padding: 7px 12px; min-width: 220px;
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--surface); color: var(--fg);
+    font: inherit;
+  }
+  .filters input[type="search"]:focus {
+    outline: 2px solid var(--accent); outline-offset: -1px;
+    border-color: var(--accent);
+  }
+  .chip-group { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; max-width: 100%; }
+  .chip { white-space: nowrap; }
+  .chip-group-label { font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 4px; }
+  .chip {
+    padding: 5px 11px; font-size: 12px; font-weight: 500;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--fg-muted);
+    cursor: pointer; user-select: none;
+    transition: background 120ms, color 120ms, border-color 120ms;
+  }
+  .chip:hover { color: var(--fg); }
+  .chip.on {
+    background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+  }
+  .count { font-size: 12px; color: var(--fg-muted); margin-left: auto; }
+  .tablewrap {
+    overflow-x: auto;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 7px 11px; font-size: 13px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap; text-align: left;
+  }
+  thead th {
+    background: var(--surface); position: sticky; top: 0;
+    font-weight: 500; color: var(--fg-muted); cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid var(--line);
+  }
+  thead th:hover { color: var(--fg); }
+  thead th.sorted { color: var(--fg); }
+  thead th.sorted::after { content: " ↓"; font-weight: 400; opacity: 0.6; }
+  thead th.sorted.asc::after { content: " ↑"; font-weight: 400; opacity: 0.6; }
+  tbody tr:nth-child(even) { background: var(--surface-alt); }
+  td.num { text-align: right; }
+  td.pos-1 { background: color-mix(in srgb, var(--gold) 30%, transparent); font-weight: 600; }
+  td.pos-2 { background: color-mix(in srgb, var(--silver) 30%, transparent); font-weight: 500; }
+  td.pos-3 { background: color-mix(in srgb, var(--bronze) 25%, transparent); font-weight: 500; }
+  td.inferred { position: relative; }
+  td.inferred .bar {
+    position: absolute; inset: 0 auto 0 0;
+    background: color-mix(in srgb, var(--fast) 55%, transparent);
+    z-index: 0;
+  }
+  td.inferred span { position: relative; z-index: 1; }
+  .horse { font-weight: 600; color: var(--fg); }
+  td.wt-more { color: var(--warn); font-weight: 600; }
+  td.wt-less { color: var(--accent); font-weight: 600; }
+  td.wt-same { color: var(--fg-muted); }
+  a { color: var(--accent); }
+  .crumbs { font-size: 13px; color: var(--fg-muted); margin-bottom: 10px; }
+  .crumbs a { text-decoration: none; font-weight: 500; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs .sep { margin: 0 4px; opacity: 0.6; }
+  .foot { margin-top: 14px; font-size: 12px; color: var(--fg-muted); }
+  /* Index pages (home, race day) */
+  .lede { color: var(--fg-muted); margin: 0 0 20px; max-width: 70ch; }
+  h2 { font: 600 18px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 26px 0 8px; }
+  h2 .sub { font: 400 13px Inter, system-ui, sans-serif; color: var(--fg-muted); margin-left: 8px; }
+  table.idx thead th { cursor: default; }
+  table.idx tr.off td { color: var(--fg-muted); }
+  table.idx td.go a { font-weight: 600; text-decoration: none; }
+  table.idx td.go a:hover { text-decoration: underline; }
+  table.idx td.wrap { white-space: normal; min-width: 220px; }
+  /* Shown only on a phone held upright. */
+  .rotate-hint { display: none; }
+  @media (orientation: portrait) and (max-width: 640px) {
+    .rotate-hint {
+      display: block; margin: 0 0 12px; padding: 8px 12px; font-size: 13px;
+      background: var(--accent-soft); color: var(--fg); border-radius: 8px;
+    }
+    .rotate-hint::before { content: "\21BB  "; color: var(--accent); font-weight: 600; }
+  }
+  .empty { color: var(--fg-muted); font-size: 13px; margin: 4px 0 0; }
+  [hidden] { display: none !important; }
+  .daylist:empty { display: none; }
+  .daylist { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .daycard {
+    display: block; padding: 14px 16px; text-decoration: none; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  }
+  .daycard:hover { border-color: var(--accent); }
+  .daycard .d { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; }
+  .daycard .m { font-size: 13px; color: var(--fg-muted); margin-top: 4px; }
+  .colmenu { position: relative; }
+  .colmenu > summary { list-style: none; display: inline-block; }
+  .colmenu > summary::-webkit-details-marker { display: none; }
+  .colmenu[open] > summary { color: var(--fg); border-color: var(--fg-muted); }
+  .colpanel {
+    position: absolute; z-index: 5; top: calc(100% + 6px); left: 0;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    min-width: 180px; max-height: 60vh; overflow-y: auto;
+  }
+  #colpanel { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; }
+  #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  #colpanel input { accent-color: var(--accent); }
+  .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 22px; }
+    .meta { font-size: 12px; gap: 10px; }
+    .chip-group-label { display: none; }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <span>Sunday, 29 November 2026</span></nav>
+  <h1>Sunday, 29 November 2026</h1>
+  <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
+  <h2>Carlisle<span class="sub">Good to soft-good in places · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td>12:10</td><td class="wrap">Army Benevolent Fund Supporting Elderly Care &#39;Chasing Excellence&#39; Novices&#39; Chase (GBB Race)</td><td>1m 7f 207y</td><td>C3</td><td class="num">3</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1210.html">Analysis →</a></td></tr>
+<tr class=""><td>12:40</td><td class="wrap">Army Benevolent Fund Supporting Mental Health Handicap Hurdle</td><td>2m 1f</td><td>C3 Hcp</td><td class="num">3</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1240.html">Analysis →</a></td></tr>
+<tr class=""><td>13:10</td><td class="wrap">Army Benevolent Fund British EBF &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 3f 61y</td><td>C4</td><td class="num">8</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1310.html">Analysis →</a></td></tr>
+<tr class=""><td>13:40</td><td class="wrap">Army Benevolent Fund Supporting Independent Living Conditional Jockeys&#39; Handicap Hurdle</td><td>2m 3f 61y</td><td>C4 Hcp</td><td class="num">10</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1340.html">Analysis →</a></td></tr>
+<tr class=""><td>14:10</td><td class="wrap">Army Benevolent Fund Supporting Education Employability Handicap Chase (GBB Race)</td><td>3m 110y</td><td>C3 Hcp</td><td class="num">10</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1410.html">Analysis →</a></td></tr>
+<tr class=""><td>14:43</td><td class="wrap">Army Benevolent Fund Supporting Families Handicap Chase</td><td>3m 2f 19y</td><td>C5 Hcp</td><td class="num">10 <span title="Uncle Al">(1 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1443.html">Analysis →</a></td></tr>
+<tr class=""><td>15:18</td><td class="wrap">Army Benevolent Fund Supporting Housing Open NH Flat Race (GBB Race)</td><td>2m 1f</td><td>C5</td><td class="num">6</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="carlisle-1518.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+  <h2>Fairyhouse<span class="sub">Yielding-good to yielding in places on chase course · 8 of 8 races analysed</span></h2>
+  <div class="tablewrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td>12:00</td><td class="wrap">BAR 1 Betting Ladies Handicap Chase</td><td>2m 5f 30y</td><td> Hcp</td><td class="num">11 <span title="Scalpnagoon, Casey West">(2 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1200.html">Analysis →</a></td></tr>
+<tr class=""><td>12:30</td><td class="wrap">BAR 1 Betting Juvenile Hurdle (Grade 3)</td><td>2m</td><td>C1</td><td class="num">8</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1230.html">Analysis →</a></td></tr>
+<tr class=""><td>13:00</td><td class="wrap">BAR 1 Betting Porterstown Handicap Chase (Listed)</td><td>3m 5f 110y</td><td>C1 Hcp</td><td class="num">16</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1300.html">Analysis →</a></td></tr>
+<tr class=""><td>13:30</td><td class="wrap">BAR 1 Betting Royal Bond Novice Hurdle (Grade 2)</td><td>2m</td><td>C1</td><td class="num">6 <span title="Huntin Boots">(1 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1330.html">Analysis →</a></td></tr>
+<tr class=""><td>14:00</td><td class="wrap">BAR 1 Betting Drinmore Novice Chase (Grade 1)</td><td>2m 4f</td><td>C1</td><td class="num">9</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1400.html">Analysis →</a></td></tr>
+<tr class=""><td>14:30</td><td class="wrap">BAR 1 Betting Hatton&#39;s Grace Hurdle (Grade 1)</td><td>2m 4f</td><td>C1</td><td class="num">5 <span title="Blake">(1 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1430.html">Analysis →</a></td></tr>
+<tr class=""><td>15:07</td><td class="wrap">BAR 1 Casino Handicap Hurdle (Listed)</td><td>2m</td><td>C1 Hcp</td><td class="num">15</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1507.html">Analysis →</a></td></tr>
+<tr class=""><td>15:41</td><td class="wrap">BAR 1 Casino (Pro/Am) Flat Race</td><td>2m</td><td></td><td class="num">17 <span title="Gain Line, The Aussie Warbler">(2 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="fairyhouse-1541.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+  <h2>Ffos Las<span class="sub">Good to soft · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td>12:20</td><td class="wrap">3As Leisure &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 4f</td><td>C4</td><td class="num">14</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1220.html">Analysis →</a></td></tr>
+<tr class=""><td>12:50</td><td class="wrap">Barry Murphy Racing Mares&#39; Novices&#39; Hurdle (GBB Race)</td><td>1m 7f 182y</td><td>C4</td><td class="num">16</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1250.html">Analysis →</a></td></tr>
+<tr class=""><td>13:20</td><td class="wrap">Paned At 3As Novices&#39; Handicap Chase (GBB Race)</td><td>2m 3f 83y</td><td>C4 Hcp</td><td class="num">10 <span title="Jukebox Fury">(1 NR)</span></td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1320.html">Analysis →</a></td></tr>
+<tr class=""><td>13:50</td><td class="wrap">3As Wales Largest Motorhome Dealer &#39;Chasing Excellence&#39; Beginners&#39; Chase (GBB Race)</td><td>2m 5f 110y</td><td>C3</td><td class="num">9</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1350.html">Analysis →</a></td></tr>
+<tr class=""><td>14:20</td><td class="wrap">3As Over 30 Years In Business Novices&#39; Handicap Chase (GBB Race)</td><td>2m</td><td>C4 Hcp</td><td class="num">8</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1420.html">Analysis →</a></td></tr>
+<tr class=""><td>14:55</td><td class="wrap">3As Leisure Service And Repairs Novices&#39; Handicap Chase (GBB Race)</td><td>2m 7f 177y</td><td>C4 Hcp</td><td class="num">12</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1455.html">Analysis →</a></td></tr>
+<tr class=""><td>15:30</td><td class="wrap">3As Wales Largest Caravan Dealer Handicap Hurdle</td><td>2m 4f</td><td>C5 Hcp</td><td class="num">13</td><td></td><td class="vf vf-checked" title="Field checked against IrishRacing">✓ Checked</td><td class="go"><a href="ffos-las-1530.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+</main>
+</body>
+</html>
