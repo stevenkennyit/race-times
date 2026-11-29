@@ -36,8 +36,12 @@ node scripts/sl.js meetings 2026-11-28 --uk
 # Analyse one or more races (writes CSV + page, rebuilds home/day pages):
 node scripts/race.js 2026-11-28:950800 2026-11-28:950801
 
-# Re-render from the existing CSV (e.g. after a page design change):
+# Re-render from the existing CSV, re-checking the field:
 node scripts/race.js 2026-11-27:950757 --skip-times
+
+# Redraw pages after a page design change (keeps the stored field check,
+# fetch time and day.json as they are):
+node scripts/race.js 2026-11-27:950757 --render-only
 
 # Rebuild just the home and day pages:
 node scripts/sl-site.js

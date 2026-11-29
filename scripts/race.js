@@ -15,6 +15,9 @@
 // against Sporting Life's current card and IrishRacing's card, or the
 // official result once the race is over. The result is stored in day.json
 // (pages[id].verify) and shown on the race and race-day pages.
+// --render-only redraws an analysed race's page after a page design change:
+// existing CSV, the stored field check and fetch time, and day.json left as
+// it is (it still fetches the racecard for the header and today's weights).
 // --reanalyse marks a re-run made because the field changed (counted in
 // pages[id].reanalysed so the scheduled refresh can stop retrying).
 
@@ -31,7 +34,7 @@ const opt = (n, d) => { const i = args.indexOf('--' + n); return i >= 0 ? args[i
 const VALUED = ['--n'];
 const races = args.filter((a, i) => !a.startsWith('--') && !VALUED.includes(args[i - 1]));
 if (!races.length || races.some((r) => !/^\d{4}-\d{2}-\d{2}:\d+$/.test(r))) {
-  console.error('usage: race.js YYYY-MM-DD:slRaceId [...] [--n 6] [--skip-times] [--reanalyse]');
+  console.error('usage: race.js YYYY-MM-DD:slRaceId [...] [--n 6] [--skip-times] [--render-only] [--reanalyse]');
   process.exit(2);
 }
 const N = opt('n', '6');
@@ -50,6 +53,12 @@ async function doRace(arg) {
   const dayFile = path.join(dataDir, 'day.json');
   const day = fs.existsSync(dayFile) ? JSON.parse(fs.readFileSync(dayFile, 'utf8')) : { date, meetings: {}, pages: {} };
   const prev = day.pages[String(ctx.raceId)] || {};
+  if (flag('render-only')) {
+    if (!fs.existsSync(csv) || !prev.verify) throw new Error(`--render-only: ${base} has not been analysed`);
+    const data = loadCsv(csv);
+    writePage(ctx, date, docsDir, base, data, prev.generated || ukTime(fs.statSync(csv).mtime), prev.verify);
+    return;
+  }
 
   const fresh = !flag('skip-times') || !fs.existsSync(csv);
   if (fresh) {
@@ -79,16 +88,7 @@ async function doRace(arg) {
   verify.text = describe(verify);
   console.log(`[field] ${describe(verify)}`);
 
-  const html = renderHtml({
-    title: `${ctx.course} ${ctx.time} — ${ctx.distance}`,
-    ctx, data, generated, verify,
-    crumbs: [
-      { href: '../index.html', label: SITE_TITLE },
-      { href: 'index.html', label: longDate(date) },
-      { label: `${ctx.course} ${ctx.time}` },
-    ],
-  });
-  fs.writeFileSync(path.join(docsDir, base + '.html'), html);
+  writePage(ctx, date, docsDir, base, data, generated, verify);
 
   day.meetings[ctx.course] = { going: ctx.meetingGoing, races: ctx.meetingRaces };
   day.pages[String(ctx.raceId)] = {
@@ -101,6 +101,19 @@ async function doRace(arg) {
     reanalysed: (prev.reanalysed || 0) + (flag('reanalyse') ? 1 : 0),
   };
   fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
+}
+
+function writePage(ctx, date, docsDir, base, data, generated, verify) {
+  const html = renderHtml({
+    title: `${ctx.course} ${ctx.time} — ${ctx.distance}`,
+    ctx, data, generated, verify,
+    crumbs: [
+      { href: '../index.html', label: SITE_TITLE },
+      { href: 'index.html', label: longDate(date) },
+      { label: `${ctx.course} ${ctx.time}` },
+    ],
+  });
+  fs.writeFileSync(path.join(docsDir, base + '.html'), html);
   console.log(`wrote ${path.relative(process.cwd(), path.join(docsDir, base + '.html'))} (${data.length} runs)`);
 }
 

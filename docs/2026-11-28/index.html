@@ -87,11 +87,13 @@
     background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
   }
   .filters {
-    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-    margin-bottom: 14px;
+    display: flex; flex-direction: column; gap: 8px;
+    margin-bottom: 14px; padding: 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
   }
+  .filters-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .filters input[type="search"] {
-    padding: 7px 12px; min-width: 220px;
+    padding: 7px 12px; min-width: 0; flex: 1 1 220px; max-width: 360px;
     border: 1px solid var(--line); border-radius: 6px;
     background: var(--surface); color: var(--fg);
     font: inherit;
@@ -100,9 +102,14 @@
     outline: 2px solid var(--accent); outline-offset: -1px;
     border-color: var(--accent);
   }
-  .chip-group { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; max-width: 100%; }
+  .chip-group { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+  .chip-group .chips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
   .chip { white-space: nowrap; }
-  .chip-group-label { font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 4px; }
+  .chip-group-label { flex: 0 0 64px; font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .chip .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 2px; }
+  .chip.none { opacity: 0.45; }
+  .chip[hidden], .chip-group[hidden] { display: none; }
+  #reset { color: var(--fg); }
   .chip {
     padding: 5px 11px; font-size: 12px; font-weight: 500;
     border: 1px solid var(--line); border-radius: 999px;
@@ -218,7 +225,11 @@
   @media (max-width: 640px) {
     h1 { font-size: 22px; }
     .meta { font-size: 12px; gap: 10px; }
-    .chip-group-label { display: none; }
+    .filters { padding: 10px; }
+    .chip-group { align-items: center; gap: 6px; }
+    .chip-group-label { flex-basis: 52px; font-size: 10px; letter-spacing: 0.04em; }
+    .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
+    .chip-group .chips::-webkit-scrollbar { display: none; }
   }
 </style>
 

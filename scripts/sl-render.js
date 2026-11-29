@@ -195,7 +195,10 @@ function verifyBadge(v) {
 function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
   const targetYards = ctx ? yardsForDistance(ctx.distance) : null;
   const today = ctx ? ctx.today : null;
-  const payload = JSON.stringify({ data, targetYards, today }).replace(/</g, '\\u003c');
+  const payload = JSON.stringify({
+    data, targetYards, today, todayGoing: ctx ? ctx.going : null,
+    goings: GOINGS, goingText: GOING_TEXT, goingCode: GOING_CODE, distBands: DIST_BANDS,
+  }).replace(/</g, '\\u003c');
   const metaCtx = ctx ? `
       <span><strong>${htmlEsc(ctx.course)}</strong> · ${htmlEsc(ctx.date)} ${htmlEsc(ctx.time)}</span>
       <span>${htmlEsc(ctx.distance)} · ${htmlEsc(ctx.going)} · Class ${htmlEsc(ctx.raceClass || '-')}</span>
@@ -221,66 +224,78 @@ function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
   return htmlDoc({ title, body });
 }
 
+// Going, fastest to slowest on turf, then all-weather. `rank` puts each one on
+// one scale so "Like today" can take today's going and the step either side;
+// Ireland's Yielding sits level with Good to Soft. The client reads a run's
+// going from its main description (the text before any "in places" bracket),
+// because SL's going_code folds Good to Yielding into Gd and Yielding to Soft
+// into Yld.
+const GOINGS = [
+  { k: 'F', label: 'Firm', full: 'Firm or Hard', rank: 1 },
+  { k: 'GF', label: 'Gd/Fm', full: 'Good to Firm', rank: 2 },
+  { k: 'G', label: 'Good', full: 'Good', rank: 3 },
+  { k: 'GY', label: 'Gd/Yld', full: 'Good to Yielding', rank: 4 },
+  { k: 'GS', label: 'Gd/Sft', full: 'Good to Soft', rank: 5 },
+  { k: 'Y', label: 'Yielding', full: 'Yielding', rank: 5 },
+  { k: 'YS', label: 'Yld/Sft', full: 'Yielding to Soft', rank: 6 },
+  { k: 'S', label: 'Soft', full: 'Soft', rank: 7 },
+  { k: 'SH', label: 'Sft/Hvy', full: 'Soft to Heavy or Very Soft', rank: 8 },
+  { k: 'H', label: 'Heavy', full: 'Heavy', rank: 9 },
+  { k: 'AF', label: 'AW Fast', full: 'All-weather: Fast or Standard to Fast', rank: 101 },
+  { k: 'AS', label: 'AW Std', full: 'All-weather: Standard', rank: 102 },
+  { k: 'AL', label: 'AW Slow', full: 'All-weather: Standard to Slow or Slow', rank: 103 },
+];
+// Main going description (lower case) -> GOINGS key; then SL codes as a fallback.
+const GOING_TEXT = {
+  hard: 'F', firm: 'F', 'good to firm': 'GF', good: 'G', 'good to yielding': 'GY',
+  'good to soft': 'GS', yielding: 'Y', 'yielding to soft': 'YS', soft: 'S',
+  'soft to heavy': 'SH', 'very soft': 'SH', heavy: 'H',
+  fast: 'AF', 'standard to fast': 'AF', standard: 'AS', 'standard to slow': 'AL', slow: 'AL',
+};
+const GOING_CODE = { Hrd: 'F', Frm: 'F', GF: 'GF', Gd: 'G', GS: 'GS', Yld: 'Y', Sft: 'S', VS: 'SH', Hvy: 'H', Fst: 'AF', Std: 'AS', Slw: 'AL' };
+// Distance bands by trip rounded to the nearest furlong; they don't overlap.
+const DIST_BANDS = [
+  { k: 'f5', label: '5-6f', lo: 0, hi: 6 },
+  { k: 'f7', label: '7f-1m', lo: 7, hi: 8 },
+  { k: 'f9', label: '1m1-3f', lo: 9, hi: 11 },
+  { k: 'f12', label: '1m4-7f', lo: 12, hi: 15 },
+  { k: 'f16', label: '2m-2m3f', lo: 16, hi: 19 },
+  { k: 'f20', label: '2m4-7f', lo: 20, hi: 23 },
+  { k: 'f24', label: '3m-3m3f', lo: 24, hi: 27 },
+  { k: 'f28', label: '3m4f+', lo: 28, hi: 999 },
+];
+
+function chipGroup(field, label, chips) {
+  return `  <div class="chip-group" data-field="${field}">
+    <span class="chip-group-label">${label}</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+${chips.map(([val, text, title]) => `      <span class="chip" data-val="${htmlEsc(val)}"${title ? ` title="${htmlEsc(title)}"` : ''}>${htmlEsc(text)}</span>`).join('\n')}
+    </span>
+  </div>`;
+}
+
+// Each chip shows how many runs it would leave given the other filters; chips
+// that no run on the page could match are hidden (see CLIENT_JS).
 function filterBar(ctx) {
-  const nearChip = ctx
-    ? `<span class="chip" data-val="near">Near today ±2f</span>`
-    : '';
   return `<div class="filters">
-  <input id="q" type="search" placeholder="Search horse, course, jockey, race">
-  <span class="chip-group" data-field="race_type">
-    <span class="chip-group-label">Code</span>
-    <span class="chip on" data-val="">All</span>
-    <span class="chip" data-val="F">Flat</span>
-    <span class="chip" data-val="H">Hurdle</span>
-    <span class="chip" data-val="C">Chase</span>
-    <span class="chip" data-val="B">Bumper</span>
-  </span>
-  <span class="chip-group" data-field="going_band">
-    <span class="chip-group-label">Going</span>
-    <span class="chip on" data-val="">Any</span>
-    <span class="chip" data-val="Fast">Fast</span>
-    <span class="chip" data-val="Good">Good</span>
-    <span class="chip" data-val="Soft">Soft</span>
-    <span class="chip" data-val="Std">Standard</span>
-  </span>
-  <span class="chip-group" data-field="distance">
-    <span class="chip-group-label">Distance</span>
-    <span class="chip on" data-val="">Any</span>
-    ${nearChip}
-    <span class="chip" data-val="0-1649">Sprint &lt;1m</span>
-    <span class="chip" data-val="1210-1429">6f</span>
-    <span class="chip" data-val="1430-1649">7f</span>
-    <span class="chip" data-val="1650-3519">1 mile</span>
-    <span class="chip" data-val="2090-2309">1m 2f</span>
-    <span class="chip" data-val="2530-2749">1m 4f</span>
-    <span class="chip" data-val="3520-5279">2 mile</span>
-    <span class="chip" data-val="5280-7039">3 mile</span>
-    <span class="chip" data-val="7040-99999">4 mile+</span>
-  </span>
-  <span class="chip-group" data-field="position">
-    <span class="chip-group-label">Position</span>
-    <span class="chip on" data-val="">Any</span>
-    <span class="chip" data-val="won">Won</span>
-    <span class="chip" data-val="placed">Placed 1-3</span>
-    <span class="chip" data-val="top6">Top 6</span>
-    <span class="chip" data-val="dnf">DNF</span>
-  </span>
-  ${ctx ? `<span class="chip-group" data-field="wtvs">
-    <span class="chip-group-label">Weight vs today</span>
-    <span class="chip on" data-val="">Any</span>
-    <span class="chip" data-val="more">Carried more</span>
-    <span class="chip" data-val="same">Same</span>
-    <span class="chip" data-val="less">Carried less</span>
-    <span class="chip" data-val="near">Within 3lb</span>
-  </span>` : ''}
-  <details class="colmenu" id="colmenu">
-    <summary class="chip">Columns</summary>
-    <div class="colpanel">
-      <div id="colpanel"></div>
-      <div class="colpanel-actions"><span class="chip" id="coldefault">Default</span><span class="chip" id="colall">Show all</span></div>
-    </div>
-  </details>
-  <span class="count" id="count"></span>
+  <div class="filters-top">
+    <input id="q" type="search" placeholder="Search horse, course, jockey, race">
+    <details class="colmenu" id="colmenu">
+      <summary class="chip">Columns</summary>
+      <div class="colpanel">
+        <div id="colpanel"></div>
+        <div class="colpanel-actions"><span class="chip" id="coldefault">Default</span><span class="chip" id="colall">Show all</span></div>
+      </div>
+    </details>
+    <span class="chip" id="reset" hidden>Clear filters</span>
+    <span class="count" id="count"></span>
+  </div>
+${chipGroup('race_type', 'Code', [['F', 'Flat'], ['H', 'Hurdle'], ['C', 'Chase'], ['B', 'Bumper']])}
+${chipGroup('going', 'Going', (ctx ? [['like', 'Like today', '']] : []).concat(GOINGS.map((g) => [g.k, g.label, g.full])))}
+${chipGroup('distance', 'Distance', (ctx ? [['near', 'Near today ±2f', 'Within 2 furlongs of ' + ctx.distance]] : []).concat(DIST_BANDS.map((b) => [b.k, b.label])))}
+${chipGroup('position', 'Result', [['won', 'Won'], ['placed', 'Placed 1-3'], ['top6', 'Top 6'], ['dnf', 'DNF']])}
+${ctx ? chipGroup('wtvs', 'Weight', [['more', 'More than today'], ['same', 'Same as today'], ['less', 'Less than today'], ['near', 'Within 3lb']]) : ''}
 </div>`;
 }
 
@@ -383,11 +398,13 @@ const STYLE = `<style>
     background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
   }
   .filters {
-    display: flex; gap: 8px; flex-wrap: wrap; align-items: center;
-    margin-bottom: 14px;
+    display: flex; flex-direction: column; gap: 8px;
+    margin-bottom: 14px; padding: 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
   }
+  .filters-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .filters input[type="search"] {
-    padding: 7px 12px; min-width: 220px;
+    padding: 7px 12px; min-width: 0; flex: 1 1 220px; max-width: 360px;
     border: 1px solid var(--line); border-radius: 6px;
     background: var(--surface); color: var(--fg);
     font: inherit;
@@ -396,9 +413,14 @@ const STYLE = `<style>
     outline: 2px solid var(--accent); outline-offset: -1px;
     border-color: var(--accent);
   }
-  .chip-group { display: inline-flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0; max-width: 100%; }
+  .chip-group { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+  .chip-group .chips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
   .chip { white-space: nowrap; }
-  .chip-group-label { font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 4px; }
+  .chip-group-label { flex: 0 0 64px; font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .chip .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 2px; }
+  .chip.none { opacity: 0.45; }
+  .chip[hidden], .chip-group[hidden] { display: none; }
+  #reset { color: var(--fg); }
   .chip {
     padding: 5px 11px; font-size: 12px; font-weight: 500;
     border: 1px solid var(--line); border-radius: 999px;
@@ -514,30 +536,13 @@ const STYLE = `<style>
   @media (max-width: 640px) {
     h1 { font-size: 22px; }
     .meta { font-size: 12px; gap: 10px; }
-    .chip-group-label { display: none; }
+    .filters { padding: 10px; }
+    .chip-group { align-items: center; gap: 6px; }
+    .chip-group-label { flex-basis: 52px; font-size: 10px; letter-spacing: 0.04em; }
+    .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
+    .chip-group .chips::-webkit-scrollbar { display: none; }
   }
 </style>`;
-
-const FILTER_BAR = `<div class="filters">
-  <input id="q" type="search" placeholder="Search horse, course, jockey, race">
-  <span class="chip-group" data-field="race_type">
-    <span class="chip-group-label">Code</span>
-    <span class="chip on" data-val="">All</span>
-    <span class="chip" data-val="F">Flat</span>
-    <span class="chip" data-val="H">Hurdle</span>
-    <span class="chip" data-val="C">Chase</span>
-    <span class="chip" data-val="B">Bumper</span>
-  </span>
-  <span class="chip-group" data-field="going_band">
-    <span class="chip-group-label">Going</span>
-    <span class="chip on" data-val="">Any</span>
-    <span class="chip" data-val="Fast">Fast</span>
-    <span class="chip" data-val="Good">Good</span>
-    <span class="chip" data-val="Soft">Soft</span>
-    <span class="chip" data-val="Std">Standard</span>
-  </span>
-  <span class="count" id="count"></span>
-</div>`;
 
 // Client-side script. Kept in one string with regular concatenation so no
 // backtick escaping is needed when embedded inside the page template.
@@ -546,16 +551,27 @@ const CLIENT_JS = [
   "  var payload = JSON.parse(document.getElementById('payload').textContent);",
   "  var data = payload.data;",
   "  var targetYards = payload.targetYards;",
-  "  var GOING_BAND = {",
-  "    GF:'Fast', Firm:'Fast', 'Good to Firm':'Fast',",
-  "    Gd:'Good', Good:'Good', GS:'Good', 'Good to Soft':'Good',",
-  "    Sft:'Soft', Soft:'Soft', Hvy:'Soft', Heavy:'Soft',",
-  "    Std:'Std', Standard:'Std', 'Std/Slow':'Std', Slow:'Std'",
-  "  };",
+  // Going: the main description (before any bracket), e.g. 'Yielding (Good to Yielding in places)' -> Y.
+  "  var GOINGS = payload.goings || [], GOING = {};",
+  "  GOINGS.forEach(function(g){ GOING[g.k] = g; });",
+  "  function goingKey(text, code){",
+  "    var t = String(text || '').split('(')[0].toLowerCase().replace(/\\s*\\/\\s*/g, ' to ').replace(/\\s+/g, ' ').trim();",
+  "    return payload.goingText[t] || payload.goingCode[code] || '';",
+  "  }",
+  "  var todayGoing = payload.todayGoing ? GOING[goingKey(payload.todayGoing)] : null;",
+  "  var DIST_BANDS = payload.distBands || [];",
+  "  function distKey(y){",
+  "    if (typeof y !== 'number' || isNaN(y) || y <= 0) return '';",
+  "    var f = Math.round(y / 220);",
+  "    for (var i = 0; i < DIST_BANDS.length; i++) if (f >= DIST_BANDS[i].lo && f <= DIST_BANDS[i].hi) return DIST_BANDS[i].k;",
+  "    return '';",
+  "  }",
   "  var today = payload.today || null;",
   "  function st(v){ return Math.floor(v/14) + '-' + (v%14); }",
   "  data.forEach(function(r){",
-  "    r.going_band = GOING_BAND[r.going_code] || GOING_BAND[r.going] || '';",
+  "    r.going_key = goingKey(r.going, r.going_code);",
+  "    r.going_rank = r.going_key ? GOING[r.going_key].rank : null;",
+  "    r.dist_key = distKey(r.distance_yards);",
   // wt_vs_today: lb carried in that run minus lb carried today (+ = more then).
   "    var t = today && today[String(r.horse_id)];",
   "    r.today_wt = t && typeof t.carried === 'number' ? t.carried : null;",
@@ -570,7 +586,7 @@ const CLIENT_JS = [
   "    { k:'race_type', label:'Type' },",
   "    { k:'distance', label:'Dist' },",
   "    { k:'distance_yards', label:'Yds', num:true },",
-  "    { k:'going_code', label:'Going' },",
+  "    { k:'going_code', label:'Going', sortBy:'going_rank', fmt:function(v,r){ var g = GOING[r.going_key]; return '<span title=\"' + esc(r.going) + '\">' + esc(g ? g.label : v) + '</span>'; } },",
   "    { k:'class', label:'Cl', num:true },",
   "    { k:'handicap', label:'Hcp' },",
   "    { k:'position', label:'Pos', num:true, fmt:function(v,r){ if(!v) return ''; return v + '/' + (r.field_size||''); }, cellClass:function(r){ return r.position===1?'pos-1':r.position===2?'pos-2':r.position===3?'pos-3':''; } },",
@@ -589,16 +605,36 @@ const CLIENT_JS = [
   "    { k:'jockey', label:'Jockey', fmt:function(v,r){ return esc(v) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : ''); } }",
   "  ]);",
   "  var sortKey = 'est_horse_time_sec', sortDir = 1;",
-  "  var q = '', race_type = '', going_band = '', distance = '', position = '', wtvs = '';",
-  "  function inWtVs(r){",
-  "    if (!wtvs) return true;",
-  "    var v = r.wt_vs_today; if (v == null) return false;",
-  "    if (wtvs === 'more') return v > 0;",
-  "    if (wtvs === 'less') return v < 0;",
-  "    if (wtvs === 'same') return v === 0;",
-  "    if (wtvs === 'near') return Math.abs(v) <= 3;",
-  "    return true;",
+  // Filters: one value per chip group; MATCH[field](row, value) says whether a run passes.
+  "  var q = '', F = { race_type:'', going:'', distance:'', position:'', wtvs:'' };",
+  "  var MATCH = {",
+  "    race_type: function(r, v){ return r.race_type === v; },",
+  "    going: function(r, v){",
+  "      if (v !== 'like') return r.going_key === v;",
+  "      return !!todayGoing && r.going_rank != null && Math.abs(r.going_rank - todayGoing.rank) <= 1;",
+  "    },",
+  "    distance: function(r, v){",
+  "      if (v !== 'near') return r.dist_key === v;",
+  "      var y = r.distance_yards;",   // 2f = 440 yards
+  "      return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);",
+  "    },",
+  "    position: function(r, v){",
+  "      var p = r.position, hasP = (typeof p === 'number' && !isNaN(p) && p > 0);",
+  "      if (v === 'dnf') return !hasP;",
+  "      return hasP && (v === 'won' ? p === 1 : v === 'placed' ? p <= 3 : p <= 6);",
+  "    },",
+  "    wtvs: function(r, v){",
+  "      var d = r.wt_vs_today; if (d == null) return false;",
+  "      return v === 'more' ? d > 0 : v === 'less' ? d < 0 : v === 'same' ? d === 0 : Math.abs(d) <= 3;",
+  "    }",
+  "  };",
+  "  function passes(r, skip){",
+  "    for (var k in F) if (k !== skip && F[k] && !MATCH[k](r, F[k])) return false;",
+  "    if (!q) return true;",
+  "    var ql = q.toLowerCase();",
+  "    return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });",
   "  }",
+  "  function filtered(){ return data.filter(function(r){ return passes(r); }); }",
   "  var hdr = document.getElementById('hdr');",
   "  cols.forEach(function(c){",
   "    var th = document.createElement('th');",
@@ -627,8 +663,9 @@ const CLIENT_JS = [
   "  document.getElementById('coldefault').addEventListener('click', function(){ hidden = defaultHidden(); applyHidden(); });",
   "  document.addEventListener('click', function(e){ var m = document.getElementById('colmenu'); if (m.open && !m.contains(e.target)) m.open = false; });",
   "  applyHidden();",
+  "  var sortField = sortKey;",
   "  function cmp(a,b){",
-  "    var va = a[sortKey], vb = b[sortKey];",
+  "    var va = a[sortField], vb = b[sortField];",
   "    var ea = (va==null||va===''), eb = (vb==null||vb==='');",
   "    if (ea && eb) return 0;",
   "    if (ea) return 1;",
@@ -636,44 +673,9 @@ const CLIENT_JS = [
   "    if (typeof va === 'number' && typeof vb === 'number') return (va - vb) * sortDir;",
   "    return String(va).localeCompare(String(vb)) * sortDir;",
   "  }",
-  "  function inDistance(r){",
-  "    if (!distance) return true;",
-  "    var y = r.distance_yards;",
-  "    if (typeof y !== 'number' || isNaN(y)) return false;",
-  "    if (distance === 'near') {",
-  "      if (targetYards == null) return true;",
-  "      return Math.abs(y - targetYards) <= 440;",   // 2f = 440 yards
-  "    }",
-  "    var parts = distance.split('-');",
-  "    var lo = parseFloat(parts[0]), hi = parseFloat(parts[1]);",
-  "    return y >= lo && y <= hi;",
-  "  }",
-  "  function inPosition(r){",
-  "    if (!position) return true;",
-  "    var p = r.position, hasP = (typeof p === 'number' && !isNaN(p) && p > 0);",
-  "    if (position === 'dnf') return !hasP;",
-  "    if (!hasP) return false;",
-  "    if (position === 'won') return p === 1;",
-  "    if (position === 'placed') return p <= 3;",
-  "    if (position === 'top6') return p <= 6;",
-  "    return true;",
-  "  }",
-  "  function filtered(){",
-  "    var ql = q.toLowerCase();",
-  "    return data.filter(function(r){",
-  "      if (race_type && r.race_type !== race_type) return false;",
-  "      if (going_band && r.going_band !== going_band) return false;",
-  "      if (!inDistance(r)) return false;",
-  "      if (!inPosition(r)) return false;",
-  "      if (!inWtVs(r)) return false;",
-  "      if (!ql) return true;",
-  "      return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });",
-  "    });",
-  "  }",
   "  // ---- Pivot summary: group the filtered runs by one field, optionally split by another.",
   "  var CODE = {F:'Flat', H:'Hurdle', C:'Chase', B:'Bumper'};",
-  "  var GOING_LABEL = {Fast:'Fast', Good:'Good', Soft:'Soft', Std:'Standard'};",
-  "  function distBand(r){ var y = r.distance_yards; if (typeof y !== 'number' || isNaN(y)) return ''; return y < 1210 ? '5f or less' : y < 1430 ? '6f' : y < 1650 ? '7f' : y < 3520 ? '1 mile' : y < 5280 ? '2 mile' : y < 7040 ? '3 mile' : '4 mile+'; }",
+  "  var DIST_LABEL = {}; DIST_BANDS.forEach(function(b){ DIST_LABEL[b.k] = b.label; });",
   "  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }",
   // Time blocks: pace (inferred seconds per furlong) behind the fastest pace in the filtered view.
   "  var pvFastest = null;",
@@ -689,8 +691,8 @@ const CLIENT_JS = [
   "    course: { label:'Course', get:function(r){ return r.course; } },",
   "    jockey: { label:'Jockey', get:function(r){ return r.jockey; } },",
   "    race_type: { label:'Code', get:function(r){ return CODE[r.race_type] || r.race_type; }, order:['Flat','Hurdle','Chase','Bumper'] },",
-  "    going_band: { label:'Going', get:function(r){ return GOING_LABEL[r.going_band] || ''; }, order:['Fast','Good','Soft','Standard'] },",
-  "    dist_band: { label:'Distance', get:distBand, order:['5f or less','6f','7f','1 mile','2 mile','3 mile','4 mile+'] },",
+  "    going_band: { label:'Going', get:function(r){ return r.going_key ? GOING[r.going_key].full : ''; }, order:GOINGS.map(function(g){ return g.full; }) },",
+  "    dist_band: { label:'Distance', get:function(r){ return DIST_LABEL[r.dist_key] || ''; }, order:DIST_BANDS.map(function(b){ return b.label; }) },",
   "    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },",
   "    time_band: { label:'Time', get:timeBand, order:TIME_ORDER },",
   "    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },",
@@ -827,6 +829,7 @@ const CLIENT_JS = [
   "    document.getElementById('tbody').innerHTML = html;",
   "    document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';",
   "    renderPivot(rows);",
+  "    updateChips();",
   "    Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){",
   "      var on = (th.dataset.key === sortKey);",
   "      th.className = (th.classList.contains('num') ? 'num' : '') + (on ? ' sorted' + (sortDir === 1 ? ' asc' : '') : '');",
@@ -836,6 +839,8 @@ const CLIENT_JS = [
   "    var th = e.target.closest('th'); if (!th) return;",
   "    var k = th.dataset.key;",
   "    if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }",
+  "    var col = cols.filter(function(c){ return c.k === k; })[0];",
+  "    sortField = (col && col.sortBy) || k;",
   "    render();",
   "  });",
   "  document.getElementById('q').addEventListener('input', function(e){ q = e.target.value; render(); });",
@@ -845,14 +850,39 @@ const CLIENT_JS = [
   "      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });",
   "      chip.classList.add('on');",
   "      var field = group.dataset.field, val = chip.dataset.val;",
-  "      if (field === 'race_type') race_type = val;",
-  "      if (field === 'going_band') going_band = val;",
-  "      if (field === 'distance') distance = val;",
-  "      if (field === 'position') position = val;",
-  "      if (field === 'wtvs') wtvs = val;",
+  "      F[field] = val;",
   "      render();",
   "    });",
   "  });",
+  "  document.getElementById('reset').addEventListener('click', function(){",
+  "    for (var k in F) F[k] = '';",
+  "    q = ''; document.getElementById('q').value = '';",
+  "    Array.prototype.forEach.call(document.querySelectorAll('.chip-group .chip'), function(c){ c.classList.toggle('on', c.dataset.val === ''); });",
+  "    render();",
+  "  });",
+  // Chips no run on the page could match are hidden for good; the rest show a count given the other filters.
+  "  Array.prototype.forEach.call(document.querySelectorAll('.chip-group .chip'), function(chip){",
+  "    var field = chip.parentNode.parentNode.dataset.field, val = chip.dataset.val;",
+  "    chip.dataset.label = chip.textContent;",
+  "    if (!val) return;",
+  "    if (!data.some(function(r){ return MATCH[field](r, val); })) chip.hidden = true;",
+  "  });",
+  "  Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(g){ if (!g.querySelector('.chip[data-val]:not([data-val=\"\"]):not([hidden])')) g.hidden = true; });",
+  "  var like = document.querySelector('.chip[data-val=\"like\"]');",
+  "  if (like) like.title = todayGoing ? 'Today: ' + payload.todayGoing + '. Shows ' + GOINGS.filter(function(g){ return Math.abs(g.rank - todayGoing.rank) <= 1; }).map(function(g){ return g.full; }).join(', ') : 'Today\\'s going is not known';",
+  "  function updateChips(){",
+  "    Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(group){",
+  "      var field = group.dataset.field;",
+  "      var pool = data.filter(function(r){ return passes(r, field); });",
+  "      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(chip){",
+  "        var val = chip.dataset.val, n = val ? pool.filter(function(r){ return MATCH[field](r, val); }).length : pool.length;",
+  "        chip.innerHTML = esc(chip.dataset.label) + (val ? ' <span class=\"n\">' + n + '</span>' : '');",
+  "        chip.classList.toggle('none', !n && !chip.classList.contains('on'));",
+  "      });",
+  "    });",
+  "    var any = !!q; for (var k in F) if (F[k]) any = true;",
+  "    document.getElementById('reset').hidden = !any;",
+  "  }",
   "  render();",
   "})();",
 ].join('\n');
