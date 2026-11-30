@@ -6,11 +6,9 @@
 #           publish (commit to main, which republishes the site)
 #   jumps   the same for jumps meetings, after flat has published
 #
-# Schedule: 09:07 Dublin time (GitHub's timezone key handles summer and
-# winter time), plus catch-ups at 10:07 and 11:07 in case GitHub drops a
-# run: it delays, and at busy times drops, scheduled runs, especially at
-# the start of the hour, hence :07. Races that already have a page are
-# skipped, so after a successful run the catch-ups find nothing to do.
+# Schedule: once a day at 09:07 Dublin time (GitHub's timezone key handles
+# summer and winter time). :07 because GitHub delays, and at busy times
+# drops, scheduled runs at the start of the hour.
 #
 # Run it by hand from the Actions tab ("Run workflow") for another date or
 # only some meetings. Races that already have a page are skipped. Winning
@@ -20,7 +18,7 @@ name: Race day
 
 on:
   schedule:
-    - cron: '7 9-11 * * *'   # 09:07 Irish time, plus catch-ups (see above)
+    - cron: '7 9 * * *'   # 09:07 Irish time
       timezone: Europe/Dublin
   workflow_dispatch:
     inputs:
