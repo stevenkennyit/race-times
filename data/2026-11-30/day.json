@@ -539,16 +539,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "mismatch",
+        "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T17:46:37.247Z",
-        "missing": [
-          "Our Amigo"
-        ],
+        "at": "2026-11-30T17:47:28.367Z",
+        "missing": [],
         "extra": [],
-        "note": "the official result differs from the analysed field",
-        "fieldChanged": true,
-        "text": "Field mismatch (the official result differs from the analysed field): not analysed Our Amigo"
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 2
     },

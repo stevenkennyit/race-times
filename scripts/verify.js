@@ -84,9 +84,11 @@ async function slResult(date, raceId) {
   const d = await slData(`/racing/results/${date}/x/${raceId}/x`);
   if (!d || !d.race || !(d.race.race_summary && d.race.race_summary.winning_time)) return null;
   const rides = d.race.rides || [];
+  // Everyone who started is RUNNER (fallers and pulled-up included); a horse
+  // withdrawn at the start is WITHDRAWN, a non-runner NONRUNNER.
   return {
-    ran: rides.filter((x) => x.ride_status !== 'NONRUNNER').map((x) => x.horse.name),
-    nonRunners: rides.filter((x) => x.ride_status === 'NONRUNNER').map((x) => x.horse.name),
+    ran: rides.filter((x) => x.ride_status === 'RUNNER').map((x) => x.horse.name),
+    nonRunners: rides.filter((x) => x.ride_status !== 'RUNNER').map((x) => x.horse.name),
   };
 }
 
