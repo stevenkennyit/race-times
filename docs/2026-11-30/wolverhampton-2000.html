@@ -242,7 +242,7 @@
       <span><strong>Wolverhampton</strong> · 2026-11-30 20:00</span>
       <span>1m 1f 104y · Standard · Class 6</span>
       <span>11 runners · <span class="nr">NR: Ten Sixty Six</span></span>
-      <span class="race-name">Midnite Built Different Handicap</span><span>58 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 15:14 UK)">✓ Field checked against IrishRacing · 30 Nov, 15:14</span></div>
+      <span class="race-name">Midnite Built Different Handicap</span><span>58 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 17:45 UK)">✓ Field checked against IrishRacing · 30 Nov, 17:45</span></div>
 
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
@@ -292,6 +292,7 @@
     <span class="chip-group-label">Distance</span>
     <span class="chips">
       <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="exact" title="Exactly today&#39;s trip (1m 1f 104y) or longer, to the yard">1m 1f 104y or further</span>
       <span class="chip" data-val="near" title="Within 2 furlongs of 1m 1f 104y">Near today ±2f</span>
       <span class="chip" data-val="f5">5-6f</span>
       <span class="chip" data-val="f7">7f-1m</span>
@@ -403,8 +404,9 @@
       return !!todayGoing && r.going_rank != null && Math.abs(r.going_rank - todayGoing.rank) <= 1;
     },
     distance: function(r, v){
-      if (v !== 'near') return r.dist_key === v;
       var y = r.distance_yards;
+      if (v === 'exact') return targetYards != null && typeof y === 'number' && y >= targetYards;
+      if (v !== 'near') return r.dist_key === v;
       return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);
     },
     position: function(r, v){

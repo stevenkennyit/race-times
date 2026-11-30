@@ -242,7 +242,7 @@
       <span><strong>Newbury</strong> · 2026-11-28 13:10</span>
       <span>2m 6f 93y · Good (Good to Soft in places) · Class 2</span>
       <span>17 runners · <span class="nr">NR: Barlovento</span></span>
-      <span class="race-name">Coral Sir Peter O&#39;Sullevan Memorial Handicap Chase (GBB Race)</span><span>102 past runs</span><span>Won in 5m 37.82s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (28 Nov, 21:50 UK)">✓ Field confirmed by result · 28 Nov, 21:50</span></div>
+      <span class="race-name">Coral Sir Peter O&#39;Sullevan Memorial Handicap Chase (GBB Race)</span><span>102 past runs</span><span>Won in 5m 37.82s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (30 Nov, 17:44 UK)">✓ Field confirmed by result · 30 Nov, 17:44</span></div>
 
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
@@ -292,6 +292,7 @@
     <span class="chip-group-label">Distance</span>
     <span class="chips">
       <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="exact" title="Exactly today&#39;s trip (2m 6f 93y) or longer, to the yard">2m 6f 93y or further</span>
       <span class="chip" data-val="near" title="Within 2 furlongs of 2m 6f 93y">Near today ±2f</span>
       <span class="chip" data-val="f5">5-6f</span>
       <span class="chip" data-val="f7">7f-1m</span>
@@ -403,8 +404,9 @@
       return !!todayGoing && r.going_rank != null && Math.abs(r.going_rank - todayGoing.rank) <= 1;
     },
     distance: function(r, v){
-      if (v !== 'near') return r.dist_key === v;
       var y = r.distance_yards;
+      if (v === 'exact') return targetYards != null && typeof y === 'number' && y >= targetYards;
+      if (v !== 'near') return r.dist_key === v;
       return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);
     },
     position: function(r, v){

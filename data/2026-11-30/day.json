@@ -34,8 +34,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 9,
-          "stage": "GOINGDOWN",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 41.23s"
         },
         {
           "id": 950926,
@@ -44,9 +44,9 @@
           "distance": "1m",
           "raceClass": "3",
           "handicap": false,
-          "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 7,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 43.22s"
         },
         {
           "id": 950927,
@@ -56,8 +56,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 40.02s"
         },
         {
           "id": 950928,
@@ -67,8 +67,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 41.06s"
         },
         {
           "id": 950929,
@@ -78,8 +78,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 6,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "2m 25.83s"
         },
         {
           "id": 950930,
@@ -89,7 +89,7 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 12,
-          "stage": "DORMANT",
+          "stage": "GOINGBEHIND",
           "winningTime": ""
         },
         {
@@ -116,8 +116,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 1.43s"
         },
         {
           "id": 950938,
@@ -127,8 +127,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 2.11s"
         },
         {
           "id": 950939,
@@ -138,8 +138,8 @@
           "raceClass": "5",
           "handicap": false,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 15.72s"
         },
         {
           "id": 950940,
@@ -275,8 +275,8 @@
           "raceClass": "5",
           "handicap": false,
           "declared": 7,
-          "stage": "PARADING",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 24.70s"
         }
       ]
     },
@@ -399,7 +399,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:17:36.146Z",
+        "at": "2026-11-30T17:44:48.520Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -434,7 +434,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:17:43.119Z",
+        "at": "2026-11-30T17:44:49.485Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -472,7 +472,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:17:07.446Z",
+        "at": "2026-11-30T17:44:50.424Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -507,7 +507,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:18:45.385Z",
+        "at": "2026-11-30T17:44:51.444Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -528,7 +528,7 @@
         "Our Amigo"
       ],
       "rows": 36,
-      "generated": "30 Nov 2026, 15:19",
+      "generated": "30 Nov 2026, 17:46",
       "field": [
         "Superstylin",
         "Away For The Night",
@@ -539,18 +539,16 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "mismatch",
+        "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:19:01.223Z",
-        "missing": [
-          "Our Amigo"
-        ],
+        "at": "2026-11-30T17:47:28.367Z",
+        "missing": [],
         "extra": [],
-        "note": "the official result differs from the analysed field",
-        "fieldChanged": true,
-        "text": "Field mismatch (the official result differs from the analysed field): not analysed Our Amigo"
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
       },
-      "reanalysed": 0
+      "reanalysed": 2
     },
     "950922": {
       "file": "plumpton-1520.html",
@@ -574,14 +572,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:18:03.657Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:44:53.435Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -617,7 +615,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:08:45.691Z",
+        "at": "2026-11-30T17:44:54.526Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -657,7 +655,7 @@
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-11-30T15:04:01.052Z",
+        "at": "2026-11-30T17:44:55.887Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -690,14 +688,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:03:48.067Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:44:57.473Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -708,9 +706,10 @@
       "time": "15:42",
       "distance": "1m",
       "name": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 2)",
-      "runners": 8,
+      "runners": 7,
       "nonRunners": [
-        "Onesmallstepforman"
+        "Onesmallstepforman",
+        "Final Impact"
       ],
       "rows": 4,
       "generated": "30 Nov 2026, 15:04",
@@ -726,14 +725,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:04:17.517Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:44:58.589Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -766,14 +765,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:04:44.228Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:44:59.710Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -803,14 +802,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:07:46.663Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:45:00.434Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -835,14 +834,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:05:21.779Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:45:01.363Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -875,7 +874,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:08:32.406Z",
+        "at": "2026-11-30T17:45:02.782Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -911,7 +910,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:19:51.600Z",
+        "at": "2026-11-30T17:45:04.636Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -947,7 +946,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:19:35.512Z",
+        "at": "2026-11-30T17:45:05.753Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -988,7 +987,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:22:11.825Z",
+        "at": "2026-11-30T17:45:06.974Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1020,7 +1019,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:20:50.758Z",
+        "at": "2026-11-30T17:45:07.909Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1061,7 +1060,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:22:35.145Z",
+        "at": "2026-11-30T17:45:08.743Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1095,7 +1094,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:22:39.425Z",
+        "at": "2026-11-30T17:45:09.902Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1132,7 +1131,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:22:32.178Z",
+        "at": "2026-11-30T17:45:10.699Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1168,14 +1167,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:11:10.979Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:45:11.460Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1203,14 +1202,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:11:07.222Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:45:12.629Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1240,7 +1239,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:11:31.264Z",
+        "at": "2026-11-30T17:45:13.652Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1276,7 +1275,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:13:30.652Z",
+        "at": "2026-11-30T17:45:14.528Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1309,7 +1308,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:12:16.692Z",
+        "at": "2026-11-30T17:45:15.363Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1349,7 +1348,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:14:05.438Z",
+        "at": "2026-11-30T17:45:16.340Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1388,7 +1387,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:14:43.029Z",
+        "at": "2026-11-30T17:45:17.513Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1428,7 +1427,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:16:04.326Z",
+        "at": "2026-11-30T17:45:18.654Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1467,7 +1466,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:10:06.715Z",
+        "at": "2026-11-30T17:45:19.673Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1503,7 +1502,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T15:19:30.539Z",
+        "at": "2026-11-30T17:45:20.275Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1539,14 +1538,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:10:12.642Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T17:45:21.055Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
