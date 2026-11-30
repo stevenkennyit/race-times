@@ -1,0 +1,887 @@
+{
+  "date": "2026-11-30",
+  "meetings": {
+    "Kempton": {
+      "going": "Standard to slow",
+      "races": [
+        {
+          "id": 950923,
+          "time": "14:12",
+          "name": "Try Unibet's New Racing Bet Builder Handicap",
+          "distance": "7f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 13,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 27.50s"
+        },
+        {
+          "id": 950924,
+          "time": "14:42",
+          "name": "Set Your Limits With Unibet EBF Fillies' Novice Stakes (GBB Race)",
+          "distance": "7f",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 14,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 27.48s"
+        },
+        {
+          "id": 950925,
+          "time": "15:12",
+          "name": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 1)",
+          "distance": "1m",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 9,
+          "stage": "GOINGDOWN",
+          "winningTime": ""
+        },
+        {
+          "id": 950926,
+          "time": "15:42",
+          "name": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 2)",
+          "distance": "1m",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950927,
+          "time": "16:15",
+          "name": "Bet 20 Pound Get 20 Pound With Unibet EBF Novice Stakes (GBB/GBBPlus Race)",
+          "distance": "1m",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 14,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950928,
+          "time": "16:45",
+          "name": "Unibet's New VAR Goal Guarantee Handicap",
+          "distance": "1m",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950929,
+          "time": "17:15",
+          "name": "Unibet More Extra Place Races Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+          "distance": "1m 2f 219y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950930,
+          "time": "17:45",
+          "name": "Try Unibet's New Smartview Racecards Handicap",
+          "distance": "6f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951727,
+          "time": "18:15",
+          "name": "Try Unibet's New Improved Acca Boosts Handicap",
+          "distance": "6f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Wolverhampton": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 951729,
+          "time": "16:30",
+          "name": "All-Weather Championship Is Back Nursery",
+          "distance": "5f 21y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950938,
+          "time": "17:00",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "5f 21y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950939,
+          "time": "17:30",
+          "name": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 1)",
+          "distance": "6f 20y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950940,
+          "time": "18:00",
+          "name": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 2)",
+          "distance": "6f 20y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950941,
+          "time": "18:30",
+          "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+          "distance": "6f 20y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950942,
+          "time": "19:00",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "distance": "2m 120y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950943,
+          "time": "19:30",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "distance": "1m 142y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950944,
+          "time": "20:00",
+          "name": "Midnite Built Different Handicap",
+          "distance": "1m 1f 104y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 950945,
+          "time": "20:30",
+          "name": "Midnite Aint Your Grandads Bookie Handicap",
+          "distance": "1m 1f 104y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "950923": {
+      "file": "kempton-1412.html",
+      "csv": "kempton-1412.csv",
+      "course": "Kempton",
+      "time": "14:12",
+      "distance": "7f",
+      "name": "Try Unibet's New Racing Bet Builder Handicap",
+      "runners": 13,
+      "nonRunners": [
+        "Seapearl"
+      ],
+      "rows": 78,
+      "generated": "30 Nov 2026, 15:08",
+      "field": [
+        "Wild Act",
+        "Based",
+        "Amazing Anita",
+        "Superstorm",
+        "Northern Tempest",
+        "Dusk Damsel",
+        "Anorah Unleashed",
+        "Telling Time",
+        "Aplaceinthesun",
+        "It's A Mugs Game",
+        "Savvi Row",
+        "Leia Antilles",
+        "Miss Ayala"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T15:08:45.691Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "950924": {
+      "file": "kempton-1442.html",
+      "csv": "kempton-1442.csv",
+      "course": "Kempton",
+      "time": "14:42",
+      "distance": "7f",
+      "name": "Set Your Limits With Unibet EBF Fillies' Novice Stakes (GBB Race)",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 8,
+      "generated": "30 Nov 2026, 15:04",
+      "field": [
+        "Coulin Rouge",
+        "Dalanijujo Clan",
+        "Drink Free",
+        "East Mouse",
+        "Fortis Fortuna",
+        "La Felicita",
+        "Marzad",
+        "Perpetually",
+        "Persian Touch",
+        "Starlight Music",
+        "Usaylah",
+        "Verve",
+        "Wise Times",
+        "Zo Zaal"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T15:04:01.052Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "950925": {
+      "file": "kempton-1512.html",
+      "csv": "kempton-1512.csv",
+      "course": "Kempton",
+      "time": "15:12",
+      "distance": "1m",
+      "name": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 1)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 7,
+      "generated": "30 Nov 2026, 15:03",
+      "field": [
+        "Imperial Soldier",
+        "Ivory Seraph",
+        "Jeffs On A Mission",
+        "St Jude Of Galilee",
+        "The Sergeon",
+        "Watchem",
+        "Carry You Home",
+        "Mr Rocco",
+        "Black Magician"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:03:48.067Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950926": {
+      "file": "kempton-1542.html",
+      "csv": "kempton-1542.csv",
+      "course": "Kempton",
+      "time": "15:42",
+      "distance": "1m",
+      "name": "Unibet Interactive 'Confined' Restricted Maiden Stakes (GBB/GBBPlus Race) (Div 2)",
+      "runners": 8,
+      "nonRunners": [
+        "Onesmallstepforman"
+      ],
+      "rows": 4,
+      "generated": "30 Nov 2026, 15:04",
+      "field": [
+        "Cracksdown",
+        "No Nay Forever",
+        "Southbound Again",
+        "Zeuster",
+        "Perfect Pairs",
+        "Rock Show",
+        "Final Impact",
+        "Perfect Echo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:04:17.517Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950927": {
+      "file": "kempton-1615.html",
+      "csv": "kempton-1615.csv",
+      "course": "Kempton",
+      "time": "16:15",
+      "distance": "1m",
+      "name": "Bet 20 Pound Get 20 Pound With Unibet EBF Novice Stakes (GBB/GBBPlus Race)",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 8,
+      "generated": "30 Nov 2026, 15:04",
+      "field": [
+        "Abrouq",
+        "Age Of Reason",
+        "Albion Beauty",
+        "Berkshire Tango",
+        "Champagne Poetry",
+        "Ever Since",
+        "Haunting",
+        "Highland Knight",
+        "Michaeleen",
+        "Spirit Of Gold",
+        "Strike Force Max",
+        "Sultan Of Swat",
+        "Synchronistic",
+        "To A Skylark"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:04:44.228Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950928": {
+      "file": "kempton-1645.html",
+      "csv": "kempton-1645.csv",
+      "course": "Kempton",
+      "time": "16:45",
+      "distance": "1m",
+      "name": "Unibet's New VAR Goal Guarantee Handicap",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "30 Nov 2026, 15:07",
+      "field": [
+        "Advancing",
+        "Tilted Kilt",
+        "Adamlyi",
+        "Crossbar",
+        "Dhahabi",
+        "Havana Touch",
+        "Gincident",
+        "Silca Bay",
+        "Metal Merchant",
+        "Thunderhoof",
+        "Uniting"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:07:46.663Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950929": {
+      "file": "kempton-1715.html",
+      "csv": "kempton-1715.csv",
+      "course": "Kempton",
+      "time": "17:15",
+      "distance": "1m 2f 219y",
+      "name": "Unibet More Extra Place Races Maiden Fillies' Stakes (GBB/GBBPlus Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 13,
+      "generated": "30 Nov 2026, 15:05",
+      "field": [
+        "Sister Cecilia",
+        "Abbey Bartlet",
+        "Bintnaseefa",
+        "Maneuver",
+        "Tempestra",
+        "Tutts Clump"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:05:21.779Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950930": {
+      "file": "kempton-1745.html",
+      "csv": "kempton-1745.csv",
+      "course": "Kempton",
+      "time": "17:45",
+      "distance": "6f",
+      "name": "Try Unibet's New Smartview Racecards Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 72,
+      "generated": "30 Nov 2026, 15:08",
+      "field": [
+        "Kiniro",
+        "Twilight Fun",
+        "Star Chorus",
+        "Tyger Bay",
+        "Back To Me",
+        "Em Four",
+        "From The Hip",
+        "Marlborough Place",
+        "Serenity Dream",
+        "Shihoku",
+        "Distant Rumble",
+        "Amazonian Dream"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:08:32.406Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950938": {
+      "file": "wolverhampton-1700.html",
+      "csv": "wolverhampton-1700.csv",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "distance": "5f 21y",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 10,
+      "nonRunners": [
+        "Outer Edge"
+      ],
+      "rows": 60,
+      "generated": "30 Nov 2026, 15:11",
+      "field": [
+        "Neptune Legend",
+        "Gustav Graves",
+        "Kiss Don't Tell",
+        "Basholo",
+        "Crypto Quest",
+        "Just Dreaming",
+        "Black Cab",
+        "Powernap",
+        "Kipp Kelly",
+        "Alafdhal"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:11:10.979Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950939": {
+      "file": "wolverhampton-1730.html",
+      "csv": "wolverhampton-1730.csv",
+      "course": "Wolverhampton",
+      "time": "17:30",
+      "distance": "6f 20y",
+      "name": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 1)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 13,
+      "generated": "30 Nov 2026, 15:11",
+      "field": [
+        "Issy's Gift",
+        "Maktoo",
+        "Seasail",
+        "Terry O",
+        "Amorance",
+        "Heavenly",
+        "Lady Skipworth",
+        "Mischievous Angel",
+        "Queen Bee For You"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:11:07.222Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950940": {
+      "file": "wolverhampton-1800.html",
+      "csv": "wolverhampton-1800.csv",
+      "course": "Wolverhampton",
+      "time": "18:00",
+      "distance": "6f 20y",
+      "name": "Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 2)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "30 Nov 2026, 15:11",
+      "field": [
+        "Don't Tempt Harry",
+        "Platinum Force",
+        "Banter Inn Court",
+        "The Rusty Roleex",
+        "Donna Rumma",
+        "Massa Go Go",
+        "Miss Roxie Hart",
+        "Milkin It",
+        "Sassaturra"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:11:31.264Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950941": {
+      "file": "wolverhampton-1830.html",
+      "csv": "wolverhampton-1830.csv",
+      "course": "Wolverhampton",
+      "time": "18:30",
+      "distance": "6f 20y",
+      "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 59,
+      "generated": "30 Nov 2026, 15:13",
+      "field": [
+        "Bami",
+        "Dream Vega",
+        "Moonlight Mirage",
+        "Izzy Fast",
+        "Woolisle",
+        "Addarella",
+        "Fair Y Isle",
+        "Bear Rock",
+        "Overbudget",
+        "Slot"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:13:30.652Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950942": {
+      "file": "wolverhampton-1900.html",
+      "csv": "wolverhampton-1900.csv",
+      "course": "Wolverhampton",
+      "time": "19:00",
+      "distance": "2m 120y",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Gemmari"
+      ],
+      "rows": 29,
+      "generated": "30 Nov 2026, 15:12",
+      "field": [
+        "Beauld As Brass",
+        "Highwind",
+        "Without Compromise",
+        "Affettuoso",
+        "Hello Friend"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:12:16.692Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950943": {
+      "file": "wolverhampton-1930.html",
+      "csv": "wolverhampton-1930.csv",
+      "course": "Wolverhampton",
+      "time": "19:30",
+      "distance": "1m 142y",
+      "name": "AWC Season 14 Has Begun Handicap",
+      "runners": 12,
+      "nonRunners": [
+        "Big Alex Walmsley"
+      ],
+      "rows": 72,
+      "generated": "30 Nov 2026, 15:14",
+      "field": [
+        "Borderline Madness",
+        "Merapi",
+        "Teggy Lasso",
+        "Cloch Nua",
+        "Mythical Isle",
+        "Beaming Light",
+        "King David",
+        "Mbappe",
+        "Cy Twombly",
+        "Knightmare",
+        "Rogue Officer",
+        "Mooretown Lad"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:14:05.438Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950944": {
+      "file": "wolverhampton-2000.html",
+      "csv": "wolverhampton-2000.csv",
+      "course": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 1f 104y",
+      "name": "Midnite Built Different Handicap",
+      "runners": 11,
+      "nonRunners": [
+        "Ten Sixty Six"
+      ],
+      "rows": 58,
+      "generated": "30 Nov 2026, 15:14",
+      "field": [
+        "Gallant Pioneer",
+        "Musashi",
+        "Katalyst",
+        "Clarissa Eclipse",
+        "Carwyn",
+        "Marveling",
+        "Parole Officer",
+        "Ragaire",
+        "Fenay Bridge",
+        "Coilltedudeisback",
+        "Miss Gold"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:14:43.029Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "950945": {
+      "file": "wolverhampton-2030.html",
+      "csv": "wolverhampton-2030.csv",
+      "course": "Wolverhampton",
+      "time": "20:30",
+      "distance": "1m 1f 104y",
+      "name": "Midnite Aint Your Grandads Bookie Handicap",
+      "runners": 12,
+      "nonRunners": [
+        "Montpellier Green"
+      ],
+      "rows": 72,
+      "generated": "30 Nov 2026, 15:16",
+      "field": [
+        "Squiffy",
+        "Fozzy Osbourne",
+        "Louie The Legend",
+        "Moon Over The Sea",
+        "Man Is King",
+        "Celebrating Ethel",
+        "Arlecchino's Rex",
+        "City Escape",
+        "Six Blue",
+        "Gert Lush",
+        "Private Officer",
+        "Shielas Well"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:16:04.326Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951727": {
+      "file": "kempton-1815.html",
+      "csv": "kempton-1815.csv",
+      "course": "Kempton",
+      "time": "18:15",
+      "distance": "6f",
+      "name": "Try Unibet's New Improved Acca Boosts Handicap",
+      "runners": 10,
+      "nonRunners": [
+        "Holbache",
+        "Iconic Times"
+      ],
+      "rows": 60,
+      "generated": "30 Nov 2026, 15:10",
+      "field": [
+        "Generous Rascal",
+        "Macarone",
+        "Gelato",
+        "Early Release",
+        "Pedros Dream",
+        "Royal Jet",
+        "Fresh Fade",
+        "Preferred",
+        "Staniel Cay",
+        "Tactical Plan"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:10:06.715Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951729": {
+      "file": "wolverhampton-1630.html",
+      "csv": "wolverhampton-1630.csv",
+      "course": "Wolverhampton",
+      "time": "16:30",
+      "distance": "5f 21y",
+      "name": "All-Weather Championship Is Back Nursery",
+      "runners": 10,
+      "nonRunners": [
+        "Calef"
+      ],
+      "rows": 49,
+      "generated": "30 Nov 2026, 15:10",
+      "field": [
+        "Cavan Lady",
+        "Red Tail",
+        "Cosmocrat",
+        "Glamorous Wild",
+        "Crystal Kraken",
+        "Time And Effort",
+        "Ricky's Rocket",
+        "C'est Lui",
+        "Justice Time",
+        "Black Cuillin"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-11-30T15:10:12.642Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    }
+  }
+}
