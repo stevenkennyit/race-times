@@ -6,13 +6,11 @@
 #           publish (commit to main, which republishes the site)
 #   jumps   the same for jumps meetings, after flat has published
 #
-# Schedule: GitHub delays, and at busy times drops, scheduled runs at the
-# start of the hour (the 9am run on 29 Nov never ran), so these run at :07.
-# The schedule is UTC only and 9am in Ireland is 09:00 UTC in winter but
-# 08:00 UTC in summer, so it fires every hour 08:07-11:07 UTC and a run
-# only goes ahead once it is 9am or later in Dublin. The later ones are
-# catch-ups in case a run is dropped: races that already have a page are
-# skipped, so after a successful run they find nothing to do.
+# Schedule: 09:07 Dublin time (GitHub's timezone key handles summer and
+# winter time), plus catch-ups at 10:07 and 11:07 in case GitHub drops a
+# run: it delays, and at busy times drops, scheduled runs, especially at
+# the start of the hour, hence :07. Races that already have a page are
+# skipped, so after a successful run the catch-ups find nothing to do.
 #
 # Run it by hand from the Actions tab ("Run workflow") for another date or
 # only some meetings. Races that already have a page are skipped. Winning
@@ -22,7 +20,8 @@ name: Race day
 
 on:
   schedule:
-    - cron: '7 8-11 * * *'   # 09:07 Irish time, plus catch-ups (see above)
+    - cron: '7 9-11 * * *'   # 09:07 Irish time, plus catch-ups (see above)
+      timezone: Europe/Dublin
   workflow_dispatch:
     inputs:
       date:
@@ -69,21 +68,10 @@ jobs:
       - name: Find today's races
         id: plan
         env:
-          EVENT: ${{ github.event_name }}
           DAY: ${{ inputs.date }}
           COURSES: ${{ inputs.courses }}
           MAX: ${{ inputs.max_races }}
         run: |
-          if [ "$EVENT" = schedule ]; then
-            # Scheduled runs go ahead from 9am Dublin time (the 08:07 UTC
-            # run is 08:07 in Irish winter). Catch-ups skip finished races.
-            if [ "$(TZ=Europe/Dublin date +%-H)" -lt 9 ]; then
-              echo "Before 9am in Ireland; nothing to do."
-              echo "flat_count=0" >> "$GITHUB_OUTPUT"
-              echo "jumps_count=0" >> "$GITHUB_OUTPUT"
-              exit 0
-            fi
-          fi
           set -- "${DAY:-today}" --json
           [ -n "$COURSES" ] && set -- "$@" --courses "$COURSES"
           node scripts/day.js "$@" > plan.json
