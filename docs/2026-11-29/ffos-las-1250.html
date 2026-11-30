@@ -242,7 +242,7 @@
       <span><strong>Ffos Las</strong> · 2026-11-29 12:50</span>
       <span>1m 7f 182y · Good to Soft · Class 4</span>
       <span>15 runners · <span class="nr">NR: Megatothemax</span></span>
-      <span class="race-name">Barry Murphy Racing Mares&#39; Novices&#39; Hurdle (GBB Race)</span><span>32 past runs</span><span>Won in 3m 53.19s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (29 Nov, 19:13 UK)">✓ Field confirmed by result · 29 Nov, 19:13</span></div>
+      <span class="race-name">Barry Murphy Racing Mares&#39; Novices&#39; Hurdle (GBB Race)</span><span>32 past runs</span><span>Won in 3m 53.19s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (30 Nov, 17:44 UK)">✓ Field confirmed by result · 30 Nov, 17:44</span></div>
 
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
@@ -292,6 +292,7 @@
     <span class="chip-group-label">Distance</span>
     <span class="chips">
       <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="exact" title="Exactly today&#39;s trip (1m 7f 182y) or longer, to the yard">1m 7f 182y or further</span>
       <span class="chip" data-val="near" title="Within 2 furlongs of 1m 7f 182y">Near today ±2f</span>
       <span class="chip" data-val="f5">5-6f</span>
       <span class="chip" data-val="f7">7f-1m</span>
@@ -403,8 +404,9 @@
       return !!todayGoing && r.going_rank != null && Math.abs(r.going_rank - todayGoing.rank) <= 1;
     },
     distance: function(r, v){
-      if (v !== 'near') return r.dist_key === v;
       var y = r.distance_yards;
+      if (v === 'exact') return targetYards != null && typeof y === 'number' && y >= targetYards;
+      if (v !== 'near') return r.dist_key === v;
       return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);
     },
     position: function(r, v){
