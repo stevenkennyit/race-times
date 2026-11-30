@@ -294,7 +294,7 @@ function filterBar(ctx) {
 ${chipGroup('race_type', 'Code', [['F', 'Flat'], ['H', 'Hurdle'], ['C', 'Chase'], ['B', 'Bumper']])}
 ${chipGroup('going', 'Going', (ctx ? [['like', 'Like today', '']] : []).concat(GOINGS.map((g) => [g.k, g.label, g.full])))}
 ${chipGroup('distance', 'Distance', (ctx ? [
-  ['exact', 'Exact ' + ctx.distance, 'Same trip as today (' + ctx.distance + '), to the yard'],
+  ['exact', ctx.distance + ' or further', 'Exactly today\'s trip (' + ctx.distance + ') or longer, to the yard'],
   ['near', 'Near today ±2f', 'Within 2 furlongs of ' + ctx.distance],
 ] : []).concat(DIST_BANDS.map((b) => [b.k, b.label])))}
 ${chipGroup('position', 'Result', [['won', 'Won'], ['placed', 'Placed 1-3'], ['top6', 'Top 6'], ['dnf', 'DNF']])}
@@ -620,7 +620,7 @@ const CLIENT_JS = [
   "    },",
   "    distance: function(r, v){",
   "      var y = r.distance_yards;",
-  "      if (v === 'exact') return targetYards != null && y === targetYards;",
+  "      if (v === 'exact') return targetYards != null && typeof y === 'number' && y >= targetYards;",
   "      if (v !== 'near') return r.dist_key === v;",   // 2f = 440 yards
   "      return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);",
   "    },",
