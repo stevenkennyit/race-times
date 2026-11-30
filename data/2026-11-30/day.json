@@ -34,8 +34,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 9,
-          "stage": "GOINGDOWN",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 41.23s"
         },
         {
           "id": 950926,
@@ -275,7 +275,7 @@
           "raceClass": "5",
           "handicap": false,
           "declared": 7,
-          "stage": "PARADING",
+          "stage": "ATTHEPOST",
           "winningTime": ""
         }
       ]
@@ -528,7 +528,7 @@
         "Our Amigo"
       ],
       "rows": 36,
-      "generated": "30 Nov 2026, 15:19",
+      "generated": "30 Nov 2026, 15:24",
       "field": [
         "Superstylin",
         "Away For The Night",
@@ -541,7 +541,7 @@
       "verify": {
         "status": "mismatch",
         "source": "result",
-        "at": "2026-11-30T15:19:01.223Z",
+        "at": "2026-11-30T15:24:38.949Z",
         "missing": [
           "Our Amigo"
         ],
@@ -550,7 +550,7 @@
         "fieldChanged": true,
         "text": "Field mismatch (the official result differs from the analysed field): not analysed Our Amigo"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "950922": {
       "file": "plumpton-1520.html",
@@ -690,14 +690,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T15:03:48.067Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-11-30T15:24:40.452Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
