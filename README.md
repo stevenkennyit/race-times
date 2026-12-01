@@ -18,9 +18,13 @@ scripts/
   sl-site.js     rebuilds docs/index.html and docs/<date>/index.html
   sl.js          racecards, results, profiles on the command line
   serve.js       local preview of docs/ at http://localhost:8765/
+  results-archive.js  UK & IRE flat results, one CSV per day, into archive/
+  course-stats.js     course insights for a race page, from archive/
 data/<date>/
   <course>-<HHMM>.csv   one CSV per analysed race (opens in Excel)
   day.json              the day's meetings, race lists, analysed races
+archive/<year>/<date>.csv  every UK & IRE flat runner that day: draw,
+                        finishing position, beaten lengths, SP, early position
 docs/                   the published site (generated; don't hand-edit)
   index.html            home: every race day, newest first
   <date>/index.html     race day: each meeting's races, linked when analysed
@@ -97,6 +101,37 @@ node scripts/day.js today                                # all UK & IRE races, f
 node scripts/day.js 2026-11-29 --courses "Carlisle,Fairyhouse"
 node scripts/day.js today --refresh                      # field checks + winning times
 node scripts/verify.js 2026-11-29:950796                 # check one race's field
+```
+
+## Course insights
+
+Each race page opens with a "Course insights" panel, worked out from every
+UK & Irish flat race in `archive/` over the same course, surface
+(all-weather or turf) and trip (within 15 yards), before the race date:
+
+- **Draw**: the field split into thirds by stall (counting only the stalls
+  in use, so non-runners don't shift anyone), with win and top-3 rates
+  against each third's fair share, a stall-by-stall chart from races of a
+  similar size, and where today's runners are drawn.
+- **Pace**: how often horses that led, raced prominently, in mid-division
+  or at the rear won, against the same trip at every other course (early
+  position is read from the in-running comment).
+- **Winning times**: the median and fastest winning time on today's going,
+  and the median for today's class.
+- **Today's runners here**: each runner's earlier runs over the course and
+  trip.
+
+Each verdict is labelled by how likely it is to be more than chance:
+strong, clear or weak evidence, or nothing notable. Jumps races have no
+panel (no stalls, and the archive is flat only).
+
+**Results archive** (`.github/workflows/archive.yml`), daily at 07:37 Irish
+time, archives the last four days (days already archived are skipped).
+Locally:
+
+```bash
+node scripts/results-archive.js 2024-12-01 2026-11-30   # backfill a range
+node scripts/results-archive.js recent                  # the last four days
 ```
 
 ## Publishing (GitHub Pages)

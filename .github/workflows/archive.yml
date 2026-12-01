@@ -1,0 +1,49 @@
+# Keep the flat results archive (archive/<year>/<date>.csv) up to date for
+# the course insights on race pages (scripts/course-stats.js).
+#
+# Daily at 07:37 Irish time, before the race-day run: archives the last four
+# days (scripts/results-archive.js recent). Days already archived are
+# skipped, so the extra days only catch up after a missed or failed run.
+#
+# Run it by hand with a date range to backfill, e.g. 2024-12-01 2025-11-30.
+
+name: Results archive
+
+on:
+  schedule:
+    - cron: '37 7 * * *'   # 07:37 Irish time
+      timezone: Europe/Dublin
+  workflow_dispatch:
+    inputs:
+      range:
+        description: 'FROM TO (YYYY-MM-DD YYYY-MM-DD), one date, or blank for the last four days'
+        required: false
+
+permissions:
+  contents: write
+
+# Shared with race-day.yml and results.yml so only one workflow writes to main at a time.
+concurrency:
+  group: race-site
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Archive results
+        env:
+          RANGE: ${{ inputs.range }}
+        run: |
+          # RANGE is split into dates on purpose (unquoted).
+          node scripts/results-archive.js ${RANGE:-recent}
+      - name: Commit and push
+        run: |
+          bash scripts/ci-commit.sh "Results archive: ${{ inputs.range || 'last four days' }}"
