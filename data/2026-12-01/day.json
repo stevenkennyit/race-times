@@ -116,8 +116,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 12,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 49.39s"
         },
         {
           "id": 951103,
@@ -126,9 +126,9 @@
           "distance": "6f 20y",
           "raceClass": "6",
           "handicap": true,
-          "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 10,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 15.14s"
         },
         {
           "id": 951104,
@@ -138,7 +138,7 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 7,
-          "stage": "DORMANT",
+          "stage": "RESULT",
           "winningTime": ""
         },
         {
@@ -159,7 +159,7 @@
           "distance": "7f 36y",
           "raceClass": "6",
           "handicap": true,
-          "declared": 10,
+          "declared": 9,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -170,7 +170,7 @@
           "distance": "7f 36y",
           "raceClass": "6",
           "handicap": true,
-          "declared": 10,
+          "declared": 9,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -181,7 +181,7 @@
           "distance": "7f 36y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 12,
+          "declared": 11,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -192,7 +192,7 @@
           "distance": "1m 1f 104y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 8,
+          "declared": 7,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -940,12 +940,15 @@
       "time": "16:45",
       "distance": "6f 20y",
       "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Nursery",
-      "runners": 13,
-      "nonRunners": [],
-      "rows": 71,
-      "generated": "30 Nov 2026, 22:00",
-      "field": [
+      "runners": 10,
+      "nonRunners": [
         "Cavan Lady",
+        "Ricky's Rocket",
+        "Adelaides Turn"
+      ],
+      "rows": 56,
+      "generated": "1 Dec 2026, 17:09",
+      "field": [
         "Sue's Last Chance",
         "Bearly Blue",
         "Uncle Zello",
@@ -955,20 +958,18 @@
         "Pride's Queen",
         "Ten Of Clubs",
         "Profitability",
-        "Carrow Road",
-        "Ricky's Rocket",
-        "Adelaides Turn"
+        "Carrow Road"
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T22:00:04.218Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T17:09:44.936Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -982,7 +983,7 @@
       "runners": 7,
       "nonRunners": [],
       "rows": 9,
-      "generated": "30 Nov 2026, 21:59",
+      "generated": "1 Dec 2026, 17:10",
       "field": [
         "Magic Metallurgy",
         "Always Sunny",
@@ -996,7 +997,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T21:59:10.145Z",
+        "at": "2026-12-01T17:10:20.197Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1015,7 +1016,7 @@
       "runners": 8,
       "nonRunners": [],
       "rows": 8,
-      "generated": "30 Nov 2026, 21:59",
+      "generated": "1 Dec 2026, 17:10",
       "field": [
         "Bexley",
         "Bronze Cascade",
@@ -1030,7 +1031,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T21:59:37.492Z",
+        "at": "2026-12-01T17:10:44.832Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1051,7 +1052,7 @@
         "My Boy Harry"
       ],
       "rows": 54,
-      "generated": "30 Nov 2026, 22:01",
+      "generated": "1 Dec 2026, 17:13",
       "field": [
         "Way To Dubai",
         "Lessay",
@@ -1065,16 +1066,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "mismatch",
+        "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T22:01:59.965Z",
-        "missing": [
-          "My Boy Harry (GB)"
-        ],
+        "at": "2026-12-01T17:13:06.687Z",
+        "missing": [],
         "extra": [],
-        "note": "IrishRacing disagrees with Sporting Life",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field mismatch (IrishRacing disagrees with Sporting Life): not analysed My Boy Harry (GB)"
+        "text": "Field checked against IrishRacing"
       },
       "reanalysed": 0
     },
@@ -1085,10 +1084,12 @@
       "time": "18:45",
       "distance": "7f 36y",
       "name": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
-      "runners": 10,
-      "nonRunners": [],
-      "rows": 60,
-      "generated": "30 Nov 2026, 22:02",
+      "runners": 9,
+      "nonRunners": [
+        "Conquest Of Power"
+      ],
+      "rows": 54,
+      "generated": "1 Dec 2026, 17:15",
       "field": [
         "Midnight's Dream",
         "The Caribbean",
@@ -1098,14 +1099,13 @@
         "Havana Halo",
         "Sanditon",
         "Fulford Cross",
-        "Mister Sky Blue",
-        "Conquest Of Power"
+        "Mister Sky Blue"
       ],
       "fieldRecorded": true,
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T22:02:14.254Z",
+        "at": "2026-12-01T17:15:30.027Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1126,7 +1126,7 @@
         "Documenting"
       ],
       "rows": 66,
-      "generated": "30 Nov 2026, 22:02",
+      "generated": "1 Dec 2026, 17:18",
       "field": [
         "Warm Spell",
         "Dragon Leader",
@@ -1142,16 +1142,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "mismatch",
+        "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T22:02:47.582Z",
-        "missing": [
-          "Documenting (GB)"
-        ],
+        "at": "2026-12-01T17:18:29.026Z",
+        "missing": [],
         "extra": [],
-        "note": "IrishRacing disagrees with Sporting Life",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field mismatch (IrishRacing disagrees with Sporting Life): not analysed Documenting (GB)"
+        "text": "Field checked against IrishRacing"
       },
       "reanalysed": 0
     },
@@ -1162,17 +1160,18 @@
       "time": "19:45",
       "distance": "1m 1f 104y",
       "name": "Make The Move To Midnite Handicap",
-      "runners": 8,
-      "nonRunners": [],
-      "rows": 48,
-      "generated": "30 Nov 2026, 22:03",
+      "runners": 7,
+      "nonRunners": [
+        "Kaaranah"
+      ],
+      "rows": 42,
+      "generated": "1 Dec 2026, 17:20",
       "field": [
         "Zryan",
         "The Sweet Escape",
         "Silent City",
         "Great Blasket",
         "Sea Founder",
-        "Kaaranah",
         "The Anthony Gover",
         "Variety Act"
       ],
@@ -1180,7 +1179,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T22:03:46.821Z",
+        "at": "2026-12-01T17:20:10.498Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1199,7 +1198,7 @@
       "runners": 7,
       "nonRunners": [],
       "rows": 42,
-      "generated": "30 Nov 2026, 22:03",
+      "generated": "1 Dec 2026, 17:22",
       "field": [
         "Nolton Cross",
         "Lyric",
@@ -1213,7 +1212,7 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-11-30T22:03:48.646Z",
+        "at": "2026-12-01T17:22:00.050Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1858,7 +1857,7 @@
       "runners": 12,
       "nonRunners": [],
       "rows": 72,
-      "generated": "30 Nov 2026, 21:59",
+      "generated": "1 Dec 2026, 17:07",
       "field": [
         "Captain Parma",
         "Bajan Bandit",
@@ -1875,14 +1874,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-11-30T21:59:30.220Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T17:07:29.730Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
