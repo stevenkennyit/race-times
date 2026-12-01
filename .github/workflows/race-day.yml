@@ -20,8 +20,6 @@ on:
   schedule:
     - cron: '7 9 * * *'   # 09:07 Irish time
       timezone: Europe/Dublin
-    - cron: '33 14 1 12 *'   # TEMPORARY: one-off schedule test, 14:33 on 1 Dec; remove after
-      timezone: Europe/Dublin
   workflow_dispatch:
     inputs:
       date:
