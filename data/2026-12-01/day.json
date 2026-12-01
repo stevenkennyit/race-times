@@ -208,9 +208,456 @@
           "winningTime": ""
         }
       ]
+    },
+    "Sedgefield": {
+      "going": "Good-good to firm in places",
+      "races": [
+        {
+          "id": 951089,
+          "time": "12:30",
+          "name": "Roxyfet Sports Lounge For Private Hire Maiden Hurdle (GBB Race)",
+          "distance": "2m 3f 188y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 58.57s"
+        },
+        {
+          "id": 951090,
+          "time": "13:00",
+          "name": "Mowden Park RFC Maiden Hurdle (GBB Race)",
+          "distance": "2m 178y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 4,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 10.19s"
+        },
+        {
+          "id": 951091,
+          "time": "13:30",
+          "name": "Winning Connections Conference Hire Novices' Handicap Chase",
+          "distance": "2m 5f 28y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 35.10s"
+        },
+        {
+          "id": 951092,
+          "time": "14:00",
+          "name": "Sedgefield Racecourse For Outdoor Events Handicap Chase",
+          "distance": "3m 2f 59y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "WEIGHEDIN",
+          "winningTime": "7m 11.33s"
+        },
+        {
+          "id": 951093,
+          "time": "14:35",
+          "name": "Fairlight Studios Cafe At Sedgefield Racecourse Handicap Hurdle",
+          "distance": "2m 178y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 7.63s"
+        },
+        {
+          "id": 951094,
+          "time": "15:10",
+          "name": "MW Civils And Groundworks Open NH Flat Race (GBB Race)",
+          "distance": "2m 178y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 5,
+          "stage": "PARADING",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Southwell": {
+      "going": "Good-good to soft in places",
+      "races": [
+        {
+          "id": 951111,
+          "time": "12:10",
+          "name": "Southwell Racecourse New Years Day Racing Handicap Chase (GBB Race)",
+          "distance": "2m 4f 88y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 27.88s"
+        },
+        {
+          "id": 951112,
+          "time": "12:40",
+          "name": "Celebrate At Southwell Racecourse Handicap Chase",
+          "distance": "1m 7f 182y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 16.79s"
+        },
+        {
+          "id": 951113,
+          "time": "13:10",
+          "name": "MHA Baker Tilly Handicap Chase (GBB Race)",
+          "distance": "3m 60y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 40.98s"
+        },
+        {
+          "id": 951114,
+          "time": "13:40",
+          "name": "Book The Bistro In Seasons Restaurant NH Flat Race (Conditional/Amateur) (GBB Race)",
+          "distance": "1m 7f 182y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 9,
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 56.98s"
+        },
+        {
+          "id": 951115,
+          "time": "14:15",
+          "name": "Dance Through The Decades Christmas Parties Maiden Hurdle (GBB Race)",
+          "distance": "1m 7f 182y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 13,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 4.52s"
+        },
+        {
+          "id": 951116,
+          "time": "14:50",
+          "name": "Festive Fixtures At Southwell Racecourse Handicap Hurdle",
+          "distance": "3m 60y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 31.09s"
+        },
+        {
+          "id": 951117,
+          "time": "15:25",
+          "name": "Christmas Jumper Day Sunday 13th December Handicap Hurdle",
+          "distance": "2m 4f 88y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Clonmel": {
+      "going": "Hurdle: yielding to soft; chase: soft",
+      "races": [
+        {
+          "id": 951817,
+          "time": "11:50",
+          "name": "Adare Manor Opportunity Maiden Hurdle",
+          "distance": "2m 102y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 14,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 11.10s"
+        },
+        {
+          "id": 951318,
+          "time": "12:20",
+          "name": "Clonmel Racecourse Supporters Club Only 100 To Join Handicap Hurdle (0-100)",
+          "distance": "2m 102y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 16,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 10.60s"
+        },
+        {
+          "id": 951319,
+          "time": "12:50",
+          "name": "Jim Strang & Sons Kilsheelan (Peugeot) Hurdle",
+          "distance": "2m 6f",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 6,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 52.00s"
+        },
+        {
+          "id": 951320,
+          "time": "13:20",
+          "name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+          "distance": "2m 3f 60y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 18,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 2.00s"
+        },
+        {
+          "id": 951321,
+          "time": "13:50",
+          "name": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 1)",
+          "distance": "2m 3f 60y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 15,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 17.30s"
+        },
+        {
+          "id": 951322,
+          "time": "14:25",
+          "name": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 2)",
+          "distance": "2m 3f 60y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 16,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 9.70s"
+        },
+        {
+          "id": 951323,
+          "time": "15:00",
+          "name": "Next Race Meeting January 7th Novice Handicap Chase",
+          "distance": "2m 2f 48y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 14,
+          "stage": "OFF",
+          "winningTime": ""
+        },
+        {
+          "id": 951324,
+          "time": "15:35",
+          "name": "William Hill Challenge Series Beginners Chase",
+          "distance": "2m 61y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 15,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "951089": {
+      "file": "sedgefield-1230.html",
+      "csv": "sedgefield-1230.csv",
+      "course": "Sedgefield",
+      "time": "12:30",
+      "distance": "2m 3f 188y",
+      "name": "Roxyfet Sports Lounge For Private Hire Maiden Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 23,
+      "generated": "1 Dec 2026, 15:01",
+      "field": [
+        "Carthusian",
+        "Doagh",
+        "Mhordart",
+        "Yashin",
+        "Elated"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:01:38.039Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951090": {
+      "file": "sedgefield-1300.html",
+      "csv": "sedgefield-1300.csv",
+      "course": "Sedgefield",
+      "time": "13:00",
+      "distance": "2m 178y",
+      "name": "Mowden Park RFC Maiden Hurdle (GBB Race)",
+      "runners": 4,
+      "nonRunners": [
+        "Pedro The Poet"
+      ],
+      "rows": 16,
+      "generated": "1 Dec 2026, 15:01",
+      "field": [
+        "Brosna Town",
+        "Marlena's Prince",
+        "Midday Rendezvous",
+        "Wicklow Way"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:01:26.419Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951091": {
+      "file": "sedgefield-1330.html",
+      "csv": "sedgefield-1330.csv",
+      "course": "Sedgefield",
+      "time": "13:30",
+      "distance": "2m 5f 28y",
+      "name": "Winning Connections Conference Hire Novices' Handicap Chase",
+      "runners": 7,
+      "nonRunners": [
+        "Diaduit Buachaill"
+      ],
+      "rows": 41,
+      "generated": "1 Dec 2026, 15:02",
+      "field": [
+        "Double Indemnity",
+        "Alidam",
+        "Knacker Trapper",
+        "Ms Cindy Kate",
+        "Kaviar Wood",
+        "Brave Move",
+        "Bahtiyar"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:02:05.459Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951092": {
+      "file": "sedgefield-1400.html",
+      "csv": "sedgefield-1400.csv",
+      "course": "Sedgefield",
+      "time": "14:00",
+      "distance": "3m 2f 59y",
+      "name": "Sedgefield Racecourse For Outdoor Events Handicap Chase",
+      "runners": 6,
+      "nonRunners": [
+        "Stay Hopeful"
+      ],
+      "rows": 33,
+      "generated": "1 Dec 2026, 15:02",
+      "field": [
+        "Always Busy",
+        "Flashy Boy",
+        "Walkinthewoods",
+        "C'mon So",
+        "Wings Of Arion",
+        "Caballo Diablo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:02:42.026Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951093": {
+      "file": "sedgefield-1435.html",
+      "csv": "sedgefield-1435.csv",
+      "course": "Sedgefield",
+      "time": "14:35",
+      "distance": "2m 178y",
+      "name": "Fairlight Studios Cafe At Sedgefield Racecourse Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [
+        "Berry Edge"
+      ],
+      "rows": 48,
+      "generated": "1 Dec 2026, 15:02",
+      "field": [
+        "Lights Go Down",
+        "Character Testing",
+        "Zamond",
+        "Expert Analysis",
+        "Langton Wold",
+        "Natural Ability",
+        "Clean Getaway",
+        "Ribble River"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:02:56.857Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951094": {
+      "file": "sedgefield-1510.html",
+      "csv": "sedgefield-1510.csv",
+      "course": "Sedgefield",
+      "time": "15:10",
+      "distance": "2m 178y",
+      "name": "MW Civils And Groundworks Open NH Flat Race (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Qualitymerchandise"
+      ],
+      "rows": 0,
+      "generated": "1 Dec 2026, 15:02",
+      "field": [
+        "Dan Dared",
+        "Danger House",
+        "Matteo Nonantais",
+        "Mere Scutcheon",
+        "Move The Line"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-01T15:02:21.885Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951095": {
       "file": "kempton-1409.html",
       "csv": "kempton-1409.csv",
@@ -772,6 +1219,594 @@
         "note": "",
         "fieldChanged": false,
         "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951111": {
+      "file": "southwell-1210.html",
+      "csv": "southwell-1210.csv",
+      "course": "Southwell",
+      "time": "12:10",
+      "distance": "2m 4f 88y",
+      "name": "Southwell Racecourse New Years Day Racing Handicap Chase (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 47,
+      "generated": "1 Dec 2026, 15:04",
+      "field": [
+        "Irandando Has",
+        "Guchen",
+        "Buckna",
+        "Lounge Lizard",
+        "William Cody",
+        "Jus De Citron",
+        "Ballymackie",
+        "Nice One Eric"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:04:07.653Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951112": {
+      "file": "southwell-1240.html",
+      "csv": "southwell-1240.csv",
+      "course": "Southwell",
+      "time": "12:40",
+      "distance": "1m 7f 182y",
+      "name": "Celebrate At Southwell Racecourse Handicap Chase",
+      "runners": 7,
+      "nonRunners": [
+        "Mary",
+        "Getaway Jewel"
+      ],
+      "rows": 42,
+      "generated": "1 Dec 2026, 15:04",
+      "field": [
+        "Quinta Brigada",
+        "We Got Your Back",
+        "Gambie Tiep",
+        "Livy's Lad",
+        "Orbys River",
+        "Tropical Talent",
+        "Ballywood"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:04:14.334Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951113": {
+      "file": "southwell-1310.html",
+      "csv": "southwell-1310.csv",
+      "course": "Southwell",
+      "time": "13:10",
+      "distance": "3m 60y",
+      "name": "MHA Baker Tilly Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "1 Dec 2026, 15:04",
+      "field": [
+        "Latenightrumble",
+        "Hell Hound",
+        "Rosie Baloo",
+        "Swift Jet",
+        "Moyganny Phil"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:04:03.131Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951114": {
+      "file": "southwell-1340.html",
+      "csv": "southwell-1340.csv",
+      "course": "Southwell",
+      "time": "13:40",
+      "distance": "1m 7f 182y",
+      "name": "Book The Bistro In Seasons Restaurant NH Flat Race (Conditional/Amateur) (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 2,
+      "generated": "1 Dec 2026, 15:04",
+      "field": [
+        "Achille De Maine",
+        "Coast Path",
+        "Custodium",
+        "Gaoithe",
+        "Home Preserves",
+        "Idaho Road",
+        "Miretix Du Moulin",
+        "Pats A Million",
+        "Poster Lady"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:04:31.487Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951115": {
+      "file": "southwell-1415.html",
+      "csv": "southwell-1415.csv",
+      "course": "Southwell",
+      "time": "14:15",
+      "distance": "1m 7f 182y",
+      "name": "Dance Through The Decades Christmas Parties Maiden Hurdle (GBB Race)",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 34,
+      "generated": "1 Dec 2026, 15:05",
+      "field": [
+        "Admiral Bonzo",
+        "All Good To Go",
+        "Common People",
+        "De Inovator",
+        "Garrincha",
+        "In The Post",
+        "Loveable Reprobate",
+        "Lucky Bailly",
+        "Maskarvel",
+        "Ocean View",
+        "Quaviste",
+        "Toca Poca",
+        "Wheresdcueballgoin"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:05:35.288Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951116": {
+      "file": "southwell-1450.html",
+      "csv": "southwell-1450.csv",
+      "course": "Southwell",
+      "time": "14:50",
+      "distance": "3m 60y",
+      "name": "Festive Fixtures At Southwell Racecourse Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [
+        "Motazzen",
+        "King Jon Oliver"
+      ],
+      "rows": 48,
+      "generated": "1 Dec 2026, 15:06",
+      "field": [
+        "Court Cian",
+        "Mr Mackay",
+        "Dartan",
+        "Crystal Glance",
+        "I Spy A Diva",
+        "Looking As You Are",
+        "Jaytee",
+        "Delta Blues Belle"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:06:16.083Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951117": {
+      "file": "southwell-1525.html",
+      "csv": "southwell-1525.csv",
+      "course": "Southwell",
+      "time": "15:25",
+      "distance": "2m 4f 88y",
+      "name": "Christmas Jumper Day Sunday 13th December Handicap Hurdle",
+      "runners": 9,
+      "nonRunners": [
+        "Mio Amico"
+      ],
+      "rows": 52,
+      "generated": "1 Dec 2026, 15:06",
+      "field": [
+        "Mags Ocean",
+        "Pippin's Legend",
+        "Play Pretend",
+        "Calibos",
+        "Bluey Bay",
+        "Eyeeye",
+        "Jukebox Joker",
+        "Iamcelestialgift",
+        "Don't Cheddar Tear"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-01T15:06:46.138Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951318": {
+      "file": "clonmel-1220.html",
+      "csv": "clonmel-1220.csv",
+      "course": "Clonmel",
+      "time": "12:20",
+      "distance": "2m 102y",
+      "name": "Clonmel Racecourse Supporters Club Only 100 To Join Handicap Hurdle (0-100)",
+      "runners": 16,
+      "nonRunners": [
+        "Dunmore",
+        "Ozark's Walk",
+        "Titanium"
+      ],
+      "rows": 85,
+      "generated": "1 Dec 2026, 15:09",
+      "field": [
+        "Tingarran Express",
+        "Colesberg",
+        "Convincing",
+        "Theanniversary Man",
+        "Blues Street",
+        "Brackens Jet",
+        "Comanche Moon",
+        "That's It Girl",
+        "Buttermere Ridge",
+        "Wild Wild Wind",
+        "Cregane Ned",
+        "No Bother Aoife",
+        "Volez Vous",
+        "Out Moll's Gap",
+        "Stormy Jenn",
+        "Millbrook Queen"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:09:01.690Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951319": {
+      "file": "clonmel-1250.html",
+      "csv": "clonmel-1250.csv",
+      "course": "Clonmel",
+      "time": "12:50",
+      "distance": "2m 6f",
+      "name": "Jim Strang & Sons Kilsheelan (Peugeot) Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Unflinching"
+      ],
+      "rows": 36,
+      "generated": "1 Dec 2026, 15:08",
+      "field": [
+        "Fad Eadrainn",
+        "Absurde",
+        "Klass Langy",
+        "Krabat",
+        "More Coko",
+        "Way Down South"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:08:10.992Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951320": {
+      "file": "clonmel-1320.html",
+      "csv": "clonmel-1320.csv",
+      "course": "Clonmel",
+      "time": "13:20",
+      "distance": "2m 3f 60y",
+      "name": "Thanks To All For Your Support In 2026 (Q.R.) Maiden Hurdle",
+      "runners": 18,
+      "nonRunners": [
+        "Ruled By The Sun",
+        "The Iron Chef",
+        "West To Capri"
+      ],
+      "rows": 57,
+      "generated": "1 Dec 2026, 15:09",
+      "field": [
+        "Leonard Vallis",
+        "Blue Johnl",
+        "It's Good To Talk",
+        "King Idaho",
+        "Le Vent D'ex",
+        "Reckless",
+        "Rio Doce",
+        "Saint Tropez",
+        "Sharp As Glass",
+        "Tea Biscuit",
+        "The Poitin Maker",
+        "Adamas",
+        "Hee Hiles",
+        "Hillview Lass",
+        "Julie Liath",
+        "Teaghlach",
+        "Two Seconds",
+        "Techno Kid"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:09:23.528Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951321": {
+      "file": "clonmel-1350.html",
+      "csv": "clonmel-1350.csv",
+      "course": "Clonmel",
+      "time": "13:50",
+      "distance": "2m 3f 60y",
+      "name": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 1)",
+      "runners": 15,
+      "nonRunners": [
+        "G N Jefferson",
+        "Zolpharine"
+      ],
+      "rows": 82,
+      "generated": "1 Dec 2026, 15:11",
+      "field": [
+        "Walkineezy",
+        "Vision De Maine",
+        "Pakens Rock",
+        "Aleish Lass",
+        "No Big Deal",
+        "Lord De Choisel",
+        "Where Are You Now",
+        "Messire Des Bordes",
+        "Wildhorserider",
+        "Elbow Lane",
+        "Faerie Tales",
+        "Lizzymac",
+        "Mane Attraction",
+        "Thecouncillorswife",
+        "Wild As Fire"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:11:03.987Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951322": {
+      "file": "clonmel-1425.html",
+      "csv": "clonmel-1425.csv",
+      "course": "Clonmel",
+      "time": "14:25",
+      "distance": "2m 3f 60y",
+      "name": "William Hill Challenge Series Handicap Hurdle (0-100) (Div 2)",
+      "runners": 16,
+      "nonRunners": [],
+      "rows": 90,
+      "generated": "1 Dec 2026, 15:11",
+      "field": [
+        "Finnians Row",
+        "Opposite Ends",
+        "Dark Lieutenant",
+        "Spellacy's Cross",
+        "Le Fanu",
+        "Young Mans Game",
+        "Rebel Cowgirl",
+        "Cry Before Dawn",
+        "George Dundee",
+        "Springboard",
+        "The Cobblers Wife",
+        "Drumadeise",
+        "Thehardandthewild",
+        "John Dixen",
+        "Finnicky Filly",
+        "Toor Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:11:53.998Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951323": {
+      "file": "clonmel-1500.html",
+      "csv": "clonmel-1500.csv",
+      "course": "Clonmel",
+      "time": "15:00",
+      "distance": "2m 2f 48y",
+      "name": "Next Race Meeting January 7th Novice Handicap Chase",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 83,
+      "generated": "1 Dec 2026, 15:12",
+      "field": [
+        "Onlymammycanloveme",
+        "Trasna Na Pairce",
+        "Haveigotnewsforyou",
+        "Miss Pronunciation",
+        "Moylussa",
+        "Potters Pal",
+        "Courtbrack Boy",
+        "Is Charlie Around",
+        "Ballybrittas",
+        "Mags Nelson",
+        "Rightfolksplease",
+        "Piccolo Player",
+        "Danny The Champ",
+        "Space Warrior"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-01T15:12:07.662Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951324": {
+      "file": "clonmel-1535.html",
+      "csv": "clonmel-1535.csv",
+      "course": "Clonmel",
+      "time": "15:35",
+      "distance": "2m 61y",
+      "name": "William Hill Challenge Series Beginners Chase",
+      "runners": 15,
+      "nonRunners": [
+        "Baymount",
+        "Bulgaden Castle",
+        "Kentucky Beach"
+      ],
+      "rows": 89,
+      "generated": "1 Dec 2026, 15:14",
+      "field": [
+        "Collaborative",
+        "Found A Diamond",
+        "Icare D'aubrelle",
+        "Ifallgoeswell",
+        "King In Love",
+        "Kir",
+        "Oaks Soldier",
+        "Ring Of Kerry",
+        "Straight John",
+        "Strutter",
+        "The Nagger Reidy",
+        "The Store Boy",
+        "Welluknow",
+        "Something Noble",
+        "Grey Jude"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-01T15:14:33.729Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951817": {
+      "file": "clonmel-1150.html",
+      "csv": "clonmel-1150.csv",
+      "course": "Clonmel",
+      "time": "11:50",
+      "distance": "2m 102y",
+      "name": "Adare Manor Opportunity Maiden Hurdle",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 39,
+      "generated": "1 Dec 2026, 15:07",
+      "field": [
+        "Attaho",
+        "Checkpoint Georgie",
+        "Felix Unger",
+        "Gerrymadiddler",
+        "Marine Tycoon",
+        "No Loose Ends",
+        "Reafadda",
+        "The Stags",
+        "Tribal Thunder",
+        "Bubbly Irene",
+        "Castle Garden",
+        "Elite Ocean",
+        "Nells Princess",
+        "Shakita"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-01T15:07:16.219Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },

@@ -1,0 +1,3 @@
+horse_id,horse_name,date,course,course_code,race_type,distance,distance_yards,going,going_code,class,handicap,position,field_size,btn_winner_lengths,winner_time_sec,inferred__time_sec,est_horse_time_sec,winner_time_str,est_horse_time_str,official_rating,weight_lb,weight_st,jockey,race_id,race_name,note,claim_lb,overweight_lb,ir_time_sec
+1245359,Miretix Du Moulin,2026-11-14,Uttoxeter,UTT,B,1m 7f 168y,3468,Good,Gd,5,,3,12,9.00,223.59,=P2+O2/6,225.09,3m 43.59s,3m 45.09s,,149,10st 9,Mr H Hunt,948551,1664 Biere Open NH Flat Race (GBB Race),,7,,
+1244449,Gaoithe,2026-11-08,Sandown,SAN,B,1m 7f 216y,3516,Good to Soft,GS,4,,3,6,7.80,260.32,=P3+O3/6,261.62,4m 20.32s,4m 21.62s,,153,10st 13,Daniel Sansom,947500,Bet At Oddschecker Open NH Flat Race (GBB Race),,3,,
