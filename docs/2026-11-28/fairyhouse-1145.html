@@ -231,6 +231,60 @@
     .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
     .chip-group .chips::-webkit-scrollbar { display: none; }
   }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
 </style>
 
 </head>
@@ -243,6 +297,7 @@
       <span>2m 5f 55y · Yielding (Good to Yielding in places) · Class -</span>
       <span>13 runners</span>
       <span class="race-name">SIS Supporting Irish Racing Beginners Chase</span><span>54 past runs</span><span>Won in 5m 24.10s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (30 Nov, 17:44 UK)">✓ Field confirmed by result · 30 Nov, 17:44</span></div>
+
 
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">

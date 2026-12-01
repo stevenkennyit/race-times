@@ -231,6 +231,60 @@
     .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
     .chip-group .chips::-webkit-scrollbar { display: none; }
   }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
 </style>
 
 </head>
@@ -242,8 +296,29 @@
       <span><strong>Wolverhampton</strong> · 2026-11-30 18:00</span>
       <span>6f 20y · Standard · Class 5</span>
       <span>9 runners</span>
-      <span class="race-name">Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 2)</span><span>18 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 17:45 UK)">✓ Field checked against IrishRacing · 30 Nov, 17:45</span></div>
+      <span class="race-name">Midnite: Built For 2026 Not 2006 EBF Restricted Novice Stakes (GBB Race) (Div 2)</span><span>18 past runs</span><span>Won in 1m 16.79s</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 17:45 UK)">✓ Field checked against IrishRacing · 30 Nov, 17:45</span></div>
 
+  <details class="insights" open>
+    <summary><h2>Course insights</h2><span class="ins-sub">Wolverhampton all-weather, 6f 20y · 258 races, Dec 2024 – Nov 2026</span></summary>
+    
+    <div class="ins-grid">
+      <div class="ins-card"><h3>Draw</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No clear draw bias</strong><span class="ins-detail">every third of the draw finishes in the first three about as often as it should</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody><tr><td>Low</td><td class="n sm-hide">697</td><td class="n">11% <span class="fair">/ 10%</span></td><td class="n">33% <span class="fair">/ 31%</span></td><td class="n e0">+5%</td></tr><tr><td>Middle</td><td class="n sm-hide">774</td><td class="n">10% <span class="fair">/ 11%</span></td><td class="n">31% <span class="fair">/ 32%</span></td><td class="n e0">−2%</td></tr><tr><td>High</td><td class="n sm-hide">851</td><td class="n">11% <span class="fair">/ 11%</span></td><td class="n">31% <span class="fair">/ 32%</span></td><td class="n e0">−2%</td></tr></tbody></table></div>
+    <p class="ins-today"><span>Today:</span> <b>Low</b> Sassaturra (1), The Rusty Roleex (2), Donna Rumma (3) · <b>Middle</b> Massa Go Go (4), Banter Inn Court (5), Miss Roxie Hart (6) · <b>High</b> Platinum Force (7), Milkin It (8), Don&#39;t Tempt Harry (9)</p><div class="ins-strip-head">Stall by stall, from 194 races with 7–11 runners (top-3 finishes vs fair share)</div>
+      <div class="ins-strip"><div class="ins-stall" title="Stall 1: 64 top-3 from 194 runners (fair share 65.1), 21 wins — today: Sassaturra"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:4%"></i></div><div class="ins-stall-n">1</div><div class="ins-stall-who">Sassaturra</div></div><div class="ins-stall" title="Stall 2: 73 top-3 from 194 runners (fair share 65.1), 29 wins — today: The Rusty Roleex"><div class="ins-bar-up"><i class="e0" style="height:30%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">2</div><div class="ins-stall-who">The Rusty Roleex</div></div><div class="ins-stall" title="Stall 3: 58 top-3 from 192 runners (fair share 64.4), 19 wins — today: Donna Rumma"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:25%"></i></div><div class="ins-stall-n">3</div><div class="ins-stall-who">Donna Rumma</div></div><div class="ins-stall" title="Stall 4: 60 top-3 from 194 runners (fair share 65.1), 17 wins — today: Massa Go Go"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:20%"></i></div><div class="ins-stall-n">4</div><div class="ins-stall-who">Massa Go Go</div></div><div class="ins-stall" title="Stall 5: 68 top-3 from 194 runners (fair share 65.1), 21 wins — today: Banter Inn Court"><div class="ins-bar-up"><i class="e0" style="height:11%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">5</div><div class="ins-stall-who">Banter Inn Court</div></div><div class="ins-stall" title="Stall 6: 65 top-3 from 193 runners (fair share 64.8), 21 wins — today: Miss Roxie Hart"><div class="ins-bar-up"><i class="e0" style="height:1%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">6</div><div class="ins-stall-who">Miss Roxie Hart</div></div><div class="ins-stall" title="Stall 7: 66 top-3 from 194 runners (fair share 65.1), 24 wins — today: Platinum Force"><div class="ins-bar-up"><i class="e0" style="height:4%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">7</div><div class="ins-stall-who">Platinum Force</div></div><div class="ins-stall" title="Stall 8: 60 top-3 from 171 runners (fair share 55.2), 24 wins — today: Milkin It"><div class="ins-bar-up"><i class="e0" style="height:22%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">8</div><div class="ins-stall-who">Milkin It</div></div><div class="ins-stall" title="Stall 9: 37 top-3 from 130 runners (fair share 39.8), 11 wins — today: Don&amp;#39;t Tempt Harry"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:18%"></i></div><div class="ins-stall-n">9</div><div class="ins-stall-who">Don&#39;t Tempt Harry</div></div></div>
+    <p class="ins-foot">245 races with 6+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th.</p></div>
+      <div class="ins-card"><h3>Pace / running style</h3><div class="ins-verdict ins-slight"><span class="ins-badge">Weak evidence</span><strong>Suits horses who race up with the pace</strong><span class="ins-detail">front-runners win 1.1× as often as they do over this trip elsewhere</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Early position</th><th class="n">Share</th><th class="n">Won</th><th class="n">Wins vs fair</th><th class="n fair" title="The same, over this trip (±1f) at every course on this surface">Elsewhere</th></tr></thead><tbody><tr><td>Led</td><td class="n">13%</td><td class="n">21%</td><td class="n">1.9×</td><td class="n fair">1.8×</td></tr><tr><td>Prominent</td><td class="n">27%</td><td class="n">15%</td><td class="n">1.4×</td><td class="n fair">1.2×</td></tr><tr><td>Mid-division</td><td class="n">29%</td><td class="n">9%</td><td class="n">0.8×</td><td class="n fair">0.9×</td></tr><tr><td>Held up / rear</td><td class="n">31%</td><td class="n">5%</td><td class="n">0.5×</td><td class="n fair">0.6×</td></tr></tbody></table></div>
+    <p class="ins-foot">Early position is read from each runner's in-running comment. Front-runners win more than their share everywhere, so compare with the same trip (±1f) at every other course on this surface (last column). </p></div>
+      <div class="ins-card"><h3>Winning times</h3>
+    <dl class="ins-dl">
+      <dt>Typical (median)</dt><dd><b>1m 13.73s</b> <span class="fair">255 races, Standard</span></dd>
+      <dt>Class 5 median</dt><dd><b>1m 13.75s</b> <span class="fair">84 races</span></dd>
+      <dt>Fastest</dt><dd><b>1m 11.18s</b> <span class="fair">Dark Ace, 20 Mar 2026</span></dd>
+    </dl></div>
+      <div class="ins-card"><h3>Today's runners here</h3><ul class="ins-cd"><li><b>The Rusty Roleex</b> 0 wins from 1: <span title="13 Oct 2026, Standard, beaten 8.5L">7/8</span></li><li><b>Milkin It</b> 0 wins from 1: <span title="16 Nov 2026, Standard, beaten 13.2L">13/13</span></li></ul></div>
+    </div>
+  </details>
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <div class="filters-top">

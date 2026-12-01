@@ -231,6 +231,60 @@
     .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
     .chip-group .chips::-webkit-scrollbar { display: none; }
   }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
 </style>
 
 </head>
@@ -242,8 +296,29 @@
       <span><strong>Wolverhampton</strong> · 2026-11-30 20:30</span>
       <span>1m 1f 104y · Standard · Class 6</span>
       <span>12 runners · <span class="nr">NR: Montpellier Green</span></span>
-      <span class="race-name">Midnite Aint Your Grandads Bookie Handicap</span><span>72 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 17:45 UK)">✓ Field checked against IrishRacing · 30 Nov, 17:45</span></div>
+      <span class="race-name">Midnite Aint Your Grandads Bookie Handicap</span><span>72 past runs</span><span>Won in 1m 59.96s</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 17:45 UK)">✓ Field checked against IrishRacing · 30 Nov, 17:45</span></div>
 
+  <details class="insights" open>
+    <summary><h2>Course insights</h2><span class="ins-sub">Wolverhampton all-weather, 1m 1f 104y · 191 races, Dec 2024 – Nov 2026</span></summary>
+    
+    <div class="ins-grid">
+      <div class="ins-card"><h3>Draw</h3><div class="ins-verdict ins-clear"><span class="ins-badge">Clear evidence</span><strong>Middle draws have had the edge</strong><span class="ins-detail">14% more top-3 finishes than their fair share</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody><tr><td>Low</td><td class="n sm-hide">495</td><td class="n">8% <span class="fair">/ 11%</span></td><td class="n">28% <span class="fair">/ 32%</span></td><td class="n eminus">−11%</td></tr><tr><td>Middle</td><td class="n sm-hide">543</td><td class="n">13% <span class="fair">/ 11%</span></td><td class="n">37% <span class="fair">/ 32%</span></td><td class="n eplus">+14%</td></tr><tr><td>High</td><td class="n sm-hide">598</td><td class="n">10% <span class="fair">/ 11%</span></td><td class="n">31% <span class="fair">/ 32%</span></td><td class="n e0">−4%</td></tr></tbody></table></div>
+    <p class="ins-today"><span>Today:</span> <b>Low</b> Fozzy Osbourne (1), Man Is King (2), Celebrating Ethel (3), Squiffy (4) · <b>Middle</b> Arlecchino&#39;s Rex (5), Moon Over The Sea (6), Louie The Legend (7), City Escape (8) · <b>High</b> Private Officer (9), Gert Lush (11), Six Blue (12), Shielas Well (13)</p><div class="ins-strip-head">Stall by stall, from 83 races with 10–14 runners (top-3 finishes vs fair share)</div>
+      <div class="ins-strip"><div class="ins-stall" title="Stall 1: 14 top-3 from 82 runners (fair share 22.5), 2 wins — today: Fozzy Osbourne"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="eminus" style="height:95%"></i></div><div class="ins-stall-n">1</div><div class="ins-stall-who">Fozzy Osbourne</div></div><div class="ins-stall" title="Stall 2: 14 top-3 from 83 runners (fair share 22.8), 8 wins — today: Man Is King"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="eminus" style="height:97%"></i></div><div class="ins-stall-n">2</div><div class="ins-stall-who">Man Is King</div></div><div class="ins-stall" title="Stall 3: 28 top-3 from 83 runners (fair share 22.8), 9 wins — today: Celebrating Ethel"><div class="ins-bar-up"><i class="e0" style="height:57%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">3</div><div class="ins-stall-who">Celebrating Ethel</div></div><div class="ins-stall" title="Stall 4: 30 top-3 from 83 runners (fair share 22.8), 6 wins — today: Squiffy"><div class="ins-bar-up"><i class="eplus" style="height:79%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">4</div><div class="ins-stall-who">Squiffy</div></div><div class="ins-stall" title="Stall 5: 29 top-3 from 83 runners (fair share 22.8), 11 wins — today: Arlecchino&amp;#39;s Rex"><div class="ins-bar-up"><i class="eplus" style="height:68%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">5</div><div class="ins-stall-who">Arlecchino&#39;s Rex</div></div><div class="ins-stall" title="Stall 6: 30 top-3 from 83 runners (fair share 22.8), 8 wins — today: Moon Over The Sea"><div class="ins-bar-up"><i class="eplus" style="height:79%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">6</div><div class="ins-stall-who">Moon Over The Sea</div></div><div class="ins-stall" title="Stall 7: 21 top-3 from 83 runners (fair share 22.8), 6 wins — today: Louie The Legend"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:20%"></i></div><div class="ins-stall-n">7</div><div class="ins-stall-who">Louie The Legend</div></div><div class="ins-stall" title="Stall 8: 23 top-3 from 83 runners (fair share 22.8), 9 wins — today: City Escape"><div class="ins-bar-up"><i class="e0" style="height:2%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">8</div><div class="ins-stall-who">City Escape</div></div><div class="ins-stall" title="Stall 9: 24 top-3 from 83 runners (fair share 22.8), 10 wins — today: Private Officer"><div class="ins-bar-up"><i class="e0" style="height:13%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">9</div><div class="ins-stall-who">Private Officer</div></div><div class="ins-stall" title="Stall 10: 17 top-3 from 83 runners (fair share 22.8), 7 wins — today: Gert Lush"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="eminus" style="height:64%"></i></div><div class="ins-stall-n">10</div><div class="ins-stall-who">Gert Lush</div></div><div class="ins-stall" title="Stall 11: 11 top-3 from 47 runners (fair share 12.1), 2 wins — today: Six Blue"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:22%"></i></div><div class="ins-stall-n">11</div><div class="ins-stall-who">Six Blue</div></div><div class="ins-stall" title="Stall 12: 5 top-3 from 29 runners (fair share 7.1), 2 wins — today: Shielas Well"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:75%"></i></div><div class="ins-stall-n">12</div><div class="ins-stall-who">Shielas Well</div></div></div>
+    <p class="ins-foot">175 races with 6+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th.</p></div>
+      <div class="ins-card"><h3>Pace / running style</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No unusual pace bias</strong><span class="ins-detail">front-runners do about as well here as over this trip elsewhere</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Early position</th><th class="n">Share</th><th class="n">Won</th><th class="n">Wins vs fair</th><th class="n fair" title="The same, over this trip (±1f) at every course on this surface">Elsewhere</th></tr></thead><tbody><tr><td>Led</td><td class="n">13%</td><td class="n">17%</td><td class="n">1.4×</td><td class="n fair">1.3×</td></tr><tr><td>Prominent</td><td class="n">26%</td><td class="n">17%</td><td class="n">1.5×</td><td class="n fair">1.4×</td></tr><tr><td>Mid-division</td><td class="n">29%</td><td class="n">10%</td><td class="n">0.9×</td><td class="n fair">1.0×</td></tr><tr><td>Held up / rear</td><td class="n">32%</td><td class="n">6%</td><td class="n">0.5×</td><td class="n fair">0.6×</td></tr></tbody></table></div>
+    <p class="ins-foot">Early position is read from each runner's in-running comment. Front-runners win more than their share everywhere, so compare with the same trip (±1f) at every other course on this surface (last column). </p></div>
+      <div class="ins-card"><h3>Winning times</h3>
+    <dl class="ins-dl">
+      <dt>Typical (median)</dt><dd><b>2m 0.61s</b> <span class="fair">191 races, Standard</span></dd>
+      <dt>Class 6 median</dt><dd><b>2m 0.74s</b> <span class="fair">94 races</span></dd>
+      <dt>Fastest</dt><dd><b>1m 56.88s</b> <span class="fair">My Fermoy, 20 Mar 2026</span></dd>
+    </dl></div>
+      <div class="ins-card"><h3>Today's runners here</h3><ul class="ins-cd"><li><b>City Escape</b> <span class="eplus">2 wins</span> from 12: <span title="2 Jun 2026, Standard, beaten 2.5L">6/11</span> <span title="4 Oct 2025, Standard, beaten 0.8L">3/12</span> <span title="3 Jun 2025, Standard, beaten 3.8L">4/8</span> <span title="12 May 2025, Standard, beaten 2.8L">2/10</span> <span title="21 Apr 2025, Standard, beaten 5.0L">4/10</span> <span title="5 Apr 2025, Standard, beaten 4.5L">4/8</span></li><li><b>Celebrating Ethel</b> <span class="eplus">1 win</span> from 6: <span title="17 Mar 2026, Standard">1/7</span> <span title="11 Oct 2025, Standard, beaten 9.1L">10/12</span> <span title="27 Mar 2025, Standard, beaten 8.8L">5/5</span> <span title="11 Mar 2025, Standard, beaten 4.7L">9/11</span> <span title="13 Jan 2025, Standard, beaten 1.0L">2/10</span> <span title="26 Dec 2024, Standard, beaten 5.9L">8/10</span></li><li><b>Arlecchino&#39;s Rex</b> <span class="eplus">1 win</span> from 5: <span title="2 Jun 2026, Standard, beaten 3.8L">7/11</span> <span title="11 May 2026, Standard, beaten 1.5L">3/11</span> <span title="17 Apr 2026, Standard, beaten 0.1L">2/11</span> <span title="17 Mar 2026, Standard, beaten 2.3L">3/8</span> <span title="3 Mar 2026, Standard">1/10</span></li><li><b>Moon Over The Sea</b> 0 wins from 4: <span title="3 Mar 2026, Standard, beaten 3.6L">6/10</span> <span title="4 Nov 2025, Standard, beaten 4.5L">8/12</span> <span title="6 Oct 2025, Standard, beaten 2.5L">4/13</span> <span title="9 Dec 2024, Standard, beaten 1.9L">5/12</span></li><li><b>Man Is King</b> 0 wins from 3: <span title="31 Mar 2026, Standard, beaten 5.8L">8/10</span> <span title="17 Mar 2026, Standard, beaten 1.3L">2/8</span> <span title="23 Feb 2026, Standard, beaten 0.6L">3/9</span></li><li><b>Shielas Well</b> 0 wins from 2: <span title="20 Dec 2025, Standard, beaten 9.3L">12/12</span> <span title="1 Dec 2025, Standard, beaten 14.1L">8/12</span></li><li><b>Gert Lush</b> 0 wins from 1: <span title="6 Apr 2026, Standard, beaten 9.3L">7/10</span></li><li><b>Six Blue</b> 0 wins from 1: <span title="11 May 2026, Standard, beaten 8.0L">5/6</span></li></ul></div>
+    </div>
+  </details>
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <div class="filters-top">

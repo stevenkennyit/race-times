@@ -231,6 +231,60 @@
     .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
     .chip-group .chips::-webkit-scrollbar { display: none; }
   }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
 </style>
 
 </head>
@@ -240,10 +294,31 @@
   <h1>Kempton 14:09 — 1m 2f 219y</h1>
   <div class="meta">
       <span><strong>Kempton</strong> · 2026-12-01 14:09</span>
-      <span>1m 2f 219y ·  · Class 3</span>
-      <span>7 runners</span>
-      <span class="race-name">Unibet Interactive Novice Stakes (GBB/GBBPlus Race)</span><span>4 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 21:54 UK)">✓ Field checked against IrishRacing · 30 Nov, 21:54</span></div>
+      <span>1m 2f 219y · Standard / Slow · Class 3</span>
+      <span>6 runners · <span class="nr">NR: Ancient Poet</span></span>
+      <span class="race-name">Unibet Interactive Novice Stakes (GBB/GBBPlus Race)</span><span>4 past runs</span><span>Won in 2m 23.17s</span><span class="vf vf-checked" title="Field checked against IrishRacing (30 Nov, 21:54 UK)">✓ Field checked against IrishRacing · 30 Nov, 21:54</span></div>
 
+  <details class="insights" open>
+    <summary><h2>Course insights</h2><span class="ins-sub">Kempton all-weather, 1m 2f 219y · 82 races, Dec 2024 – Nov 2026</span></summary>
+    
+    <div class="ins-grid">
+      <div class="ins-card"><h3>Draw</h3><div class="ins-verdict ins-slight"><span class="ins-badge">Weak evidence</span><strong>Middle draws have had the edge</strong><span class="ins-detail">14% more top-3 finishes than their fair share (could still be chance)</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody><tr><td>Low</td><td class="n sm-hide">218</td><td class="n">11% <span class="fair">/ 10%</span></td><td class="n">32% <span class="fair">/ 29%</span></td><td class="n e0">+9%</td></tr><tr><td>Middle</td><td class="n sm-hide">239</td><td class="n">12% <span class="fair">/ 10%</span></td><td class="n">33% <span class="fair">/ 29%</span></td><td class="n eplus">+14%</td></tr><tr><td>High</td><td class="n sm-hide">266</td><td class="n">8% <span class="fair">/ 10%</span></td><td class="n">24% <span class="fair">/ 30%</span></td><td class="n eminus">−20%</td></tr></tbody></table></div>
+    <p class="ins-today"><span>Today:</span> <b>Low</b> Buxted Flyer (1), Jebayli (2) · <b>Middle</b> Joseph Banks (3), King Ida (4) · <b>High</b> Staverton (5), Quebec City (6)</p><div class="ins-strip-head">Stall by stall, from 21 races with 6–8 runners (top-3 finishes vs fair share)</div>
+      <div class="ins-strip"><div class="ins-stall" title="Stall 1: 12 top-3 from 21 runners (fair share 9.1), 3 wins — today: Buxted Flyer"><div class="ins-bar-up"><i class="e0" style="height:81%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">1</div><div class="ins-stall-who">Buxted Flyer</div></div><div class="ins-stall" title="Stall 2: 8 top-3 from 21 runners (fair share 9.1), 2 wins — today: Jebayli"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:30%"></i></div><div class="ins-stall-n">2</div><div class="ins-stall-who">Jebayli</div></div><div class="ins-stall" title="Stall 3: 10 top-3 from 21 runners (fair share 9.1), 4 wins — today: Joseph Banks"><div class="ins-bar-up"><i class="e0" style="height:26%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">3</div><div class="ins-stall-who">Joseph Banks</div></div><div class="ins-stall" title="Stall 4: 8 top-3 from 21 runners (fair share 9.1), 3 wins — today: King Ida"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:30%"></i></div><div class="ins-stall-n">4</div><div class="ins-stall-who">King Ida</div></div><div class="ins-stall" title="Stall 5: 10 top-3 from 21 runners (fair share 9.1), 4 wins — today: Staverton"><div class="ins-bar-up"><i class="e0" style="height:26%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">5</div><div class="ins-stall-who">Staverton</div></div><div class="ins-stall" title="Stall 6: 8 top-3 from 21 runners (fair share 9.1), 2 wins — today: Quebec City"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:30%"></i></div><div class="ins-stall-n">6</div><div class="ins-stall-who">Quebec City</div></div></div>
+    <p class="ins-foot">71 races with 6+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th.</p></div>
+      <div class="ins-card"><h3>Pace / running style</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No unusual pace bias</strong><span class="ins-detail">front-runners do about as well here as over this trip elsewhere</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Early position</th><th class="n">Share</th><th class="n">Won</th><th class="n">Wins vs fair</th><th class="n fair" title="The same, over this trip (±1f) at every course on this surface">Elsewhere</th></tr></thead><tbody><tr><td>Led</td><td class="n">12%</td><td class="n">16%</td><td class="n">1.4×</td><td class="n fair">1.2×</td></tr><tr><td>Prominent</td><td class="n">23%</td><td class="n">10%</td><td class="n">0.9×</td><td class="n fair">1.1×</td></tr><tr><td>Mid-division</td><td class="n">30%</td><td class="n">15%</td><td class="n">1.5×</td><td class="n fair">1.2×</td></tr><tr><td>Held up / rear</td><td class="n">35%</td><td class="n">5%</td><td class="n">0.5×</td><td class="n fair">0.6×</td></tr></tbody></table></div>
+    <p class="ins-foot">Early position is read from each runner's in-running comment. Front-runners win more than their share everywhere, so compare with the same trip (±1f) at every other course on this surface (last column). </p></div>
+      <div class="ins-card"><h3>Winning times</h3>
+    <dl class="ins-dl">
+      <dt>Typical (median)</dt><dd><b>2m 21.40s</b> <span class="fair">81 races, Standard / Slow</span></dd>
+      <dt>Class 3 median</dt><dd><b>2m 21.01s</b> <span class="fair">13 races</span></dd>
+      <dt>Fastest</dt><dd><b>2m 17.19s</b> <span class="fair">Gamrai, 28 Mar 2026</span></dd>
+    </dl></div>
+      <div class="ins-card"><h3>Today's runners here</h3><p class="ins-foot">None of today's runners has run over this course and trip in the archive.</p></div>
+    </div>
+  </details>
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <div class="filters-top">
@@ -339,7 +414,7 @@
   </section>
   <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched 30 Nov 2026, 21:54. Times other than IR are estimates from beaten lengths.</footer>
 </main>
-<script type="application/json" id="payload">{"data":[{"horse_id":"1243053","horse_name":"Jebayli","date":"2026-10-24","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":3,"handicap":"","position":3,"field_size":10,"btn_winner_lengths":4.75,"winner_time_sec":102.67,"inferred__time_sec":"=P2+O2/6","est_horse_time_sec":103.46,"winner_time_str":"1m 42.67s","est_horse_time_str":"1m 43.46s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Harry Davies","race_id":945176,"race_name":"AWC Season 14 Has Begun EBF Maiden Stakes (GBB/GBBPlus Race) (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1240919","horse_name":"King Ida","date":"2026-10-15","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":3,"handicap":"","position":6,"field_size":9,"btn_winner_lengths":11.6,"winner_time_sec":104.29,"inferred__time_sec":"=P3+O3/6","est_horse_time_sec":106.22,"winner_time_str":"1m 44.29s","est_horse_time_str":"1m 46.22s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"R Havlin","race_id":943587,"race_name":"Get The Inside Track With raceday-ready.com EBF Maiden Stakes (GBB/GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1240616","horse_name":"Buxted Flyer","date":"2026-10-29","course":"Bath","course_code":"BTH","race_type":"F","distance":"1m","distance_yards":1760,"going":"Soft (Heavy in places)","going_code":"Sft","class":3,"handicap":"","position":7,"field_size":12,"btn_winner_lengths":6.05,"winner_time_sec":107,"inferred__time_sec":"=P4+O4/6","est_horse_time_sec":108.01,"winner_time_str":"1m 47.00s","est_horse_time_str":"1m 48.01s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Jason Watson","race_id":946521,"race_name":"David Cole Memorial EBF Novice Stakes (GBB/GBBPlus Race) (Div 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1243364","horse_name":"Joseph Banks","date":"2026-10-27","course":"Wolverhampton","course_code":"WOL","race_type":"F","distance":"1m 142y","distance_yards":1902,"going":"Standard","going_code":"Std","class":4,"handicap":"","position":12,"field_size":12,"btn_winner_lengths":20.8,"winner_time_sec":111.86,"inferred__time_sec":"=P5+O5/6","est_horse_time_sec":115.33,"winner_time_str":"1m 51.86s","est_horse_time_str":"1m 55.33s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Rossa Ryan","race_id":945573,"race_name":"AWC Season 14 Has Begun Restricted Novice Stakes (GBB/GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""}],"targetYards":2419,"today":{"1240616":{"carried":133,"claim":0,"or":null},"1240919":{"carried":133,"claim":0,"or":null},"1243053":{"carried":133,"claim":0,"or":null},"1243364":{"carried":133,"claim":0,"or":null},"1244681":{"carried":133,"claim":0,"or":null},"1247202":{"carried":133,"claim":0,"or":null},"1247203":{"carried":133,"claim":0,"or":null}},"goings":[{"k":"F","label":"Firm","full":"Firm or Hard","rank":1},{"k":"GF","label":"Gd/Fm","full":"Good to Firm","rank":2},{"k":"G","label":"Good","full":"Good","rank":3},{"k":"GY","label":"Gd/Yld","full":"Good to Yielding","rank":4},{"k":"GS","label":"Gd/Sft","full":"Good to Soft","rank":5},{"k":"Y","label":"Yielding","full":"Yielding","rank":5},{"k":"YS","label":"Yld/Sft","full":"Yielding to Soft","rank":6},{"k":"S","label":"Soft","full":"Soft","rank":7},{"k":"SH","label":"Sft/Hvy","full":"Soft to Heavy or Very Soft","rank":8},{"k":"H","label":"Heavy","full":"Heavy","rank":9},{"k":"AF","label":"AW Fast","full":"All-weather: Fast or Standard to Fast","rank":101},{"k":"AS","label":"AW Std","full":"All-weather: Standard","rank":102},{"k":"AL","label":"AW Slow","full":"All-weather: Standard to Slow or Slow","rank":103}],"goingText":{"hard":"F","firm":"F","good to firm":"GF","good":"G","good to yielding":"GY","good to soft":"GS","yielding":"Y","yielding to soft":"YS","soft":"S","soft to heavy":"SH","very soft":"SH","heavy":"H","fast":"AF","standard to fast":"AF","standard":"AS","standard to slow":"AL","slow":"AL"},"goingCode":{"Hrd":"F","Frm":"F","GF":"GF","Gd":"G","GS":"GS","Yld":"Y","Sft":"S","VS":"SH","Hvy":"H","Fst":"AF","Std":"AS","Slw":"AL"},"distBands":[{"k":"f5","label":"5-6f","lo":0,"hi":6},{"k":"f7","label":"7f-1m","lo":7,"hi":8},{"k":"f9","label":"1m1-3f","lo":9,"hi":11},{"k":"f12","label":"1m4-7f","lo":12,"hi":15},{"k":"f16","label":"2m-2m3f","lo":16,"hi":19},{"k":"f20","label":"2m4-7f","lo":20,"hi":23},{"k":"f24","label":"3m-3m3f","lo":24,"hi":27},{"k":"f28","label":"3m4f+","lo":28,"hi":999}]}</script>
+<script type="application/json" id="payload">{"data":[{"horse_id":"1243053","horse_name":"Jebayli","date":"2026-10-24","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":3,"handicap":"","position":3,"field_size":10,"btn_winner_lengths":4.75,"winner_time_sec":102.67,"inferred__time_sec":"=P2+O2/6","est_horse_time_sec":103.46,"winner_time_str":"1m 42.67s","est_horse_time_str":"1m 43.46s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Harry Davies","race_id":945176,"race_name":"AWC Season 14 Has Begun EBF Maiden Stakes (GBB/GBBPlus Race) (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1240919","horse_name":"King Ida","date":"2026-10-15","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":3,"handicap":"","position":6,"field_size":9,"btn_winner_lengths":11.6,"winner_time_sec":104.29,"inferred__time_sec":"=P3+O3/6","est_horse_time_sec":106.22,"winner_time_str":"1m 44.29s","est_horse_time_str":"1m 46.22s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"R Havlin","race_id":943587,"race_name":"Get The Inside Track With raceday-ready.com EBF Maiden Stakes (GBB/GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1240616","horse_name":"Buxted Flyer","date":"2026-10-29","course":"Bath","course_code":"BTH","race_type":"F","distance":"1m","distance_yards":1760,"going":"Soft (Heavy in places)","going_code":"Sft","class":3,"handicap":"","position":7,"field_size":12,"btn_winner_lengths":6.05,"winner_time_sec":107,"inferred__time_sec":"=P4+O4/6","est_horse_time_sec":108.01,"winner_time_str":"1m 47.00s","est_horse_time_str":"1m 48.01s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Jason Watson","race_id":946521,"race_name":"David Cole Memorial EBF Novice Stakes (GBB/GBBPlus Race) (Div 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1243364","horse_name":"Joseph Banks","date":"2026-10-27","course":"Wolverhampton","course_code":"WOL","race_type":"F","distance":"1m 142y","distance_yards":1902,"going":"Standard","going_code":"Std","class":4,"handicap":"","position":12,"field_size":12,"btn_winner_lengths":20.8,"winner_time_sec":111.86,"inferred__time_sec":"=P5+O5/6","est_horse_time_sec":115.33,"winner_time_str":"1m 51.86s","est_horse_time_str":"1m 55.33s","official_rating":"","weight_lb":133,"weight_st":"9st 7","jockey":"Rossa Ryan","race_id":945573,"race_name":"AWC Season 14 Has Begun Restricted Novice Stakes (GBB/GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""}],"targetYards":2419,"today":{"1240616":{"carried":133,"claim":0,"or":null},"1240919":{"carried":133,"claim":0,"or":null},"1243053":{"carried":133,"claim":0,"or":null},"1243364":{"carried":133,"claim":0,"or":null},"1244681":{"carried":133,"claim":0,"or":null},"1247203":{"carried":133,"claim":0,"or":null}},"todayGoing":"Standard / Slow","goings":[{"k":"F","label":"Firm","full":"Firm or Hard","rank":1},{"k":"GF","label":"Gd/Fm","full":"Good to Firm","rank":2},{"k":"G","label":"Good","full":"Good","rank":3},{"k":"GY","label":"Gd/Yld","full":"Good to Yielding","rank":4},{"k":"GS","label":"Gd/Sft","full":"Good to Soft","rank":5},{"k":"Y","label":"Yielding","full":"Yielding","rank":5},{"k":"YS","label":"Yld/Sft","full":"Yielding to Soft","rank":6},{"k":"S","label":"Soft","full":"Soft","rank":7},{"k":"SH","label":"Sft/Hvy","full":"Soft to Heavy or Very Soft","rank":8},{"k":"H","label":"Heavy","full":"Heavy","rank":9},{"k":"AF","label":"AW Fast","full":"All-weather: Fast or Standard to Fast","rank":101},{"k":"AS","label":"AW Std","full":"All-weather: Standard","rank":102},{"k":"AL","label":"AW Slow","full":"All-weather: Standard to Slow or Slow","rank":103}],"goingText":{"hard":"F","firm":"F","good to firm":"GF","good":"G","good to yielding":"GY","good to soft":"GS","yielding":"Y","yielding to soft":"YS","soft":"S","soft to heavy":"SH","very soft":"SH","heavy":"H","fast":"AF","standard to fast":"AF","standard":"AS","standard to slow":"AL","slow":"AL"},"goingCode":{"Hrd":"F","Frm":"F","GF":"GF","Gd":"G","GS":"GS","Yld":"Y","Sft":"S","VS":"SH","Hvy":"H","Fst":"AF","Std":"AS","Slw":"AL"},"distBands":[{"k":"f5","label":"5-6f","lo":0,"hi":6},{"k":"f7","label":"7f-1m","lo":7,"hi":8},{"k":"f9","label":"1m1-3f","lo":9,"hi":11},{"k":"f12","label":"1m4-7f","lo":12,"hi":15},{"k":"f16","label":"2m-2m3f","lo":16,"hi":19},{"k":"f20","label":"2m4-7f","lo":20,"hi":23},{"k":"f24","label":"3m-3m3f","lo":24,"hi":27},{"k":"f28","label":"3m4f+","lo":28,"hi":999}]}</script>
 <script>(function(){
   var payload = JSON.parse(document.getElementById('payload').textContent);
   var data = payload.data;

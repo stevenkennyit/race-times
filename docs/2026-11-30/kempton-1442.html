@@ -231,6 +231,60 @@
     .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
     .chip-group .chips::-webkit-scrollbar { display: none; }
   }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
 </style>
 
 </head>
@@ -244,6 +298,27 @@
       <span>14 runners</span>
       <span class="race-name">Set Your Limits With Unibet EBF Fillies&#39; Novice Stakes (GBB Race)</span><span>8 past runs</span><span>Won in 1m 27.48s</span><span class="vf vf-confirmed" title="Field confirmed by the official result (30 Nov, 17:44 UK)">✓ Field confirmed by result · 30 Nov, 17:44</span></div>
 
+  <details class="insights" open>
+    <summary><h2>Course insights</h2><span class="ins-sub">Kempton all-weather, 7f · 223 races, Dec 2024 – Nov 2026</span></summary>
+    
+    <div class="ins-grid">
+      <div class="ins-card"><h3>Draw</h3><div class="ins-verdict ins-slight"><span class="ins-badge">Weak evidence</span><strong>Low draws have had the edge</strong><span class="ins-detail">11% more top-3 finishes than their fair share (could still be chance)</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody><tr><td>Low</td><td class="n sm-hide">652</td><td class="n">10% <span class="fair">/ 10%</span></td><td class="n">33% <span class="fair">/ 30%</span></td><td class="n eplus">+11%</td></tr><tr><td>Middle</td><td class="n sm-hide">721</td><td class="n">13% <span class="fair">/ 10%</span></td><td class="n">32% <span class="fair">/ 30%</span></td><td class="n eplus">+8%</td></tr><tr><td>High</td><td class="n sm-hide">790</td><td class="n">8% <span class="fair">/ 10%</span></td><td class="n">25% <span class="fair">/ 30%</span></td><td class="n eminus">−15%</td></tr></tbody></table></div>
+    <p class="ins-today"><span>Today:</span> <b>Low</b> Perpetually (1), Coulin Rouge (2), East Mouse (3), Persian Touch (4) · <b>Middle</b> La Felicita (5), Starlight Music (6), Fortis Fortuna (7), Dalanijujo Clan (8), Usaylah (9) · <b>High</b> Wise Times (10), Zo Zaal (11), Marzad (12), Drink Free (13), Verve (14)</p><div class="ins-strip-head">Stall by stall, from 70 races with 12–16 runners (top-3 finishes vs fair share)</div>
+      <div class="ins-strip"><div class="ins-stall" title="Stall 1: 18 top-3 from 70 runners (fair share 16.6), 9 wins — today: Perpetually"><div class="ins-bar-up"><i class="e0" style="height:21%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">1</div><div class="ins-stall-who">Perpetually</div></div><div class="ins-stall" title="Stall 2: 26 top-3 from 70 runners (fair share 16.6), 6 wins — today: Coulin Rouge"><div class="ins-bar-up"><i class="eplus" style="height:100%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">2</div><div class="ins-stall-who">Coulin Rouge</div></div><div class="ins-stall" title="Stall 3: 15 top-3 from 70 runners (fair share 16.6), 5 wins — today: East Mouse"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:24%"></i></div><div class="ins-stall-n">3</div><div class="ins-stall-who">East Mouse</div></div><div class="ins-stall" title="Stall 4: 15 top-3 from 70 runners (fair share 16.6), 3 wins — today: Persian Touch"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:24%"></i></div><div class="ins-stall-n">4</div><div class="ins-stall-who">Persian Touch</div></div><div class="ins-stall" title="Stall 5: 20 top-3 from 70 runners (fair share 16.6), 6 wins — today: La Felicita"><div class="ins-bar-up"><i class="e0" style="height:51%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">5</div><div class="ins-stall-who">La Felicita</div></div><div class="ins-stall" title="Stall 6: 24 top-3 from 70 runners (fair share 16.6), 13 wins — today: Starlight Music"><div class="ins-bar-up"><i class="eplus" style="height:100%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">6</div><div class="ins-stall-who">Starlight Music</div></div><div class="ins-stall" title="Stall 7: 16 top-3 from 70 runners (fair share 16.6), 5 wins — today: Fortis Fortuna"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:9%"></i></div><div class="ins-stall-n">7</div><div class="ins-stall-who">Fortis Fortuna</div></div><div class="ins-stall" title="Stall 8: 18 top-3 from 70 runners (fair share 16.6), 8 wins — today: Dalanijujo Clan"><div class="ins-bar-up"><i class="e0" style="height:21%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">8</div><div class="ins-stall-who">Dalanijujo Clan</div></div><div class="ins-stall" title="Stall 9: 14 top-3 from 70 runners (fair share 16.6), 4 wins — today: Usaylah"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:39%"></i></div><div class="ins-stall-n">9</div><div class="ins-stall-who">Usaylah</div></div><div class="ins-stall" title="Stall 10: 12 top-3 from 70 runners (fair share 16.6), 3 wins — today: Wise Times"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:69%"></i></div><div class="ins-stall-n">10</div><div class="ins-stall-who">Wise Times</div></div><div class="ins-stall" title="Stall 11: 13 top-3 from 70 runners (fair share 16.6), 6 wins — today: Zo Zaal"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:54%"></i></div><div class="ins-stall-n">11</div><div class="ins-stall-who">Zo Zaal</div></div><div class="ins-stall" title="Stall 12: 14 top-3 from 70 runners (fair share 16.6), 2 wins — today: Marzad"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:39%"></i></div><div class="ins-stall-n">12</div><div class="ins-stall-who">Marzad</div></div><div class="ins-stall" title="Stall 13: 5 top-3 from 37 runners (fair share 8.3), 0 wins — today: Drink Free"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="eminus" style="height:100%"></i></div><div class="ins-stall-n">13</div><div class="ins-stall-who">Drink Free</div></div><div class="ins-stall" title="Stall 14: 0 top-3 from 12 runners (fair share 2.6), 0 wins — today: Verve"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="eminus" style="height:100%"></i></div><div class="ins-stall-n">14</div><div class="ins-stall-who">Verve</div></div></div>
+    <p class="ins-foot">215 races with 6+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th.</p></div>
+      <div class="ins-card"><h3>Pace / running style</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No unusual pace bias</strong><span class="ins-detail">front-runners do about as well here as over this trip elsewhere</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Early position</th><th class="n">Share</th><th class="n">Won</th><th class="n">Wins vs fair</th><th class="n fair" title="The same, over this trip (±1f) at every course on this surface">Elsewhere</th></tr></thead><tbody><tr><td>Led</td><td class="n">11%</td><td class="n">19%</td><td class="n">1.7×</td><td class="n fair">1.7×</td></tr><tr><td>Prominent</td><td class="n">26%</td><td class="n">15%</td><td class="n">1.4×</td><td class="n fair">1.3×</td></tr><tr><td>Mid-division</td><td class="n">30%</td><td class="n">9%</td><td class="n">0.9×</td><td class="n fair">0.9×</td></tr><tr><td>Held up / rear</td><td class="n">33%</td><td class="n">5%</td><td class="n">0.5×</td><td class="n fair">0.6×</td></tr></tbody></table></div>
+    <p class="ins-foot">Early position is read from each runner's in-running comment. Front-runners win more than their share everywhere, so compare with the same trip (±1f) at every other course on this surface (last column). </p></div>
+      <div class="ins-card"><h3>Winning times</h3>
+    <dl class="ins-dl">
+      <dt>Typical (median)</dt><dd><b>1m 26.47s</b> <span class="fair">221 races, Standard / Slow</span></dd>
+      <dt>Class 3 median</dt><dd><b>1m 26.95s</b> <span class="fair">19 races</span></dd>
+      <dt>Fastest</dt><dd><b>1m 24.09s</b> <span class="fair">Colombier, 4 Nov 2026</span></dd>
+    </dl></div>
+      <div class="ins-card"><h3>Today's runners here</h3><ul class="ins-cd"><li><b>Usaylah</b> 0 wins from 1: <span title="7 Oct 2026, Standard / Slow, beaten 0.6L">3/12</span></li><li><b>Perpetually</b> 0 wins from 1: <span title="7 Oct 2026, Standard / Slow, beaten 5.2L">11/12</span></li></ul></div>
+    </div>
+  </details>
   <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
 <div class="filters">
   <div class="filters-top">

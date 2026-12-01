@@ -609,7 +609,7 @@ const STYLE = `<style>
   .ins-stall i.eplus { background: var(--accent); opacity: 1; }
   .ins-stall i.eminus { background: var(--warn); opacity: 1; }
   .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
-  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: anywhere; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
   .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
   .ins-dl dt { color: var(--fg-muted); }
   .ins-dl dd { margin: 0; }

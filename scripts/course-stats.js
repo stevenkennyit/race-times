@@ -203,7 +203,7 @@ function drawCard(d, esc) {
     `<td class="n ${edgeCls(g.top3AE, g.zTop3)}">${edge(g.top3AE)}</td></tr>`).join('');
   const byStall = new Map();
   for (const t of d.today) if (t.eff) byStall.set(t.eff, [...(byStall.get(t.eff) || []), t]);
-  const cap = 1; // bars run to ±100%
+  const cap = 0.4; // bars run to ±40% (a full bar means 40%+ above or below fair share)
   const strip = d.nearRaces >= 10 ? `<div class="ins-strip-head">Stall by stall, from ${d.nearRaces} races with ${Math.max(MIN_DRAW_FIELD, d.fieldSize - 2)}–${d.fieldSize + 2} runners (top-3 finishes vs fair share)</div>
       <div class="ins-strip">${d.stalls.map((s) => {
         const e = s.top3AE == null ? 0 : Math.max(-cap, Math.min(cap, s.top3AE - 1));
