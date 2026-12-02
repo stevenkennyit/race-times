@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Southwell 15:00 — 1m 13y</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+  /* Paper-ground + racing green. Light/dark via :root tokens. */
+  :root {
+    --bg: #F7F4EC;
+    --fg: #1C2321;
+    --fg-muted: #5F685F;
+    --line: #E1DBCC;
+    --surface: #FFFFFF;
+    --surface-alt: #F1ECDE;
+    --accent: #1E5631;
+    --accent-soft: #D6E4D9;
+    --fast: #A8C6AE;
+    --gold: #C8A95C;
+    --silver: #B8B7B1;
+    --bronze: #B3824E;
+    --warn: #B23A48;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10130E;
+      --fg: #EDE7D4;
+      --fg-muted: #90938A;
+      --line: #262A1F;
+      --surface: #171A14;
+      --surface-alt: #1E221A;
+      --accent: #7BC18D;
+      --accent-soft: #223126;
+      --fast: #2E4530;
+      --gold: #DDBB6D;
+      --silver: #BFBEB7;
+      --bronze: #C58D58;
+      --warn: #E07784;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #10130E;
+    --fg: #EDE7D4;
+    --fg-muted: #90938A;
+    --line: #262A1F;
+    --surface: #171A14;
+    --surface-alt: #1E221A;
+    --accent: #7BC18D;
+    --accent-soft: #223126;
+    --fast: #2E4530;
+    --gold: #DDBB6D;
+    --silver: #BFBEB7;
+    --bronze: #C58D58;
+    --warn: #E07784;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); margin: 0;
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { padding-block: 24px; max-width: 1400px; margin: 0 auto; }
+  h1 {
+    font: 600 26px/1.15 "Space Grotesk", Inter, system-ui, sans-serif;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--fg-muted); font-size: 13px;
+    display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline;
+    margin-bottom: 18px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .meta .race-name { font-style: italic; }
+  .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
+  .filters {
+    display: flex; flex-direction: column; gap: 8px;
+    margin-bottom: 14px; padding: 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .filters-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .filters input[type="search"] {
+    padding: 7px 12px; min-width: 0; flex: 1 1 220px; max-width: 360px;
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--surface); color: var(--fg);
+    font: inherit;
+  }
+  .filters input[type="search"]:focus {
+    outline: 2px solid var(--accent); outline-offset: -1px;
+    border-color: var(--accent);
+  }
+  .chip-group { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+  .chip-group .chips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
+  .chip { white-space: nowrap; }
+  .chip-group-label { flex: 0 0 64px; font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .chip .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 2px; }
+  .chip.none { opacity: 0.45; }
+  .chip[hidden], .chip-group[hidden] { display: none; }
+  #reset { color: var(--fg); }
+  .chip {
+    padding: 5px 11px; font-size: 12px; font-weight: 500;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--fg-muted);
+    cursor: pointer; user-select: none;
+    transition: background 120ms, color 120ms, border-color 120ms;
+  }
+  .chip:hover { color: var(--fg); }
+  .chip.on {
+    background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+  }
+  .count { font-size: 12px; color: var(--fg-muted); margin-left: auto; }
+  .tablewrap {
+    overflow-x: auto;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 7px 11px; font-size: 13px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap; text-align: left;
+  }
+  thead th {
+    background: var(--surface); position: sticky; top: 0;
+    font-weight: 500; color: var(--fg-muted); cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid var(--line);
+  }
+  thead th:hover { color: var(--fg); }
+  thead th.sorted { color: var(--fg); }
+  thead th.sorted::after { content: " ↓"; font-weight: 400; opacity: 0.6; }
+  thead th.sorted.asc::after { content: " ↑"; font-weight: 400; opacity: 0.6; }
+  tbody tr:nth-child(even) { background: var(--surface-alt); }
+  td.num { text-align: right; }
+  td.pos-1 { background: color-mix(in srgb, var(--gold) 30%, transparent); font-weight: 600; }
+  td.pos-2 { background: color-mix(in srgb, var(--silver) 30%, transparent); font-weight: 500; }
+  td.pos-3 { background: color-mix(in srgb, var(--bronze) 25%, transparent); font-weight: 500; }
+  td.inferred { position: relative; }
+  td.inferred .bar {
+    position: absolute; inset: 0 auto 0 0;
+    background: color-mix(in srgb, var(--fast) 55%, transparent);
+    z-index: 0;
+  }
+  td.inferred span { position: relative; z-index: 1; }
+  .horse { font-weight: 600; color: var(--fg); }
+  td.wt-more { color: var(--warn); font-weight: 600; }
+  td.wt-less { color: var(--accent); font-weight: 600; }
+  td.wt-same { color: var(--fg-muted); }
+  a { color: var(--accent); }
+  .crumbs { font-size: 13px; color: var(--fg-muted); margin-bottom: 10px; }
+  .crumbs a { text-decoration: none; font-weight: 500; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs .sep { margin: 0 4px; opacity: 0.6; }
+  .foot { margin-top: 14px; font-size: 12px; color: var(--fg-muted); }
+  /* Index pages (home, race day) */
+  .lede { color: var(--fg-muted); margin: 0 0 20px; max-width: 70ch; }
+  h2 { font: 600 18px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 26px 0 8px; }
+  h2 .sub { font: 400 13px Inter, system-ui, sans-serif; color: var(--fg-muted); margin-left: 8px; }
+  table.idx thead th { cursor: default; }
+  table.idx tr.off td { color: var(--fg-muted); }
+  table.idx td.go a { font-weight: 600; text-decoration: none; }
+  table.idx td.go a:hover { text-decoration: underline; }
+  table.idx td.wrap { white-space: normal; min-width: 220px; }
+  /* Shown only on a phone held upright. */
+  .rotate-hint { display: none; }
+  @media (orientation: portrait) and (max-width: 640px) {
+    .rotate-hint {
+      display: block; margin: 0 0 12px; padding: 8px 12px; font-size: 13px;
+      background: var(--accent-soft); color: var(--fg); border-radius: 8px;
+    }
+    .rotate-hint::before { content: "\21BB  "; color: var(--accent); font-weight: 600; }
+  }
+  .empty { color: var(--fg-muted); font-size: 13px; margin: 4px 0 0; }
+  [hidden] { display: none !important; }
+  .daylist:empty { display: none; }
+  .daylist { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .daycard {
+    display: block; padding: 14px 16px; text-decoration: none; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  }
+  .daycard:hover { border-color: var(--accent); }
+  .daycard .d { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; }
+  .daycard .m { font-size: 13px; color: var(--fg-muted); margin-top: 4px; }
+  .colmenu { position: relative; }
+  .colmenu > summary { list-style: none; display: inline-block; }
+  .colmenu > summary::-webkit-details-marker { display: none; }
+  .colmenu[open] > summary { color: var(--fg); border-color: var(--fg-muted); }
+  .colpanel {
+    position: absolute; z-index: 5; top: calc(100% + 6px); left: 0;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    min-width: 180px; max-height: 60vh; overflow-y: auto;
+  }
+  #colpanel { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; }
+  #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  #colpanel input { accent-color: var(--accent); }
+  .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 22px; }
+    .meta { font-size: 12px; gap: 10px; }
+    .filters { padding: 10px; }
+    .chip-group { align-items: center; gap: 6px; }
+    .chip-group-label { flex-basis: 52px; font-size: 10px; letter-spacing: 0.04em; }
+    .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
+    .chip-group .chips::-webkit-scrollbar { display: none; }
+  }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <a href="index.html">Wednesday, 2 December 2026</a> <span class="sep">›</span> <span>Southwell 15:00</span></nav>
+  <h1>Southwell 15:00 — 1m 13y</h1>
+  <div class="meta">
+      <span><strong>Southwell</strong> · 2026-12-02 15:00</span>
+      <span>1m 13y · Standard · Class 4</span>
+      <span>10 runners · <span class="nr">NR: Physique</span></span>
+      <span class="race-name">AWC Finals Day At Newcastle 26th March Handicap</span><span>60 past runs</span><span class="vf vf-checked" title="Field checked against IrishRacing (2 Dec, 09:54 UK)">✓ Field checked against IrishRacing · 2 Dec, 09:54</span></div>
+
+  <details class="insights" open>
+    <summary><h2>Course insights</h2><span class="ins-sub">Southwell all-weather, 1m 13y · 249 races, Dec 2024 – Nov 2026</span></summary>
+    
+    <div class="ins-grid">
+      <div class="ins-card"><h3>Draw</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No clear draw bias</strong><span class="ins-detail">every third of the draw finishes in the first three about as often as it should</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody><tr><td>Low</td><td class="n sm-hide">710</td><td class="n">9% <span class="fair">/ 10%</span></td><td class="n">30% <span class="fair">/ 30%</span></td><td class="n e0">+0%</td></tr><tr><td>Middle</td><td class="n sm-hide">789</td><td class="n">10% <span class="fair">/ 10%</span></td><td class="n">29% <span class="fair">/ 30%</span></td><td class="n e0">−2%</td></tr><tr><td>High</td><td class="n sm-hide">868</td><td class="n">11% <span class="fair">/ 10%</span></td><td class="n">31% <span class="fair">/ 30%</span></td><td class="n e0">+2%</td></tr></tbody></table></div>
+    <p class="ins-today"><span>Today:</span> <b>Low</b> Studious (1), Toastmaster (2), Benacre (3) · <b>Middle</b> Tolstoy (4), Hale End (6), Foothold (7) · <b>High</b> Cogitate (8), Kitaro Kich (9), Mwafaq (10), Oratorical (11)</p><div class="ins-strip-head">Stall by stall, from 177 races with 8–12 runners (top-3 finishes vs fair share)</div>
+      <div class="ins-strip"><div class="ins-stall" title="Stall 1: 50 top-3 from 177 runners (fair share 54.6), 14 wins — today: Studious"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:21%"></i></div><div class="ins-stall-n">1</div><div class="ins-stall-who">Studious</div></div><div class="ins-stall" title="Stall 2: 47 top-3 from 177 runners (fair share 54.6), 16 wins — today: Toastmaster"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:35%"></i></div><div class="ins-stall-n">2</div><div class="ins-stall-who">Toastmaster</div></div><div class="ins-stall" title="Stall 3: 57 top-3 from 177 runners (fair share 54.6), 15 wins — today: Benacre"><div class="ins-bar-up"><i class="e0" style="height:11%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">3</div><div class="ins-stall-who">Benacre</div></div><div class="ins-stall" title="Stall 4: 56 top-3 from 175 runners (fair share 53.9), 19 wins — today: Tolstoy"><div class="ins-bar-up"><i class="e0" style="height:10%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">4</div><div class="ins-stall-who">Tolstoy</div></div><div class="ins-stall" title="Stall 5: 65 top-3 from 177 runners (fair share 54.6), 25 wins — today: Hale End"><div class="ins-bar-up"><i class="eplus" style="height:48%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">5</div><div class="ins-stall-who">Hale End</div></div><div class="ins-stall" title="Stall 6: 50 top-3 from 177 runners (fair share 54.6), 18 wins — today: Foothold"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:21%"></i></div><div class="ins-stall-n">6</div><div class="ins-stall-who">Foothold</div></div><div class="ins-stall" title="Stall 7: 56 top-3 from 177 runners (fair share 54.6), 17 wins — today: Cogitate"><div class="ins-bar-up"><i class="e0" style="height:7%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">7</div><div class="ins-stall-who">Cogitate</div></div><div class="ins-stall" title="Stall 8: 57 top-3 from 176 runners (fair share 54.3), 24 wins — today: Kitaro Kich"><div class="ins-bar-up"><i class="e0" style="height:12%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">8</div><div class="ins-stall-who">Kitaro Kich</div></div><div class="ins-stall" title="Stall 9: 43 top-3 from 139 runners (fair share 40.3), 14 wins — today: Mwafaq"><div class="ins-bar-up"><i class="e0" style="height:17%"></i></div><div class="ins-bar-dn"></div><div class="ins-stall-n">9</div><div class="ins-stall-who">Mwafaq</div></div><div class="ins-stall" title="Stall 10: 27 top-3 from 104 runners (fair share 28.7), 9 wins — today: Oratorical"><div class="ins-bar-up"></div><div class="ins-bar-dn"><i class="e0" style="height:14%"></i></div><div class="ins-stall-n">10</div><div class="ins-stall-who">Oratorical</div></div></div>
+    <p class="ins-foot">237 races with 6+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th.</p></div>
+      <div class="ins-card"><h3>Pace / running style</h3><div class="ins-verdict ins-none"><span class="ins-badge">Nothing notable</span><strong>No unusual pace bias</strong><span class="ins-detail">front-runners do about as well here as over this trip elsewhere</span></div>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Early position</th><th class="n">Share</th><th class="n">Won</th><th class="n">Wins vs fair</th><th class="n fair" title="The same, over this trip (±1f) at every course on this surface">Elsewhere</th></tr></thead><tbody><tr><td>Led</td><td class="n">12%</td><td class="n">14%</td><td class="n">1.2×</td><td class="n fair">1.5×</td></tr><tr><td>Prominent</td><td class="n">26%</td><td class="n">13%</td><td class="n">1.3×</td><td class="n fair">1.3×</td></tr><tr><td>Mid-division</td><td class="n">30%</td><td class="n">11%</td><td class="n">1.1×</td><td class="n fair">1.0×</td></tr><tr><td>Held up / rear</td><td class="n">32%</td><td class="n">6%</td><td class="n">0.6×</td><td class="n fair">0.6×</td></tr></tbody></table></div>
+    <p class="ins-foot">Early position is read from each runner's in-running comment. Front-runners win more than their share everywhere, so compare with the same trip (±1f) at every other course on this surface (last column). </p></div>
+      <div class="ins-card"><h3>Winning times</h3>
+    <dl class="ins-dl">
+      <dt>Typical (median)</dt><dd><b>1m 41.56s</b> <span class="fair">245 races, Standard</span></dd>
+      <dt>Class 4 median</dt><dd><b>1m 40.83s</b> <span class="fair">58 races</span></dd>
+      <dt>Fastest</dt><dd><b>1m 38.37s</b> <span class="fair">Chancellor, 7 Feb 2026</span></dd>
+    </dl></div>
+      <div class="ins-card"><h3>Today's runners here</h3><ul class="ins-cd"><li><b>Hale End</b> <span class="eplus">1 win</span> from 5: <span title="17 Nov 2026, Standard, beaten 4.7L">4/13</span> <span title="3 Sept 2026, Standard, beaten 1.8L">2/9</span> <span title="24 Feb 2026, Standard, beaten 2.0L">4/11</span> <span title="30 Jan 2026, Standard, beaten 2.8L">4/11</span> <span title="18 Dec 2025, Standard">1/10</span></li><li><b>Studious</b> <span class="eplus">1 win</span> from 3: <span title="7 Apr 2026, Standard">1/13</span> <span title="24 Feb 2026, Standard, beaten 1.1L">3/11</span> <span title="5 Feb 2026, Standard, beaten 0.8L">2/11</span></li><li><b>Toastmaster</b> <span class="eplus">1 win</span> from 1: <span title="26 Oct 2026, Standard">1/9</span></li><li><b>Benacre</b> <span class="eplus">1 win</span> from 1: <span title="5 Nov 2026, Standard">1/12</span></li></ul></div>
+    </div>
+  </details>
+  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>
+<div class="filters">
+  <div class="filters-top">
+    <input id="q" type="search" placeholder="Search horse, course, jockey, race">
+    <details class="colmenu" id="colmenu">
+      <summary class="chip">Columns</summary>
+      <div class="colpanel">
+        <div id="colpanel"></div>
+        <div class="colpanel-actions"><span class="chip" id="coldefault">Default</span><span class="chip" id="colall">Show all</span></div>
+      </div>
+    </details>
+    <span class="chip" id="reset" hidden>Clear filters</span>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="chip-group" data-field="race_type">
+    <span class="chip-group-label">Code</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="F">Flat</span>
+      <span class="chip" data-val="H">Hurdle</span>
+      <span class="chip" data-val="C">Chase</span>
+      <span class="chip" data-val="B">Bumper</span>
+    </span>
+  </div>
+  <div class="chip-group" data-field="going">
+    <span class="chip-group-label">Going</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="like">Like today</span>
+      <span class="chip" data-val="F" title="Firm or Hard">Firm</span>
+      <span class="chip" data-val="GF" title="Good to Firm">Gd/Fm</span>
+      <span class="chip" data-val="G" title="Good">Good</span>
+      <span class="chip" data-val="GY" title="Good to Yielding">Gd/Yld</span>
+      <span class="chip" data-val="GS" title="Good to Soft">Gd/Sft</span>
+      <span class="chip" data-val="Y" title="Yielding">Yielding</span>
+      <span class="chip" data-val="YS" title="Yielding to Soft">Yld/Sft</span>
+      <span class="chip" data-val="S" title="Soft">Soft</span>
+      <span class="chip" data-val="SH" title="Soft to Heavy or Very Soft">Sft/Hvy</span>
+      <span class="chip" data-val="H" title="Heavy">Heavy</span>
+      <span class="chip" data-val="AF" title="All-weather: Fast or Standard to Fast">AW Fast</span>
+      <span class="chip" data-val="AS" title="All-weather: Standard">AW Std</span>
+      <span class="chip" data-val="AL" title="All-weather: Standard to Slow or Slow">AW Slow</span>
+    </span>
+  </div>
+  <div class="chip-group" data-field="distance">
+    <span class="chip-group-label">Distance</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="exact" title="Exactly today&#39;s trip (1m 13y) or longer, to the yard">1m 13y or further</span>
+      <span class="chip" data-val="near" title="Within 2 furlongs of 1m 13y">Near today ±2f</span>
+      <span class="chip" data-val="f5">5-6f</span>
+      <span class="chip" data-val="f7">7f-1m</span>
+      <span class="chip" data-val="f9">1m1-3f</span>
+      <span class="chip" data-val="f12">1m4-7f</span>
+      <span class="chip" data-val="f16">2m-2m3f</span>
+      <span class="chip" data-val="f20">2m4-7f</span>
+      <span class="chip" data-val="f24">3m-3m3f</span>
+      <span class="chip" data-val="f28">3m4f+</span>
+    </span>
+  </div>
+  <div class="chip-group" data-field="position">
+    <span class="chip-group-label">Result</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="won">Won</span>
+      <span class="chip" data-val="placed">Placed 1-3</span>
+      <span class="chip" data-val="top6">Top 6</span>
+      <span class="chip" data-val="dnf">DNF</span>
+    </span>
+  </div>
+  <div class="chip-group" data-field="wtvs">
+    <span class="chip-group-label">Weight</span>
+    <span class="chips">
+      <span class="chip on" data-val="">Any</span>
+      <span class="chip" data-val="more">More than today</span>
+      <span class="chip" data-val="same">Same as today</span>
+      <span class="chip" data-val="less">Less than today</span>
+      <span class="chip" data-val="near">Within 3lb</span>
+    </span>
+  </div>
+</div>
+  <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>
+  <section class="pivot">
+    <div class="pivot-head">
+      <h2>Summary</h2>
+      <label>Rows <select id="pvRow"><option value="horse_name">Horse</option><option value="course">Course</option><option value="jockey">Jockey</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="class">Class</option><option value="year">Year</option></select></label>
+      <label>Split by <select id="pvCol"><option value="">Nothing (stats)</option><option value="race_type">Code</option><option value="going_band">Going</option><option value="dist_band">Distance</option><option value="pos_band">Result</option><option value="time_band">Pace vs fastest (s/f)</option><option value="class">Class</option><option value="year">Year</option><option value="course">Course</option></select></label>
+      <span class="count" id="pvCount"></span>
+    </div>
+    <div class="tablewrap"><table class="pv"><thead><tr id="pvHdr"></tr></thead><tbody id="pvBody"></tbody><tfoot id="pvFoot"></tfoot></table></div>
+    <p class="empty" id="pvNote" hidden></p>
+    <p class="empty">Counts the runs that match the filters above. Click a header to sort.</p>
+  </section>
+  <footer class="foot">Data from Sporting Life and IrishRacing.com, fetched 2 Dec 2026, 09:54. Times other than IR are estimates from beaten lengths.</footer>
+</main>
+<script type="application/json" id="payload">{"data":[{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-08-15","course":"Ripon","course_code":"RIP","race_type":"F","distance":"6f","distance_yards":1320,"going":"Good (Good to Firm in places)","going_code":"Gd","class":4,"handicap":"Hcp","position":17,"field_size":20,"btn_winner_lengths":8.25,"winner_time_sec":71.35,"inferred__time_sec":"=P2+O2/6","est_horse_time_sec":72.72,"winner_time_str":"1m 11.35s","est_horse_time_str":"1m 12.72s","official_rating":72,"weight_lb":130,"weight_st":"9st 4","jockey":"Ben Robinson","race_id":933268,"race_name":"William Hill Supporting MND Silver Cup Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-06-20","course":"Doncaster","course_code":"DON","race_type":"F","distance":"7f 6y","distance_yards":1546,"going":"Good to Firm","going_code":"GF","class":4,"handicap":"Hcp","position":1,"field_size":13,"btn_winner_lengths":0,"winner_time_sec":83.7,"inferred__time_sec":"=P3+O3/6","est_horse_time_sec":83.7,"winner_time_str":"1m 23.70s","est_horse_time_str":"1m 23.70s","official_rating":73,"weight_lb":128,"weight_st":"9st 2","jockey":"Edward Greatrex","race_id":923484,"race_name":"Ian 'Festa' Smithurst Memorial Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-06-05","course":"Doncaster","course_code":"DON","race_type":"F","distance":"7f 6y","distance_yards":1546,"going":"Good to Firm","going_code":"GF","class":4,"handicap":"Hcp","position":3,"field_size":10,"btn_winner_lengths":0.8,"winner_time_sec":84.89,"inferred__time_sec":"=P4+O4/6","est_horse_time_sec":85.02,"winner_time_str":"1m 24.89s","est_horse_time_str":"1m 25.02s","official_rating":73,"weight_lb":123,"weight_st":"8st 11","jockey":"Rowan Scott","race_id":920742,"race_name":"Rotabroach Proudly Supports WPCC Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-06-19","course":"Newmarket","course_code":"NMK","race_type":"F","distance":"7f","distance_yards":1540,"going":"Good (Good to Firm in places)","going_code":"Gd","class":4,"handicap":"Hcp","position":5,"field_size":9,"btn_winner_lengths":6.7,"winner_time_sec":84.03,"inferred__time_sec":"=P5+O5/6","est_horse_time_sec":85.15,"winner_time_str":"1m 24.03s","est_horse_time_str":"1m 25.15s","official_rating":76,"weight_lb":128,"weight_st":"9st 2","jockey":"Jack Callan","race_id":923204,"race_name":"Zyn Pole Position Handicap (Div 2)","note":"","claim_lb":3,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-07-25","course":"York","course_code":"YOR","race_type":"F","distance":"7f","distance_yards":1540,"going":"Good to Firm (Good in places)","going_code":"GF","class":4,"handicap":"Hcp","position":3,"field_size":12,"btn_winner_lengths":3.95,"winner_time_sec":84.52,"inferred__time_sec":"=P6+O6/6","est_horse_time_sec":85.18,"winner_time_str":"1m 24.52s","est_horse_time_str":"1m 25.18s","official_rating":75,"weight_lb":130,"weight_st":"9st 4","jockey":"K Shoemark","race_id":929722,"race_name":"Sky Bet Extra Places Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-11-04","course":"Kempton","course_code":"KEM","race_type":"F","distance":"7f","distance_yards":1540,"going":"Standard / Slow","going_code":"Std","class":5,"handicap":"Hcp","position":4,"field_size":11,"btn_winner_lengths":2.05,"winner_time_sec":85.09,"inferred__time_sec":"=P7+O7/6","est_horse_time_sec":85.43,"winner_time_str":"1m 25.09s","est_horse_time_str":"1m 25.43s","official_rating":74,"weight_lb":137,"weight_st":"9st 11","jockey":"Jack Callan","race_id":947463,"race_name":"Unibet Supports Safer Gambling Apprentice Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-09-15","course":"Yarmouth","course_code":"YAR","race_type":"F","distance":"7f 3y","distance_yards":1543,"going":"Good to Soft (Soft in Places)","going_code":"GS","class":5,"handicap":"Hcp","position":9,"field_size":9,"btn_winner_lengths":9.6,"winner_time_sec":84.48,"inferred__time_sec":"=P8+O8/6","est_horse_time_sec":86.08,"winner_time_str":"1m 24.48s","est_horse_time_str":"1m 26.08s","official_rating":75,"weight_lb":135,"weight_st":"9st 9","jockey":"K Shoemark","race_id":938400,"race_name":"SSP Signs & Graphics Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-08-12","course":"Kempton","course_code":"KEM","race_type":"F","distance":"7f","distance_yards":1540,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":4,"field_size":11,"btn_winner_lengths":2.85,"winner_time_sec":85.69,"inferred__time_sec":"=P9+O9/6","est_horse_time_sec":86.16,"winner_time_str":"1m 25.69s","est_horse_time_str":"1m 26.16s","official_rating":83,"weight_lb":133,"weight_st":"9st 7","jockey":"Charles Bishop","race_id":932622,"race_name":"Unibet Support Safer Gambling Handicap (Div 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-01-21","course":"Lingfield","course_code":"LIN","race_type":"F","distance":"7f 1y","distance_yards":1541,"going":"Standard","going_code":"Std","class":5,"handicap":"","position":2,"field_size":9,"btn_winner_lengths":1.5,"winner_time_sec":86.13,"inferred__time_sec":"=P10+O10/6","est_horse_time_sec":86.38,"winner_time_str":"1m 26.13s","est_horse_time_str":"1m 26.38s","official_rating":67,"weight_lb":117,"weight_st":"8st 5","jockey":"Jack Dace","race_id":899214,"race_name":"Always Gamble Responsibly At BetMGM Restricted Novice Stakes (GBB Race)","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-07-10","course":"Newmarket","course_code":"NMK","race_type":"F","distance":"7f","distance_yards":1540,"going":"Good to Firm","going_code":"GF","class":4,"handicap":"Hcp","position":5,"field_size":11,"btn_winner_lengths":1.95,"winner_time_sec":86.2,"inferred__time_sec":"=P11+O11/6","est_horse_time_sec":86.53,"winner_time_str":"1m 26.20s","est_horse_time_str":"1m 26.53s","official_rating":75,"weight_lb":130,"weight_st":"9st 4","jockey":"Oisin Murphy","race_id":926976,"race_name":"Jockey Club Estates Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-08-12","course":"Kempton","course_code":"KEM","race_type":"F","distance":"7f","distance_yards":1540,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":8,"field_size":11,"btn_winner_lengths":5.1,"winner_time_sec":86.19,"inferred__time_sec":"=P12+O12/6","est_horse_time_sec":87.04,"winner_time_str":"1m 26.19s","est_horse_time_str":"1m 27.04s","official_rating":77,"weight_lb":127,"weight_st":"9st 1","jockey":"Benoit D L Sayette","race_id":932623,"race_name":"Unibet Support Safer Gambling Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-07-27","course":"Southwell","course_code":"STH","race_type":"F","distance":"7f 14y","distance_yards":1554,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":4,"field_size":10,"btn_winner_lengths":2.15,"winner_time_sec":87.41,"inferred__time_sec":"=P13+O13/6","est_horse_time_sec":87.77,"winner_time_str":"1m 27.41s","est_horse_time_str":"1m 27.77s","official_rating":84,"weight_lb":142,"weight_st":"10st 2","jockey":"Charles Bishop","race_id":929898,"race_name":"Prestige Safety Construction Safety Specialists Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-10-09","course":"York","course_code":"YOR","race_type":"F","distance":"7f","distance_yards":1540,"going":"Good to Soft (Soft in places)","going_code":"GS","class":4,"handicap":"Hcp","position":3,"field_size":20,"btn_winner_lengths":1.25,"winner_time_sec":88,"inferred__time_sec":"=P14+O14/6","est_horse_time_sec":88.21,"winner_time_str":"1m 28.00s","est_horse_time_str":"1m 28.21s","official_rating":71,"weight_lb":130,"weight_st":"9st 4","jockey":"Mason Paetel","race_id":942538,"race_name":"PJ Staffing Group Apprentice Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-09-05","course":"Newcastle","course_code":"NCS","race_type":"F","distance":"7f 14y","distance_yards":1554,"going":"Standard","going_code":"Std","class":5,"handicap":"Hcp","position":9,"field_size":9,"btn_winner_lengths":8.3,"winner_time_sec":86.98,"inferred__time_sec":"=P15+O15/6","est_horse_time_sec":88.36,"winner_time_str":"1m 26.98s","est_horse_time_str":"1m 28.36s","official_rating":70,"weight_lb":135,"weight_st":"9st 9","jockey":"Jonny Peate","race_id":936885,"race_name":"Free Tips On attheraces.com Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-10-02","course":"Ascot","course_code":"ASC","race_type":"F","distance":"7f","distance_yards":1540,"going":"Good to Firm (Good in places)","going_code":"GF","class":4,"handicap":"Hcp","position":7,"field_size":18,"btn_winner_lengths":5.55,"winner_time_sec":88.32,"inferred__time_sec":"=P16+O16/6","est_horse_time_sec":89.24,"winner_time_str":"1m 28.32s","est_horse_time_str":"1m 29.24s","official_rating":71,"weight_lb":149,"weight_st":"10st 9","jockey":"Mr Matt Brown","race_id":941321,"race_name":"Autumn Racing Weekend Amateur Jockeys' Handicap (Male Amateurs)","note":"","claim_lb":3,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-10-24","course":"Doncaster","course_code":"DON","race_type":"F","distance":"7f 6y","distance_yards":1546,"going":"Heavy","going_code":"Hvy","class":4,"handicap":"Hcp","position":3,"field_size":12,"btn_winner_lengths":2,"winner_time_sec":91.9,"inferred__time_sec":"=P17+O17/6","est_horse_time_sec":92.23,"winner_time_str":"1m 31.90s","est_horse_time_str":"1m 32.23s","official_rating":72,"weight_lb":132,"weight_st":"9st 6","jockey":"Rowan Scott","race_id":945741,"race_name":"RFJ And Bee Jays Electrical Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-05-30","course":"Beverley","course_code":"BEV","race_type":"F","distance":"7f 96y","distance_yards":1636,"going":"Good to Firm (Good in places)","going_code":"GF","class":4,"handicap":"Hcp","position":11,"field_size":11,"btn_winner_lengths":20.3,"winner_time_sec":90.97,"inferred__time_sec":"=P18+O18/6","est_horse_time_sec":94.35,"winner_time_str":"1m 30.97s","est_horse_time_str":"1m 34.35s","official_rating":78,"weight_lb":128,"weight_st":"9st 2","jockey":"P J McDonald","race_id":919735,"race_name":"Happy Birthday Colin 'Spud' Stamford Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-07-20","course":"Ayr","course_code":"AYR","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good to Firm","going_code":"GF","class":5,"handicap":"Hcp","position":5,"field_size":9,"btn_winner_lengths":5.3,"winner_time_sec":96.39,"inferred__time_sec":"=P19+O19/6","est_horse_time_sec":97.27,"winner_time_str":"1m 36.39s","est_horse_time_str":"1m 37.27s","official_rating":72,"weight_lb":132,"weight_st":"9st 6","jockey":"Oliver Stammers","race_id":928721,"race_name":"John Hamilton ScotRail Celebration Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-07-03","course":"Doncaster","course_code":"DON","race_type":"F","distance":"7f 213y","distance_yards":1753,"going":"Good to Firm","going_code":"GF","class":5,"handicap":"Hcp","position":1,"field_size":8,"btn_winner_lengths":0,"winner_time_sec":98.06,"inferred__time_sec":"=P20+O20/6","est_horse_time_sec":98.06,"winner_time_str":"1m 38.06s","est_horse_time_str":"1m 38.06s","official_rating":67,"weight_lb":127,"weight_st":"9st 1","jockey":"Ethan Tindall","race_id":925799,"race_name":"Pure Panel Management Handicap (Rnd)","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-05-12","course":"Lingfield","course_code":"LIN","race_type":"F","distance":"1m 1y","distance_yards":1761,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":5,"field_size":9,"btn_winner_lengths":9.5,"winner_time_sec":96.93,"inferred__time_sec":"=P21+O21/6","est_horse_time_sec":98.51,"winner_time_str":"1m 36.93s","est_horse_time_str":"1m 38.51s","official_rating":78,"weight_lb":133,"weight_st":"9st 7","jockey":"Tom Marquand","race_id":916522,"race_name":"Follow AtTheRaces On X Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-04-07","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":2,"handicap":"Hcp","position":1,"field_size":13,"btn_winner_lengths":0,"winner_time_sec":98.71,"inferred__time_sec":"=P22+O22/6","est_horse_time_sec":98.71,"winner_time_str":"1m 38.71s","est_horse_time_str":"1m 38.71s","official_rating":74,"weight_lb":130,"weight_st":"9st 4","jockey":"Billy Loughnane","race_id":911440,"race_name":"Sky Sports Racing Mile Series Final Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-08-08","course":"Ayr","course_code":"AYR","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good (Good to Soft in places)","going_code":"Gd","class":4,"handicap":"Hcp","position":4,"field_size":10,"btn_winner_lengths":2.1,"winner_time_sec":98.48,"inferred__time_sec":"=P23+O23/6","est_horse_time_sec":98.83,"winner_time_str":"1m 38.48s","est_horse_time_str":"1m 38.83s","official_rating":80,"weight_lb":130,"weight_st":"9st 4","jockey":"Lewis Edmunds","race_id":932078,"race_name":"Unite Ewing Hope's Happy Retirement Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-03-12","course":"Chelmsford City","course_code":"CHC","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":3,"field_size":7,"btn_winner_lengths":3.75,"winner_time_sec":98.4,"inferred__time_sec":"=P24+O24/6","est_horse_time_sec":99.03,"winner_time_str":"1m 38.40s","est_horse_time_str":"1m 39.03s","official_rating":75,"weight_lb":130,"weight_st":"9st 4","jockey":"J Mitchell","race_id":906930,"race_name":"tigerbet.co.uk Money Back Specials Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-01-03","course":"Lingfield","course_code":"LIN","race_type":"F","distance":"1m 1y","distance_yards":1761,"going":"Standard / Slow","going_code":"Std","class":5,"handicap":"","position":2,"field_size":9,"btn_winner_lengths":0.2,"winner_time_sec":99.08,"inferred__time_sec":"=P25+O25/6","est_horse_time_sec":99.11,"winner_time_str":"1m 39.08s","est_horse_time_str":"1m 39.11s","official_rating":67,"weight_lb":131,"weight_st":"9st 5","jockey":"Harry Davies","race_id":897027,"race_name":"Best Odds Guaranteed At BetMGM Restricted Maiden Stakes (GBB Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-10-14","course":"Kempton","course_code":"KEM","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard / Slow","going_code":"Std","class":5,"handicap":"Hcp","position":3,"field_size":9,"btn_winner_lengths":2,"winner_time_sec":98.83,"inferred__time_sec":"=P26+O26/6","est_horse_time_sec":99.16,"winner_time_str":"1m 38.83s","est_horse_time_str":"1m 39.16s","official_rating":74,"weight_lb":139,"weight_st":"9st 13","jockey":"Benoit D L Sayette","race_id":943411,"race_name":"Bet 20 Pound Get 20 Pound With Unibet Handicap (Div 2)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-01-29","course":"Lingfield","course_code":"LIN","race_type":"F","distance":"1m 1y","distance_yards":1761,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":5,"field_size":6,"btn_winner_lengths":8,"winner_time_sec":98.04,"inferred__time_sec":"=P27+O27/6","est_horse_time_sec":99.37,"winner_time_str":"1m 38.04s","est_horse_time_str":"1m 39.37s","official_rating":67,"weight_lb":122,"weight_st":"8st 10","jockey":"Harry Davies","race_id":900458,"race_name":"Always Gamble Responsibly At BetMGM Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-10-26","course":"Kempton","course_code":"KEM","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":7,"field_size":13,"btn_winner_lengths":2.85,"winner_time_sec":99.02,"inferred__time_sec":"=P28+O28/6","est_horse_time_sec":99.5,"winner_time_str":"1m 39.02s","est_horse_time_str":"1m 39.50s","official_rating":75,"weight_lb":131,"weight_st":"9st 5","jockey":"Rob Hornby","race_id":945407,"race_name":"Try Unibet's New Racing Bet Builder Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-11-05","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":5,"handicap":"Hcp","position":1,"field_size":12,"btn_winner_lengths":0,"winner_time_sec":99.74,"inferred__time_sec":"=P29+O29/6","est_horse_time_sec":99.74,"winner_time_str":"1m 39.74s","est_horse_time_str":"1m 39.74s","official_rating":68,"weight_lb":135,"weight_st":"9st 9","jockey":"Jason Hart","race_id":947099,"race_name":"AWC Finals Day At Newcastle 26th March Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1063273","horse_name":"Benacre","date":"2026-07-04","course":"Carlisle","course_code":"CAR","race_type":"F","distance":"7f 173y","distance_yards":1713,"going":"Good (Good to Firm in places)","going_code":"Gd","class":4,"handicap":"Hcp","position":4,"field_size":7,"btn_winner_lengths":6.1,"winner_time_sec":98.87,"inferred__time_sec":"=P30+O30/6","est_horse_time_sec":99.89,"winner_time_str":"1m 38.87s","est_horse_time_str":"1m 39.89s","official_rating":74,"weight_lb":131,"weight_st":"9st 5","jockey":"Joanna Mason","race_id":926071,"race_name":"Sheila Petch Appreciation Handicap (For Professional Female Jockeys)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-09-03","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 14y","distance_yards":1774,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":2,"field_size":9,"btn_winner_lengths":1.75,"winner_time_sec":100.15,"inferred__time_sec":"=P31+O31/6","est_horse_time_sec":100.44,"winner_time_str":"1m 40.15s","est_horse_time_str":"1m 40.44s","official_rating":80,"weight_lb":140,"weight_st":"10st 0","jockey":"Sean Kirrane","race_id":936460,"race_name":"bettingsites.co.uk Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-09-11","course":"Doncaster","course_code":"DON","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good (Good to Soft in places)","going_code":"Gd","class":5,"handicap":"","position":1,"field_size":13,"btn_winner_lengths":0,"winner_time_sec":100.49,"inferred__time_sec":"=P32+O32/6","est_horse_time_sec":100.49,"winner_time_str":"1m 40.49s","est_horse_time_str":"1m 40.49s","official_rating":70,"weight_lb":161,"weight_st":"11st 7","jockey":"N P Madden","race_id":937805,"race_name":"Betfred Leger Legends Classified Stakes (Str)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-10-30","course":"Newcastle","course_code":"NCS","race_type":"F","distance":"1m 5y","distance_yards":1765,"going":"Standard","going_code":"Std","class":5,"handicap":"Hcp","position":4,"field_size":10,"btn_winner_lengths":0.9,"winner_time_sec":100.51,"inferred__time_sec":"=P33+O33/6","est_horse_time_sec":100.66,"winner_time_str":"1m 40.51s","est_horse_time_str":"1m 40.66s","official_rating":71,"weight_lb":130,"weight_st":"9st 4","jockey":"Ethan Tindall","race_id":946130,"race_name":"AWC Season 14 Has Begun Handicap","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-09-30","course":"Kempton","course_code":"KEM","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":7,"field_size":13,"btn_winner_lengths":3.35,"winner_time_sec":100.29,"inferred__time_sec":"=P34+O34/6","est_horse_time_sec":100.85,"winner_time_str":"1m 40.29s","est_horse_time_str":"1m 40.85s","official_rating":76,"weight_lb":130,"weight_st":"9st 4","jockey":"Benoit D L Sayette","race_id":940948,"race_name":"Industry Leading In-Play Markets At Unibet Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-07-02","course":"Kempton","course_code":"KEM","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":4,"field_size":7,"btn_winner_lengths":3,"winner_time_sec":100.45,"inferred__time_sec":"=P35+O35/6","est_horse_time_sec":100.95,"winner_time_str":"1m 40.45s","est_horse_time_str":"1m 40.95s","official_rating":80,"weight_lb":130,"weight_st":"9st 4","jockey":"N Callan","race_id":925599,"race_name":"Unibet More Extra Place Races Handicap (Div 1)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-09-30","course":"Kempton","course_code":"KEM","race_type":"F","distance":"1m","distance_yards":1760,"going":"Standard / Slow","going_code":"Std","class":4,"handicap":"Hcp","position":10,"field_size":13,"btn_winner_lengths":4.9,"winner_time_sec":100.29,"inferred__time_sec":"=P36+O36/6","est_horse_time_sec":101.11,"winner_time_str":"1m 40.29s","est_horse_time_str":"1m 41.11s","official_rating":77,"weight_lb":131,"weight_st":"9st 5","jockey":"Billy Loughnane","race_id":940948,"race_name":"Industry Leading In-Play Markets At Unibet Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-10-26","course":"Redcar","course_code":"RED","race_type":"F","distance":"7f 219y","distance_yards":1759,"going":"Heavy","going_code":"Hvy","class":3,"handicap":"Hcp","position":3,"field_size":10,"btn_winner_lengths":0.85,"winner_time_sec":100.98,"inferred__time_sec":"=P37+O37/6","est_horse_time_sec":101.12,"winner_time_str":"1m 40.98s","est_horse_time_str":"1m 41.12s","official_rating":79,"weight_lb":132,"weight_st":"9st 6","jockey":"Sean Kirrane","race_id":945392,"race_name":"Jumps Look Better On Racing TV Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1190429","horse_name":"Toastmaster","date":"2026-10-26","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":5,"handicap":"Hcp","position":1,"field_size":9,"btn_winner_lengths":0,"winner_time_sec":101.53,"inferred__time_sec":"=P38+O38/6","est_horse_time_sec":101.53,"winner_time_str":"1m 41.53s","est_horse_time_str":"1m 41.53s","official_rating":74,"weight_lb":135,"weight_st":"9st 9","jockey":"Billy Loughnane","race_id":945383,"race_name":"Midnite Ain't Your Grandads Bookie Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-11-17","course":"Southwell","course_code":"STH","race_type":"F","distance":"1m 13y","distance_yards":1773,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":4,"field_size":13,"btn_winner_lengths":4.7,"winner_time_sec":100.92,"inferred__time_sec":"=P39+O39/6","est_horse_time_sec":101.7,"winner_time_str":"1m 40.92s","est_horse_time_str":"1m 41.70s","official_rating":79,"weight_lb":126,"weight_st":"9st 0","jockey":"Rhys Elliott","race_id":948857,"race_name":"AWC Finals Day At Newcastle 26th March Handicap","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2025-11-11","course":"Toulouse","course_code":"Toulouse","race_type":"F","distance":"7f 209y","distance_yards":1749,"going":"Heavy","going_code":"Hvy","class":"","handicap":"","position":6,"field_size":7,"btn_winner_lengths":4.15,"winner_time_sec":101.2,"inferred__time_sec":"=P40+O40/6","est_horse_time_sec":101.89,"winner_time_str":"1m 41.20s","est_horse_time_str":"1m 41.89s","official_rating":81,"weight_lb":125,"weight_st":"8st 13","jockey":"C Lecoeuvre","race_id":889501,"race_name":"Crit. Languedoc Listed Stakes","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-10-10","course":"York","course_code":"YOR","race_type":"F","distance":"7f 192y","distance_yards":1732,"going":"Soft (Good to Soft in places)","going_code":"Sft","class":4,"handicap":"Hcp","position":11,"field_size":20,"btn_winner_lengths":12.25,"winner_time_sec":99.92,"inferred__time_sec":"=P41+O41/6","est_horse_time_sec":101.96,"winner_time_str":"1m 39.92s","est_horse_time_str":"1m 41.96s","official_rating":80,"weight_lb":137,"weight_st":"9st 11","jockey":"Lewis Edmunds","race_id":942809,"race_name":"Sky Bet Peter Nolan Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-05-13","course":"Bath","course_code":"BTH","race_type":"F","distance":"1m","distance_yards":1760,"going":"Firm (Good to Firm in places)","going_code":"Frm","class":5,"handicap":"Hcp","position":1,"field_size":5,"btn_winner_lengths":0,"winner_time_sec":101.97,"inferred__time_sec":"=P42+O42/6","est_horse_time_sec":101.97,"winner_time_str":"1m 41.97s","est_horse_time_str":"1m 41.97s","official_rating":62,"weight_lb":122,"weight_st":"8st 10","jockey":"Ashley Lewis","race_id":916713,"race_name":"Blackmore Build Supporting MentalHealthAwarenessWeek Handicap","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-05-28","course":"Sandown","course_code":"SAN","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good (Good to Firm in places)","going_code":"Gd","class":3,"handicap":"Hcp","position":3,"field_size":7,"btn_winner_lengths":2.5,"winner_time_sec":101.63,"inferred__time_sec":"=P43+O43/6","est_horse_time_sec":102.05,"winner_time_str":"1m 41.63s","est_horse_time_str":"1m 42.05s","official_rating":86,"weight_lb":126,"weight_st":"9st 0","jockey":"W Buick","race_id":919262,"race_name":"starsports.bet Whitsun Cup Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-06-13","course":"Sandown","course_code":"SAN","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good (Good to Firm in places)","going_code":"Gd","class":2,"handicap":"Hcp","position":5,"field_size":12,"btn_winner_lengths":4.5,"winner_time_sec":102.28,"inferred__time_sec":"=P44+O44/6","est_horse_time_sec":103.03,"winner_time_str":"1m 42.28s","est_horse_time_str":"1m 43.03s","official_rating":86,"weight_lb":128,"weight_st":"9st 2","jockey":"Charles Bishop","race_id":922177,"race_name":"Read Meg Nicholls' Blog At betmgm.co.uk Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-04-17","course":"Bath","course_code":"BTH","race_type":"F","distance":"1m","distance_yards":1760,"going":"Good to Soft","going_code":"GS","class":5,"handicap":"Hcp","position":4,"field_size":11,"btn_winner_lengths":10,"winner_time_sec":102.48,"inferred__time_sec":"=P45+O45/6","est_horse_time_sec":104.15,"winner_time_str":"1m 42.48s","est_horse_time_str":"1m 44.15s","official_rating":66,"weight_lb":127,"weight_st":"9st 1","jockey":"Rob Hornby","race_id":912532,"race_name":"Silvershine Turf Services Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1060004","horse_name":"Hale End","date":"2026-09-17","course":"Pontefract","course_code":"PON","race_type":"F","distance":"1m 6y","distance_yards":1766,"going":"Good","going_code":"Gd","class":4,"handicap":"Hcp","position":7,"field_size":10,"btn_winner_lengths":6.2,"winner_time_sec":103.25,"inferred__time_sec":"=P46+O46/6","est_horse_time_sec":104.28,"winner_time_str":"1m 43.25s","est_horse_time_str":"1m 44.28s","official_rating":80,"weight_lb":140,"weight_st":"10st 0","jockey":"Rowan Scott","race_id":938795,"race_name":"Matty Bown Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-08-01","course":"Hamilton","course_code":"HAM","race_type":"F","distance":"1m 68y","distance_yards":1828,"going":"Good","going_code":"Gd","class":5,"handicap":"Hcp","position":2,"field_size":10,"btn_winner_lengths":0.3,"winner_time_sec":104.34,"inferred__time_sec":"=P47+O47/6","est_horse_time_sec":104.39,"winner_time_str":"1m 44.34s","est_horse_time_str":"1m 44.39s","official_rating":71,"weight_lb":133,"weight_st":"9st 7","jockey":"Ethan Tindall","race_id":930887,"race_name":"GSS Contracts Handicap","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1021781","horse_name":"Tolstoy","date":"2026-11-04","course":"Musselburgh","course_code":"MUS","race_type":"F","distance":"1m 2y","distance_yards":1762,"going":"Soft","going_code":"Sft","class":5,"handicap":"Hcp","position":3,"field_size":10,"btn_winner_lengths":2,"winner_time_sec":104.96,"inferred__time_sec":"=P48+O48/6","est_horse_time_sec":105.29,"winner_time_str":"1m 44.96s","est_horse_time_str":"1m 45.29s","official_rating":73,"weight_lb":133,"weight_st":"9st 7","jockey":"D Swift","race_id":946931,"race_name":"Hibernian FC Emerald Club Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-10-05","course":"Pontefract","course_code":"PON","race_type":"F","distance":"1m 6y","distance_yards":1766,"going":"Good","going_code":"Gd","class":5,"handicap":"Hcp","position":9,"field_size":13,"btn_winner_lengths":6.05,"winner_time_sec":104.74,"inferred__time_sec":"=P49+O49/6","est_horse_time_sec":105.75,"winner_time_str":"1m 44.74s","est_horse_time_str":"1m 45.75s","official_rating":72,"weight_lb":134,"weight_st":"9st 8","jockey":"Warren Fentiman","race_id":942427,"race_name":"Good Biscuit - Ponte Premiership Champion Handicap","note":"","claim_lb":3,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1076836","horse_name":"Kitaro Kich","date":"2026-07-16","course":"Epsom Downs","course_code":"EPS","race_type":"F","distance":"1m 113y","distance_yards":1873,"going":"Good to Firm (Firm in places)","going_code":"GF","class":5,"handicap":"Hcp","position":7,"field_size":9,"btn_winner_lengths":12.4,"winner_time_sec":104.08,"inferred__time_sec":"=P50+O50/6","est_horse_time_sec":106.15,"winner_time_str":"1m 44.08s","est_horse_time_str":"1m 46.15s","official_rating":67,"weight_lb":141,"weight_st":"10st 1","jockey":"N Callan","race_id":928059,"race_name":"Steve Donoghue Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1143105","horse_name":"Studious","date":"2026-09-07","course":"Wolverhampton","course_code":"WOL","race_type":"F","distance":"1m 142y","distance_yards":1902,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":11,"field_size":12,"btn_winner_lengths":13.3,"winner_time_sec":107.04,"inferred__time_sec":"=P51+O51/6","est_horse_time_sec":109.26,"winner_time_str":"1m 47.04s","est_horse_time_str":"1m 49.26s","official_rating":78,"weight_lb":128,"weight_st":"9st 2","jockey":"L Morris","race_id":937065,"race_name":"attheraces.com/marketmovers Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-11-04","course":"Nottingham","course_code":"NOT","race_type":"F","distance":"1m 75y","distance_yards":1835,"going":"Soft (Heavy in places)","going_code":"Sft","class":4,"handicap":"Hcp","position":5,"field_size":14,"btn_winner_lengths":2.8,"winner_time_sec":112.98,"inferred__time_sec":"=P52+O52/6","est_horse_time_sec":113.45,"winner_time_str":"1m 52.98s","est_horse_time_str":"1m 53.45s","official_rating":80,"weight_lb":128,"weight_st":"9st 2","jockey":"Oliver Carmichael","race_id":946939,"race_name":"Watch Racing TV Now Handicap","note":"","claim_lb":7,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2025-10-23","course":"Nottingham","course_code":"NOT","race_type":"F","distance":"1m 75y","distance_yards":1835,"going":"Heavy (Soft in places)","going_code":"Hvy","class":5,"handicap":"","position":1,"field_size":12,"btn_winner_lengths":0,"winner_time_sec":117.91,"inferred__time_sec":"=P53+O53/6","est_horse_time_sec":117.91,"winner_time_str":"1m 57.91s","est_horse_time_str":"1m 57.91s","official_rating":"","weight_lb":129,"weight_st":"9st 3","jockey":"Billy Loughnane","race_id":886369,"race_name":"PricedUp.Bet EBF Restricted Novice Stakes (GBB Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-08-22","course":"Lingfield","course_code":"LIN","race_type":"F","distance":"1m 2f","distance_yards":2200,"going":"Standard","going_code":"Std","class":4,"handicap":"Hcp","position":5,"field_size":9,"btn_winner_lengths":1.7,"winner_time_sec":123.24,"inferred__time_sec":"=P54+O54/6","est_horse_time_sec":123.52,"winner_time_str":"2m 3.24s","est_horse_time_str":"2m 3.52s","official_rating":73,"weight_lb":123,"weight_st":"8st 11","jockey":"Ethan Tindall","race_id":934464,"race_name":"Pink Lady Find Your Fizz Handicap (GBBPlus Race)","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1160713","horse_name":"Mwafaq","date":"2026-09-03","course":"Newcastle","course_code":"NCS","race_type":"F","distance":"1m 2f 42y","distance_yards":2242,"going":"Standard","going_code":"Std","class":5,"handicap":"Hcp","position":7,"field_size":9,"btn_winner_lengths":5,"winner_time_sec":129.62,"inferred__time_sec":"=P55+O55/6","est_horse_time_sec":130.45,"winner_time_str":"2m 9.62s","est_horse_time_str":"2m 10.45s","official_rating":73,"weight_lb":128,"weight_st":"9st 2","jockey":"Ethan Tindall","race_id":936434,"race_name":"Admiral Winning Line Handicap","note":"","claim_lb":5,"overweight_lb":"","ir_time_sec":""},{"horse_id":"1111168","horse_name":"Cogitate","date":"2026-09-27","course":"Epsom Downs","course_code":"EPS","race_type":"F","distance":"1m 2f 17y","distance_yards":2217,"going":"Good","going_code":"Gd","class":3,"handicap":"Hcp","position":4,"field_size":5,"btn_winner_lengths":15.5,"winner_time_sec":130.14,"inferred__time_sec":"=P56+O56/6","est_horse_time_sec":132.72,"winner_time_str":"2m 10.14s","est_horse_time_str":"2m 12.72s","official_rating":82,"weight_lb":129,"weight_st":"9st 3","jockey":"Charles Bishop","race_id":940400,"race_name":"Betfred 'Bet Builder' Handicap (GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1181746","horse_name":"Foothold","date":"2026-05-01","course":"Goodwood","course_code":"GWO","race_type":"F","distance":"1m 1f 197y","distance_yards":2177,"going":"Good","going_code":"Gd","class":5,"handicap":"Hcp","position":5,"field_size":7,"btn_winner_lengths":4.7,"winner_time_sec":134.29,"inferred__time_sec":"=P57+O57/6","est_horse_time_sec":135.07,"winner_time_str":"2m 14.29s","est_horse_time_str":"2m 15.07s","official_rating":64,"weight_lb":124,"weight_st":"8st 12","jockey":"Lewis Edmunds","race_id":914846,"race_name":"Fitzdares Dedicated Personal Betting Service Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2026-10-29","course":"Bath","course_code":"BTH","race_type":"F","distance":"1m 2f 37y","distance_yards":2237,"going":"Soft (Heavy in places)","going_code":"Sft","class":4,"handicap":"Hcp","position":8,"field_size":12,"btn_winner_lengths":16.85,"winner_time_sec":134.98,"inferred__time_sec":"=P58+O58/6","est_horse_time_sec":137.79,"winner_time_str":"2m 14.98s","est_horse_time_str":"2m 17.79s","official_rating":83,"weight_lb":134,"weight_st":"9st 8","jockey":"H Crouch","race_id":945955,"race_name":"Thank You To Our Loyal Annual Members Handicap (GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2026-08-30","course":"Beverley","course_code":"BEV","race_type":"F","distance":"1m 1f 207y","distance_yards":2187,"going":"Heavy","going_code":"Hvy","class":3,"handicap":"Hcp","position":10,"field_size":10,"btn_winner_lengths":46.55,"winner_time_sec":133.36,"inferred__time_sec":"=P59+O59/6","est_horse_time_sec":141.12,"winner_time_str":"2m 13.36s","est_horse_time_str":"2m 21.12s","official_rating":87,"weight_lb":132,"weight_st":"9st 6","jockey":"Laura Pearson","race_id":935655,"race_name":"William Hill Silver Cup Handicap","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2026-04-15","course":"Newmarket","course_code":"NMK","race_type":"F","distance":"1m 2f","distance_yards":2200,"going":"Good","going_code":"Gd","class":3,"handicap":"Hcp","position":8,"field_size":8,"btn_winner_lengths":104.8,"winner_time_sec":125.43,"inferred__time_sec":"=P60+O60/6","est_horse_time_sec":142.9,"winner_time_str":"2m 5.43s","est_horse_time_str":"2m 22.90s","official_rating":90,"weight_lb":135,"weight_st":"9st 9","jockey":"W Buick","race_id":912199,"race_name":"Betway Best Odds Guaranteed Handicap (GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""},{"horse_id":"1191742","horse_name":"Oratorical","date":"2026-05-07","course":"Chester","course_code":"CHS","race_type":"F","distance":"1m 4f 63y","distance_yards":2703,"going":"Good","going_code":"Gd","class":3,"handicap":"Hcp","position":6,"field_size":8,"btn_winner_lengths":11,"winner_time_sec":157.21,"inferred__time_sec":"=P61+O61/6","est_horse_time_sec":159.04,"winner_time_str":"2m 37.21s","est_horse_time_str":"2m 39.04s","official_rating":90,"weight_lb":135,"weight_st":"9st 9","jockey":"Billy Loughnane","race_id":915837,"race_name":"Chester Handicap (GBBPlus Race)","note":"","claim_lb":"","overweight_lb":"","ir_time_sec":""}],"targetYards":1773,"today":{"1021781":{"carried":131,"claim":0,"or":73},"1060004":{"carried":137,"claim":0,"or":79},"1063273":{"carried":137,"claim":0,"or":79},"1076836":{"carried":131,"claim":0,"or":73},"1111168":{"carried":137,"claim":0,"or":79},"1143105":{"carried":132,"claim":0,"or":74},"1160713":{"carried":126,"claim":3,"or":71},"1181746":{"carried":128,"claim":0,"or":71},"1190429":{"carried":136,"claim":0,"or":79},"1191742":{"carried":136,"claim":0,"or":79}},"todayGoing":"Standard","goings":[{"k":"F","label":"Firm","full":"Firm or Hard","rank":1},{"k":"GF","label":"Gd/Fm","full":"Good to Firm","rank":2},{"k":"G","label":"Good","full":"Good","rank":3},{"k":"GY","label":"Gd/Yld","full":"Good to Yielding","rank":4},{"k":"GS","label":"Gd/Sft","full":"Good to Soft","rank":5},{"k":"Y","label":"Yielding","full":"Yielding","rank":5},{"k":"YS","label":"Yld/Sft","full":"Yielding to Soft","rank":6},{"k":"S","label":"Soft","full":"Soft","rank":7},{"k":"SH","label":"Sft/Hvy","full":"Soft to Heavy or Very Soft","rank":8},{"k":"H","label":"Heavy","full":"Heavy","rank":9},{"k":"AF","label":"AW Fast","full":"All-weather: Fast or Standard to Fast","rank":101},{"k":"AS","label":"AW Std","full":"All-weather: Standard","rank":102},{"k":"AL","label":"AW Slow","full":"All-weather: Standard to Slow or Slow","rank":103}],"goingText":{"hard":"F","firm":"F","good to firm":"GF","good":"G","good to yielding":"GY","good to soft":"GS","yielding":"Y","yielding to soft":"YS","soft":"S","soft to heavy":"SH","very soft":"SH","heavy":"H","fast":"AF","standard to fast":"AF","standard":"AS","standard to slow":"AL","slow":"AL"},"goingCode":{"Hrd":"F","Frm":"F","GF":"GF","Gd":"G","GS":"GS","Yld":"Y","Sft":"S","VS":"SH","Hvy":"H","Fst":"AF","Std":"AS","Slw":"AL"},"distBands":[{"k":"f5","label":"5-6f","lo":0,"hi":6},{"k":"f7","label":"7f-1m","lo":7,"hi":8},{"k":"f9","label":"1m1-3f","lo":9,"hi":11},{"k":"f12","label":"1m4-7f","lo":12,"hi":15},{"k":"f16","label":"2m-2m3f","lo":16,"hi":19},{"k":"f20","label":"2m4-7f","lo":20,"hi":23},{"k":"f24","label":"3m-3m3f","lo":24,"hi":27},{"k":"f28","label":"3m4f+","lo":28,"hi":999}]}</script>
+<script>(function(){
+  var payload = JSON.parse(document.getElementById('payload').textContent);
+  var data = payload.data;
+  var targetYards = payload.targetYards;
+  var GOINGS = payload.goings || [], GOING = {};
+  GOINGS.forEach(function(g){ GOING[g.k] = g; });
+  function goingKey(text, code){
+    var t = String(text || '').split('(')[0].toLowerCase().replace(/\s*\/\s*/g, ' to ').replace(/\s+/g, ' ').trim();
+    return payload.goingText[t] || payload.goingCode[code] || '';
+  }
+  var todayGoing = payload.todayGoing ? GOING[goingKey(payload.todayGoing)] : null;
+  var DIST_BANDS = payload.distBands || [];
+  function distKey(y){
+    if (typeof y !== 'number' || isNaN(y) || y <= 0) return '';
+    var f = Math.round(y / 220);
+    for (var i = 0; i < DIST_BANDS.length; i++) if (f >= DIST_BANDS[i].lo && f <= DIST_BANDS[i].hi) return DIST_BANDS[i].k;
+    return '';
+  }
+  var today = payload.today || null;
+  function st(v){ return Math.floor(v/14) + '-' + (v%14); }
+  data.forEach(function(r){
+    r.going_key = goingKey(r.going, r.going_code);
+    r.going_rank = r.going_key ? GOING[r.going_key].rank : null;
+    r.dist_key = distKey(r.distance_yards);
+    var t = today && today[String(r.horse_id)];
+    r.today_wt = t && typeof t.carried === 'number' ? t.carried : null;
+    r.wt_vs_today = (r.today_wt != null && typeof r.weight_lb === 'number' && r.weight_lb > 0) ? r.weight_lb - r.today_wt : null;
+  });
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function num(v, d){ return (v==null || isNaN(v)) ? '' : (d==null ? v : Number(v).toFixed(d)); }
+  var cols = [
+    { k:'horse_name', label:'Horse', fmt:function(v){return '<span class="horse">'+esc(v)+'</span>';} },
+    { k:'date', label:'Date' },
+    { k:'course_code', label:'Crs' },
+    { k:'race_type', label:'Type' },
+    { k:'distance', label:'Dist' },
+    { k:'distance_yards', label:'Yds', num:true },
+    { k:'going_code', label:'Going', sortBy:'going_rank', fmt:function(v,r){ var g = GOING[r.going_key]; return '<span title="' + esc(r.going) + '">' + esc(g ? g.label : v) + '</span>'; } },
+    { k:'class', label:'Cl', num:true },
+    { k:'handicap', label:'Hcp' },
+    { k:'position', label:'Pos', num:true, fmt:function(v,r){ if(!v) return ''; return v + '/' + (r.field_size||''); }, cellClass:function(r){ return r.position===1?'pos-1':r.position===2?'pos-2':r.position===3?'pos-3':''; } },
+    { k:'btn_winner_lengths', label:'Btn L', num:true, fmt:function(v){return num(v,2);} },
+    { k:'winner_time_sec', label:'Winner s', num:true, fmt:function(v){return num(v,2);} },
+    { k:'est_horse_time_sec', label:'Inferred s', num:true, inferred:true, fmt:function(v){return num(v,2);} },
+    { k:'est_horse_time_str', label:'Inferred' },
+    { k:'ir_time_sec', label:'IR s', num:true, fmt:function(v){return num(v,2);} },
+    { k:'weight_lb', label:'Wt', num:true, fmt:function(v){ if (typeof v !== 'number' || isNaN(v) || v <= 0) return ''; return Math.floor(v/14) + '-' + (v%14); } },
+  ].concat(today ? [
+    { k:'wt_vs_today', label:'vs today', num:true,
+      fmt:function(v,r){ if (v==null) return ''; var s = v>0 ? '+'+v : v<0 ? '\u2212'+(-v) : '='; return '<span title="' + st(r.weight_lb) + ' then, ' + st(r.today_wt) + ' today">' + s + '</span>'; },
+      cellClass:function(r){ var v=r.wt_vs_today; return v==null ? '' : v>0 ? 'wt-more' : v<0 ? 'wt-less' : 'wt-same'; } }
+  ] : []).concat([
+    { k:'official_rating', label:'OR', num:true },
+    { k:'jockey', label:'Jockey', fmt:function(v,r){ return esc(v) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : ''); } }
+  ]);
+  var sortKey = 'est_horse_time_sec', sortDir = 1;
+  var q = '', F = { race_type:[], going:[], distance:[], position:[], wtvs:[] };
+  var MATCH = {
+    race_type: function(r, v){ return r.race_type === v; },
+    going: function(r, v){
+      if (v !== 'like') return r.going_key === v;
+      return !!todayGoing && r.going_rank != null && Math.abs(r.going_rank - todayGoing.rank) <= 1;
+    },
+    distance: function(r, v){
+      var y = r.distance_yards;
+      if (v === 'exact') return targetYards != null && typeof y === 'number' && y >= targetYards;
+      if (v !== 'near') return r.dist_key === v;
+      return targetYards == null || (typeof y === 'number' && Math.abs(y - targetYards) <= 440);
+    },
+    position: function(r, v){
+      var p = r.position, hasP = (typeof p === 'number' && !isNaN(p) && p > 0);
+      if (v === 'dnf') return !hasP;
+      return hasP && (v === 'won' ? p === 1 : v === 'placed' ? p <= 3 : p <= 6);
+    },
+    wtvs: function(r, v){
+      var d = r.wt_vs_today; if (d == null) return false;
+      return v === 'more' ? d > 0 : v === 'less' ? d < 0 : v === 'same' ? d === 0 : Math.abs(d) <= 3;
+    }
+  };
+  function passes(r, skip){
+    for (var k in F) if (k !== skip && F[k].length && !F[k].some(function(v){ return MATCH[k](r, v); })) return false;
+    if (!q) return true;
+    var ql = q.toLowerCase();
+    return [r.horse_name, r.course, r.jockey, r.race_name].some(function(v){ return String(v||'').toLowerCase().indexOf(ql) >= 0; });
+  }
+  function filtered(){ return data.filter(function(r){ return passes(r); }); }
+  var hdr = document.getElementById('hdr');
+  cols.forEach(function(c){
+    var th = document.createElement('th');
+    th.textContent = c.label;
+    if (c.num) th.className = 'num';
+    th.dataset.key = c.k;
+    hdr.appendChild(th);
+  });
+  var DEFAULT_COLS = ['horse_name','date','course_code','distance','going_code','position','est_horse_time_sec','weight_lb','wt_vs_today'];
+  function defaultHidden(){ var h = {}; cols.forEach(function(c){ if (DEFAULT_COLS.indexOf(c.k) < 0) h[c.k] = 1; }); return h; }
+  var HIDE_KEY = 'sl-render-hidden-cols-v2', hidden = null;
+  try { var saved = localStorage.getItem(HIDE_KEY); if (saved) hidden = JSON.parse(saved); } catch (e) {}
+  if (!hidden || typeof hidden !== 'object') hidden = defaultHidden();
+  var hideStyle = document.createElement('style'); document.head.appendChild(hideStyle);
+  var panel = document.getElementById('colpanel');
+  function applyHidden(){
+    hideStyle.textContent = cols.map(function(c, i){ return hidden[c.k] ? 'table.runs thead th:nth-child(' + (i+1) + '), table.runs tbody td:nth-child(' + (i+1) + ')' : null; }).filter(Boolean).join(',') + (cols.some(function(c){ return hidden[c.k]; }) ? '{display:none}' : '');
+    Array.prototype.forEach.call(panel.querySelectorAll('input'), function(cb){ cb.checked = !hidden[cb.value]; });
+    try { localStorage.setItem(HIDE_KEY, JSON.stringify(hidden)); } catch (e) {}
+  }
+  panel.innerHTML = cols.map(function(c){ return '<label><input type="checkbox" value="' + c.k + '"> ' + esc(c.label) + '</label>'; }).join('');
+  panel.addEventListener('change', function(e){ var cb = e.target; if (cb.value) { if (cb.checked) delete hidden[cb.value]; else hidden[cb.value] = 1; applyHidden(); } });
+  document.getElementById('colall').addEventListener('click', function(){ hidden = {}; applyHidden(); });
+  document.getElementById('coldefault').addEventListener('click', function(){ hidden = defaultHidden(); applyHidden(); });
+  document.addEventListener('click', function(e){ var m = document.getElementById('colmenu'); if (m.open && !m.contains(e.target)) m.open = false; });
+  applyHidden();
+  var sortField = sortKey;
+  function cmp(a,b){
+    var va = a[sortField], vb = b[sortField];
+    var ea = (va==null||va===''), eb = (vb==null||vb==='');
+    if (ea && eb) return 0;
+    if (ea) return 1;
+    if (eb) return -1;
+    if (typeof va === 'number' && typeof vb === 'number') return (va - vb) * sortDir;
+    return String(va).localeCompare(String(vb)) * sortDir;
+  }
+  // ---- Pivot summary: group the filtered runs by one field, optionally split by another.
+  var CODE = {F:'Flat', H:'Hurdle', C:'Chase', B:'Bumper'};
+  var DIST_LABEL = {}; DIST_BANDS.forEach(function(b){ DIST_LABEL[b.k] = b.label; });
+  function posBand(r){ var p = r.position; if (!(typeof p === 'number' && p > 0)) return 'DNF'; return p === 1 ? 'Won' : p <= 3 ? '2nd-3rd' : p <= 6 ? '4th-6th' : '7th+'; }
+  var pvFastest = null;
+  var TIME_ORDER = ['Top (≤0.25)','0.25-0.5','0.5-1','1-1.5','1.5+','No time'];
+  function pace(r){ var t = r.est_horse_time_sec, y = r.distance_yards; return (typeof t === 'number' && !isNaN(t) && typeof y === 'number' && y > 0) ? t / (y / 220) : null; }
+  function timeBand(r){
+    var v = pace(r); if (v == null || pvFastest == null) return 'No time';
+    var d = v - pvFastest;
+    return d <= 0.25 ? TIME_ORDER[0] : d <= 0.5 ? '0.25-0.5' : d <= 1 ? '0.5-1' : d <= 1.5 ? '1-1.5' : '1.5+';
+  }
+  var DIMS = {
+    horse_name: { label:'Horse', get:function(r){ return r.horse_name; } },
+    course: { label:'Course', get:function(r){ return r.course; } },
+    jockey: { label:'Jockey', get:function(r){ return r.jockey; } },
+    race_type: { label:'Code', get:function(r){ return CODE[r.race_type] || r.race_type; }, order:['Flat','Hurdle','Chase','Bumper'] },
+    going_band: { label:'Going', get:function(r){ return r.going_key ? GOING[r.going_key].full : ''; }, order:GOINGS.map(function(g){ return g.full; }) },
+    dist_band: { label:'Distance', get:function(r){ return DIST_LABEL[r.dist_key] || ''; }, order:DIST_BANDS.map(function(b){ return b.label; }) },
+    pos_band: { label:'Result', get:posBand, order:['Won','2nd-3rd','4th-6th','7th+','DNF'] },
+    time_band: { label:'Time', get:timeBand, order:TIME_ORDER },
+    'class': { label:'Class', get:function(r){ return r['class'] ? 'Class ' + r['class'] : ''; } },
+    year: { label:'Year', get:function(r){ return String(r.date || '').slice(0, 4); } }
+  };
+  // Every horse in the field, so horses with no matching runs still show as 0.
+  var allHorses = [];
+  data.forEach(function(r){ if (r.horse_name && allHorses.indexOf(r.horse_name) < 0) allHorses.push(r.horse_name); });
+  var pvRow = 'horse_name', pvCol = '', pvSort = 'runs', pvDir = -1;
+  function blank(){ return { runs:0, wins:0, placed:0, posSum:0, posN:0, best:null, last:'', split:{} }; }
+  function addRun(g, r, sv){
+    g.runs++;
+    var p = r.position;
+    if (typeof p === 'number' && p > 0) { g.posSum += p; g.posN++; if (p === 1) g.wins++; if (p <= 3) g.placed++; }
+    var t = r.est_horse_time_sec;
+    if (typeof t === 'number' && !isNaN(t) && (g.best == null || t < g.best)) g.best = t;
+    if (r.date && r.date > g.last) g.last = r.date;
+    if (sv != null) g.split[sv] = (g.split[sv] || 0) + 1;
+  }
+  function pct(a, b){ return b ? Math.round(100 * a / b) + '%' : ''; }
+  function renderPivot(rows){
+    var rd = DIMS[pvRow], cd = pvCol ? DIMS[pvCol] : null;
+    pvFastest = null;
+    rows.forEach(function(r){ var v = pace(r); if (v != null && (pvFastest == null || v < pvFastest)) pvFastest = v; });
+    var note = document.getElementById('pvNote');
+    note.hidden = pvCol !== 'time_band';
+    if (pvCol === 'time_band') note.textContent = 'Time blocks are pace (inferred seconds per furlong) behind the fastest pace in this view' + (pvFastest != null ? ' (' + pvFastest.toFixed(2) + 's/f)' : '') + '. Going and trip still affect pace, so filters such as Going and Near today make it fairer.';
+    var groups = {}, total = blank(), splitVals = [];
+    if (pvRow === 'horse_name') allHorses.forEach(function(h){ groups[h] = blank(); });
+    rows.forEach(function(r){
+      var k = rd.get(r) || '(none)';
+      var sv = cd ? (cd.get(r) || '(none)') : null;
+      if (sv != null && splitVals.indexOf(sv) < 0) splitVals.push(sv);
+      if (!groups[k]) groups[k] = blank();
+      addRun(groups[k], r, sv); addRun(total, r, sv);
+    });
+    if (cd) splitVals.sort(function(a, b){
+      var o = cd.order || [], ia = o.indexOf(a), ib = o.indexOf(b);
+      if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+      return a === '(none)' ? 1 : b === '(none)' ? -1 : String(a).localeCompare(String(b));
+    });
+    var pcols = [{ k:'key', label:rd.label }, { k:'runs', label:'Runs', num:true }];
+    if (cd) {
+      splitVals.forEach(function(v){ pcols.push({ k:'s:' + v, label:v, num:true, split:v }); });
+    } else {
+      pcols = pcols.concat([
+        { k:'wins', label:'Wins', num:true }, { k:'placed', label:'Placed 1-3', num:true },
+        { k:'winpct', label:'Win %', num:true }, { k:'placepct', label:'Place %', num:true },
+        { k:'avgpos', label:'Avg pos', num:true }, { k:'best', label:'Best inferred s', num:true }, { k:'last', label:'Last run' }
+      ]);
+    }
+    function val(k, g, key){
+      if (k === 'key') return key;
+      if (k.indexOf('s:') === 0) return g.split[k.slice(2)] || 0;
+      if (k === 'winpct') return g.runs ? g.wins / g.runs : null;
+      if (k === 'placepct') return g.runs ? g.placed / g.runs : null;
+      if (k === 'avgpos') return g.posN ? g.posSum / g.posN : null;
+      if (k === 'last') return g.last || null;
+      return g[k];
+    }
+    function show(k, g, key){
+      var v = val(k, g, key);
+      if (k === 'key') return pvRow === 'horse_name' ? '<span class="horse">' + esc(v) + '</span>' : esc(v);
+      if (k === 'winpct') return pct(g.wins, g.runs);
+      if (k === 'placepct') return pct(g.placed, g.runs);
+      if (k === 'avgpos') return v == null ? '' : v.toFixed(1);
+      if (k === 'best') return num(v, 2);
+      return v == null ? '' : esc(v);
+    }
+    if (!pcols.some(function(c){ return c.k === pvSort; })) { pvSort = 'runs'; pvDir = -1; }
+    var keys = Object.keys(groups).sort(function(a, b){
+      var va = val(pvSort, groups[a], a), vb = val(pvSort, groups[b], b);
+      var ea = va == null || va === '', eb = vb == null || vb === '';
+      if (ea && eb) return a.localeCompare(b);
+      if (ea) return 1;
+      if (eb) return -1;
+      var c = (typeof va === 'number' && typeof vb === 'number') ? va - vb : String(va).localeCompare(String(vb));
+      return c * pvDir || a.localeCompare(b);
+    });
+    var maxSplit = 0;
+    if (cd) keys.forEach(function(k){ splitVals.forEach(function(v){ maxSplit = Math.max(maxSplit, groups[k].split[v] || 0); }); });
+    function cells(g, key, isTotal){
+      return pcols.map(function(c){
+        if (isTotal && c.k === 'key') return '<td>Total</td>';
+        if (isTotal && c.k === 'last') return '<td></td>';
+        var cls = c.num ? 'num' : '', style = '';
+        if (c.split != null) {
+          var n = g.split[c.split] || 0;
+          if (!n) cls += ' zero';
+          else if (!isTotal && maxSplit) style = ' style="background:color-mix(in srgb, var(--accent) ' + Math.round(8 + 32 * n / maxSplit) + '%, transparent)"';
+        }
+        return '<td class="' + cls + '"' + style + '>' + show(c.k, g, key) + '</td>';
+      }).join('');
+    }
+    document.getElementById('pvHdr').innerHTML = pcols.map(function(c){
+      var on = c.k === pvSort;
+      return '<th data-key="' + esc(c.k) + '" class="' + (c.num ? 'num' : '') + (on ? ' sorted' + (pvDir === 1 ? ' asc' : '') : '') + '">' + esc(c.label) + '</th>';
+    }).join('');
+    document.getElementById('pvBody').innerHTML = keys.map(function(k){
+      return '<tr' + (groups[k].runs ? '' : ' class="none"') + '>' + cells(groups[k], k) + '</tr>';
+    }).join('');
+    document.getElementById('pvFoot').innerHTML = '<tr>' + cells(total, '', true) + '</tr>';
+    var withRuns = keys.filter(function(k){ return groups[k].runs; }).length;
+    document.getElementById('pvCount').textContent = withRuns + ' of ' + keys.length + ' with matching runs';
+  }
+  document.getElementById('pvHdr').addEventListener('click', function(e){
+    var th = e.target.closest('th'); if (!th) return;
+    var k = th.dataset.key;
+    if (pvSort === k) pvDir = -pvDir; else { pvSort = k; pvDir = (k === 'key' || k === 'avgpos' || k === 'best') ? 1 : -1; }
+    renderPivot(filtered());
+  });
+  document.getElementById('pvRow').addEventListener('change', function(e){ pvRow = e.target.value; renderPivot(filtered()); });
+  document.getElementById('pvCol').addEventListener('change', function(e){ pvCol = e.target.value; renderPivot(filtered()); });
+  function render(){
+    var rows = filtered().slice().sort(cmp);
+    var times = [];
+    rows.forEach(function(r){ var v = r.est_horse_time_sec; if (typeof v === 'number' && !isNaN(v)) times.push(v); });
+    var tmin = Math.min.apply(null, times), tmax = Math.max.apply(null, times);
+    var span = Math.max(0.0001, tmax - tmin);
+    var html = rows.map(function(r){
+      return '<tr>' + cols.map(function(c){
+        var v = r[c.k];
+        var inner = c.fmt ? c.fmt(v, r) : esc(v);
+        var cls = c.num ? 'num' : '';
+        if (c.cellClass) { var extra = c.cellClass(r); if (extra) cls += (cls?' ':'') + extra; }
+        if (c.inferred && typeof v === 'number' && !isNaN(v) && times.length > 1) {
+          var pct = 1 - (v - tmin) / span;
+          var w = (pct * 100).toFixed(1) + '%';
+          return '<td class="' + cls + ' inferred"><div class="bar" style="width:' + w + '"></div><span>' + inner + '</span></td>';
+        }
+        return '<td class="' + cls + '">' + inner + '</td>';
+      }).join('') + '</tr>';
+    }).join('');
+    document.getElementById('tbody').innerHTML = html;
+    document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';
+    renderPivot(rows);
+    updateChips();
+    Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){
+      var on = (th.dataset.key === sortKey);
+      th.className = (th.classList.contains('num') ? 'num' : '') + (on ? ' sorted' + (sortDir === 1 ? ' asc' : '') : '');
+    });
+  }
+  hdr.addEventListener('click', function(e){
+    var th = e.target.closest('th'); if (!th) return;
+    var k = th.dataset.key;
+    if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = 1; }
+    var col = cols.filter(function(c){ return c.k === k; })[0];
+    sortField = (col && col.sortBy) || k;
+    render();
+  });
+  document.getElementById('q').addEventListener('input', function(e){ q = e.target.value; render(); });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(group){
+    group.addEventListener('click', function(e){
+      var chip = e.target.closest('.chip'); if (!chip) return;
+      var field = group.dataset.field, val = chip.dataset.val;
+      if (!val) F[field] = [];
+      else if (F[field].indexOf(val) >= 0) F[field].splice(F[field].indexOf(val), 1);
+      else F[field].push(val);
+      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(c){
+        c.classList.toggle('on', c.dataset.val ? F[field].indexOf(c.dataset.val) >= 0 : !F[field].length);
+      });
+      render();
+    });
+  });
+  document.getElementById('reset').addEventListener('click', function(){
+    for (var k in F) F[k] = [];
+    q = ''; document.getElementById('q').value = '';
+    Array.prototype.forEach.call(document.querySelectorAll('.chip-group .chip'), function(c){ c.classList.toggle('on', c.dataset.val === ''); });
+    render();
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip-group .chip'), function(chip){
+    var field = chip.parentNode.parentNode.dataset.field, val = chip.dataset.val;
+    chip.dataset.label = chip.textContent;
+    if (!val) return;
+    if (!data.some(function(r){ return MATCH[field](r, val); })) chip.hidden = true;
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(g){ if (!g.querySelector('.chip[data-val]:not([data-val=""]):not([hidden])')) g.hidden = true; });
+  var like = document.querySelector('.chip[data-val="like"]');
+  if (like) like.title = todayGoing ? 'Today: ' + payload.todayGoing + '. Shows ' + GOINGS.filter(function(g){ return Math.abs(g.rank - todayGoing.rank) <= 1; }).map(function(g){ return g.full; }).join(', ') : 'Today\'s going is not known';
+  function updateChips(){
+    Array.prototype.forEach.call(document.querySelectorAll('.chip-group'), function(group){
+      var field = group.dataset.field;
+      var pool = data.filter(function(r){ return passes(r, field); });
+      Array.prototype.forEach.call(group.querySelectorAll('.chip'), function(chip){
+        var val = chip.dataset.val, n = val ? pool.filter(function(r){ return MATCH[field](r, val); }).length : pool.length;
+        chip.innerHTML = esc(chip.dataset.label) + (val ? ' <span class="n">' + n + '</span>' : '');
+        chip.classList.toggle('none', !n && !chip.classList.contains('on'));
+      });
+    });
+    var any = !!q; for (var k in F) if (F[k].length) any = true;
+    document.getElementById('reset').hidden = !any;
+  }
+  render();
+})();</script>
+</body>
+</html>
