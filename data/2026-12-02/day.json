@@ -383,8 +383,8 @@
           "distance": "3m 58y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 6,
-          "stage": "DORMANT",
+          "declared": 5,
+          "stage": "GOINGDOWN",
           "winningTime": ""
         },
         {
@@ -394,7 +394,7 @@
           "distance": "2m 5f 127y",
           "raceClass": "3",
           "handicap": true,
-          "declared": 5,
+          "declared": 4,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -405,7 +405,7 @@
           "distance": "3m 58y",
           "raceClass": "4",
           "handicap": false,
-          "declared": 5,
+          "declared": 4,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -438,7 +438,7 @@
           "distance": "2m 2f 191y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 11,
+          "declared": 10,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -870,32 +870,32 @@
       "time": "12:05",
       "distance": "3m 58y",
       "name": "CopyBet For Premier League Profit Boosts Female Jockeys' Handicap Hurdle",
-      "runners": 6,
+      "runners": 5,
       "nonRunners": [
+        "Jacksbar",
         "Lights Are Green"
       ],
-      "rows": 34,
-      "generated": "2 Dec 2026, 10:06",
+      "rows": 28,
+      "generated": "2 Dec 2026, 11:58",
       "field": [
         "So You Know",
         "Crack Ops",
         "The Final Word",
         "Granite Sands",
-        "Maillot Blanc",
-        "Jacksbar"
+        "Maillot Blanc"
       ],
       "fieldRecorded": true,
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-12-02T10:06:59.969Z",
+        "at": "2026-12-02T11:58:45.210Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
         "text": "Field checked against IrishRacing"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951328": {
       "file": "haydock-1235.html",
@@ -904,14 +904,14 @@
       "time": "12:35",
       "distance": "2m 5f 127y",
       "name": "CopyBet Support Safer Gambling Novices' Limited Handicap Chase (GBB Race)",
-      "runners": 5,
+      "runners": 4,
       "nonRunners": [
+        "Emid'io Pepe",
         "Modern Man"
       ],
-      "rows": 26,
-      "generated": "2 Dec 2026, 10:06",
+      "rows": 20,
+      "generated": "2 Dec 2026, 11:59",
       "field": [
-        "Emid'io Pepe",
         "Gatineau Park",
         "Doujadou",
         "The Blue Room",
@@ -921,14 +921,14 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-12-02T10:06:49.248Z",
+        "at": "2026-12-02T11:59:23.164Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
         "text": "Field checked against IrishRacing"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951330": {
       "file": "haydock-1305.html",
@@ -937,17 +937,17 @@
       "time": "13:05",
       "distance": "3m 58y",
       "name": "CopyBet Pay First Past The Post Maiden Hurdle (GBB Race)",
-      "runners": 5,
+      "runners": 4,
       "nonRunners": [
         "Master Potter",
+        "Meetmebythelake",
         "Rosie Mahler"
       ],
-      "rows": 17,
-      "generated": "2 Dec 2026, 10:07",
+      "rows": 16,
+      "generated": "2 Dec 2026, 11:59",
       "field": [
         "Le Roi Remi",
         "Ludois",
-        "Meetmebythelake",
         "Solid Performer",
         "Ted's Gift"
       ],
@@ -955,14 +955,14 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-12-02T10:07:23.334Z",
+        "at": "2026-12-02T11:59:55.705Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
         "text": "Field checked against IrishRacing"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951332": {
       "file": "haydock-1335.html",
@@ -1118,15 +1118,15 @@
       "time": "14:40",
       "distance": "2m 2f 191y",
       "name": "CopyBet Overnight Best Odds Guaranteed Handicap Hurdle",
-      "runners": 11,
+      "runners": 10,
       "nonRunners": [
-        "Fresh Speculation"
+        "Fresh Speculation",
+        "High Dancer"
       ],
-      "rows": 65,
-      "generated": "2 Dec 2026, 10:09",
+      "rows": 59,
+      "generated": "2 Dec 2026, 12:01",
       "field": [
         "Cowper Hall",
-        "High Dancer",
         "Blues Singer",
         "All Well And Good",
         "Tintintin",
@@ -1141,14 +1141,14 @@
       "verify": {
         "status": "checked",
         "source": "IrishRacing",
-        "at": "2026-12-02T10:09:13.075Z",
+        "at": "2026-12-02T12:01:48.681Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
         "text": "Field checked against IrishRacing"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951338": {
       "file": "southwell-1700.html",
