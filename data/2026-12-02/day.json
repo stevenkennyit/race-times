@@ -290,9 +290,317 @@
           "winningTime": ""
         }
       ]
+    },
+    "Catterick": {
+      "going": "Good-good to firm in places",
+      "races": [
+        {
+          "id": 951304,
+          "time": "12:20",
+          "name": "racingtv.com Conditional Jockeys' Handicap Hurdle",
+          "distance": "3m 1f 71y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951305,
+          "time": "12:50",
+          "name": "Download The Raceday Ready App Novices' Claiming Hurdle",
+          "distance": "1m 7f 156y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951306,
+          "time": "13:20",
+          "name": "Bet At racingtv.com Mares' Handicap Hurdle (GBB Race)",
+          "distance": "1m 7f 156y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951307,
+          "time": "13:50",
+          "name": "Jumps Look Better On Racing TV Handicap Chase (GBB Race)",
+          "distance": "3m 1f 54y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951886,
+          "time": "14:20",
+          "name": "Book Now For New Year's Day Handicap Hurdle",
+          "distance": "1m 7f 156y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951887,
+          "time": "14:50",
+          "name": "Every Race Live On Racing TV Novices' Handicap Chase (GBB Race)",
+          "distance": "1m 7f 145y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951888,
+          "time": "15:22",
+          "name": "Racing Again 17th December Mares' Open NH Flat Race (GBB Race)",
+          "distance": "1m 7f 156y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Haydock": {
+      "going": "Hurdle: good-good to soft in places; chase: good to soft-good in places",
+      "races": [
+        {
+          "id": 951326,
+          "time": "12:05",
+          "name": "CopyBet For Premier League Profit Boosts Female Jockeys' Handicap Hurdle",
+          "distance": "3m 58y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951328,
+          "time": "12:35",
+          "name": "CopyBet Support Safer Gambling Novices' Limited Handicap Chase (GBB Race)",
+          "distance": "2m 5f 127y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951330,
+          "time": "13:05",
+          "name": "CopyBet Pay First Past The Post Maiden Hurdle (GBB Race)",
+          "distance": "3m 58y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951332,
+          "time": "13:35",
+          "name": "FDL Packaging Group Novices' Hurdle (GBB Race)",
+          "distance": "2m 2f 191y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951334,
+          "time": "14:05",
+          "name": "CopyBet Proudly Backs UK Horse Racing Veterans' Handicap Chase",
+          "distance": "3m 1f 125y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951336,
+          "time": "14:40",
+          "name": "CopyBet Overnight Best Odds Guaranteed Handicap Hurdle",
+          "distance": "2m 2f 191y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951337,
+          "time": "15:12",
+          "name": "CopyBet Overnight Best Odds Guaranteed Handicap Chase (GBB Race)",
+          "distance": "2m 3f 203y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 24,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951889,
+          "time": "15:13",
+          "name": "CopyBet BOG Now For Racing Handicap Chase (GBB Race)",
+          "distance": "2m 3f 203y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "951304": {
+      "file": "catterick-1220.html",
+      "csv": "catterick-1220.csv",
+      "course": "Catterick",
+      "time": "12:20",
+      "distance": "3m 1f 71y",
+      "name": "racingtv.com Conditional Jockeys' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Rule Me In"
+      ],
+      "rows": 36,
+      "generated": "2 Dec 2026, 10:04",
+      "field": [
+        "East Eagle",
+        "Monsieur Le Fuzz",
+        "Moonlightinthepark",
+        "Masterminding",
+        "Luminaries",
+        "Rebel Intentions"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:04:35.263Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951305": {
+      "file": "catterick-1250.html",
+      "csv": "catterick-1250.csv",
+      "course": "Catterick",
+      "time": "12:50",
+      "distance": "1m 7f 156y",
+      "name": "Download The Raceday Ready App Novices' Claiming Hurdle",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "2 Dec 2026, 10:04",
+      "field": [
+        "Rose Warrior",
+        "Chilly Breeze",
+        "Royal Blaze",
+        "Nymphaea",
+        "Mac's Max",
+        "Mr Globalist",
+        "Yanka Blue",
+        "Princess Of Ballea"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:04:58.267Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951306": {
+      "file": "catterick-1320.html",
+      "csv": "catterick-1320.csv",
+      "course": "Catterick",
+      "time": "13:20",
+      "distance": "1m 7f 156y",
+      "name": "Bet At racingtv.com Mares' Handicap Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Golden Falls"
+      ],
+      "rows": 29,
+      "generated": "2 Dec 2026, 10:04",
+      "field": [
+        "Miss Maverick",
+        "Made U Blush",
+        "Our Peggy",
+        "Roarin' Success",
+        "Jolie Coeur Allen"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:04:43.819Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951307": {
+      "file": "catterick-1350.html",
+      "csv": "catterick-1350.csv",
+      "course": "Catterick",
+      "time": "13:50",
+      "distance": "3m 1f 54y",
+      "name": "Jumps Look Better On Racing TV Handicap Chase (GBB Race)",
+      "runners": 4,
+      "nonRunners": [
+        "Mumford's Magic"
+      ],
+      "rows": 24,
+      "generated": "2 Dec 2026, 10:05",
+      "field": [
+        "Yes Day",
+        "In The Trenches",
+        "Royal Time",
+        "Illogical Logic"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:05:23.417Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951311": {
       "file": "dundalk-1540.html",
       "csv": "dundalk-1540.csv",
@@ -566,6 +874,142 @@
       },
       "reanalysed": 0
     },
+    "951326": {
+      "file": "haydock-1205.html",
+      "csv": "haydock-1205.csv",
+      "course": "Haydock",
+      "time": "12:05",
+      "distance": "3m 58y",
+      "name": "CopyBet For Premier League Profit Boosts Female Jockeys' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Lights Are Green"
+      ],
+      "rows": 34,
+      "generated": "2 Dec 2026, 10:06",
+      "field": [
+        "So You Know",
+        "Crack Ops",
+        "The Final Word",
+        "Granite Sands",
+        "Maillot Blanc",
+        "Jacksbar"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:06:59.969Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951328": {
+      "file": "haydock-1235.html",
+      "csv": "haydock-1235.csv",
+      "course": "Haydock",
+      "time": "12:35",
+      "distance": "2m 5f 127y",
+      "name": "CopyBet Support Safer Gambling Novices' Limited Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Modern Man"
+      ],
+      "rows": 26,
+      "generated": "2 Dec 2026, 10:06",
+      "field": [
+        "Emid'io Pepe",
+        "Gatineau Park",
+        "Doujadou",
+        "The Blue Room",
+        "Green Book"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:06:49.248Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951330": {
+      "file": "haydock-1305.html",
+      "csv": "haydock-1305.csv",
+      "course": "Haydock",
+      "time": "13:05",
+      "distance": "3m 58y",
+      "name": "CopyBet Pay First Past The Post Maiden Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Master Potter",
+        "Rosie Mahler"
+      ],
+      "rows": 17,
+      "generated": "2 Dec 2026, 10:07",
+      "field": [
+        "Le Roi Remi",
+        "Ludois",
+        "Meetmebythelake",
+        "Solid Performer",
+        "Ted's Gift"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:07:23.334Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951332": {
+      "file": "haydock-1335.html",
+      "csv": "haydock-1335.csv",
+      "course": "Haydock",
+      "time": "13:35",
+      "distance": "2m 2f 191y",
+      "name": "FDL Packaging Group Novices' Hurdle (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "2 Dec 2026, 10:07",
+      "field": [
+        "Rattlin Home",
+        "Heaven Can Wait",
+        "Intense Appeal",
+        "Maxi Twist",
+        "Poets Whisper",
+        "Some Good Men Gone",
+        "Striking Midnight",
+        "Venezuelan",
+        "Ameilya"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:07:49.966Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951333": {
       "file": "southwell-1600.html",
       "csv": "southwell-1600.csv",
@@ -606,6 +1050,40 @@
       },
       "reanalysed": 0
     },
+    "951334": {
+      "file": "haydock-1405.html",
+      "csv": "haydock-1405.csv",
+      "course": "Haydock",
+      "time": "14:05",
+      "distance": "3m 1f 125y",
+      "name": "CopyBet Proudly Backs UK Horse Racing Veterans' Handicap Chase",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "2 Dec 2026, 10:08",
+      "field": [
+        "Capodanno",
+        "Top Of The Bill",
+        "Your Darling",
+        "Twig",
+        "Our Power",
+        "O'Connell",
+        "Fanion D'estruval",
+        "Gustavian"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:08:44.988Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951335": {
       "file": "southwell-1630.html",
       "csv": "southwell-1630.csv",
@@ -636,6 +1114,45 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-02T09:57:36.505Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951336": {
+      "file": "haydock-1440.html",
+      "csv": "haydock-1440.csv",
+      "course": "Haydock",
+      "time": "14:40",
+      "distance": "2m 2f 191y",
+      "name": "CopyBet Overnight Best Odds Guaranteed Handicap Hurdle",
+      "runners": 11,
+      "nonRunners": [
+        "Fresh Speculation"
+      ],
+      "rows": 65,
+      "generated": "2 Dec 2026, 10:09",
+      "field": [
+        "Cowper Hall",
+        "High Dancer",
+        "Blues Singer",
+        "All Well And Good",
+        "Tintintin",
+        "How About No",
+        "Itsinthename",
+        "Corner Forward",
+        "Queen Maeve",
+        "Winds Of Winter",
+        "Famous Liss"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:09:13.075Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -959,6 +1476,140 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-02T09:51:47.823Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951886": {
+      "file": "catterick-1420.html",
+      "csv": "catterick-1420.csv",
+      "course": "Catterick",
+      "time": "14:20",
+      "distance": "1m 7f 156y",
+      "name": "Book Now For New Year's Day Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "2 Dec 2026, 10:06",
+      "field": [
+        "Paddys Policy",
+        "Lightening Company",
+        "Bathgate",
+        "Zenato",
+        "Littletown Lad",
+        "Jambearee",
+        "Razzo Italiano",
+        "Art Dancer"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:06:42.762Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951887": {
+      "file": "catterick-1450.html",
+      "csv": "catterick-1450.csv",
+      "course": "Catterick",
+      "time": "14:50",
+      "distance": "1m 7f 145y",
+      "name": "Every Race Live On Racing TV Novices' Handicap Chase (GBB Race)",
+      "runners": 4,
+      "nonRunners": [
+        "Disco Annie"
+      ],
+      "rows": 24,
+      "generated": "2 Dec 2026, 10:05",
+      "field": [
+        "Start Again",
+        "Ade Boy",
+        "Myrighthandman",
+        "Applejack Poet"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:05:53.352Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951888": {
+      "file": "catterick-1522.html",
+      "csv": "catterick-1522.csv",
+      "course": "Catterick",
+      "time": "15:22",
+      "distance": "1m 7f 156y",
+      "name": "Racing Again 17th December Mares' Open NH Flat Race (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 4,
+      "generated": "2 Dec 2026, 10:05",
+      "field": [
+        "Belle Justice",
+        "Kiki K",
+        "Moorland Belle",
+        "Wicked Intentions",
+        "Royal Salamah"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:05:53.727Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951889": {
+      "file": "haydock-1513.html",
+      "csv": "haydock-1513.csv",
+      "course": "Haydock",
+      "time": "15:13",
+      "distance": "2m 3f 203y",
+      "name": "CopyBet BOG Now For Racing Handicap Chase (GBB Race)",
+      "runners": 9,
+      "nonRunners": [
+        "Hors Jeu"
+      ],
+      "rows": 50,
+      "generated": "2 Dec 2026, 10:10",
+      "field": [
+        "Krak",
+        "Joyau Allen",
+        "Ned Tanner",
+        "Lasko Des Obeaux",
+        "Timmys Jet Away",
+        "Windsurfer",
+        "Diligent Militia",
+        "Rock On Jet",
+        "Count Adhemar"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-02T10:10:03.692Z",
         "missing": [],
         "extra": [],
         "note": "",
