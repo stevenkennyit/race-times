@@ -125,13 +125,15 @@ Each verdict is labelled by how likely it is to be more than chance:
 strong, clear or weak evidence, or nothing notable. Jumps races have no
 panel (no stalls, and the archive is flat only).
 
-**Results archive** (`.github/workflows/archive.yml`), daily at 07:37 Irish
-time, archives the last four days (days already archived are skipped).
-Locally:
+**Results archive**: the Results workflow also archives the last four days
+on every run (days already archived are skipped without fetching).
+`.github/workflows/archive.yml` does the same daily at 07:37 Irish time, and
+can be run by hand with a date range for a backfill. Locally:
 
 ```bash
 node scripts/results-archive.js 2024-12-01 2026-11-30   # backfill a range
 node scripts/results-archive.js recent                  # the last four days
+node scripts/results-archive.js 2024-12-01 2026-11-30 --add-missing  # fetch only races a day's file lacks
 ```
 
 ## Publishing (GitHub Pages)

@@ -7,6 +7,7 @@
 //   node scripts/results-archive.js yesterday               one day
 //   node scripts/results-archive.js recent                  the last 4 days (daily job)
 //   options: --concurrency 4  --force (re-fetch days already archived)
+//            --add-missing (append races missing from days already archived)
 //
 //   archive/<YYYY>/<YYYY-MM-DD>.csv   one row per declared runner
 //
@@ -23,7 +24,7 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..', 'archive');
 const BASE = 'https://www.sportinglife.com';
 const UA = 'horse-agent/1.0 (personal race analysis)';
-const COUNTRIES = new Set(['England', 'Scotland', 'Wales', 'Ireland', 'Northern Ireland', 'Republic of Ireland']);
+const COUNTRIES = new Set(['England', 'Scotland', 'Wales', 'Ireland', 'Northern Ireland', 'Republic of Ireland', 'Eire']); // SL calls the Republic "Eire"
 const JUMPS = /hurdle|chase|nh flat|national hunt flat|bumper|flat race|point-to-point/i;
 
 const args = process.argv.slice(2);
@@ -126,14 +127,18 @@ const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toI
 
 async function archiveDay(date, conc) {
   const file = fileFor(date);
-  if (fs.existsSync(file) && !flag('force')) return 'skip';
+  // --add-missing: for days already archived, fetch only the races the file
+  // doesn't have yet and append them (e.g. after widening the course filter).
+  const adding = fs.existsSync(file) && flag('add-missing') && !flag('force');
+  if (fs.existsSync(file) && !flag('force') && !adding) return 'skip';
+  const have = adding ? new Set(fs.readFileSync(file, 'utf8').split('\n').slice(1).map((l) => l.split(',')[3]).filter(Boolean)) : new Set();
   const idx = await page(`/racing/results/${date}`);
   const races = [];
   for (const m of idx.meetings || []) {
     const ms = m.meeting_summary;
     if (!COUNTRIES.has(ms.course.country && ms.course.country.long_name)) continue;
     if (ms.abandoned) continue;
-    for (const r of m.races || []) if (!JUMPS.test(r.name) && !r.hidden) races.push(r);
+    for (const r of m.races || []) if (!JUMPS.test(r.name) && !r.hidden && !have.has(String(r.race_summary_reference.id))) races.push(r);
   }
   const done = await pool(races, conc, async (r) => {
     try { return { rows: await raceRows(date, r) }; }
@@ -146,6 +151,10 @@ async function archiveDay(date, conc) {
     return `incomplete (${errs.length} failed, ${pending.length} without result)${errs.length ? ': ' + errs.slice(0, 3).join('; ') : ''}`;
   }
   const rows = done.flatMap((x) => x.rows || []);
+  if (adding) {
+    if (rows.length) fs.appendFileSync(file, rows.map((o) => COLS.map((c) => csvCell(o[c])).join(',')).join('\n') + '\n');
+    return rows.length ? `added ${done.filter((x) => x.rows).length} flat races, ${rows.length} rows` : 'skip';
+  }
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, [COLS.join(','), ...rows.map((o) => COLS.map((c) => csvCell(o[c])).join(','))].join('\n') + '\n');
   return `${done.filter((x) => x.rows).length} flat races, ${rows.length} rows`;

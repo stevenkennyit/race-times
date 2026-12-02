@@ -42,6 +42,12 @@ jobs:
         run: |
           node scripts/day.js "${DAY:-today}" --refresh | tee refresh.log
           echo "date=$(grep -oE '^[0-9]{4}-[0-9]{2}-[0-9]{2}' refresh.log | head -1)" >> "$GITHUB_OUTPUT"
+      # Also keeps the flat results archive current (archive.yml's own
+      # schedule isn't reliable). Days already archived are skipped without
+      # fetching, so this is quick once a day is done.
+      - name: Update results archive
+        continue-on-error: true
+        run: node scripts/results-archive.js recent
       - name: Commit and push
         run: |
           bash scripts/ci-commit.sh "Results ${{ steps.refresh.outputs.date }}: field checks and results"
