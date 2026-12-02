@@ -54,7 +54,10 @@ async function fetchRaceCtx(dateRaceId) {
   return {
     raceId: +raceId,
     meetingGoing: mtg && mtg.meeting_summary ? mtg.meeting_summary.going : s.going,
-    meetingRaces: mtg ? (mtg.races || []).filter((r) => !r.hidden).map((r) => ({
+    // A race with no age conditions is a leftover entries-stage race, e.g.
+    // a 24-entry 15:12 left in the list after the declared race was carded
+    // as a new 15:13 race. It isn't on the fast-cards, so it never gets a page.
+    meetingRaces: mtg ? (mtg.races || []).filter((r) => !r.hidden && r.age).map((r) => ({
       id: r.race_summary_reference.id,
       time: String(r.time).slice(0, 5),
       name: r.name,
