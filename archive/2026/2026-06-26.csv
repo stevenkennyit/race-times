@@ -234,3 +234,135 @@ date,course,surface,race_id,time,distance,distance_yards,going,going_code,class,
 2026-06-26,Newcastle,ALLWEATHER,925058,19:38,6f,1320,Standard / Slow,STS,6,1,4YO plus,13,71.78,1129177,Sally Anne's Dream,ran,7,6,12,12.85,80/1,81,,mid,"Wore hood to post, keen in midfield, ridden over 2f out"
 2026-06-26,Newcastle,ALLWEATHER,925058,19:38,6f,1320,Standard / Slow,STS,6,1,4YO plus,13,71.78,1099300,Miners Gamble,ran,9,8,13,13.35,17/2,9.5,,rear,"Slowly away, in rear throughout"
 2026-06-26,Newcastle,ALLWEATHER,925058,19:38,6f,1320,Standard / Slow,STS,6,1,4YO plus,13,71.78,1027669,Jkr Cobbler,NONRUNNER,4,,,,9/2,5.5,,,NonRunner
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1226279,Abraham Lincoln,ran,8,8,1,0.00,11/8,2.375,,prominent,"Tracked leaders, pushed along and headway to lead 1 1/2f out, ridden clear 1f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1226282,Haffner,ran,12,12,2,1.75,18/1,19,,prominent,"Went left leaving stalls, tracked leaders, pushed along in 4th 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1224702,Jewel In A Crowd,ran,9,9,3,2.05,40/1,41,,mid,"Rear of mid-division, pushed along in 7th 2f out, ridden and headway into 4th 1f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1223553,Man's Best Friend,ran,11,11,4,4.30,18/1,19,,prominent,"Tracked leaders, pushed along in 5th 2f out, ridden and kept on same pace in 4th inside final furlong"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1227458,Anchor Road,ran,4,4,5,5.55,4/1,5,,rear,"Dwelt, towards rear, 9th when short of room 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1224711,Desert Alchemist,ran,6,6,6,6.30,80/1,81,,led,"Disputed lead, headed at halfway, ridden in 3rd 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1229178,Revelator,ran,5,5,7,7.30,150/1,151,,led,"Disputed lead, led at halfway, ridden 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1229179,Walk On Harry,ran,2,2,8,8.55,50/1,51,,rear,"Slowly into stride, in rear, no impression from 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1228555,Prince Of Peppard,ran,10,10,9,8.85,100/1,101,,mid,"Mid-division, no impression from 2f out, weakened"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1224482,Trean,ran,7,7,10,9.85,13/8,2.625,,mid,"Mid-division, niggled along at halfway, ridden in 6th 2f out"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1224400,Hi Corbett Court,ran,3,3,11,12.35,18/1,19,,mid,"Rear of mid-division, ridden 2f out, weakened"
+2026-06-26,Curragh,TURF,924646,15:33,6f,1320,Good,GD,,0,2YO only,12,73.39,1226042,Tina Tereshkova,ran,1,1,12,19.35,300/1,301,,rear,"Always behind, never a factor"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1201041,Loughrea,ran,1,1,1,0.00,5/2,3.5,,prominent,"Tracked leaders, pushed along in 2nd 2f out, ridden and led 1 1/2f out"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1228546,Gliondar,ran,13,13,2,0.30,5/2,3.5,,rear,"Towards rear, pushed along in 7th 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1203256,Karrygrant,ran,12,12,3,1.05,12/1,13,,prominent,"Tracked leaders, ridden in 3rd 2f out, 4th 1f out"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1222182,Valentino Eclipse,ran,5,5,4,2.30,9/2,5.5,,prominent,"Tracked leader in 2nd, led over 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1229182,Rock Of Claremont,ran,2,2,5,5.80,16/1,17,,mid,"Mid-division, ridden in 6th 2f out, 5th 1f out"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1220132,Lord Darragh,ran,6,6,6,6.00,66/1,67,,rear,"In rear, ridden and closer in moderate 9th 2f out, kept on without threatening final furlong"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1222198,Good Man Jack,ran,11,11,7,7.75,250/1,251,,mid,"Mid-division, ridden in 8th 2f out, no impression"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1229183,Save The Sixes,ran,10,10,8,7.95,9/2,5.5,,prominent,"Tracked leaders, ridden in 5th 2f out, 6th 1f out"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1192234,Bang Bang,ran,4,4,9,13.45,7/1,8,,mid,"Rear of mid-division on inner, pushed along over 2f out, soon ridden and no impression"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1226723,Noble Venture,ran,9,9,10,19.45,200/1,201,,rear,"Always towards rear, never a factor"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1229181,King Of Eze,ran,8,8,11,20.45,50/1,51,,led,"Led and soon clear, ridden and headed over 2f out, weakened"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1154002,Wheres The Gold,ran,3,3,12,34.45,400/1,401,,rear,"Always behind, never a factor"
+2026-06-26,Curragh,TURF,924647,16:05,1m,1760,Good,GD,,0,3YO plus,13,99.35,1227082,Ebony Reign,ran,7,7,13,61.45,150/1,151,,mid,"Mid-division, pushed along at halfway, soon ridden and weakened"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1191615,Prevalence,ran,20,18,1,0.00,9/2,5.5,,mid,"Rear of mid-division, headway into 7th on outer 2f out, ridden in 3rd 1 1/2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,991441,No More Porter,ran,11,9,2,1.25,18/1,19,,mid,"Mid-division on inner, pushed along in 8th 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1195463,Nautic Star,ran,15,13,3,2.50,9/1,10,,mid,"Mid-division, headway into 3rd and pushed along 2f out, ridden and disputed lead 1 1/2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1098227,Neo Smart,ran,9,8,4,2.70,22/1,23,,rear,"Dwelt, rear of mid-division, 13th when briefly short of room 2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1155060,Liberate,ran,14,12,5,2.80,10/1,11,,mid,"Mid-division, closer in 5th and pushed along 2f out, ridden to dispute lead 1 1/2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1109192,Thyer,ran,17,15,6,3.30,16/1,17,,rear,"Dwelt, towards rear, ridden 2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1191049,Chapel Lane,ran,16,14,7,4.05,25/1,26,,rear,"Dwelt, in rear, ridden in 14th 2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1202825,Liberation Date,ran,13,11,8,5.30,7/1,8,,prominent,"Tracked leaders, ridden in 5th 2f out, 5th 1f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1154845,Chester Nimitz,ran,21,19,9,5.50,28/1,29,,rear,"Towards rear, pushed along 2f out, ridden and went 11th 1f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1141166,Usuario Amigo,ran,18,16,10,5.60,40/1,41,,rear,"Slowly into stride, in rear, pushed along 2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1101269,Tachos,ran,4,3,11,5.90,18/1,19,,prominent,"Tracked leaders, ridden 2f out, dropped to 10th 1f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1044792,Blues Emperor,ran,7,6,12,6.20,22/1,23,,prominent,"Prominent early, disputed lead after 2f, headed at halfway"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1192793,Therewillbeglory,ran,5,4,13,7.70,9/1,10,,prominent,"Tracked leaders, ridden 2f out, 6th 1f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1184402,Majestic King,ran,2,1,14,8.20,7/2,4.5,,prominent,"Tracked leaders, ridden 2f out, weakened"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1151488,Tofino,ran,8,7,15,9.95,14/1,15,,mid,"Slowly into stride, rear of mid-division, pushed along 2f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1146883,Highbury See See,ran,12,10,16,12.45,14/1,15,,mid,"Mid-division, pushed along and dropped to rear 2f out, soon ridden and no impression"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1064619,Summer Snow,ran,22,20,17,12.95,33/1,34,,prominent,"Tracked leaders, ridden in 6th 2f out, weakened"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1161731,Banner Beauty,ran,19,17,18,14.45,33/1,34,,mid,"Mid-division, ridden over 2f out, weakened"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1133834,Albion Power,ran,3,2,19,32.45,25/1,26,,led,"Led early, headed after 2f, no impression from 3f out"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1194886,Spanish Rising,ran,6,5,20,36.20,40/1,41,,prominent,"Prominent early, disputed lead after 2f, led at halfway"
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1171897,Calm The Jets,NONRUNNER,10,,,,20/1,21,,,NonRunner
+2026-06-26,Curragh,TURF,924648,16:35,1m,1760,Good,GD,,1,3YO plus,20,98.52000000000001,1080744,Brewing,NONRUNNER,1,,,,20/1,21,,,NonRunner
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1182099,Summer Island,ran,12,12,1,0.00,11/4,3.75,,rear,"Towards rear, headway into 8th on outer 2f out, soon pushed along"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1132446,Little Empire,ran,9,9,2,0.50,11/1,12,,prominent,"Tracked leaders, headway to lead 2 1/2f out, ridden over 1f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1061037,Apache Outlaw,ran,18,17,3,1.50,14/1,15,,mid,"Rear of mid-division, headway into 6th travelling well 2f out, ridden and went 2nd 1f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1147206,Indigo Dream,ran,15,14,4,3.50,6/1,7,,mid,"Mid-division, pushed along 2f out, headway into 3rd 1 1/2f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1182344,Spacebound,ran,8,8,5,4.00,6/1,7,,prominent,"Prominent, ridden in 2nd 2f out, dropped to 5th 1f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1168302,Collecting Coin,ran,11,11,6,4.20,11/1,12,,mid,"Mid-division, ridden in 11th 2f out, headway into 6th 1f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1021374,Exquisite Acclaim,ran,2,2,7,4.50,66/1,67,,prominent,"Tracked leaders, ridden in 3rd 2f out, dropped to 8th 1f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1185289,Invincible Will,ran,7,7,8,5.25,10/1,11,,mid,"Rear of mid-division, pushed along in 10th 2f out, soon ridden and no impression"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1145747,Tolebi,ran,16,15,9,5.75,50/1,51,,rear,"Slowly away, towards rear, pushed along in moderate 12th 2f out"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1178448,Spodo Komodo,ran,10,10,10,6.25,20/1,21,,mid,"Mid-division, ridden in 9th 2f out, no impression final furlong"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1123080,Una Matata,ran,13,13,11,6.75,18/1,19,,mid,"Rear of mid-division, pushed along 2f out, soon no impression"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1141988,Alfred Tennyson,ran,1,1,12,7.50,22/1,23,,led,"Led, ridden and headed 2 1/2f out, soon weakened"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1182748,Gypsy Queen,ran,4,4,13,7.80,12/1,13,,rear,"In rear, no impression from 2f out, never a factor"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1198626,Thru And Thru,ran,5,5,14,8.55,25/1,26,,prominent,"Prominent, ridden and dropped to 6th 2f out, weakened"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1148528,Smoke Them Out,ran,17,16,15,10.30,14/1,15,,prominent,"Tracked leaders, ridden over 2f out, weakened"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1131337,Um Wadi,ran,3,3,16,10.80,8/1,9,,mid,"Mid-division, no impression from 2f out, weakened"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1171528,Arryaaf,ran,6,6,17,22.80,66/1,67,,rear,"Always behind, never a factor"
+2026-06-26,Curragh,TURF,924649,17:10,7f,1540,Good,GD,,1,3YO plus,17,86.2,1008072,Dar Toungi,NONRUNNER,14,,,,33/1,34,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1203247,Darius Dark,ran,11,9,1,0.00,3/1,4,,prominent,"Tracked leaders, headway to lead over 2f out, ridden 1 1/2f out"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1201282,Keepsgettingbetter,ran,8,7,2,0.30,7/2,4.5,,mid,"Mid-division, headway into 3rd and pushed along 2f out, ridden in 2nd 1 1/2f out"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1154860,Celtic Druid,ran,13,10,3,0.80,18/1,19,,prominent,"Tracked leaders, pushed along 2f out, ridden in 3rd 1 1/2f out"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1096752,Covert Legend,ran,7,6,4,1.55,18/1,19,,mid,"Mid-division, pushed along in 8th 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1187232,Nod Of Approval,ran,5,5,5,1.65,13/2,7.5,,rear,"Slowly into stride, in rear, headway into 7th on outer and ridden 2f out"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1114503,Party Dress,ran,17,12,6,3.15,40/1,41,,mid,"Rear of mid-division, headway into 5th and pushed along 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1159342,Faro Island,ran,1,1,7,3.65,10/1,11,,rear,"Towards rear, headway into 10th and pushed along 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1045133,Granville Street,ran,4,4,8,6.15,13/2,7.5,,mid,"Rear of mid-division, pushed along in 9th over 2f out, soon ridden and no impression"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1220839,Gaelic Drills,ran,19,13,9,6.65,11/1,12,,led,"Led, took keen hold, ridden and headed over 2f out"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,993908,Folly Beach,ran,22,14,10,6.70,18/1,19,,prominent,"Tracked leader in 2nd, ridden and dropped to 6th over 2f out, weakened"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1147848,Eastern Peace,ran,3,3,11,12.70,10/1,11,,rear,"Towards rear, pushed along in moderate 11th 2f out, soon ridden and no impression"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1074603,Sea Eagle,ran,2,2,12,15.45,66/1,67,,rear,"Always behind, never a factor"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1141992,Devine Genius,ran,14,11,13,40.45,100/1,101,,prominent,"Tracked leaders, ridden 2f out, weakened"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1149311,Royal Alliance,ran,10,8,14,42.70,9/1,10,,mid,"Mid-division, no impression from 3f out, weakened"
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1025068,Derry Lad,NONRUNNER,6,,,,12/1,13,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,982570,Pillar Of Hope,NONRUNNER,18,,,,12/1,13,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1140586,Kool One,NONRUNNER,23,,,,16/1,17,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1104485,Tatum,NONRUNNER,9,,,,14/1,15,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1219160,Avoca Woods,NONRUNNER,16,,,,50/1,51,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1104692,Quatre Bras,NONRUNNER,20,,,,16/1,17,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1220143,Cracking Cloud,NONRUNNER,12,,,,14/1,15,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1178551,Cooley's Mist,NONRUNNER,21,,,,16/1,17,,,NonRunner
+2026-06-26,Curragh,TURF,924650,17:45,1m 4f,2640,Good to Firm (Good in places),GF,,1,3YO plus,14,153.14,1162717,Tassarolo,NONRUNNER,15,,,,16/1,17,,,NonRunner
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1191186,Wyman,ran,3,3,1,0.00,12/1,13,,rear,"Dwelt and pushed along early, mid-division, pushed along in 7th 2f out"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1193906,Numantia,ran,14,10,2,1.25,2/1,3,,rear,"Dwelt and towards rear early, headway to track leaders after 2f, pushed along and led 2f out"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1195755,Zadawa,ran,5,5,3,2.00,18/1,19,,mid,"Rear of mid-division, headway into 3rd 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1220842,Will You Stop,ran,12,8,4,3.00,10/1,11,,prominent,"Tracked leader in 2nd, led 2 1/2f out, ridden and headed 2f out"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1225249,Saxony Charms,ran,7,6,5,3.10,2/1,3,,rear,"Dwelt, mid-division, headway into 4th and pushed along 2f out"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1229186,Tokyo Tower,ran,13,9,6,3.30,10/3,4.333,,prominent,"Tracked leaders, ridden in 5th 2f out, no impression on leaders"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1222046,Youcansaythatagain,ran,1,1,7,5.30,18/1,19,,rear,"Dwelt, in rear, closer in 6th and pushed along 2f out"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1225440,Solas Na Gealai,ran,2,2,8,13.30,100/1,101,,prominent,"Tracked leaders, ridden and dropped to 8th 2f out, no impression"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1229185,Scat Rhythm,ran,10,7,9,34.30,66/1,67,,rear,"Slowly into stride, in rear, pushed along early"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1227091,Pimlico Piranha,ran,4,4,10,38.05,200/1,201,,rear,"Always behind, never a factor"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1166785,Ballysax Stew,ran,15,11,11,57.05,300/1,301,,led,"Led, ridden and headed 2 1/2f out, weakened"
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1205906,Collared,WITHDRAWN,9,,,,16/1,17,,,Withdrawn
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1221691,Changing Lanes,NONRUNNER,8,,,,9/4,3.25,,,NonRunner
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1222838,Hard Promises,NONRUNNER,6,,,,10/1,11,,,NonRunner
+2026-06-26,Curragh,TURF,924651,18:20,1m 2f,2200,Good to Firm (Good in places),GF,,0,3YO plus,11,124.99,1199666,Loch Gamhna,NONRUNNER,11,,,,12/1,13,,,NonRunner
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,985984,Reverend Hubert,ran,3,3,1,0.00,28/1,29,,rear,"Dwelt, in rear, headway into 7th and pushed along 2f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1138751,Hatim,ran,6,5,2,0.50,50/1,51,,rear,"Towards rear, closer in 8th 3f out, soon ridden"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1115692,Cock And Bull,ran,1,1,3,1.25,33/1,34,,prominent,"Tracked leaders, ridden in 3rd 2f out, 2nd 1f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1086065,Highwind,ran,9,8,4,4.50,14/1,15,,prominent,"Tracked leader in 2nd, headway to dispute lead 3f out, ridden 2f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1175631,Kilmeaden,ran,7,6,5,5.00,4/1,5,,mid,"Mid-division, pushed along over 5f out, ridden in 6th 3f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1115696,Too Bossy For Us,ran,13,11,6,5.05,9/2,5.5,,mid,"Rear of mid-division, headway into 5th and pushed along 2f out, soon ridden"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1152141,Poetic Sound,ran,10,9,7,5.80,5/1,6,,mid,"Soon rear of mid-division, ridden in 8th on outer 2f out, no impression"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,964591,Ballyadam,ran,5,4,8,6.80,9/1,10,,prominent,"Tracked leaders, ridden in 4th 2f out, weakened final furlong"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1184022,Carthusian,ran,2,2,9,7.30,11/1,12,,rear,"Dwelt, in rear early, mid-division after 4f"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1154641,Delta,ran,8,7,10,9.05,9/4,3.25,,led,"Led, joined 3f out, ridden 2f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,887706,Happy Jacky,ran,12,10,11,28.05,28/1,29,,rear,"Dwelt, tracked leaders, ridden in 3rd 3f out"
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,874495,The Shunter,NONRUNNER,4,,,,8/1,9,,,NonRunner
+2026-06-26,Curragh,TURF,924652,18:55,2m 76y,3596,Good to Firm (Good in places),GF,,1,4YO plus,11,210.26,1142194,Robbies Rock,NONRUNNER,11,,,,25/1,26,,,NonRunner
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,891586,San Andreas,ran,,,1,0.00,6/4,2.5,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1010439,The Mediator,ran,,,2,0.75,5/1,6,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1155660,Wackestone,ran,,,3,1.05,11/2,6.5,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1205861,Catalani,ran,,,4,6.55,8/1,9,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1097940,Banana Three,ran,,,5,6.75,22/1,23,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1185297,Nancee Spain,ran,,,6,7.50,9/2,5.5,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1094415,Western Model,ran,,,7,9.00,22/1,23,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1124584,Red Hugh O'Donnell,ran,,,8,9.50,28/1,29,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1150599,Way Down South,ran,,,9,11.25,25/1,26,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1138230,Spinola Bay,ran,,,10,13.75,28/1,29,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1044892,Typical Thomas,ran,,,11,17.75,18/1,19,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1185563,Limbocall,ran,,,12,18.25,50/1,51,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1130817,Whatyouwant,ran,,,13,54.25,80/1,81,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1179113,Elman,NONRUNNER,,,,,33/1,34,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1109022,Playtime,NONRUNNER,,,,,14/1,15,,,
+2026-06-26,Curragh,TURF,924653,19:30,1m 4f,2640,Good to Firm (Good in places),GF,,0,3YO plus,13,158,1159831,Garnetot,NONRUNNER,,,,,8/1,9,,,
