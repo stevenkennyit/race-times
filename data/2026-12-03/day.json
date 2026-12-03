@@ -197,9 +197,658 @@
           "winningTime": ""
         }
       ]
+    },
+    "Thurles": {
+      "going": "Hurdle: good to yielding-good in places; chase: good-good to yielding in places",
+      "races": [
+        {
+          "id": 951340,
+          "time": "11:30",
+          "name": "Thurles Racecourse Beginners Chase",
+          "distance": "2m 2f 65y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 10,
+          "stage": "WEIGHEDIN",
+          "winningTime": ""
+        },
+        {
+          "id": 951341,
+          "time": "12:05",
+          "name": "Racing Again December 19th Handicap Chase (0-100)",
+          "distance": "2m 5f 115y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 16,
+          "stage": "PARADING",
+          "winningTime": ""
+        },
+        {
+          "id": 951342,
+          "time": "12:40",
+          "name": "Irish Stallion Farms EBF Academy Hurdle",
+          "distance": "2m 4f 105y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951343,
+          "time": "13:15",
+          "name": "Thurles Maiden Hurdle",
+          "distance": "2m 51y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 16,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951344,
+          "time": "13:50",
+          "name": "Book Your Christmas Party Here On December 19th Rated Novice Hurdle",
+          "distance": "2m 51y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951345,
+          "time": "14:25",
+          "name": "Thurles Novice Handicap Hurdle (0-100)",
+          "distance": "2m 51y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 15,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951346,
+          "time": "15:00",
+          "name": "www.thurlesraces.ie Maiden Hurdle",
+          "distance": "2m 6f 154y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 16,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951347,
+          "time": "15:33",
+          "name": "Premier County Mares Handicap Hurdle (0-100)",
+          "distance": "2m 6f 154y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 16,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Market Rasen": {
+      "going": "Good to soft-soft in places",
+      "races": [
+        {
+          "id": 951536,
+          "time": "11:48",
+          "name": "Think Thoroughbred, Think Ireland Conditional Jockeys' Handicap Hurdle",
+          "distance": "2m 125y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951537,
+          "time": "12:23",
+          "name": "Visit Irish Bloodstock Sales With ITM Juvenile Hurdle (GBB Race)",
+          "distance": "2m 125y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951538,
+          "time": "12:58",
+          "name": "ITM Mares' Handicap Hurdle",
+          "distance": "2m 7f 16y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951539,
+          "time": "13:33",
+          "name": "Laver Leisure Sunshine All Round Handicap Hurdle",
+          "distance": "2m 4f 139y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951540,
+          "time": "14:08",
+          "name": "Irish Thoroughbred Marketing Handicap Chase",
+          "distance": "2m 7f 191y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951541,
+          "time": "14:43",
+          "name": "It Pays To Buy Irish Handicap Chase",
+          "distance": "2m 3f 34y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951542,
+          "time": "15:16",
+          "name": "Experience Irish Racing With ITM Open Maiden NH Flat Race (GBB Race)",
+          "distance": "2m 125y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Wincanton": {
+      "going": "Good to firm",
+      "races": [
+        {
+          "id": 951551,
+          "time": "12:32",
+          "name": "CDS DS Mares' Novices' Hurdle (GBB Race)",
+          "distance": "2m 5f 82y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951552,
+          "time": "13:07",
+          "name": "McCreery Military Forces Amateur Jockeys' Handicap Hurdle",
+          "distance": "2m 3f 179y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951553,
+          "time": "13:42",
+          "name": "Team Forces EBF Junior 'National Hunt' Hurdle (GBB Race)",
+          "distance": "1m 7f 50y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951554,
+          "time": "14:17",
+          "name": "Weatherbys Stallion Book Handicap Hurdle",
+          "distance": "1m 7f 50y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951555,
+          "time": "14:52",
+          "name": "Nigel Phillips Memorial Novices' Handicap Hurdle",
+          "distance": "1m 7f 50y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951556,
+          "time": "15:23",
+          "name": "ServiceNow 'National Hunt' Novices' Handicap Hurdle",
+          "distance": "3m 150y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Leicester": {
+      "going": "Home straight: good to soft-soft in places; remainder: good to firm-good in places",
+      "races": [
+        {
+          "id": 951557,
+          "time": "12:14",
+          "name": "Hegarty Solicitors Maiden Hurdle (GBB Race)",
+          "distance": "1m 7f 113y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 3,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951558,
+          "time": "12:49",
+          "name": "Racecourse Live Streams On Racing TV Extra 'National Hunt' Maiden Hurdle (GBB Race)",
+          "distance": "2m 4f 110y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 3,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951559,
+          "time": "13:24",
+          "name": "Join Racing TV Today Mares' Novices' Hurdle (GBB Race)",
+          "distance": "1m 7f 113y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 3,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951560,
+          "time": "13:59",
+          "name": "Hi-Chrome Lift Services Handicap Hurdle",
+          "distance": "2m 4f 110y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951561,
+          "time": "14:34",
+          "name": "Leicester Christmas Meeting 28th December - Book Now Novices' Limited Handicap Hurdle",
+          "distance": "2m 4f 110y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951562,
+          "time": "15:08",
+          "name": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle",
+          "distance": "1m 7f 113y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "951340": {
+      "file": "thurles-1130.html",
+      "csv": "thurles-1130.csv",
+      "course": "Thurles",
+      "time": "11:30",
+      "distance": "2m 2f 65y",
+      "name": "Thurles Racecourse Beginners Chase",
+      "runners": 10,
+      "nonRunners": [
+        "Itaintmebabe"
+      ],
+      "rows": 58,
+      "generated": "3 Dec 2026, 11:47",
+      "field": [
+        "Accustomed",
+        "Bloomhill",
+        "Free Spirit",
+        "Le Divin Enfant",
+        "Le Labo",
+        "Malbay Madness",
+        "Parnell Street",
+        "Poniros",
+        "Time Is A Thief",
+        "Mode Avion"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:47:37.980Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951341": {
+      "file": "thurles-1205.html",
+      "csv": "thurles-1205.csv",
+      "course": "Thurles",
+      "time": "12:05",
+      "distance": "2m 5f 115y",
+      "name": "Racing Again December 19th Handicap Chase (0-100)",
+      "runners": 16,
+      "nonRunners": [
+        "Doyen Wolf",
+        "Mastermind",
+        "Vroomvroomboo"
+      ],
+      "rows": 96,
+      "generated": "3 Dec 2026, 11:48",
+      "field": [
+        "Depalma",
+        "Snow Punt",
+        "Laska Du Breuil",
+        "Island Mccoo",
+        "Joe's Turn",
+        "Onefortheditch",
+        "Andyourbirdcansing",
+        "Mister Loolah",
+        "Miss Lia",
+        "Orlando Spirit",
+        "How Decc",
+        "Zolpharine",
+        "My Good Pal",
+        "St Anthonys Corner",
+        "Futurum Regem",
+        "Rockstown Girl"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:48:51.154Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951342": {
+      "file": "thurles-1240.html",
+      "csv": "thurles-1240.csv",
+      "course": "Thurles",
+      "time": "12:40",
+      "distance": "2m 4f 105y",
+      "name": "Irish Stallion Farms EBF Academy Hurdle",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 4,
+      "generated": "3 Dec 2026, 11:46",
+      "field": [
+        "Green Heritage",
+        "Lakeshore",
+        "Quatre Saison",
+        "Red Acres",
+        "Cub Fox"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:46:37.084Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951343": {
+      "file": "thurles-1315.html",
+      "csv": "thurles-1315.csv",
+      "course": "Thurles",
+      "time": "13:15",
+      "distance": "2m 51y",
+      "name": "Thurles Maiden Hurdle",
+      "runners": 16,
+      "nonRunners": [
+        "Deralo Ir",
+        "Cetshwayo",
+        "Wungudi"
+      ],
+      "rows": 67,
+      "generated": "3 Dec 2026, 11:49",
+      "field": [
+        "Alfalfa",
+        "Khormor Syd",
+        "Low Kick",
+        "Marhaba Ghaiyyath",
+        "Mister Adam",
+        "Cerulean Summer",
+        "Earthsong",
+        "Vlhova",
+        "Attack Or Defend",
+        "Kaspar Des Bordes",
+        "Nothingtodowithyou",
+        "Oyster Cottage",
+        "Whisky Lads",
+        "Eagle Doll",
+        "Sanctity Of Space",
+        "Eddie The Legend"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:49:41.854Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951344": {
+      "file": "thurles-1350.html",
+      "csv": "thurles-1350.csv",
+      "course": "Thurles",
+      "time": "13:50",
+      "distance": "2m 51y",
+      "name": "Book Your Christmas Party Here On December 19th Rated Novice Hurdle",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 52,
+      "generated": "3 Dec 2026, 11:50",
+      "field": [
+        "Tonightsagoodnight",
+        "Le Roi Du Livet",
+        "Eben Zaabeel",
+        "Louiescall",
+        "Approval",
+        "Johnny Blue",
+        "Rokanako",
+        "Telegram Sam",
+        "The Besty Woman",
+        "Mystic Rose"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:50:02.039Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951345": {
+      "file": "thurles-1425.html",
+      "csv": "thurles-1425.csv",
+      "course": "Thurles",
+      "time": "14:25",
+      "distance": "2m 51y",
+      "name": "Thurles Novice Handicap Hurdle (0-100)",
+      "runners": 15,
+      "nonRunners": [
+        "Crystal Yeats",
+        "Booklight",
+        "Frontier Rose"
+      ],
+      "rows": 86,
+      "generated": "3 Dec 2026, 11:52",
+      "field": [
+        "Calm Flight Ahead",
+        "Figero",
+        "The Monkey Pole",
+        "Albatala",
+        "Marian Place",
+        "Footstepstoglory",
+        "Ddakji",
+        "Deeter",
+        "Esticky End",
+        "Final Decision",
+        "Ozark's Walk",
+        "Speakasyoufind",
+        "Nugentstown Sue",
+        "Atlantic Wonder",
+        "Slea Head"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:52:23.158Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951346": {
+      "file": "thurles-1500.html",
+      "csv": "thurles-1500.csv",
+      "course": "Thurles",
+      "time": "15:00",
+      "distance": "2m 6f 154y",
+      "name": "www.thurlesraces.ie Maiden Hurdle",
+      "runners": 16,
+      "nonRunners": [
+        "Gethegoodtimesroll"
+      ],
+      "rows": 45,
+      "generated": "3 Dec 2026, 11:51",
+      "field": [
+        "Barrow Side Boy",
+        "Bog Cross",
+        "Caprison",
+        "Churchroad Harry",
+        "Ilen's Dream",
+        "Line Speed",
+        "Madison Twist",
+        "Minella Maverick",
+        "Pinndar",
+        "Sacramental",
+        "Eagle River",
+        "George's Order",
+        "Lady Cosmo",
+        "Park On The Green",
+        "Pearl Of Shirocco",
+        "Sea Swirl"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:51:40.340Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951347": {
+      "file": "thurles-1533.html",
+      "csv": "thurles-1533.csv",
+      "course": "Thurles",
+      "time": "15:33",
+      "distance": "2m 6f 154y",
+      "name": "Premier County Mares Handicap Hurdle (0-100)",
+      "runners": 16,
+      "nonRunners": [
+        "Bethpage Theatre",
+        "Datzdjazz",
+        "Grace's Legacy"
+      ],
+      "rows": 92,
+      "generated": "3 Dec 2026, 11:53",
+      "field": [
+        "Mystery Decision",
+        "Kayla's Friend",
+        "Eaglewood",
+        "Its Not Over Yet",
+        "Mount Shenshan",
+        "Hey Babbs",
+        "Tango Theatre",
+        "Star Cave",
+        "Larkins Lane",
+        "Ersudaly",
+        "Prophetess Miriam",
+        "Tudorista",
+        "Good Bye Milan",
+        "Free A Minute",
+        "Scathach",
+        "Fervida"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:53:40.108Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951528": {
       "file": "chelmsford-city-1645.html",
       "csv": "chelmsford-city-1645.csv",
@@ -467,6 +1116,256 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-03T11:34:16.456Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951536": {
+      "file": "market-rasen-1148.html",
+      "csv": "market-rasen-1148.csv",
+      "course": "Market Rasen",
+      "time": "11:48",
+      "distance": "2m 125y",
+      "name": "Think Thoroughbred, Think Ireland Conditional Jockeys' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "3 Dec 2026, 11:36",
+      "field": [
+        "Freddy Robinson",
+        "Lightning Flash",
+        "Ballygeary",
+        "Final Surprise",
+        "Berkshire Smudge",
+        "Tiny Riot"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:36:19.056Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951537": {
+      "file": "market-rasen-1223.html",
+      "csv": "market-rasen-1223.csv",
+      "course": "Market Rasen",
+      "time": "12:23",
+      "distance": "2m 125y",
+      "name": "Visit Irish Bloodstock Sales With ITM Juvenile Hurdle (GBB Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 44,
+      "generated": "3 Dec 2026, 11:37",
+      "field": [
+        "Abdulhamid",
+        "Berkshire Schmokin",
+        "Captain Bruce",
+        "Changing Lanes",
+        "Dastan",
+        "Electric Gambler",
+        "Karios",
+        "Lion In Zion",
+        "Mature",
+        "Trio Magic",
+        "La Kosmos"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:37:07.401Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951538": {
+      "file": "market-rasen-1258.html",
+      "csv": "market-rasen-1258.csv",
+      "course": "Market Rasen",
+      "time": "12:58",
+      "distance": "2m 7f 16y",
+      "name": "ITM Mares' Handicap Hurdle",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 63,
+      "generated": "3 Dec 2026, 11:37",
+      "field": [
+        "Diamond Grace",
+        "Fireball Frenzy",
+        "Innisfree Lass",
+        "It's Maisy",
+        "Briery Butterfly",
+        "Tantivy Vavoom",
+        "Mild Magic",
+        "Apieceovfortune",
+        "Millena Agent",
+        "Warrioress",
+        "Khaleesi Queen",
+        "Stylia"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:37:11.440Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951539": {
+      "file": "market-rasen-1333.html",
+      "csv": "market-rasen-1333.csv",
+      "course": "Market Rasen",
+      "time": "13:33",
+      "distance": "2m 4f 139y",
+      "name": "Laver Leisure Sunshine All Round Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 46,
+      "generated": "3 Dec 2026, 11:38",
+      "field": [
+        "Stung By Tariffs",
+        "Mr Maximillian",
+        "Dartmouth Rose",
+        "Chief Sunday",
+        "Mio Amico",
+        "Lone Star",
+        "Ifyouhaveaplan",
+        "Lynxman"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:38:44.706Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951540": {
+      "file": "market-rasen-1408.html",
+      "csv": "market-rasen-1408.csv",
+      "course": "Market Rasen",
+      "time": "14:08",
+      "distance": "2m 7f 191y",
+      "name": "Irish Thoroughbred Marketing Handicap Chase",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 65,
+      "generated": "3 Dec 2026, 11:40",
+      "field": [
+        "La Higuera",
+        "Enjoy Your Life",
+        "Washington Parks",
+        "Colonel Jack",
+        "Streamsforth Lad",
+        "Moor End",
+        "Mixedwave",
+        "Doonbeg Don",
+        "Boys Of Wexford",
+        "Pawpaw",
+        "The Kings Soldier"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:40:26.322Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951541": {
+      "file": "market-rasen-1443.html",
+      "csv": "market-rasen-1443.csv",
+      "course": "Market Rasen",
+      "time": "14:43",
+      "distance": "2m 3f 34y",
+      "name": "It Pays To Buy Irish Handicap Chase",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 64,
+      "generated": "3 Dec 2026, 11:40",
+      "field": [
+        "A Great Excuse",
+        "Henrysbrotherjack",
+        "Manowest",
+        "Woodview Lad",
+        "Mersey Street",
+        "Ostrava Du Berlais",
+        "Mymilkman",
+        "Get In Order",
+        "Noble Recall",
+        "Slievehill",
+        "Not Now Tayto"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:40:12.066Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951542": {
+      "file": "market-rasen-1516.html",
+      "csv": "market-rasen-1516.csv",
+      "course": "Market Rasen",
+      "time": "15:16",
+      "distance": "2m 125y",
+      "name": "Experience Irish Racing With ITM Open Maiden NH Flat Race (GBB Race)",
+      "runners": 6,
+      "nonRunners": [
+        "County Prospect",
+        "Potters Beauden"
+      ],
+      "rows": 3,
+      "generated": "3 Dec 2026, 11:39",
+      "field": [
+        "Cask Of Pimlico",
+        "L'alpagueur",
+        "Lou Prince",
+        "Midnight Jury",
+        "Alfiecalum Carlads",
+        "Diamond Reef"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:39:12.811Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -755,6 +1654,381 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-03T11:28:01.771Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951551": {
+      "file": "wincanton-1232.html",
+      "csv": "wincanton-1232.csv",
+      "course": "Wincanton",
+      "time": "12:32",
+      "distance": "2m 5f 82y",
+      "name": "CDS DS Mares' Novices' Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 17,
+      "generated": "3 Dec 2026, 11:40",
+      "field": [
+        "Roxy Russet",
+        "Another Classic",
+        "Briery Bluebelle",
+        "Just A Heartbeat",
+        "Maxi Mirage"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:40:26.448Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951552": {
+      "file": "wincanton-1307.html",
+      "csv": "wincanton-1307.csv",
+      "course": "Wincanton",
+      "time": "13:07",
+      "distance": "2m 3f 179y",
+      "name": "McCreery Military Forces Amateur Jockeys' Handicap Hurdle",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 24,
+      "generated": "3 Dec 2026, 11:41",
+      "field": [
+        "Snatch A Glance",
+        "Thankyouandplease",
+        "Ellerton",
+        "Western Soldier"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:41:12.268Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951553": {
+      "file": "wincanton-1342.html",
+      "csv": "wincanton-1342.csv",
+      "course": "Wincanton",
+      "time": "13:42",
+      "distance": "1m 7f 50y",
+      "name": "Team Forces EBF Junior 'National Hunt' Hurdle (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 6,
+      "generated": "3 Dec 2026, 11:40",
+      "field": [
+        "Mystery Guest",
+        "Our Wee Horse",
+        "Ready Steady Go",
+        "Roly Mo",
+        "Top Railer",
+        "Poppy's Mist"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:40:54.916Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951554": {
+      "file": "wincanton-1417.html",
+      "csv": "wincanton-1417.csv",
+      "course": "Wincanton",
+      "time": "14:17",
+      "distance": "1m 7f 50y",
+      "name": "Weatherbys Stallion Book Handicap Hurdle",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 23,
+      "generated": "3 Dec 2026, 11:41",
+      "field": [
+        "Religous Cross",
+        "Maasai Mara",
+        "Secret Sniper",
+        "Woodstock City"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:41:49.915Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951555": {
+      "file": "wincanton-1452.html",
+      "csv": "wincanton-1452.csv",
+      "course": "Wincanton",
+      "time": "14:52",
+      "distance": "1m 7f 50y",
+      "name": "Nigel Phillips Memorial Novices' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 35,
+      "generated": "3 Dec 2026, 11:42",
+      "field": [
+        "Crest of Arms",
+        "Bouquet De Paris",
+        "Look Don't Stare",
+        "Rangatira Jack",
+        "Mach Ten",
+        "Giddyupadingdong"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:42:39.142Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951556": {
+      "file": "wincanton-1523.html",
+      "csv": "wincanton-1523.csv",
+      "course": "Wincanton",
+      "time": "15:23",
+      "distance": "3m 150y",
+      "name": "ServiceNow 'National Hunt' Novices' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "3 Dec 2026, 11:42",
+      "field": [
+        "Saint Invictus",
+        "Lacrima",
+        "Black Dakota",
+        "Great D'Ange",
+        "Of Corse I Can",
+        "Daring To Dream"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:42:39.769Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951557": {
+      "file": "leicester-1214.html",
+      "csv": "leicester-1214.csv",
+      "course": "Leicester",
+      "time": "12:14",
+      "distance": "1m 7f 113y",
+      "name": "Hegarty Solicitors Maiden Hurdle (GBB Race)",
+      "runners": 3,
+      "nonRunners": [],
+      "rows": 17,
+      "generated": "3 Dec 2026, 11:42",
+      "field": [
+        "Earnest Belief",
+        "Fortis Et Liber",
+        "Retro Rocket"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:42:45.172Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951558": {
+      "file": "leicester-1249.html",
+      "csv": "leicester-1249.csv",
+      "course": "Leicester",
+      "time": "12:49",
+      "distance": "2m 4f 110y",
+      "name": "Racecourse Live Streams On Racing TV Extra 'National Hunt' Maiden Hurdle (GBB Race)",
+      "runners": 3,
+      "nonRunners": [
+        "Thelastmanfrompenr"
+      ],
+      "rows": 13,
+      "generated": "3 Dec 2026, 11:43",
+      "field": [
+        "Ava's Friend Bill",
+        "Kaydence",
+        "Rhythm Of Life"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:43:29.698Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951559": {
+      "file": "leicester-1324.html",
+      "csv": "leicester-1324.csv",
+      "course": "Leicester",
+      "time": "13:24",
+      "distance": "1m 7f 113y",
+      "name": "Join Racing TV Today Mares' Novices' Hurdle (GBB Race)",
+      "runners": 3,
+      "nonRunners": [],
+      "rows": 17,
+      "generated": "3 Dec 2026, 11:43",
+      "field": [
+        "Thatsnotmyname",
+        "Assured",
+        "Mythical Bird"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:43:38.640Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951560": {
+      "file": "leicester-1359.html",
+      "csv": "leicester-1359.csv",
+      "course": "Leicester",
+      "time": "13:59",
+      "distance": "2m 4f 110y",
+      "name": "Hi-Chrome Lift Services Handicap Hurdle",
+      "runners": 5,
+      "nonRunners": [
+        "Sioux Falls"
+      ],
+      "rows": 30,
+      "generated": "3 Dec 2026, 11:44",
+      "field": [
+        "Welsh Charger",
+        "Aimeric",
+        "King Jon Oliver",
+        "Spot On Soph",
+        "Snapius"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:44:32.299Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951561": {
+      "file": "leicester-1434.html",
+      "csv": "leicester-1434.csv",
+      "course": "Leicester",
+      "time": "14:34",
+      "distance": "2m 4f 110y",
+      "name": "Leicester Christmas Meeting 28th December - Book Now Novices' Limited Handicap Hurdle",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 41,
+      "generated": "3 Dec 2026, 11:45",
+      "field": [
+        "Burning Embers",
+        "Zaraquelle",
+        "Wispit Twob",
+        "Viva Vincente",
+        "Georgie's Lady",
+        "Charles Morin",
+        "Celine Man"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:45:55.991Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951562": {
+      "file": "leicester-1508.html",
+      "csv": "leicester-1508.csv",
+      "course": "Leicester",
+      "time": "15:08",
+      "distance": "1m 7f 113y",
+      "name": "Next Meeting At leicesterraces Wednesday 9th December Handicap Hurdle",
+      "runners": 4,
+      "nonRunners": [
+        "Battle Of Omdurman",
+        "Blazing Gaden"
+      ],
+      "rows": 24,
+      "generated": "3 Dec 2026, 11:45",
+      "field": [
+        "Model Approach",
+        "Nobody Told Me",
+        "Chambers",
+        "Mc'flo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:45:07.032Z",
         "missing": [],
         "extra": [],
         "note": "",
