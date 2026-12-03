@@ -1,0 +1,805 @@
+{
+  "date": "2026-12-03",
+  "meetings": {
+    "Chelmsford City": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 951528,
+          "time": "16:45",
+          "name": "Midnite A Next Generation Betting App Apprentice Handicap",
+          "distance": "6f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951529,
+          "time": "17:15",
+          "name": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race)",
+          "distance": "6f",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951530,
+          "time": "17:45",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "distance": "7f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951531,
+          "time": "18:15",
+          "name": "British Stallion Studs EBF Fillies' Novice Stakes (GBB Race)",
+          "distance": "7f 162y",
+          "raceClass": "2",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951532,
+          "time": "18:45",
+          "name": "Midnite Built Different Handicap",
+          "distance": "5f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951533,
+          "time": "19:15",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "distance": "7f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951534,
+          "time": "19:45",
+          "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+          "distance": "1m 2f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951535,
+          "time": "20:15",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "distance": "1m 2f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Southwell": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 951991,
+          "time": "16:30",
+          "name": "Midnite Built Different Handicap",
+          "distance": "4f 214y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951543,
+          "time": "17:00",
+          "name": "All-Weather Championship Is Back Maiden Stakes (GBB Race)",
+          "distance": "4f 214y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951544,
+          "time": "17:30",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "distance": "1m 3f 23y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951545,
+          "time": "18:00",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+          "distance": "1m 13y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951546,
+          "time": "18:30",
+          "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+          "distance": "1m 13y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951547,
+          "time": "19:00",
+          "name": "AWC Season 14 Has Begun Handicap (Div 2)",
+          "distance": "1m 13y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951548,
+          "time": "19:30",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Novice Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951549,
+          "time": "20:00",
+          "name": "Midnite:Built For 2026 Not 2006 Handicap",
+          "distance": "6f 16y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951550,
+          "time": "20:30",
+          "name": "Midnite Its Actually Pretty Good Handicap",
+          "distance": "6f 16y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "951528": {
+      "file": "chelmsford-city-1645.html",
+      "csv": "chelmsford-city-1645.csv",
+      "course": "Chelmsford City",
+      "time": "16:45",
+      "distance": "6f",
+      "name": "Midnite A Next Generation Betting App Apprentice Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "3 Dec 2026, 11:28",
+      "field": [
+        "Come On Over",
+        "Sapphire Steps",
+        "King Of Chaos",
+        "Merrimack",
+        "Dawn Romance",
+        "Intervention"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:28:32.187Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951529": {
+      "file": "chelmsford-city-1715.html",
+      "csv": "chelmsford-city-1715.csv",
+      "course": "Chelmsford City",
+      "time": "17:15",
+      "distance": "6f",
+      "name": "All-Weather Championship Is Back EBF 'Confined' Fillies' Restricted Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 12,
+      "generated": "3 Dec 2026, 11:29",
+      "field": [
+        "Celestial Fire",
+        "Annie Hall",
+        "Moulton Queen",
+        "Ruby Punch",
+        "Mehara",
+        "Pull And Prey",
+        "Candy Is Dandy",
+        "Hell Of An Angel",
+        "Langdale Lass"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:29:08.409Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951530": {
+      "file": "chelmsford-city-1745.html",
+      "csv": "chelmsford-city-1745.csv",
+      "course": "Chelmsford City",
+      "time": "17:45",
+      "distance": "7f",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Nursery",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 50,
+      "generated": "3 Dec 2026, 11:32",
+      "field": [
+        "Invincible Isaac",
+        "Angel Ang",
+        "Nascent Star",
+        "Zambezi Shark",
+        "Casablanca Dream",
+        "Solar Mission",
+        "Pirates Paradise",
+        "Blue Vixen",
+        "Reviens Demain",
+        "There Goes My Hero",
+        "One In A Millz"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:32:04.843Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951531": {
+      "file": "chelmsford-city-1815.html",
+      "csv": "chelmsford-city-1815.csv",
+      "course": "Chelmsford City",
+      "time": "18:15",
+      "distance": "7f 162y",
+      "name": "British Stallion Studs EBF Fillies' Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 9,
+      "generated": "3 Dec 2026, 11:29",
+      "field": [
+        "Almanueva",
+        "Banner Babe",
+        "Heather Way",
+        "La Conquista",
+        "Lydia Touchett",
+        "Noble Light",
+        "Sea Of Harmony",
+        "Selvage",
+        "Velora"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:29:35.827Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951532": {
+      "file": "chelmsford-city-1845.html",
+      "csv": "chelmsford-city-1845.csv",
+      "course": "Chelmsford City",
+      "time": "18:45",
+      "distance": "5f",
+      "name": "Midnite Built Different Handicap",
+      "runners": 5,
+      "nonRunners": [
+        "Almaty Star"
+      ],
+      "rows": 30,
+      "generated": "3 Dec 2026, 11:31",
+      "field": [
+        "Michaela's Boy",
+        "Elara May",
+        "Tan Rapido",
+        "Baldomero",
+        "Startling"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:31:13.897Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951533": {
+      "file": "chelmsford-city-1915.html",
+      "csv": "chelmsford-city-1915.csv",
+      "course": "Chelmsford City",
+      "time": "19:15",
+      "distance": "7f",
+      "name": "AWC Season 14 Has Begun Handicap",
+      "runners": 10,
+      "nonRunners": [
+        "Archer Royal",
+        "Rogue Messiah",
+        "Blue Prince"
+      ],
+      "rows": 58,
+      "generated": "3 Dec 2026, 11:33",
+      "field": [
+        "Dapper Guest",
+        "Tina's Indian",
+        "Bell Shot",
+        "Lexington Jet",
+        "Missmisfortune",
+        "Commander Of Life",
+        "Rock Iguana",
+        "Daring Legend",
+        "Port Road",
+        "Stellar Vision"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:33:47.221Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951534": {
+      "file": "chelmsford-city-1945.html",
+      "csv": "chelmsford-city-1945.csv",
+      "course": "Chelmsford City",
+      "time": "19:45",
+      "distance": "1m 2f",
+      "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 32,
+      "generated": "3 Dec 2026, 11:33",
+      "field": [
+        "Bear Right",
+        "Liberate",
+        "Raider",
+        "Pipily",
+        "Malika",
+        "Blue Samuna"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:33:51.114Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951535": {
+      "file": "chelmsford-city-2015.html",
+      "csv": "chelmsford-city-2015.csv",
+      "course": "Chelmsford City",
+      "time": "20:15",
+      "distance": "1m 2f",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "3 Dec 2026, 11:34",
+      "field": [
+        "Wyld Bill",
+        "Parlando",
+        "Assail",
+        "Royal Bodyguard",
+        "Oppenheimer"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:34:16.456Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951543": {
+      "file": "southwell-1700.html",
+      "csv": "southwell-1700.csv",
+      "course": "Southwell",
+      "time": "17:00",
+      "distance": "4f 214y",
+      "name": "All-Weather Championship Is Back Maiden Stakes (GBB Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "3 Dec 2026, 11:19",
+      "field": [
+        "Dubai Jimmy",
+        "Go For It",
+        "Apricot",
+        "Better Yet",
+        "Casting Coach",
+        "Iris Olivia",
+        "Midnight Empress"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:19:31.239Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951544": {
+      "file": "southwell-1730.html",
+      "csv": "southwell-1730.csv",
+      "course": "Southwell",
+      "time": "17:30",
+      "distance": "1m 3f 23y",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 58,
+      "generated": "3 Dec 2026, 11:21",
+      "field": [
+        "Pappa Louis",
+        "Ganodin",
+        "Meet Me In Meraki",
+        "Bondi",
+        "Golspie",
+        "Tortured Soul",
+        "Brave Leader",
+        "Chesneys Charm",
+        "Letmeseethecolts",
+        "Paraone"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:21:38.194Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951545": {
+      "file": "southwell-1800.html",
+      "csv": "southwell-1800.csv",
+      "course": "Southwell",
+      "time": "18:00",
+      "distance": "1m 13y",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB/GBBPlus Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 12,
+      "generated": "3 Dec 2026, 11:20",
+      "field": [
+        "Balmain",
+        "Consortium",
+        "El Meqdam",
+        "Jaweell",
+        "Noble Mariner",
+        "Penselwood",
+        "Saxon Law",
+        "Seddeeg",
+        "Simply George",
+        "Steel Nation",
+        "Port Eleonora"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:20:53.134Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951546": {
+      "file": "southwell-1830.html",
+      "csv": "southwell-1830.csv",
+      "course": "Southwell",
+      "time": "18:30",
+      "distance": "1m 13y",
+      "name": "AWC Season 14 Has Begun Handicap (Div 1)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "3 Dec 2026, 11:24",
+      "field": [
+        "King Of York",
+        "Titainium",
+        "Imola",
+        "Relevant Range",
+        "Burford Beauty",
+        "Mythical Isle",
+        "King Of Charm",
+        "Concert Party",
+        "Oscar's Sister",
+        "Al Suil Eile"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:24:47.186Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951547": {
+      "file": "southwell-1900.html",
+      "csv": "southwell-1900.csv",
+      "course": "Southwell",
+      "time": "19:00",
+      "distance": "1m 13y",
+      "name": "AWC Season 14 Has Begun Handicap (Div 2)",
+      "runners": 9,
+      "nonRunners": [
+        "Phidias Ovation"
+      ],
+      "rows": 54,
+      "generated": "3 Dec 2026, 11:25",
+      "field": [
+        "Symphony Of Joy",
+        "Under The Sun",
+        "Fools Rush In",
+        "Keats House",
+        "Wilde And Dandy",
+        "Soames Forsyte",
+        "Typeface",
+        "Oilisa",
+        "Have You A Minute"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:25:44.440Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951548": {
+      "file": "southwell-1930.html",
+      "csv": "southwell-1930.csv",
+      "course": "Southwell",
+      "time": "19:30",
+      "distance": "7f 14y",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Novice Stakes (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 11,
+      "generated": "3 Dec 2026, 11:24",
+      "field": [
+        "Noozhaa",
+        "El Presidente",
+        "Savernake",
+        "Annie Sioux",
+        "Ardangel",
+        "Veronique"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:24:27.681Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951549": {
+      "file": "southwell-2000.html",
+      "csv": "southwell-2000.csv",
+      "course": "Southwell",
+      "time": "20:00",
+      "distance": "6f 16y",
+      "name": "Midnite:Built For 2026 Not 2006 Handicap",
+      "runners": 13,
+      "nonRunners": [
+        "Cosmic Bond"
+      ],
+      "rows": 74,
+      "generated": "3 Dec 2026, 11:28",
+      "field": [
+        "Sunday River",
+        "Navona Grey",
+        "Orange Emperor",
+        "Cosmic Clarets",
+        "March Of Time",
+        "Jenny Jerome",
+        "Cool Doc Boy",
+        "Lavender Bloom",
+        "Head For Freedom",
+        "Triple P",
+        "My Mate Mackley",
+        "Sprinting Speed",
+        "Arc La Shari"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:28:42.962Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951550": {
+      "file": "southwell-2030.html",
+      "csv": "southwell-2030.csv",
+      "course": "Southwell",
+      "time": "20:30",
+      "distance": "6f 16y",
+      "name": "Midnite Its Actually Pretty Good Handicap",
+      "runners": 8,
+      "nonRunners": [
+        "Starsong"
+      ],
+      "rows": 47,
+      "generated": "3 Dec 2026, 11:28",
+      "field": [
+        "Willolarupi",
+        "Hk Fourteen",
+        "Blue Force",
+        "Our Planet",
+        "Fantasy Obsessor",
+        "Jesse Luc",
+        "Delagate This Lord",
+        "Harry Whodeanie"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:28:01.771Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951991": {
+      "file": "southwell-1630.html",
+      "csv": "southwell-1630.csv",
+      "course": "Southwell",
+      "time": "16:30",
+      "distance": "4f 214y",
+      "name": "Midnite Built Different Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 72,
+      "generated": "3 Dec 2026, 11:23",
+      "field": [
+        "Blinky",
+        "Jax Edge",
+        "Alondra",
+        "South Shore",
+        "Sam's Hope",
+        "Court Drive",
+        "Mattice",
+        "Tees Spirit",
+        "Castan",
+        "Got The Booty",
+        "Opal Storm",
+        "Popular Dream"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-03T11:23:20.247Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    }
+  }
+}
