@@ -12,8 +12,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 38.49s"
         },
         {
           "id": 951751,
@@ -23,8 +23,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "2m 15.54s"
         },
         {
           "id": 951752,
@@ -34,8 +34,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 5,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 0.33s"
         },
         {
           "id": 951753,
@@ -45,8 +45,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 6,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 41.35s"
         },
         {
           "id": 951754,
@@ -56,8 +56,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "59.23s"
         },
         {
           "id": 951755,
@@ -66,9 +66,9 @@
           "distance": "1m 5y",
           "raceClass": "6",
           "handicap": true,
-          "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 12,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 40.78s"
         },
         {
           "id": 951756,
@@ -78,8 +78,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 39.89s"
         },
         {
           "id": 951757,
@@ -89,8 +89,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "59.47s"
         },
         {
           "id": 952154,
@@ -100,8 +100,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 12.36s"
         }
       ]
     },
@@ -116,8 +116,8 @@
           "raceClass": "",
           "handicap": true,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "59.00s"
         },
         {
           "id": 951897,
@@ -127,8 +127,8 @@
           "raceClass": "",
           "handicap": false,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 40.18s"
         },
         {
           "id": 951898,
@@ -138,8 +138,8 @@
           "raceClass": "",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 37.55s"
         },
         {
           "id": 951899,
@@ -149,8 +149,8 @@
           "raceClass": "",
           "handicap": true,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 39.61s"
         },
         {
           "id": 951900,
@@ -160,8 +160,8 @@
           "raceClass": "",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 39.10s"
         },
         {
           "id": 951901,
@@ -171,8 +171,8 @@
           "raceClass": "",
           "handicap": false,
           "declared": 14,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "2m 16.76s"
         },
         {
           "id": 951902,
@@ -209,8 +209,8 @@
           "raceClass": "2",
           "handicap": false,
           "declared": 7,
-          "stage": "ATTHEPOST",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 16.05s"
         },
         {
           "id": 951731,
@@ -220,8 +220,8 @@
           "raceClass": "3",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 5.68s"
         },
         {
           "id": 951732,
@@ -231,8 +231,8 @@
           "raceClass": "1",
           "handicap": false,
           "declared": 7,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 22.03s"
         },
         {
           "id": 951733,
@@ -242,8 +242,8 @@
           "raceClass": "1",
           "handicap": false,
           "declared": 5,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 44.98s"
         },
         {
           "id": 951734,
@@ -253,8 +253,8 @@
           "raceClass": "3",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 43.03s"
         },
         {
           "id": 951735,
@@ -264,8 +264,8 @@
           "raceClass": "3",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 23.61s"
         }
       ]
     },
@@ -291,8 +291,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 14,
-          "stage": "GOINGDOWN",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 4.77s"
         },
         {
           "id": 951738,
@@ -302,8 +302,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 3,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 13.49s"
         },
         {
           "id": 951739,
@@ -313,8 +313,8 @@
           "raceClass": "3",
           "handicap": true,
           "declared": 3,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 43.09s"
         },
         {
           "id": 951740,
@@ -324,8 +324,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 32.72s"
         },
         {
           "id": 951741,
@@ -335,8 +335,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 5,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "7m 58.17s"
         },
         {
           "id": 951742,
@@ -345,9 +345,9 @@
           "distance": "2m 161y",
           "raceClass": "5",
           "handicap": false,
-          "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 4.64s"
         }
       ]
     },
@@ -374,7 +374,7 @@
           "handicap": false,
           "declared": 14,
           "stage": "WEIGHEDIN",
-          "winningTime": ""
+          "winningTime": "3m 58.10s"
         },
         {
           "id": 951745,
@@ -384,8 +384,8 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 9.20s"
         },
         {
           "id": 951746,
@@ -395,8 +395,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 27.20s"
         },
         {
           "id": 951747,
@@ -406,8 +406,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "3m 58.40s"
         },
         {
           "id": 951748,
@@ -417,8 +417,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 28.10s"
         },
         {
           "id": 951749,
@@ -428,8 +428,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 9.50s"
         }
       ]
     }
@@ -457,14 +457,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:39:49.297Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:41.472Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -492,14 +492,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:40:09.069Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:42.678Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -525,14 +525,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:39:31.615Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:43.894Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -556,14 +556,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:40:44.561Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:45.794Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -591,14 +591,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:41:48.322Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:46.773Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -629,14 +629,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:41:40.248Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:48.543Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -707,14 +707,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:46:18.052Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:49.776Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -736,14 +736,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:46:58.186Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:50.755Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -767,14 +767,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:46:59.812Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:52.041Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -805,14 +805,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:48:16.988Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:53.021Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -838,14 +838,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:48:15.692Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:54.390Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -856,14 +856,15 @@
       "time": "15:36",
       "distance": "2m 161y",
       "name": "Thanks For Everything Dr Tim Tilsley Open NH Flat Race (GBB Race)",
-      "runners": 9,
-      "nonRunners": [],
+      "runners": 8,
+      "nonRunners": [
+        "Magna Moon"
+      ],
       "rows": 3,
-      "generated": "4 Dec 2026, 12:47",
+      "generated": "4 Dec 2026, 19:41",
       "field": [
         "Ashford Breeze",
         "Buck N A Quarter",
-        "Magna Moon",
         "Noble Viking",
         "Tayant Blue",
         "Wayward Jack",
@@ -873,16 +874,16 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:47:22.517Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:41:08.899Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951743": {
       "file": "uttoxeter-1200.html",
@@ -949,14 +950,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:42:43.720Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:55.438Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -983,14 +984,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:43:26.372Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:56.975Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1020,14 +1021,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:44:30.503Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:58.148Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1059,14 +1060,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:44:42.928Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:59.548Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1095,14 +1096,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:45:09.477Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:00.625Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1130,14 +1131,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:46:07.548Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:01.959Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1166,14 +1167,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:27:00.618Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:03.231Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1206,14 +1207,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:27:41.815Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:05.396Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1237,14 +1238,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:25:42.595Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:07.446Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1271,14 +1272,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:27:01.483Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:09.301Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1307,14 +1308,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:28:58.515Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:11.140Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1325,20 +1326,21 @@
       "time": "17:15",
       "distance": "1m 5y",
       "name": "AWC Season 14 Has Begun Handicap (Div 1)",
-      "runners": 14,
-      "nonRunners": [],
-      "rows": 84,
-      "generated": "4 Dec 2026, 12:30",
+      "runners": 12,
+      "nonRunners": [
+        "Victory Sound",
+        "Sorted"
+      ],
+      "rows": 72,
+      "generated": "4 Dec 2026, 19:43",
       "field": [
         "Concert Boy",
         "Perfect Judgement",
         "Kinross Claret",
         "Saxon Prince",
-        "Victory Sound",
         "Mercurius Power",
         "Elias Escape",
         "Sovereign Class",
-        "Sorted",
         "Lady Delila",
         "Labiche",
         "Bantz",
@@ -1347,16 +1349,16 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:30:02.084Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:43:38.724Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "951756": {
       "file": "newcastle-1745.html",
@@ -1386,14 +1388,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:30:59.600Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:13.478Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1426,14 +1428,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:32:04.373Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:15.394Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1469,14 +1471,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:33:12.331Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:17.255Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1507,14 +1509,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:34:40.480Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:19.508Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1551,14 +1553,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:35:42.177Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:21.344Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1595,14 +1597,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:35:44.825Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:23.458Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1750,14 +1752,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:33:10.336Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:25.471Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1787,14 +1789,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "checked",
-        "source": "IrishRacing",
-        "at": "2026-12-04T12:33:00.564Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T19:44:27.491Z",
         "missing": [],
         "extra": [],
         "note": "",
         "fieldChanged": false,
-        "text": "Field checked against IrishRacing"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
