@@ -197,9 +197,950 @@
           "winningTime": ""
         }
       ]
+    },
+    "Sandown": {
+      "going": "Chase: good to soft-good in places; hurdle: soft-heavy in places",
+      "races": [
+        {
+          "id": 951730,
+          "time": "12:40",
+          "name": "Daily Tips On Betting.Betfair 'Introductory' Juvenile Hurdle (GBB Race)",
+          "distance": "1m 7f 216y",
+          "raceClass": "2",
+          "handicap": false,
+          "declared": 7,
+          "stage": "ATTHEPOST",
+          "winningTime": ""
+        },
+        {
+          "id": 951731,
+          "time": "13:10",
+          "name": "Best Odds On The Betfair Exchange Handicap Chase (GBB Race)",
+          "distance": "1m 7f 99y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951732,
+          "time": "13:40",
+          "name": "Betfair Winter Novices' Hurdle (Grade 2) (GBB Race)",
+          "distance": "2m 3f 178y",
+          "raceClass": "1",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951733,
+          "time": "14:15",
+          "name": "Betfair Esher Novices' Chase (Grade 2) (GBB Race)",
+          "distance": "3m 42y",
+          "raceClass": "1",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951734,
+          "time": "14:50",
+          "name": "Bet At Your Best With Betfair Handicap Chase (GBB Race)",
+          "distance": "3m 42y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951735,
+          "time": "15:25",
+          "name": "Betfair Exchange 'Four Years Old' Handicap Hurdle",
+          "distance": "1m 7f 216y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Exeter": {
+      "going": "Good-good to firm in places",
+      "races": [
+        {
+          "id": 951736,
+          "time": "12:20",
+          "name": "Jodie Standing's Point-To-Point Recruits Pony Racing Authority Graduates Handicap Hurdle (Conditionals/Amateurs)",
+          "distance": "2m 7f 25y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 58.95s"
+        },
+        {
+          "id": 951737,
+          "time": "12:50",
+          "name": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+          "distance": "2m 161y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 14,
+          "stage": "GOINGDOWN",
+          "winningTime": ""
+        },
+        {
+          "id": 951738,
+          "time": "13:20",
+          "name": "Weatherbys nhstallions.co.uk 'Chasing Excellence' Beginners' Chase (GBB Race)",
+          "distance": "2m 1f 109y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 3,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951739,
+          "time": "13:50",
+          "name": "Weatherbys Racing Bank Handicap Chase (GBB Race)",
+          "distance": "2m 3f 48y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 3,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951740,
+          "time": "14:26",
+          "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+          "distance": "2m 2f 111y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951741,
+          "time": "15:01",
+          "name": "execontainers.com Handicap Chase (GBB Race)",
+          "distance": "3m 6f 153y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951742,
+          "time": "15:36",
+          "name": "Thanks For Everything Dr Tim Tilsley Open NH Flat Race (GBB Race)",
+          "distance": "2m 161y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Uttoxeter": {
+      "going": "Good to soft-good in places",
+      "races": [
+        {
+          "id": 951743,
+          "time": "12:00",
+          "name": "Happy Retirement Paul Kirby Conditional Jockeys' Handicap Hurdle",
+          "distance": "2m 7f 70y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 10,
+          "stage": "WEIGHEDIN",
+          "winningTime": "6m 4.80s"
+        },
+        {
+          "id": 951744,
+          "time": "12:30",
+          "name": "Happy 70th Birthday To Nigel Titterton Of The Voice Maiden Hurdle (GBB Race)",
+          "distance": "1m 7f 168y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 14,
+          "stage": "WEIGHEDIN",
+          "winningTime": ""
+        },
+        {
+          "id": 951745,
+          "time": "13:00",
+          "name": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race)",
+          "distance": "2m 4f",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951746,
+          "time": "13:30",
+          "name": "Signs 2000 Handicap Chase (GBB Race)",
+          "distance": "3m 10y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951747,
+          "time": "14:03",
+          "name": "Pektron Mares' Handicap Hurdle",
+          "distance": "1m 7f 168y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951748,
+          "time": "14:38",
+          "name": "Support The Injured Jockeys Fund Novices' Handicap Chase (GBB Race)",
+          "distance": "2m 4f 189y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951749,
+          "time": "15:08",
+          "name": "Moorland Contract Group Novices' Handicap Hurdle",
+          "distance": "2m 3f 207y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "951730": {
+      "file": "sandown-1240.html",
+      "csv": "sandown-1240.csv",
+      "course": "Sandown",
+      "time": "12:40",
+      "distance": "1m 7f 216y",
+      "name": "Daily Tips On Betting.Betfair 'Introductory' Juvenile Hurdle (GBB Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "4 Dec 2026, 12:39",
+      "field": [
+        "Mix Match",
+        "Heroics",
+        "Next Guilian",
+        "Rebel Legend",
+        "Valpovo",
+        "Wedonttellthetruth",
+        "Westender"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:39:49.297Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951731": {
+      "file": "sandown-1310.html",
+      "csv": "sandown-1310.csv",
+      "course": "Sandown",
+      "time": "13:10",
+      "distance": "1m 7f 99y",
+      "name": "Best Odds On The Betfair Exchange Handicap Chase (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 53,
+      "generated": "4 Dec 2026, 12:40",
+      "field": [
+        "Kotmask",
+        "Rula Bula",
+        "Piper Park",
+        "Smoke Trail",
+        "Rumoursareflying",
+        "Haas Boy",
+        "Joker De Mai",
+        "Jack Sparrow Grey",
+        "Hypotenus"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:40:09.069Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951732": {
+      "file": "sandown-1340.html",
+      "csv": "sandown-1340.csv",
+      "course": "Sandown",
+      "time": "13:40",
+      "distance": "2m 3f 178y",
+      "name": "Betfair Winter Novices' Hurdle (Grade 2) (GBB Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 24,
+      "generated": "4 Dec 2026, 12:39",
+      "field": [
+        "West Hill Verde",
+        "New Rules",
+        "Nimba",
+        "Petersham Place",
+        "Smokehouse",
+        "Tread Carefully",
+        "Vango Can Go"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:39:31.615Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951733": {
+      "file": "sandown-1415.html",
+      "csv": "sandown-1415.csv",
+      "course": "Sandown",
+      "time": "14:15",
+      "distance": "3m 42y",
+      "name": "Betfair Esher Novices' Chase (Grade 2) (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "4 Dec 2026, 12:40",
+      "field": [
+        "Captain Teague",
+        "Chart Topper",
+        "Intosomethinggood",
+        "Johnny's Jury",
+        "No Drama This End"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:40:44.561Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951734": {
+      "file": "sandown-1450.html",
+      "csv": "sandown-1450.csv",
+      "course": "Sandown",
+      "time": "14:50",
+      "distance": "3m 42y",
+      "name": "Bet At Your Best With Betfair Handicap Chase (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "4 Dec 2026, 12:41",
+      "field": [
+        "Jarrive De Mee",
+        "Deafening Silence",
+        "Welcom To Cartries",
+        "Ile De Jersey",
+        "Kikijo",
+        "Invincible Nao",
+        "Blenkinsop",
+        "Dreaming Blue",
+        "Top Guy"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:41:48.322Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951735": {
+      "file": "sandown-1525.html",
+      "csv": "sandown-1525.csv",
+      "course": "Sandown",
+      "time": "15:25",
+      "distance": "1m 7f 216y",
+      "name": "Betfair Exchange 'Four Years Old' Handicap Hurdle",
+      "runners": 9,
+      "nonRunners": [
+        "Turenne",
+        "Provision"
+      ],
+      "rows": 49,
+      "generated": "4 Dec 2026, 12:41",
+      "field": [
+        "Crooked Path",
+        "Sytadel",
+        "Thewoodcorner",
+        "Cayman Dancer",
+        "Love Sonnet",
+        "Gallivanted",
+        "Love You Back",
+        "Military Cross",
+        "Mistral St Georges"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:41:40.248Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951736": {
+      "file": "exeter-1220.html",
+      "csv": "exeter-1220.csv",
+      "course": "Exeter",
+      "time": "12:20",
+      "distance": "2m 7f 25y",
+      "name": "Jodie Standing's Point-To-Point Recruits Pony Racing Authority Graduates Handicap Hurdle (Conditionals/Amateurs)",
+      "runners": 7,
+      "nonRunners": [
+        "Elusiveness"
+      ],
+      "rows": 41,
+      "generated": "4 Dec 2026, 12:46",
+      "field": [
+        "Lydeard Girl",
+        "Hillsin",
+        "Locked Down Lad",
+        "Bredon Hill Dart",
+        "Hardy Buck",
+        "Charlies Jetaway",
+        "Always Force It"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T12:46:02.356Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951737": {
+      "file": "exeter-1250.html",
+      "csv": "exeter-1250.csv",
+      "course": "Exeter",
+      "time": "12:50",
+      "distance": "2m 161y",
+      "name": "weatherbysshop.co.uk British Stallion Studs EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "runners": 14,
+      "nonRunners": [
+        "Don De La Frontera",
+        "Widdybank"
+      ],
+      "rows": 27,
+      "generated": "4 Dec 2026, 12:46",
+      "field": [
+        "Back To Bratton",
+        "Baddy Wood",
+        "Clonagoose",
+        "Finisk Wings",
+        "Moonrise Monarch",
+        "Posh Dude",
+        "Running Happy",
+        "Valiant Soldier",
+        "Wild Wescht",
+        "Guste's Dance",
+        "Rosie's Honour",
+        "Saint Canary Rock",
+        "Sienna Earth",
+        "Unflappable"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:46:18.052Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951738": {
+      "file": "exeter-1320.html",
+      "csv": "exeter-1320.csv",
+      "course": "Exeter",
+      "time": "13:20",
+      "distance": "2m 1f 109y",
+      "name": "Weatherbys nhstallions.co.uk 'Chasing Excellence' Beginners' Chase (GBB Race)",
+      "runners": 3,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "4 Dec 2026, 12:46",
+      "field": [
+        "Fountains Blenhein",
+        "Top Jimmy",
+        "Star Walking"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:46:58.186Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951739": {
+      "file": "exeter-1350.html",
+      "csv": "exeter-1350.csv",
+      "course": "Exeter",
+      "time": "13:50",
+      "distance": "2m 3f 48y",
+      "name": "Weatherbys Racing Bank Handicap Chase (GBB Race)",
+      "runners": 3,
+      "nonRunners": [
+        "Le Tiep's Sacre"
+      ],
+      "rows": 18,
+      "generated": "4 Dec 2026, 12:46",
+      "field": [
+        "Aguellid",
+        "Time To Bite",
+        "Gyenyame"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:46:59.812Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951740": {
+      "file": "exeter-1426.html",
+      "csv": "exeter-1426.csv",
+      "course": "Exeter",
+      "time": "14:26",
+      "distance": "2m 2f 111y",
+      "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+      "runners": 10,
+      "nonRunners": [
+        "Look Don't Stare"
+      ],
+      "rows": 58,
+      "generated": "4 Dec 2026, 12:48",
+      "field": [
+        "Morissette",
+        "Tracking Treasure",
+        "Kates Choice",
+        "Saccary",
+        "Border Gem",
+        "Warfleet",
+        "The Padster",
+        "Action Replay",
+        "Forest Hills",
+        "Prince Rhinegold"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:48:16.988Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951741": {
+      "file": "exeter-1501.html",
+      "csv": "exeter-1501.csv",
+      "course": "Exeter",
+      "time": "15:01",
+      "distance": "3m 6f 153y",
+      "name": "execontainers.com Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Daring Plan"
+      ],
+      "rows": 30,
+      "generated": "4 Dec 2026, 12:48",
+      "field": [
+        "Dwight K Schrute",
+        "Enjoy D'allen",
+        "Safe Destination",
+        "Carrigmoorna Rowan",
+        "Valirann Gold"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:48:15.692Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951742": {
+      "file": "exeter-1536.html",
+      "csv": "exeter-1536.csv",
+      "course": "Exeter",
+      "time": "15:36",
+      "distance": "2m 161y",
+      "name": "Thanks For Everything Dr Tim Tilsley Open NH Flat Race (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 3,
+      "generated": "4 Dec 2026, 12:47",
+      "field": [
+        "Ashford Breeze",
+        "Buck N A Quarter",
+        "Magna Moon",
+        "Noble Viking",
+        "Tayant Blue",
+        "Wayward Jack",
+        "Yellow N Red",
+        "Iced Spirit",
+        "Midnight Voyage"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:47:22.517Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951743": {
+      "file": "uttoxeter-1200.html",
+      "csv": "uttoxeter-1200.csv",
+      "course": "Uttoxeter",
+      "time": "12:00",
+      "distance": "2m 7f 70y",
+      "name": "Happy Retirement Paul Kirby Conditional Jockeys' Handicap Hurdle",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 56,
+      "generated": "4 Dec 2026, 12:42",
+      "field": [
+        "What A Glance",
+        "Vicki Vale",
+        "Blue Marvel",
+        "Jonny Setaside",
+        "Windsor Blue",
+        "Rumi Rock",
+        "Katie's Melody",
+        "Annie Express",
+        "Mister Barclay",
+        "Sweet Magic"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-04T12:42:39.883Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "951744": {
+      "file": "uttoxeter-1230.html",
+      "csv": "uttoxeter-1230.csv",
+      "course": "Uttoxeter",
+      "time": "12:30",
+      "distance": "1m 7f 168y",
+      "name": "Happy 70th Birthday To Nigel Titterton Of The Voice Maiden Hurdle (GBB Race)",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "4 Dec 2026, 12:42",
+      "field": [
+        "Another Ghia",
+        "Bands Of Courage",
+        "Elmsford",
+        "Got To Be Real",
+        "Join The Kew",
+        "Majisco",
+        "Menasha",
+        "Octo Gane",
+        "Rio Blue",
+        "Success Story",
+        "Sudu",
+        "Trojan Truth",
+        "Ebarayna",
+        "Silverhill Freya"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:42:43.720Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951745": {
+      "file": "uttoxeter-1300.html",
+      "csv": "uttoxeter-1300.csv",
+      "course": "Uttoxeter",
+      "time": "13:00",
+      "distance": "2m 4f",
+      "name": "QuinnBet Daily Free Bet 'Chasing Excellence' Beginners' Chase (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 44,
+      "generated": "4 Dec 2026, 12:43",
+      "field": [
+        "A Pai De Nom",
+        "Fishery Lane",
+        "George's Lad",
+        "Kalkbrenner",
+        "Kilnesare Flight",
+        "Kloth Of Utopia",
+        "Scorpio Rising",
+        "Vol Royale"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:43:26.372Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951746": {
+      "file": "uttoxeter-1330.html",
+      "csv": "uttoxeter-1330.csv",
+      "course": "Uttoxeter",
+      "time": "13:30",
+      "distance": "3m 10y",
+      "name": "Signs 2000 Handicap Chase (GBB Race)",
+      "runners": 9,
+      "nonRunners": [
+        "Stone's Throw"
+      ],
+      "rows": 54,
+      "generated": "4 Dec 2026, 12:44",
+      "field": [
+        "Westerninthepark",
+        "Idalko Bihoue",
+        "New Order",
+        "Warriors Destiny",
+        "Jacks Parrot",
+        "Camulus",
+        "Bo Cruz",
+        "Kayce Dutton",
+        "Support Act"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:44:30.503Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951747": {
+      "file": "uttoxeter-1403.html",
+      "csv": "uttoxeter-1403.csv",
+      "course": "Uttoxeter",
+      "time": "14:03",
+      "distance": "1m 7f 168y",
+      "name": "Pektron Mares' Handicap Hurdle",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 72,
+      "generated": "4 Dec 2026, 12:44",
+      "field": [
+        "Alibey",
+        "Madame La Papillon",
+        "Dancing Dame",
+        "Colegram",
+        "Gaelic Saint",
+        "Madame De Labrunie",
+        "Dolly Drama",
+        "Ma Belle Artiste",
+        "Little Venice",
+        "Ample Warning",
+        "Shirleynightingale",
+        "Blackwater Lilly",
+        "Georgia's Charm"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:44:42.928Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951748": {
+      "file": "uttoxeter-1438.html",
+      "csv": "uttoxeter-1438.csv",
+      "course": "Uttoxeter",
+      "time": "14:38",
+      "distance": "2m 4f 189y",
+      "name": "Support The Injured Jockeys Fund Novices' Handicap Chase (GBB Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 57,
+      "generated": "4 Dec 2026, 12:45",
+      "field": [
+        "Mossy Fen Coolio",
+        "Sweating Bullets",
+        "Plains Drifter",
+        "Pertemps",
+        "Mombasa",
+        "Havefunontherun",
+        "Kelijoe",
+        "Hawaii Du Mestivel",
+        "Matthias",
+        "Highbury Hill"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:45:09.477Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951749": {
+      "file": "uttoxeter-1508.html",
+      "csv": "uttoxeter-1508.csv",
+      "course": "Uttoxeter",
+      "time": "15:08",
+      "distance": "2m 3f 207y",
+      "name": "Moorland Contract Group Novices' Handicap Hurdle",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 51,
+      "generated": "4 Dec 2026, 12:46",
+      "field": [
+        "Titanium Ring",
+        "Miss Jocund",
+        "Tao Enki",
+        "Supreme Shot",
+        "Espoir Des Forges",
+        "Savanna Storm",
+        "Built By Rossies",
+        "Finjimk",
+        "Knowstone"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-04T12:46:07.548Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "951750": {
       "file": "newcastle-1445.html",
       "csv": "newcastle-1445.csv",
