@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-05",
+  "meetings": {
+    "Newcastle": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 951923,
+          "time": "15:20",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race)",
+          "distance": "1m 2f 42y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951924,
+          "time": "15:50",
+          "name": "AWC Season 14 Has Begun Novice Stakes (GBB Race)",
+          "distance": "1m 5y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951925,
+          "time": "16:20",
+          "name": "All-Weather Championship Is Back Nursery",
+          "distance": "7f 14y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 14,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951926,
+          "time": "16:50",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Maiden Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951927,
+          "time": "17:20",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "5f",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951928,
+          "time": "17:50",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "distance": "6f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951929,
+          "time": "18:20",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "distance": "5f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 951930,
+          "time": "18:50",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 1)",
+          "distance": "7f 14y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952441,
+          "time": "19:20",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 2)",
+          "distance": "7f 14y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "951923": {
+      "file": "newcastle-1520.html",
+      "csv": "newcastle-1520.csv",
+      "course": "Newcastle",
+      "time": "15:20",
+      "distance": "1m 2f 42y",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap (GBBPlus Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 66,
+      "generated": "5 Dec 2026, 11:12",
+      "field": [
+        "Bragbor",
+        "Kilcrea Rock",
+        "Rochfortbridge",
+        "Canvas",
+        "Stoneacre Donny",
+        "Rajapour",
+        "Roi De Coeur",
+        "Eddaari",
+        "Humble Spark",
+        "Izzari",
+        "Jujubella"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:12:27.505Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951924": {
+      "file": "newcastle-1550.html",
+      "csv": "newcastle-1550.csv",
+      "course": "Newcastle",
+      "time": "15:50",
+      "distance": "1m 5y",
+      "name": "AWC Season 14 Has Begun Novice Stakes (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 8,
+      "generated": "5 Dec 2026, 11:08",
+      "field": [
+        "Ezenli",
+        "El Ra'ady",
+        "Gods Watching",
+        "Midyan",
+        "Zeriya"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:08:40.050Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951925": {
+      "file": "newcastle-1620.html",
+      "csv": "newcastle-1620.csv",
+      "course": "Newcastle",
+      "time": "16:20",
+      "distance": "7f 14y",
+      "name": "All-Weather Championship Is Back Nursery",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 65,
+      "generated": "5 Dec 2026, 11:12",
+      "field": [
+        "Eagle Storm",
+        "Northern Exposure",
+        "Espresso Breeze",
+        "Shabby",
+        "Texting",
+        "Dodgem",
+        "Orfilia",
+        "Hello You Ten",
+        "Mollisha",
+        "Harry Who",
+        "Halcon",
+        "Rum Point",
+        "Aurora Valkyrie",
+        "Kaiulani Spirit"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:12:12.832Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951926": {
+      "file": "newcastle-1650.html",
+      "csv": "newcastle-1650.csv",
+      "course": "Newcastle",
+      "time": "16:50",
+      "distance": "7f 14y",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Maiden Stakes (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 5,
+      "generated": "5 Dec 2026, 11:09",
+      "field": [
+        "Anzanda",
+        "On A Boat That Day",
+        "Quite Simple",
+        "Seethingsastheyare",
+        "Wadacre Gabriel",
+        "Zollmans"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:09:12.609Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951927": {
+      "file": "newcastle-1720.html",
+      "csv": "newcastle-1720.csv",
+      "course": "Newcastle",
+      "time": "17:20",
+      "distance": "5f",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "5 Dec 2026, 11:12",
+      "field": [
+        "Tatterstall",
+        "Marching Mac",
+        "Gaeli",
+        "The Caltonian",
+        "Another Abbot",
+        "Ancient State",
+        "Starmade",
+        "Kinetic Force",
+        "Rikki Tiki Tavi"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:12:49.556Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951928": {
+      "file": "newcastle-1750.html",
+      "csv": "newcastle-1750.csv",
+      "course": "Newcastle",
+      "time": "17:50",
+      "distance": "6f",
+      "name": "Midnite It's Actually Pretty Good Handicap",
+      "runners": 9,
+      "nonRunners": [
+        "Mr Dreamseller",
+        "Woolridge"
+      ],
+      "rows": 54,
+      "generated": "5 Dec 2026, 11:14",
+      "field": [
+        "Mythical Phoenix",
+        "Storm Esme",
+        "Go Victor",
+        "Prince Of Pillo",
+        "Jimmy Knocker",
+        "Secret Guest",
+        "Raatea",
+        "Wise Crack",
+        "Come On Eibhlin"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:14:56.140Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951929": {
+      "file": "newcastle-1820.html",
+      "csv": "newcastle-1820.csv",
+      "course": "Newcastle",
+      "time": "18:20",
+      "distance": "5f",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "5 Dec 2026, 11:15",
+      "field": [
+        "Frantic",
+        "Lion's House",
+        "King's Crown",
+        "Koffee And Kale",
+        "Justmyluck",
+        "The Tunguska Event",
+        "Tommy McJohn",
+        "Powernap",
+        "Bonito Cavalo",
+        "Dinamo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:15:44.321Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "951930": {
+      "file": "newcastle-1850.html",
+      "csv": "newcastle-1850.csv",
+      "course": "Newcastle",
+      "time": "18:50",
+      "distance": "7f 14y",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 1)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "5 Dec 2026, 11:15",
+      "field": [
+        "Starliner",
+        "Bobby Joe Leg",
+        "Profit Street",
+        "Lessay",
+        "Tomorrow Day",
+        "Pit Boss",
+        "Ana Emaraaty",
+        "Coulsty Exchange"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:15:52.794Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952441": {
+      "file": "newcastle-1920.html",
+      "csv": "newcastle-1920.csv",
+      "course": "Newcastle",
+      "time": "19:20",
+      "distance": "7f 14y",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Amateur Jockeys' Handicap (Div 2)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "5 Dec 2026, 11:17",
+      "field": [
+        "South Kensington",
+        "Asian Journey",
+        "Wish This",
+        "Victory Sound",
+        "King Of War",
+        "Tasever",
+        "Abu Royal",
+        "Conquest Of Power"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-05T11:17:23.194Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    }
+  }
+}
