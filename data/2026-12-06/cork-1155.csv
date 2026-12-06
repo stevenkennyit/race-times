@@ -1,0 +1,3 @@
+horse_id,horse_name,date,course,course_code,race_type,distance,distance_yards,going,going_code,class,handicap,position,field_size,btn_winner_lengths,winner_time_sec,inferred__time_sec,est_horse_time_sec,winner_time_str,est_horse_time_str,official_rating,weight_lb,weight_st,jockey,race_id,race_name,note,claim_lb,overweight_lb,ir_time_sec
+1244896,Glenageary,2026-11-09,Punchestown,PUN,H,2m 2f 132y,4092,Good to Yielding,Gd,,,6,9,32.25,274.50,=P2+O2/5,280.95,4m 34.50s,4m 40.95s,,149,10st 9,Sean O'Keeffe,947806,Irish Stallion Farms EBF Fillies Academy Hurdle,,,,280.90
+1244899,Silk's Legacy,2026-11-09,Punchestown,PUN,H,2m 2f 132y,4092,Good to Yielding,Gd,,,,9,,,,,,,,149,10st 9,Sam Ewing,947806,Irish Stallion Farms EBF Fillies Academy Hurdle,PulledUp,,,
