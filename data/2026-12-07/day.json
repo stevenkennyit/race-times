@@ -1,0 +1,807 @@
+{
+  "date": "2026-12-07",
+  "meetings": {
+    "Wolverhampton": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 952090,
+          "time": "17:00",
+          "name": "AWC 1M Bonus Nursery",
+          "distance": "1m 142y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952091,
+          "time": "17:30",
+          "name": "AW Trials Day - Lingfield 2nd January 2027 Fillies' Novice Stakes (GBB Race)",
+          "distance": "7f 36y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952092,
+          "time": "18:00",
+          "name": "All Weather Championship 'Confined' Maiden Fillies' Stakes (GBB Race)",
+          "distance": "7f 36y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952093,
+          "time": "18:30",
+          "name": "Season 14 Finals Day - Newcastle 26th March 2027 Handicap",
+          "distance": "7f 36y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952094,
+          "time": "19:00",
+          "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+          "distance": "2m 120y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952095,
+          "time": "19:30",
+          "name": "Midnite Built Different Handicap",
+          "distance": "6f 20y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952096,
+          "time": "20:00",
+          "name": "AWC Season 14 Handicap",
+          "distance": "1m 142y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952097,
+          "time": "20:30",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "distance": "1m 4f 51y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Lingfield": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 952833,
+          "time": "11:07",
+          "name": "Midnite Built Different Novice Stakes (GBB Race)",
+          "distance": "6f 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952098,
+          "time": "11:37",
+          "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+          "distance": "1m 4f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952099,
+          "time": "12:07",
+          "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 1)",
+          "distance": "1m 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952100,
+          "time": "12:37",
+          "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
+          "distance": "1m 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952101,
+          "time": "13:07",
+          "name": "AWC Season 14 Nursery",
+          "distance": "5f 6y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952102,
+          "time": "13:37",
+          "name": "All-Weather Championships Season XIV Winter Oaks Trial Fillies' Handicap (GBBPlus Race)",
+          "distance": "1m 2f",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952103,
+          "time": "14:07",
+          "name": "ARC All Weather Bonus Handicap",
+          "distance": "7f 1y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952104,
+          "time": "14:37",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "6f 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952105,
+          "time": "15:07",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "5f 6y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "952090": {
+      "file": "wolverhampton-1700.html",
+      "csv": "wolverhampton-1700.csv",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "distance": "1m 142y",
+      "name": "AWC 1M Bonus Nursery",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 56,
+      "generated": "7 Dec 2026, 10:38",
+      "field": [
+        "Sovereigns High",
+        "Eagle Storm",
+        "Storm Force Ten",
+        "Passerine",
+        "Cinq Coins",
+        "Arkenforce",
+        "Lopefernza",
+        "Wild Mary's Rose",
+        "Hey Dude",
+        "Agnes Hathaway",
+        "Stansfield Dream",
+        "Aminaty",
+        "Alice Rocks"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:38:12.054Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952091": {
+      "file": "wolverhampton-1730.html",
+      "csv": "wolverhampton-1730.csv",
+      "course": "Wolverhampton",
+      "time": "17:30",
+      "distance": "7f 36y",
+      "name": "AW Trials Day - Lingfield 2nd January 2027 Fillies' Novice Stakes (GBB Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "7 Dec 2026, 10:37",
+      "field": [
+        "Acclamique",
+        "Du Val",
+        "Hasita",
+        "Our Elaine",
+        "Rajiba",
+        "Selhurst",
+        "Wedding"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:37:41.366Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952092": {
+      "file": "wolverhampton-1800.html",
+      "csv": "wolverhampton-1800.csv",
+      "course": "Wolverhampton",
+      "time": "18:00",
+      "distance": "7f 36y",
+      "name": "All Weather Championship 'Confined' Maiden Fillies' Stakes (GBB Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 10,
+      "generated": "7 Dec 2026, 10:37",
+      "field": [
+        "Ambience",
+        "Angelcatcher",
+        "Astral Mist",
+        "Girl From Havana",
+        "Goldsmith Avenue",
+        "Harpers Wonder",
+        "Never In Question",
+        "Saffron Bay",
+        "Spell Catcher",
+        "Taaeqaa"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:37:43.263Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952093": {
+      "file": "wolverhampton-1830.html",
+      "csv": "wolverhampton-1830.csv",
+      "course": "Wolverhampton",
+      "time": "18:30",
+      "distance": "7f 36y",
+      "name": "Season 14 Finals Day - Newcastle 26th March 2027 Handicap",
+      "runners": 11,
+      "nonRunners": [
+        "Giorgio M"
+      ],
+      "rows": 66,
+      "generated": "7 Dec 2026, 10:40",
+      "field": [
+        "This Farh",
+        "Mythical Composer",
+        "City Cyclone",
+        "Queue Dos",
+        "Follow Your Heart",
+        "Bold Suitor",
+        "Francesi",
+        "Tea Sea",
+        "Mumayaz",
+        "Red Hat Eagle",
+        "The Childe Of Hale"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:40:06.808Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952094": {
+      "file": "wolverhampton-1900.html",
+      "csv": "wolverhampton-1900.csv",
+      "course": "Wolverhampton",
+      "time": "19:00",
+      "distance": "2m 120y",
+      "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "7 Dec 2026, 10:39",
+      "field": [
+        "Manxman",
+        "Deira Mile",
+        "Tactician",
+        "Atherstone Warrior",
+        "Solarize",
+        "Littlecote",
+        "Spartan Army",
+        "Sax Appeal",
+        "Affettuoso",
+        "Charging Thunder"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:39:39.688Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952095": {
+      "file": "wolverhampton-1930.html",
+      "csv": "wolverhampton-1930.csv",
+      "course": "Wolverhampton",
+      "time": "19:30",
+      "distance": "6f 20y",
+      "name": "Midnite Built Different Handicap",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 51,
+      "generated": "7 Dec 2026, 10:40",
+      "field": [
+        "Desert Falcon",
+        "Knebworth",
+        "Alfa Kellenic",
+        "Silent Strike",
+        "Makerstoun",
+        "Jel Pepper",
+        "Paris Babe",
+        "Seven Questions",
+        "El Bufalo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:40:01.983Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952096": {
+      "file": "wolverhampton-2000.html",
+      "csv": "wolverhampton-2000.csv",
+      "course": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 142y",
+      "name": "AWC Season 14 Handicap",
+      "runners": 12,
+      "nonRunners": [
+        "Rogue Desire"
+      ],
+      "rows": 67,
+      "generated": "7 Dec 2026, 10:42",
+      "field": [
+        "Karakula Dancer",
+        "Aneirin's Sword",
+        "Sunshine And Roses",
+        "New Bay Star",
+        "Mooncoin",
+        "Snaafy",
+        "Battle Hymn",
+        "Thestral",
+        "Metallic",
+        "Bennyworth",
+        "Sorted",
+        "Lapidarist"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:42:38.947Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952097": {
+      "file": "wolverhampton-2030.html",
+      "csv": "wolverhampton-2030.csv",
+      "course": "Wolverhampton",
+      "time": "20:30",
+      "distance": "1m 4f 51y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "runners": 10,
+      "nonRunners": [
+        "Galistra"
+      ],
+      "rows": 59,
+      "generated": "7 Dec 2026, 10:42",
+      "field": [
+        "Far Far Out",
+        "Amrum",
+        "Cosmic Man",
+        "Arouse",
+        "Baron Wagstaff",
+        "Forever Perfect",
+        "Timely Salute",
+        "Venturing",
+        "Corduroy",
+        "Marveling"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:42:08.085Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952098": {
+      "file": "lingfield-1137.html",
+      "csv": "lingfield-1137.csv",
+      "course": "Lingfield",
+      "time": "11:37",
+      "distance": "1m 4f",
+      "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "7 Dec 2026, 10:34",
+      "field": [
+        "Great Bedwyn",
+        "Fahidi",
+        "Joseph",
+        "Educator",
+        "Thinthread",
+        "Charlie's Choice",
+        "Raintown"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:34:16.638Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952099": {
+      "file": "lingfield-1207.html",
+      "csv": "lingfield-1207.csv",
+      "course": "Lingfield",
+      "time": "12:07",
+      "distance": "1m 1y",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 1)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 12,
+      "generated": "7 Dec 2026, 10:33",
+      "field": [
+        "Atina Superiore",
+        "Bet You Can't",
+        "Mark's Queen",
+        "Mesolithic",
+        "Mystic Shadow",
+        "Scarlett's Spell",
+        "Farouche",
+        "Parisienne Love",
+        "Princess Lydia",
+        "Zorya"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:33:45.628Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952100": {
+      "file": "lingfield-1237.html",
+      "csv": "lingfield-1237.csv",
+      "course": "Lingfield",
+      "time": "12:37",
+      "distance": "1m 1y",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 9,
+      "generated": "7 Dec 2026, 10:34",
+      "field": [
+        "Catalistic",
+        "Jahami",
+        "Lady Perdita",
+        "Sacred Moment",
+        "Tropiks",
+        "Another Sky",
+        "Garden Maze",
+        "Mary Carr",
+        "Palanova"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:34:30.402Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952101": {
+      "file": "lingfield-1307.html",
+      "csv": "lingfield-1307.csv",
+      "course": "Lingfield",
+      "time": "13:07",
+      "distance": "5f 6y",
+      "name": "AWC Season 14 Nursery",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 33,
+      "generated": "7 Dec 2026, 10:34",
+      "field": [
+        "Urumita",
+        "Go Go Girl",
+        "Birkacre Brow",
+        "Romeo Guest",
+        "Naval Cop",
+        "Halliwell Stream",
+        "Wopbopaloomop"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:34:56.943Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952102": {
+      "file": "lingfield-1337.html",
+      "csv": "lingfield-1337.csv",
+      "course": "Lingfield",
+      "time": "13:37",
+      "distance": "1m 2f",
+      "name": "All-Weather Championships Season XIV Winter Oaks Trial Fillies' Handicap (GBBPlus Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 34,
+      "generated": "7 Dec 2026, 10:35",
+      "field": [
+        "Amada Mila",
+        "Lady Dora Mae",
+        "She Commands",
+        "Black Chiffon",
+        "Charmaine",
+        "Dove Tale",
+        "Sibling Rivelry"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:35:35.613Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952103": {
+      "file": "lingfield-1407.html",
+      "csv": "lingfield-1407.csv",
+      "course": "Lingfield",
+      "time": "14:07",
+      "distance": "7f 1y",
+      "name": "ARC All Weather Bonus Handicap",
+      "runners": 5,
+      "nonRunners": [
+        "Yankee Dude"
+      ],
+      "rows": 28,
+      "generated": "7 Dec 2026, 10:35",
+      "field": [
+        "Aurora Majesty",
+        "Broadway Act",
+        "Dapper Guest",
+        "The Watcher",
+        "One More"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:35:51.577Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952104": {
+      "file": "lingfield-1437.html",
+      "csv": "lingfield-1437.csv",
+      "course": "Lingfield",
+      "time": "14:37",
+      "distance": "6f 1y",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 72,
+      "generated": "7 Dec 2026, 10:37",
+      "field": [
+        "Stock Market",
+        "Walking On Clouds",
+        "Faithful Dream",
+        "Wild Act",
+        "Roman Spring",
+        "My Mate Mackley",
+        "Aleppo Pepper",
+        "Solid Bond",
+        "Twilight Madness",
+        "Nordic Glory",
+        "Sir Rodneyredblood",
+        "Lahina Bay"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:37:03.582Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952105": {
+      "file": "lingfield-1507.html",
+      "csv": "lingfield-1507.csv",
+      "course": "Lingfield",
+      "time": "15:07",
+      "distance": "5f 6y",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 5,
+      "nonRunners": [
+        "Sonic Si"
+      ],
+      "rows": 30,
+      "generated": "7 Dec 2026, 10:36",
+      "field": [
+        "Beaumadier",
+        "Diomed Spirit",
+        "Brave Nation",
+        "Mick's Spirit",
+        "Recon Mission"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:36:48.314Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952833": {
+      "file": "lingfield-1107.html",
+      "csv": "lingfield-1107.csv",
+      "course": "Lingfield",
+      "time": "11:07",
+      "distance": "6f 1y",
+      "name": "Midnite Built Different Novice Stakes (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Cici's Secret"
+      ],
+      "rows": 8,
+      "generated": "7 Dec 2026, 10:33",
+      "field": [
+        "Prosewriter",
+        "Albertilini",
+        "Perola",
+        "Au Point",
+        "Easton Arrow"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-07T10:33:38.232Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    }
+  }
+}
