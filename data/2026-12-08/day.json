@@ -208,9 +208,390 @@
           "winningTime": ""
         }
       ]
+    },
+    "Fontwell": {
+      "going": "Hurdle: good to soft-good in places; chase: good to soft-soft in places",
+      "races": [
+        {
+          "id": 952164,
+          "time": "12:45",
+          "name": "KSR Lighting, The Ultimate Lighting Solutions Conditional Jockeys' Handicap Chase (GBB Race)",
+          "distance": "2m 3f 104y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952165,
+          "time": "13:15",
+          "name": "Mercedes-Benz Of Chichester Juvenile Hurdle (GBB Race)",
+          "distance": "2m 1f 162y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952166,
+          "time": "13:45",
+          "name": "Blue Bell Inn Stewards Racing Club Mares' Novices' Hurdle (GBB Race)",
+          "distance": "2m 3f 29y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952167,
+          "time": "14:17",
+          "name": "Last Drop Of Red - A Racing Thriller Handicap Hurdle",
+          "distance": "2m 5f 164y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952168,
+          "time": "14:52",
+          "name": "KSR Lighting Novices' Handicap Chase",
+          "distance": "2m 5f 135y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952169,
+          "time": "15:27",
+          "name": "John And Maryanne Birch Memorial Handicap Hurdle",
+          "distance": "2m 1f 162y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Punchestown": {
+      "going": "Good to yielding",
+      "races": [
+        {
+          "id": 952928,
+          "time": "11:30",
+          "name": "Matchbook Betting Exchange Rated Novice Chase",
+          "distance": "2m 75y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952450,
+          "time": "12:00",
+          "name": "Irish Stallion Farms EBF Beginners Chase",
+          "distance": "2m 7f 204y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952451,
+          "time": "12:30",
+          "name": "Matchbook Betting Exchange Mares Novice Hurdle (Listed)",
+          "distance": "2m 3f 35y",
+          "raceClass": "1",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952452,
+          "time": "13:00",
+          "name": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+          "distance": "2m 3f 35y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 16,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952453,
+          "time": "13:30",
+          "name": "Matchbook Betting Exchange Hurdle",
+          "distance": "2m 156y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952454,
+          "time": "14:05",
+          "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+          "distance": "2m 156y",
+          "raceClass": "",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952455,
+          "time": "14:40",
+          "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 1)",
+          "distance": "3m 23y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 20,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952456,
+          "time": "15:15",
+          "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 2)",
+          "distance": "3m 23y",
+          "raceClass": "",
+          "handicap": true,
+          "declared": 20,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "952164": {
+      "file": "fontwell-1245.html",
+      "csv": "fontwell-1245.csv",
+      "course": "Fontwell",
+      "time": "12:45",
+      "distance": "2m 3f 104y",
+      "name": "KSR Lighting, The Ultimate Lighting Solutions Conditional Jockeys' Handicap Chase (GBB Race)",
+      "runners": 6,
+      "nonRunners": [
+        "Maccarellu"
+      ],
+      "rows": 30,
+      "generated": "8 Dec 2026, 11:02",
+      "field": [
+        "Kalif D'airy",
+        "It's Easy",
+        "Just Call Me Buzz",
+        "Koenigsstern",
+        "Romany King",
+        "Killarney"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:02:21.415Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952165": {
+      "file": "fontwell-1315.html",
+      "csv": "fontwell-1315.csv",
+      "course": "Fontwell",
+      "time": "13:15",
+      "distance": "2m 1f 162y",
+      "name": "Mercedes-Benz Of Chichester Juvenile Hurdle (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "8 Dec 2026, 11:02",
+      "field": [
+        "Adix",
+        "Accelereight",
+        "Electrical",
+        "Gypsy Beat",
+        "Kiss For An Angel",
+        "Yo Soy"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:02:22.868Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952166": {
+      "file": "fontwell-1345.html",
+      "csv": "fontwell-1345.csv",
+      "course": "Fontwell",
+      "time": "13:45",
+      "distance": "2m 3f 29y",
+      "name": "Blue Bell Inn Stewards Racing Club Mares' Novices' Hurdle (GBB Race)",
+      "runners": 12,
+      "nonRunners": [
+        "Galatrona",
+        "Crock's Bottom"
+      ],
+      "rows": 25,
+      "generated": "8 Dec 2026, 11:02",
+      "field": [
+        "Bansha Blue",
+        "Blue Eyed Girl",
+        "Days Of Joy",
+        "Gowitdflow",
+        "Lisbane",
+        "Rosie Mahler",
+        "Safari",
+        "Sky Blue Ribbon",
+        "Storm Cracker",
+        "Well This Won't Do",
+        "Winding Lake",
+        "Yeld To Call"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:02:14.060Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952167": {
+      "file": "fontwell-1417.html",
+      "csv": "fontwell-1417.csv",
+      "course": "Fontwell",
+      "time": "14:17",
+      "distance": "2m 5f 164y",
+      "name": "Last Drop Of Red - A Racing Thriller Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [
+        "Taymount",
+        "Ami Bondhu"
+      ],
+      "rows": 48,
+      "generated": "8 Dec 2026, 11:04",
+      "field": [
+        "Hillwalk",
+        "County Champs",
+        "Lightonthewing",
+        "Mutley Crew",
+        "Shengai Enki",
+        "Walkinthecotswolds",
+        "Brave Jen",
+        "No Rematch"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:04:04.949Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952168": {
+      "file": "fontwell-1452.html",
+      "csv": "fontwell-1452.csv",
+      "course": "Fontwell",
+      "time": "14:52",
+      "distance": "2m 5f 135y",
+      "name": "KSR Lighting Novices' Handicap Chase",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 41,
+      "generated": "8 Dec 2026, 11:04",
+      "field": [
+        "My Own Lovely Lee",
+        "Hello Fortune",
+        "My Boy Christy",
+        "Good For You",
+        "Storming Nelson",
+        "Tom Taggle",
+        "Atlantic Power"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:04:15.939Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952169": {
+      "file": "fontwell-1527.html",
+      "csv": "fontwell-1527.csv",
+      "course": "Fontwell",
+      "time": "15:27",
+      "distance": "2m 1f 162y",
+      "name": "John And Maryanne Birch Memorial Handicap Hurdle",
+      "runners": 12,
+      "nonRunners": [
+        "Our Papa Smurf"
+      ],
+      "rows": 69,
+      "generated": "8 Dec 2026, 11:05",
+      "field": [
+        "Exactly Right",
+        "I'm Wide Awake",
+        "This Sway",
+        "Clear Storm",
+        "Flimsy Nosebag",
+        "Kotari",
+        "Ironed Out",
+        "Chosen Hero",
+        "Tommy Dillion",
+        "Master Dunraven",
+        "Pacman",
+        "Lake's Aventurine"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:05:31.643Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "952170": {
       "file": "wolverhampton-1700.html",
       "csv": "wolverhampton-1700.csv",
@@ -794,6 +1175,278 @@
       },
       "reanalysed": 0
     },
+    "952450": {
+      "file": "punchestown-1200.html",
+      "csv": "punchestown-1200.csv",
+      "course": "Punchestown",
+      "time": "12:00",
+      "distance": "2m 7f 204y",
+      "name": "Irish Stallion Farms EBF Beginners Chase",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 38,
+      "generated": "8 Dec 2026, 11:06",
+      "field": [
+        "Apache Tribe",
+        "Built By Ballymore",
+        "Espresso Milan",
+        "Hens Tooth",
+        "Kalypso'chance",
+        "Melbourne Shamrock",
+        "You Proof"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:06:26.976Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952451": {
+      "file": "punchestown-1230.html",
+      "csv": "punchestown-1230.csv",
+      "course": "Punchestown",
+      "time": "12:30",
+      "distance": "2m 3f 35y",
+      "name": "Matchbook Betting Exchange Mares Novice Hurdle (Listed)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 29,
+      "generated": "8 Dec 2026, 11:07",
+      "field": [
+        "Ash Hobbs",
+        "Becca Sommers",
+        "Born Believing",
+        "Brosna Queen",
+        "Dedudefromhouston",
+        "Look At You",
+        "Moonverrin",
+        "Wicked Pleasure"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:07:18.244Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952452": {
+      "file": "punchestown-1300.html",
+      "csv": "punchestown-1300.csv",
+      "course": "Punchestown",
+      "time": "13:00",
+      "distance": "2m 3f 35y",
+      "name": "Matchbook 50/50 Series Irish EBF Maiden Hurdle",
+      "runners": 16,
+      "nonRunners": [
+        "Boundfornowhere"
+      ],
+      "rows": 26,
+      "generated": "8 Dec 2026, 11:06",
+      "field": [
+        "Blueys Unicorse",
+        "Cool Companion",
+        "Dooks",
+        "Dusty Mills",
+        "Haydens Star",
+        "Irragh",
+        "Jetanna",
+        "Lultimatom",
+        "No Loose Ends",
+        "Port Mor",
+        "Porthill",
+        "West To Capri",
+        "Banada Breeze",
+        "Devonshire Bridge",
+        "Easily Distracted",
+        "Tamara Jane"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:06:58.330Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952453": {
+      "file": "punchestown-1330.html",
+      "csv": "punchestown-1330.csv",
+      "course": "Punchestown",
+      "time": "13:30",
+      "distance": "2m 156y",
+      "name": "Matchbook Betting Exchange Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Likealightswitch"
+      ],
+      "rows": 29,
+      "generated": "8 Dec 2026, 11:07",
+      "field": [
+        "Blake",
+        "Ebony King",
+        "Solsbury Hill",
+        "Lyrical Park",
+        "Majolique",
+        "Pink Sheet Pony"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:07:53.100Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952454": {
+      "file": "punchestown-1405.html",
+      "csv": "punchestown-1405.csv",
+      "course": "Punchestown",
+      "time": "14:05",
+      "distance": "2m 156y",
+      "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+      "runners": 7,
+      "nonRunners": [
+        "Mastertown Miss"
+      ],
+      "rows": 15,
+      "generated": "8 Dec 2026, 11:07",
+      "field": [
+        "Dunleer Crystal",
+        "Thats It Now",
+        "Cant Stopthe Clock",
+        "Dawn Cassidy",
+        "Kilbunny Crossbite",
+        "Payslip",
+        "She Was The One"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:07:47.293Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952455": {
+      "file": "punchestown-1440.html",
+      "csv": "punchestown-1440.csv",
+      "course": "Punchestown",
+      "time": "14:40",
+      "distance": "3m 23y",
+      "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 1)",
+      "runners": 20,
+      "nonRunners": [],
+      "rows": 115,
+      "generated": "8 Dec 2026, 11:11",
+      "field": [
+        "Aine's Lad",
+        "Beeverstown Boy",
+        "Sights Unseen",
+        "Kalsman",
+        "Gatehouse Boy",
+        "Westandtogether",
+        "Bridge View Star",
+        "Welcome Aboard",
+        "Solar Generation",
+        "Hurricane Bailey",
+        "Allroadsleadtorome",
+        "Esticky End",
+        "Jacenry",
+        "Lummi Island",
+        "Pacy Macie",
+        "Trixaboutmaisie",
+        "Lost Features",
+        "Orinoco Walk",
+        "Imperial Tune",
+        "Miss Bella Vista"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:11:44.463Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952456": {
+      "file": "punchestown-1515.html",
+      "csv": "punchestown-1515.csv",
+      "course": "Punchestown",
+      "time": "15:15",
+      "distance": "3m 23y",
+      "name": "Overround Live, Brought To You By Matchbook Handicap Hurdle (0-100) (Div 2)",
+      "runners": 20,
+      "nonRunners": [],
+      "rows": 111,
+      "generated": "8 Dec 2026, 11:11",
+      "field": [
+        "Smackwater Jack",
+        "Burning Like Fire",
+        "Wolfhill",
+        "Lady Felicia",
+        "The Ducks Walk",
+        "Cosmo Renfro",
+        "Plain Or Battered",
+        "Tea In The Park",
+        "Mellem",
+        "Blackwater Soldier",
+        "Westin Pimpernel",
+        "Gethegoodtimesroll",
+        "Annilogs Flame",
+        "Senorita Diana",
+        "Stay Hopeful",
+        "Magic Hands Noel",
+        "Ballinaboola Gold",
+        "Katie's Casper",
+        "Imbolc",
+        "Toor Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:11:26.693Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "952926": {
       "file": "southwell-1325.html",
       "csv": "southwell-1325.csv",
@@ -862,6 +1515,36 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-08T10:50:21.438Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952928": {
+      "file": "punchestown-1130.html",
+      "csv": "punchestown-1130.csv",
+      "course": "Punchestown",
+      "time": "11:30",
+      "distance": "2m 75y",
+      "name": "Matchbook Betting Exchange Rated Novice Chase",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 24,
+      "generated": "8 Dec 2026, 11:05",
+      "field": [
+        "Begorra Man",
+        "Bokamsin",
+        "Generous Risk",
+        "Tip Of The Wings"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-08T11:05:26.191Z",
         "missing": [],
         "extra": [],
         "note": "",
