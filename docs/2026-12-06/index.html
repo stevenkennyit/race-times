@@ -285,6 +285,55 @@
     .ins-stall { flex-basis: 22px; }
     .ins-stall-who, .ins-t .sm-hide { display: none; }
   }
+
+  /* View toggle + mobile card view. The card view is an optional,
+     phone-friendly layout over the same filtered + sorted runs as the table;
+     it is the default on narrow screens and the choice is remembered. */
+  .viewtoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .viewtoggle button {
+    font: inherit; font-size: 12px; font-weight: 500; line-height: 1;
+    padding: 6px 13px; border: 0; background: var(--surface); color: var(--fg-muted); cursor: pointer;
+  }
+  .viewtoggle button + button { border-left: 1px solid var(--line); }
+  .viewtoggle button:hover { color: var(--fg); }
+  .viewtoggle button.on { background: var(--accent); color: #FFFFFF; }
+  .cardsort { display: none; font-size: 12px; color: var(--fg-muted); align-items: center; gap: 6px; }
+  .cardsort select {
+    padding: 5px 8px; font: inherit; font-size: 12px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  .cards { display: none; flex-direction: column; gap: 8px; }
+  .card {
+    position: relative; overflow: hidden; padding: 10px 12px 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .card .chead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .card .chead .horse { font-size: 15px; }
+  .card .ctime {
+    font: 600 16px/1 "Space Grotesk", Inter, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--fg);
+  }
+  .card .cmeta { color: var(--fg-muted); font-size: 12px; margin-top: 3px; }
+  .card .ctags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; align-items: baseline; }
+  .card .cpos {
+    font-weight: 600; font-size: 12px; padding: 2px 7px; border-radius: 6px;
+    background: var(--surface-alt); font-variant-numeric: tabular-nums;
+  }
+  .card .cpos.pos-1 { background: color-mix(in srgb, var(--gold) 36%, transparent); }
+  .card .cpos.pos-2 { background: color-mix(in srgb, var(--silver) 36%, transparent); }
+  .card .cpos.pos-3 { background: color-mix(in srgb, var(--bronze) 32%, transparent); }
+  .card .ctag { font-size: 12px; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+  .card .ctag.cjock { color: var(--fg); }
+  .card .vsmore { color: var(--warn); font-weight: 600; }
+  .card .vsless { color: var(--accent); font-weight: 600; }
+  .card .vssame { color: var(--fg-muted); }
+  .card .cbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; }
+  .card .cbar i { display: block; height: 100%; background: var(--accent); opacity: 0.85; }
+  body.view-cards .runswrap { display: none; }
+  body.view-cards .cards { display: flex; }
+  body.view-cards #colmenu { display: none; }
+  body.view-cards .cardsort { display: inline-flex; }
+  body.view-cards .rotate-hint { display: none !important; }
 </style>
 
 </head>

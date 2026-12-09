@@ -285,6 +285,55 @@
     .ins-stall { flex-basis: 22px; }
     .ins-stall-who, .ins-t .sm-hide { display: none; }
   }
+
+  /* View toggle + mobile card view. The card view is an optional,
+     phone-friendly layout over the same filtered + sorted runs as the table;
+     it is the default on narrow screens and the choice is remembered. */
+  .viewtoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .viewtoggle button {
+    font: inherit; font-size: 12px; font-weight: 500; line-height: 1;
+    padding: 6px 13px; border: 0; background: var(--surface); color: var(--fg-muted); cursor: pointer;
+  }
+  .viewtoggle button + button { border-left: 1px solid var(--line); }
+  .viewtoggle button:hover { color: var(--fg); }
+  .viewtoggle button.on { background: var(--accent); color: #FFFFFF; }
+  .cardsort { display: none; font-size: 12px; color: var(--fg-muted); align-items: center; gap: 6px; }
+  .cardsort select {
+    padding: 5px 8px; font: inherit; font-size: 12px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  .cards { display: none; flex-direction: column; gap: 8px; }
+  .card {
+    position: relative; overflow: hidden; padding: 10px 12px 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .card .chead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .card .chead .horse { font-size: 15px; }
+  .card .ctime {
+    font: 600 16px/1 "Space Grotesk", Inter, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--fg);
+  }
+  .card .cmeta { color: var(--fg-muted); font-size: 12px; margin-top: 3px; }
+  .card .ctags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; align-items: baseline; }
+  .card .cpos {
+    font-weight: 600; font-size: 12px; padding: 2px 7px; border-radius: 6px;
+    background: var(--surface-alt); font-variant-numeric: tabular-nums;
+  }
+  .card .cpos.pos-1 { background: color-mix(in srgb, var(--gold) 36%, transparent); }
+  .card .cpos.pos-2 { background: color-mix(in srgb, var(--silver) 36%, transparent); }
+  .card .cpos.pos-3 { background: color-mix(in srgb, var(--bronze) 32%, transparent); }
+  .card .ctag { font-size: 12px; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+  .card .ctag.cjock { color: var(--fg); }
+  .card .vsmore { color: var(--warn); font-weight: 600; }
+  .card .vsless { color: var(--accent); font-weight: 600; }
+  .card .vssame { color: var(--fg-muted); }
+  .card .cbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; }
+  .card .cbar i { display: block; height: 100%; background: var(--accent); opacity: 0.85; }
+  body.view-cards .runswrap { display: none; }
+  body.view-cards .cards { display: flex; }
+  body.view-cards #colmenu { display: none; }
+  body.view-cards .cardsort { display: inline-flex; }
+  body.view-cards .rotate-hint { display: none !important; }
 </style>
 
 </head>
@@ -322,6 +371,17 @@
 <div class="filters">
   <div class="filters-top">
     <input id="q" type="search" placeholder="Search horse, course, jockey, race">
+    <div class="viewtoggle" id="viewtoggle" role="group" aria-label="Choose view">
+      <button type="button" data-view="table">Table</button>
+      <button type="button" data-view="cards">Cards</button>
+    </div>
+    <label class="cardsort">Sort <select id="cardsort">
+      <option value="est_horse_time_sec:1">Fastest first</option>
+      <option value="date:-1">Newest first</option>
+      <option value="horse_name:1">Horse A&ndash;Z</option>
+      <option value="position:1">Best finish</option>
+      <option value="btn_winner_lengths:1">Nearest winner</option>
+    </select></label>
     <details class="colmenu" id="colmenu">
       <summary class="chip">Columns</summary>
       <div class="colpanel">
@@ -399,7 +459,8 @@
     </span>
   </div>
 </div>
-  <div class="tablewrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>
+  <div class="tablewrap runswrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>
+  <div class="cards" id="cards"></div>
   <section class="pivot">
     <div class="pivot-head">
       <h2>Summary</h2>
@@ -668,28 +729,56 @@
   });
   document.getElementById('pvRow').addEventListener('change', function(e){ pvRow = e.target.value; renderPivot(filtered()); });
   document.getElementById('pvCol').addEventListener('change', function(e){ pvCol = e.target.value; renderPivot(filtered()); });
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function fmtDate(d){ var m = String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})$/); return m ? (+m[3]) + ' ' + MONTHS[+m[2]-1] + ' ' + m[1] : esc(d); }
+  function cardHtml(r, tmin, span, hasTimes){
+    var pos = r.position, hasP = (typeof pos === 'number' && pos > 0);
+    var posTxt = hasP ? pos + '/' + (r.field_size||'') : 'DNF';
+    var posCls = pos===1?'pos-1':pos===2?'pos-2':pos===3?'pos-3':'';
+    var g = GOING[r.going_key], goingLabel = g ? g.label : (r.going_code||'');
+    var timeTxt = r.est_horse_time_str || (typeof r.est_horse_time_sec === 'number' && !isNaN(r.est_horse_time_sec) ? r.est_horse_time_sec.toFixed(2) + 's' : '');
+    var meta = [fmtDate(r.date), esc(r.course), esc(r.distance), esc(goingLabel), (r['class'] ? 'Cl ' + esc(r['class']) : ''), esc(r.handicap)].filter(Boolean).join(' \u00b7 ');
+    var tags = ['<span class="cpos ' + posCls + '">' + esc(posTxt) + '</span>'];
+    if (typeof r.weight_lb === 'number' && r.weight_lb > 0) {
+      var vs = '';
+      if (r.wt_vs_today != null) { var v = r.wt_vs_today; vs = ' <span class="' + (v>0?'vsmore':v<0?'vsless':'vssame') + '">' + (v>0?'+'+v:v<0?'\u2212'+(-v):'=') + '</span>'; }
+      tags.push('<span class="ctag">' + st(r.weight_lb) + vs + '</span>');
+    }
+    if (r.official_rating) tags.push('<span class="ctag">OR ' + esc(r.official_rating) + '</span>');
+    if (r.jockey) tags.push('<span class="ctag cjock">' + esc(r.jockey) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : '') + '</span>');
+    var bar = '';
+    if (hasTimes && typeof r.est_horse_time_sec === 'number' && !isNaN(r.est_horse_time_sec)) { var p = 1 - (r.est_horse_time_sec - tmin) / span; bar = '<div class="cbar"><i style="width:' + (p*100).toFixed(1) + '%"></i></div>'; }
+    return '<article class="card"><div class="chead"><span class="horse">' + esc(r.horse_name) + '</span><span class="ctime">' + esc(timeTxt) + '</span></div><div class="cmeta">' + meta + '</div><div class="ctags">' + tags.join('') + '</div>' + bar + '</article>';
+  }
+  function syncCardSort(){ var cs = document.getElementById('cardsort'); if (!cs) return; var want = sortKey + ':' + sortDir; for (var i=0;i<cs.options.length;i++){ if (cs.options[i].value === want) { cs.selectedIndex = i; return; } } cs.selectedIndex = -1; }
   function render(){
     var rows = filtered().slice().sort(cmp);
     var times = [];
     rows.forEach(function(r){ var v = r.est_horse_time_sec; if (typeof v === 'number' && !isNaN(v)) times.push(v); });
     var tmin = Math.min.apply(null, times), tmax = Math.max.apply(null, times);
     var span = Math.max(0.0001, tmax - tmin);
-    var html = rows.map(function(r){
-      return '<tr>' + cols.map(function(c){
-        var v = r[c.k];
-        var inner = c.fmt ? c.fmt(v, r) : esc(v);
-        var cls = c.num ? 'num' : '';
-        if (c.cellClass) { var extra = c.cellClass(r); if (extra) cls += (cls?' ':'') + extra; }
-        if (c.inferred && typeof v === 'number' && !isNaN(v) && times.length > 1) {
-          var pct = 1 - (v - tmin) / span;
-          var w = (pct * 100).toFixed(1) + '%';
-          return '<td class="' + cls + ' inferred"><div class="bar" style="width:' + w + '"></div><span>' + inner + '</span></td>';
-        }
-        return '<td class="' + cls + '">' + inner + '</td>';
-      }).join('') + '</tr>';
-    }).join('');
-    document.getElementById('tbody').innerHTML = html;
+    if (view === 'cards') {
+      var ch = rows.map(function(r){ return cardHtml(r, tmin, span, times.length > 1); }).join('');
+      document.getElementById('cards').innerHTML = ch || '<p class="empty">No runs match these filters.</p>';
+    } else {
+      var html = rows.map(function(r){
+        return '<tr>' + cols.map(function(c){
+          var v = r[c.k];
+          var inner = c.fmt ? c.fmt(v, r) : esc(v);
+          var cls = c.num ? 'num' : '';
+          if (c.cellClass) { var extra = c.cellClass(r); if (extra) cls += (cls?' ':'') + extra; }
+          if (c.inferred && typeof v === 'number' && !isNaN(v) && times.length > 1) {
+            var pct = 1 - (v - tmin) / span;
+            var w = (pct * 100).toFixed(1) + '%';
+            return '<td class="' + cls + ' inferred"><div class="bar" style="width:' + w + '"></div><span>' + inner + '</span></td>';
+          }
+          return '<td class="' + cls + '">' + inner + '</td>';
+        }).join('') + '</tr>';
+      }).join('');
+      document.getElementById('tbody').innerHTML = html;
+    }
     document.getElementById('count').textContent = rows.length + ' of ' + data.length + ' runs';
+    syncCardSort();
     renderPivot(rows);
     updateChips();
     Array.prototype.forEach.call(hdr.querySelectorAll('th'), function(th){
@@ -747,6 +836,13 @@
     var any = !!q; for (var k in F) if (F[k].length) any = true;
     document.getElementById('reset').hidden = !any;
   }
+  var VIEW_KEY = 'sl-render-view', view;
+  try { view = localStorage.getItem(VIEW_KEY) || ''; } catch (e) { view = ''; }
+  if (view !== 'table' && view !== 'cards') view = (window.matchMedia && window.matchMedia('(max-width: 640px)').matches) ? 'cards' : 'table';
+  function applyView(){ document.body.classList.toggle('view-cards', view === 'cards'); Array.prototype.forEach.call(document.querySelectorAll('#viewtoggle button'), function(b){ b.classList.toggle('on', b.dataset.view === view); }); }
+  document.getElementById('viewtoggle').addEventListener('click', function(e){ var b = e.target.closest('button'); if (!b) return; if (view === b.dataset.view) return; view = b.dataset.view; try { localStorage.setItem(VIEW_KEY, view); } catch (err) {} applyView(); render(); });
+  document.getElementById('cardsort').addEventListener('change', function(e){ var p = e.target.value.split(':'); if (!p[0]) return; sortKey = p[0]; sortDir = +p[1]; var col = cols.filter(function(c){ return c.k === sortKey; })[0]; sortField = (col && col.sortBy) || sortKey; render(); });
+  applyView();
   render();
 })();</script>
 </body>
