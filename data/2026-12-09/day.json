@@ -290,6 +290,159 @@
           "winningTime": ""
         }
       ]
+    },
+    "Leicester": {
+      "going": "Good; home straight: good to soft",
+      "races": [
+        {
+          "id": 952457,
+          "time": "12:42",
+          "name": "Mark Richards 65th Birthday Celebration Conditional Jockeys' Training Series Handicap Hurdle",
+          "distance": "1m 7f 113y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952458,
+          "time": "13:12",
+          "name": "Weatherbys nhstallions.co.uk Maiden Hurdle (GBB Race)",
+          "distance": "1m 7f 113y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952459,
+          "time": "13:42",
+          "name": "Tim Gautrey Memorial Novices' Hurdle (GBB Race)",
+          "distance": "2m 4f 110y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952460,
+          "time": "14:15",
+          "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+          "distance": "2m 4f 110y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952461,
+          "time": "14:45",
+          "name": "Weatherbys Racing Bank Mares' Handicap Hurdle",
+          "distance": "1m 7f 113y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952462,
+          "time": "15:15",
+          "name": "Weatherbys Stallion Book Open NH Flat Race (GBB Race)",
+          "distance": "1m 7f 113y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Hexham": {
+      "going": "Good",
+      "races": [
+        {
+          "id": 952985,
+          "time": "12:01",
+          "name": "Seasons Greetings From Hexham Bookmakers Mares' Novices' Hurdle (GBB Race)",
+          "distance": "2m 48y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952471,
+          "time": "12:31",
+          "name": "Paxtons Now Stocking Stihl Equipment Maiden Hurdle (GBB Race)",
+          "distance": "2m 4f 28y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952472,
+          "time": "13:01",
+          "name": "Personal & Home Care Handicap Hurdle",
+          "distance": "2m 4f 28y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952473,
+          "time": "13:31",
+          "name": "Ursa Major Racing - Home Of The Battenburg Silks Handicap Chase (GBB Race)",
+          "distance": "2m 4f 15y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952474,
+          "time": "14:06",
+          "name": "Tant Pis Handicap Chase",
+          "distance": "1m 7f 133y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952475,
+          "time": "14:36",
+          "name": "See You All In March 2027 Handicap Hurdle (Div 1)",
+          "distance": "2m 7f 63y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952476,
+          "time": "15:06",
+          "name": "See You All In March 2027 Handicap Hurdle (Div 2)",
+          "distance": "2m 7f 63y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
@@ -576,6 +729,198 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-09T10:55:41.701Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952457": {
+      "file": "leicester-1242.html",
+      "csv": "leicester-1242.csv",
+      "course": "Leicester",
+      "time": "12:42",
+      "distance": "1m 7f 113y",
+      "name": "Mark Richards 65th Birthday Celebration Conditional Jockeys' Training Series Handicap Hurdle",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 24,
+      "generated": "9 Dec 2026, 10:56",
+      "field": [
+        "Caelan",
+        "Mariole",
+        "Gordon Grey",
+        "Berry Edge"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:56:50.226Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952458": {
+      "file": "leicester-1312.html",
+      "csv": "leicester-1312.csv",
+      "course": "Leicester",
+      "time": "13:12",
+      "distance": "1m 7f 113y",
+      "name": "Weatherbys nhstallions.co.uk Maiden Hurdle (GBB Race)",
+      "runners": 6,
+      "nonRunners": [
+        "Ideal du Gazeau"
+      ],
+      "rows": 24,
+      "generated": "9 Dec 2026, 10:56",
+      "field": [
+        "Faro Island",
+        "Let's Love",
+        "Milord D'anjou",
+        "Teeshan",
+        "Theory Of Tides",
+        "Sea Coral"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:56:57.735Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952459": {
+      "file": "leicester-1342.html",
+      "csv": "leicester-1342.csv",
+      "course": "Leicester",
+      "time": "13:42",
+      "distance": "2m 4f 110y",
+      "name": "Tim Gautrey Memorial Novices' Hurdle (GBB Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "9 Dec 2026, 10:56",
+      "field": [
+        "Taranis Dubh",
+        "Fortis Et Liber",
+        "Nate Of Spades",
+        "A Merry Walk",
+        "Karamel Biscuits",
+        "Master Potter",
+        "Storm Dudley"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:56:41.696Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952460": {
+      "file": "leicester-1415.html",
+      "csv": "leicester-1415.csv",
+      "course": "Leicester",
+      "time": "14:15",
+      "distance": "2m 4f 110y",
+      "name": "Weatherbys & Birdie Calendars Handicap Hurdle",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 29,
+      "generated": "9 Dec 2026, 10:57",
+      "field": [
+        "Elusive Pb",
+        "Al Mootamarid",
+        "Nobody Told Me",
+        "Bossofthebus",
+        "Walk The Plank"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:57:38.907Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952461": {
+      "file": "leicester-1445.html",
+      "csv": "leicester-1445.csv",
+      "course": "Leicester",
+      "time": "14:45",
+      "distance": "1m 7f 113y",
+      "name": "Weatherbys Racing Bank Mares' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "9 Dec 2026, 10:58",
+      "field": [
+        "Lady Boujee",
+        "Polkaface",
+        "Getarose",
+        "Footage Detectives",
+        "Ritaan",
+        "Lady Of The Isles"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:58:01.048Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952462": {
+      "file": "leicester-1515.html",
+      "csv": "leicester-1515.csv",
+      "course": "Leicester",
+      "time": "15:15",
+      "distance": "1m 7f 113y",
+      "name": "Weatherbys Stallion Book Open NH Flat Race (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 3,
+      "generated": "9 Dec 2026, 10:57",
+      "field": [
+        "Mojito Lido",
+        "Cesar D'inor",
+        "Corales Beach",
+        "Mon Missel",
+        "Wings Of Mori",
+        "Little Black Dress"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:57:26.505Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -882,6 +1227,227 @@
       },
       "reanalysed": 0
     },
+    "952471": {
+      "file": "hexham-1231.html",
+      "csv": "hexham-1231.csv",
+      "course": "Hexham",
+      "time": "12:31",
+      "distance": "2m 4f 28y",
+      "name": "Paxtons Now Stocking Stihl Equipment Maiden Hurdle (GBB Race)",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 27,
+      "generated": "9 Dec 2026, 10:58",
+      "field": [
+        "Aughafatten",
+        "Dempseys Diamond",
+        "Eazy Breezy",
+        "Ebchester",
+        "Get On Son",
+        "Lost Frequencies",
+        "Mr Trip",
+        "Orderly",
+        "Secret Jet Away",
+        "Supreme Force",
+        "You Some Soldier",
+        "Teescomponents Gal"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:58:36.706Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952472": {
+      "file": "hexham-1301.html",
+      "csv": "hexham-1301.csv",
+      "course": "Hexham",
+      "time": "13:01",
+      "distance": "2m 4f 28y",
+      "name": "Personal & Home Care Handicap Hurdle",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 38,
+      "generated": "9 Dec 2026, 10:59",
+      "field": [
+        "Big Storm Brewing",
+        "De Deli Counter",
+        "Pimmsoclock",
+        "Pike Road",
+        "Ratemenow",
+        "Poetry Man",
+        "Takeyoutotheisland"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:59:18.066Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952473": {
+      "file": "hexham-1331.html",
+      "csv": "hexham-1331.csv",
+      "course": "Hexham",
+      "time": "13:31",
+      "distance": "2m 4f 15y",
+      "name": "Ursa Major Racing - Home Of The Battenburg Silks Handicap Chase (GBB Race)",
+      "runners": 10,
+      "nonRunners": [
+        "Halpha Soleil"
+      ],
+      "rows": 59,
+      "generated": "9 Dec 2026, 10:59",
+      "field": [
+        "Heeztheboy",
+        "Celestial Fashion",
+        "Patrick's Wells",
+        "Chapel Green",
+        "Parish Quiz",
+        "Flash Du Pistolet",
+        "Party In The Park",
+        "Drop Kick",
+        "Cowboy Cooper",
+        "Divas Doyen"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:59:45.286Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952474": {
+      "file": "hexham-1406.html",
+      "csv": "hexham-1406.csv",
+      "course": "Hexham",
+      "time": "14:06",
+      "distance": "1m 7f 133y",
+      "name": "Tant Pis Handicap Chase",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 55,
+      "generated": "9 Dec 2026, 11:00",
+      "field": [
+        "Treaty Boy",
+        "Got Grey",
+        "Last Man D'arcy",
+        "Diaduit Buachaill",
+        "Disco Annie",
+        "Chumlee",
+        "King Of Cong",
+        "Yapper Hill",
+        "Leech",
+        "Eastern Storm"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T11:00:38.974Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952475": {
+      "file": "hexham-1436.html",
+      "csv": "hexham-1436.csv",
+      "course": "Hexham",
+      "time": "14:36",
+      "distance": "2m 7f 63y",
+      "name": "See You All In March 2027 Handicap Hurdle (Div 1)",
+      "runners": 10,
+      "nonRunners": [
+        "Coylton King"
+      ],
+      "rows": 58,
+      "generated": "9 Dec 2026, 11:01",
+      "field": [
+        "Shoeshine Boy",
+        "Fearless Dragon",
+        "The Brave Guy",
+        "King Berry",
+        "Secret Secret",
+        "Pure Sirloin",
+        "Raceview Road",
+        "Yorkshire Man Sam",
+        "Credit Union",
+        "Solway Primrose"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T11:01:13.385Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952476": {
+      "file": "hexham-1506.html",
+      "csv": "hexham-1506.csv",
+      "course": "Hexham",
+      "time": "15:06",
+      "distance": "2m 7f 63y",
+      "name": "See You All In March 2027 Handicap Hurdle (Div 2)",
+      "runners": 10,
+      "nonRunners": [
+        "Alidam"
+      ],
+      "rows": 60,
+      "generated": "9 Dec 2026, 11:01",
+      "field": [
+        "Guernesey",
+        "Je Mr Dawson",
+        "Better Be Definite",
+        "Cuillin Ridge",
+        "Maura Jeanne",
+        "Coventry",
+        "Masterminding",
+        "Goodoldbill",
+        "Strathcatcha",
+        "Lewa House"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T11:01:39.560Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
     "952477": {
       "file": "kempton-1700.html",
       "csv": "kempton-1700.csv",
@@ -1177,6 +1743,43 @@
         "status": "checked",
         "source": "IrishRacing",
         "at": "2026-12-09T10:50:56.637Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952985": {
+      "file": "hexham-1201.html",
+      "csv": "hexham-1201.csv",
+      "course": "Hexham",
+      "time": "12:01",
+      "distance": "2m 48y",
+      "name": "Seasons Greetings From Hexham Bookmakers Mares' Novices' Hurdle (GBB Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 17,
+      "generated": "9 Dec 2026, 10:58",
+      "field": [
+        "Afraidso",
+        "Crazy Nancy",
+        "Doubleosue",
+        "Lady Walk On Bye",
+        "Little Ruby",
+        "Lonely Dancer",
+        "Malinas Party",
+        "Martha's Cottage",
+        "Myfriendcooper",
+        "Penny Rocket",
+        "Popton Point"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-09T10:58:11.916Z",
         "missing": [],
         "extra": [],
         "note": "",
