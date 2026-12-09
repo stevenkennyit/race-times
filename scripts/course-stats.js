@@ -45,7 +45,10 @@ function loadArchive() {
             time: o.winning_time_sec ? +o.winning_time_sec : null, field: [] };
           races.set(o.race_id, race);
         }
-        if (o.status !== 'ran' && o.status !== 'nf') continue;
+        // Every horse that started counts, finished or not (pulled up, fell,
+        // refused to race...): it filled a stall, and leaving it out would
+        // drop a non-placing run from that stall's record.
+        if (o.status === 'NONRUNNER' || o.status === 'WITHDRAWN') continue;
         race.field.push({ id: o.horse_id, name: o.horse, eff: +o.eff_draw || 0, pos: +o.position || 0, style: o.style, btn: +o.btn_lengths || 0 });
       }
     }
@@ -209,17 +212,16 @@ function drawCard(d, esc) {
       <div class="ins-strip">${d.stalls.map((s) => {
         const e = s.top3AE == null ? 0 : Math.max(-cap, Math.min(cap, s.top3AE - 1));
         const h = Math.round(Math.abs(e) / cap * 100);
-        // This box is the s-th stall in use. Label it with the real racecard
-        // draw of today's horse in it (so it lines up with the card), while the
-        // bar still reflects how that stall-in-use position has performed.
+        // The box is the s-th stall in use, which is what its bar measures.
+        // Today's horse in it is named with its real racecard draw, which is
+        // higher than s when non-runners were drawn inside it.
         const todays = byStall.get(s.stall) || [];
-        const who = todays.map((t) => esc(t.name)).join(', ');
-        const drawNo = todays.length ? todays.map((t) => t.draw).join('/') : s.stall;
-        const posNote = todays.length && todays.some((t) => t.draw !== s.stall) ? ` (${ordinal(s.stall)} of stalls in use)` : '';
-        const tip = `Draw ${drawNo}${posNote}: ${s.top3} top-3 from ${s.runners} runners (fair share ${s.expTop3.toFixed(1)}), ${s.wins} wins` + (who ? ` — today: ${who}` : '');
+        const who = todays.map((t) => `${esc(t.name)} (${t.draw})`).join(', ');
+        const tip = `${ordinal(s.stall)} stall in use: ${s.top3} top-3 from ${s.runners} runners (fair share ${s.expTop3.toFixed(1)}), ${s.wins} wins` +
+          (todays.length ? ` — today: ${todays.map((t) => `${t.name}, drawn ${t.draw}`).join('; ')}` : '');
         return `<div class="ins-stall" title="${esc(tip)}"><div class="ins-bar-up">${e > 0 ? `<i class="${edgeCls(s.top3AE, s.zTop3)}" style="height:${h}%"></i>` : ''}</div>` +
           `<div class="ins-bar-dn">${e < 0 ? `<i class="${edgeCls(s.top3AE, s.zTop3)}" style="height:${h}%"></i>` : ''}</div>` +
-          `<div class="ins-stall-n">${esc(String(drawNo))}</div><div class="ins-stall-who">${who}</div></div>`;
+          `<div class="ins-stall-n">${s.stall}</div><div class="ins-stall-who">${who}</div></div>`;
       }).join('')}</div>` : '';
   const todayLine = d.today.length ? `<p class="ins-today"><span>Today:</span> ${['low', 'mid', 'high'].map((k) => {
     const hs = d.today.filter((t) => t.group === k);
@@ -228,7 +230,7 @@ function drawCard(d, esc) {
   return `<div class="ins-card"><h3>Draw</h3>${verdictHtml(d.verdict, esc)}
     <div class="tablewrap"><table class="ins-t"><thead><tr><th>Draw third</th><th class="n sm-hide">Runners</th><th class="n">Won <span class="fair">/ fair</span></th><th class="n">Top 3 <span class="fair">/ fair</span></th><th class="n">Edge</th></tr></thead><tbody>${rows}</tbody></table></div>
     ${todayLine}${strip}
-    <p class="ins-foot">${d.races} races with ${MIN_DRAW_FIELD}+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th. The strip shows each runner's real draw; its bar is that stall-in-use position's record.</p></div>`;
+    <p class="ins-foot">${d.races} races with ${MIN_DRAW_FIELD}+ runners. Low = the inside stalls. Draw counts stalls in use, so a horse in stall 9 with two non-runners drawn inside it counts as 7th. The strip is numbered the same way; each of today's runners is shown with its real draw in brackets.</p></div>`;
 }
 
 function paceCard(p, esc) {
