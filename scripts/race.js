@@ -114,7 +114,7 @@ function writePage(ctx, date, docsDir, base, data, generated, verify) {
     ctx, data, generated, verify,
     crumbs: [
       { href: '../index.html', label: SITE_TITLE },
-      { href: 'index.html', label: longDate(date) },
+      { href: `index.html#m-${slug(ctx.course)}`, label: longDate(date) },
       { label: `${ctx.course} ${ctx.time}` },
     ],
   });

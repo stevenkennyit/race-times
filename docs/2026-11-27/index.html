@@ -334,6 +334,53 @@
   body.view-cards #colmenu { display: none; }
   body.view-cards .cardsort { display: inline-flex; }
   body.view-cards .rotate-hint { display: none !important; }
+
+  /* Race-day page: prev/next day nav, sticky meeting jump-nav, and a race
+     table that becomes a stack of cards on a phone (no horizontal scroll). */
+  .daynav { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; }
+  .daynav a, .daynav .nolink {
+    text-decoration: none; padding: 6px 12px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--surface); color: var(--fg); white-space: nowrap;
+  }
+  .daynav a:hover { border-color: var(--accent); }
+  .daynav .nolink { color: var(--fg-muted); opacity: 0.5; border-style: dashed; }
+  .daynav .home { font-weight: 600; }
+  .daynav .spacer { flex: 1 1 auto; }
+  .meetnav {
+    position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 6px;
+    padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .meetnav a {
+    text-decoration: none; font-size: 12px; font-weight: 500; white-space: nowrap;
+    padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--fg-muted); background: var(--surface);
+  }
+  .meetnav a:hover { color: var(--fg); border-color: var(--accent); }
+  .meetnav a .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 3px; }
+  h2.meeting { scroll-margin-top: 54px; }
+  table.idx td.rc a { color: var(--fg); text-decoration: none; font-weight: 500; }
+  table.idx td.rc a:hover { color: var(--accent); text-decoration: underline; }
+  table.idx td.go a { white-space: nowrap; font-weight: 600; }
+  table.idx td.go .notyet { color: var(--fg-muted); font-size: 12px; }
+  @media (max-width: 640px) {
+    .idxwrap { overflow: visible; border: 0; background: transparent; border-radius: 0; }
+    table.idx, table.idx tbody, table.idx tr, table.idx td { display: block; }
+    table.idx thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    table.idx tr, table.idx tr:nth-child(even) {
+      position: relative; margin: 0 0 8px; padding: 10px 12px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+    }
+    table.idx tr.off { opacity: 0.62; }
+    table.idx td { border: 0; padding: 1px 0; white-space: normal; text-align: left; }
+    table.idx td:empty { display: none; }
+    table.idx td.num { text-align: left; }
+    table.idx td.tm { position: absolute; top: 10px; right: 12px; font-weight: 600; color: var(--fg-muted); font-size: 13px; }
+    table.idx td.rc { font-size: 15px; padding-right: 60px; padding-bottom: 3px; }
+    table.idx td.rc a { font-weight: 600; }
+    table.idx td[data-label]:not(.rc):not(.tm):not(.go)::before { content: attr(data-label) ": "; color: var(--fg-muted); }
+    table.idx td.go { margin-top: 8px; }
+    table.idx td.go a { display: inline-block; padding: 5px 13px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); }
+  }
 </style>
 
 </head>
@@ -342,19 +389,22 @@
   <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <span>Friday, 27 November 2026</span></nav>
   <h1>Friday, 27 November 2026</h1>
   <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
-  <h2>Dundalk<span class="sub">Standard · 3 of 7 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <nav class="daynav"><span class="nolink">← Earlier</span><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-11-28/index.html" rel="next">Sat 28 Nov →</a></nav>
+
+  <h2 id="m-dundalk" class="meeting">Dundalk<span class="sub">Standard · 3 of 7 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class="off"><td>17:30</td><td class="wrap">BAR 1 Casino Claiming Race</td><td>7f</td><td></td><td class="num">9</td><td>1m 27.72s</td><td></td><td class="go"></td></tr>
-<tr class="off"><td>18:00</td><td class="wrap">Irish Stallion Farms EBF Fillies Maiden</td><td>6f</td><td></td><td class="num">14</td><td>1m 14.01s</td><td></td><td class="go"></td></tr>
-<tr class="off"><td>18:30</td><td class="wrap">Campbell &amp; Haughey Solicitors Nursery Handicap (0-60)</td><td>6f</td><td> Hcp</td><td class="num">8</td><td>1m 14.38s</td><td></td><td class="go"></td></tr>
-<tr class="off"><td>19:00</td><td class="wrap">Killowen Contracts Handicap</td><td>6f</td><td> Hcp</td><td class="num">13</td><td>1m 12.92s</td><td></td><td class="go"></td></tr>
-<tr class=""><td>19:30</td><td class="wrap">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</td><td>2m</td><td> Hcp</td><td class="num">9 <span title="Mister Adam">(1 NR)</span></td><td>3m 26.06s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-1930.html">Analysis →</a></td></tr>
-<tr class=""><td>20:00</td><td class="wrap">BAR 1 Betting &#39;Weekly Rewards&#39; Apprentice Handicap (0-60)</td><td>5f</td><td> Hcp</td><td class="num">11</td><td>59.93s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2000.html">Analysis →</a></td></tr>
-<tr class=""><td>20:30</td><td class="wrap">Saddle Cocktail Bar At Dundalk Stadium Handicap</td><td>1m 2f 150y</td><td> Hcp</td><td class="num">14 <span title="Rosanella">(1 NR)</span></td><td>2m 18.66s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2030.html">Analysis →</a></td></tr>
+<tr class="off"><td class="tm" data-label="Time">17:30</td><td class="rc wrap" data-label="Race">BAR 1 Casino Claiming Race</td><td data-label="Dist">7f</td><td data-label="Type"></td><td class="num" data-label="Runners">9</td><td data-label="Winning time">1m 27.72s</td><td data-label="Field"></td><td class="go"><span class="notyet">Not analysed</span></td></tr>
+<tr class="off"><td class="tm" data-label="Time">18:00</td><td class="rc wrap" data-label="Race">Irish Stallion Farms EBF Fillies Maiden</td><td data-label="Dist">6f</td><td data-label="Type"></td><td class="num" data-label="Runners">14</td><td data-label="Winning time">1m 14.01s</td><td data-label="Field"></td><td class="go"><span class="notyet">Not analysed</span></td></tr>
+<tr class="off"><td class="tm" data-label="Time">18:30</td><td class="rc wrap" data-label="Race">Campbell &amp; Haughey Solicitors Nursery Handicap (0-60)</td><td data-label="Dist">6f</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time">1m 14.38s</td><td data-label="Field"></td><td class="go"><span class="notyet">Not analysed</span></td></tr>
+<tr class="off"><td class="tm" data-label="Time">19:00</td><td class="rc wrap" data-label="Race">Killowen Contracts Handicap</td><td data-label="Dist">6f</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">13</td><td data-label="Winning time">1m 12.92s</td><td data-label="Field"></td><td class="go"><span class="notyet">Not analysed</span></td></tr>
+<tr class=""><td class="tm" data-label="Time">19:30</td><td class="rc wrap" data-label="Race"><a href="dundalk-1930.html">BAR 1 Betting &#39;Bet 10 Get 50&#39; Handicap</a></td><td data-label="Dist">2m</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">9 <span title="Mister Adam">(1 NR)</span></td><td data-label="Winning time">3m 26.06s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-1930.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">20:00</td><td class="rc wrap" data-label="Race"><a href="dundalk-2000.html">BAR 1 Betting &#39;Weekly Rewards&#39; Apprentice Handicap (0-60)</a></td><td data-label="Dist">5f</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">11</td><td data-label="Winning time">59.93s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2000.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">20:30</td><td class="rc wrap" data-label="Race"><a href="dundalk-2030.html">Saddle Cocktail Bar At Dundalk Stadium Handicap</a></td><td data-label="Dist">1m 2f 150y</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">14 <span title="Rosanella">(1 NR)</span></td><td data-label="Winning time">2m 18.66s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="dundalk-2030.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
+  <nav class="daynav"><span class="nolink">← Earlier</span><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-11-28/index.html" rel="next">Sat 28 Nov →</a></nav>
 </main>
 </body>
 </html>

@@ -334,6 +334,53 @@
   body.view-cards #colmenu { display: none; }
   body.view-cards .cardsort { display: inline-flex; }
   body.view-cards .rotate-hint { display: none !important; }
+
+  /* Race-day page: prev/next day nav, sticky meeting jump-nav, and a race
+     table that becomes a stack of cards on a phone (no horizontal scroll). */
+  .daynav { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; }
+  .daynav a, .daynav .nolink {
+    text-decoration: none; padding: 6px 12px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--surface); color: var(--fg); white-space: nowrap;
+  }
+  .daynav a:hover { border-color: var(--accent); }
+  .daynav .nolink { color: var(--fg-muted); opacity: 0.5; border-style: dashed; }
+  .daynav .home { font-weight: 600; }
+  .daynav .spacer { flex: 1 1 auto; }
+  .meetnav {
+    position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 6px;
+    padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .meetnav a {
+    text-decoration: none; font-size: 12px; font-weight: 500; white-space: nowrap;
+    padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--fg-muted); background: var(--surface);
+  }
+  .meetnav a:hover { color: var(--fg); border-color: var(--accent); }
+  .meetnav a .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 3px; }
+  h2.meeting { scroll-margin-top: 54px; }
+  table.idx td.rc a { color: var(--fg); text-decoration: none; font-weight: 500; }
+  table.idx td.rc a:hover { color: var(--accent); text-decoration: underline; }
+  table.idx td.go a { white-space: nowrap; font-weight: 600; }
+  table.idx td.go .notyet { color: var(--fg-muted); font-size: 12px; }
+  @media (max-width: 640px) {
+    .idxwrap { overflow: visible; border: 0; background: transparent; border-radius: 0; }
+    table.idx, table.idx tbody, table.idx tr, table.idx td { display: block; }
+    table.idx thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    table.idx tr, table.idx tr:nth-child(even) {
+      position: relative; margin: 0 0 8px; padding: 10px 12px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+    }
+    table.idx tr.off { opacity: 0.62; }
+    table.idx td { border: 0; padding: 1px 0; white-space: normal; text-align: left; }
+    table.idx td:empty { display: none; }
+    table.idx td.num { text-align: left; }
+    table.idx td.tm { position: absolute; top: 10px; right: 12px; font-weight: 600; color: var(--fg-muted); font-size: 13px; }
+    table.idx td.rc { font-size: 15px; padding-right: 60px; padding-bottom: 3px; }
+    table.idx td.rc a { font-weight: 600; }
+    table.idx td[data-label]:not(.rc):not(.tm):not(.go)::before { content: attr(data-label) ": "; color: var(--fg-muted); }
+    table.idx td.go { margin-top: 8px; }
+    table.idx td.go a { display: inline-block; padding: 5px 13px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); }
+  }
 </style>
 
 </head>
@@ -342,46 +389,49 @@
   <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <span>Sunday, 6 December 2026</span></nav>
   <h1>Sunday, 6 December 2026</h1>
   <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
-  <h2>Cork<span class="sub">Yielding to soft-yielding in places · 8 of 8 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <nav class="daynav"><a class="prev" href="../2026-12-05/index.html" rel="prev">← Sat 5 Dec</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-12-07/index.html" rel="next">Mon 7 Dec →</a></nav>
+  <nav class="meetnav"><a href="#m-cork">Cork <span class="n" title="8 of 8 analysed">8</span></a><a href="#m-huntingdon">Huntingdon <span class="n" title="7 of 7 analysed">7</span></a><a href="#m-kelso">Kelso <span class="n" title="7 of 7 analysed">7</span></a></nav>
+  <h2 id="m-cork" class="meeting">Cork<span class="sub">Yielding to soft-yielding in places · 8 of 8 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>11:55</td><td class="wrap">Irish Stallion Farms EBF Fillies Academy Hurdle</td><td>2m 1f 75y</td><td></td><td class="num">6</td><td>4m 57.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1155.html">Analysis →</a></td></tr>
-<tr class=""><td>12:25</td><td class="wrap">BAR 1 Betting Maiden Hurdle (Div 1)</td><td>2m 1f 75y</td><td></td><td class="num">20 <span title="Clounanna, Kheops Succes, Onlyonecece">(3 NR)</span></td><td>4m 30.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1225.html">Analysis →</a></td></tr>
-<tr class=""><td>12:55</td><td class="wrap">BAR 1 Betting Maiden Hurdle (Div 2)</td><td>2m 1f 75y</td><td></td><td class="num">20 <span title="Toor Beag, Builtforglory, Two Tall">(3 NR)</span></td><td>4m 29.40s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1255.html">Analysis →</a></td></tr>
-<tr class=""><td>13:25</td><td class="wrap">Joe Buckley Construction Stayers Novice Hurdle (Grade 3)</td><td>3m 80y</td><td>C1</td><td class="num">8 <span title="Zambezi Moon">(1 NR)</span></td><td>6m 35.20s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1325.html">Analysis →</a></td></tr>
-<tr class=""><td>13:55</td><td class="wrap">Coolmore N.H. Sires Luxembourg Irish EBF Mares Novice Chase (Grade 2)</td><td>2m 200y</td><td>C1</td><td class="num">5 <span title="Torpille Dagrostis">(1 NR)</span></td><td>4m 17.60s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1355.html">Analysis →</a></td></tr>
-<tr class=""><td>14:30</td><td class="wrap">BAR 1 Betting Hilly Way Chase (Grade 2)</td><td>2m 200y</td><td>C1</td><td class="num">6</td><td>4m 13.70s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1430.html">Analysis →</a></td></tr>
-<tr class=""><td>15:08</td><td class="wrap">BAR 1 Betting Handicap Hurdle</td><td>2m 4f</td><td> Hcp</td><td class="num">24 <span title="Airds Moss, Man Down, Sock It To Me">(3 NR)</span></td><td>5m 18.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1508.html">Analysis →</a></td></tr>
-<tr class=""><td>15:38</td><td class="wrap">BAR 1 Betting Novice Handicap Hurdle (0-100)</td><td>2m 4f</td><td> Hcp</td><td class="num">24 <span title="Chef&#39;s Kiss, The Eggler, Youknowthecode">(3 NR)</span></td><td>5m 28.40s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1538.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">11:55</td><td class="rc wrap" data-label="Race"><a href="cork-1155.html">Irish Stallion Farms EBF Fillies Academy Hurdle</a></td><td data-label="Dist">2m 1f 75y</td><td data-label="Type"></td><td class="num" data-label="Runners">6</td><td data-label="Winning time">4m 57.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1155.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:25</td><td class="rc wrap" data-label="Race"><a href="cork-1225.html">BAR 1 Betting Maiden Hurdle (Div 1)</a></td><td data-label="Dist">2m 1f 75y</td><td data-label="Type"></td><td class="num" data-label="Runners">20 <span title="Clounanna, Kheops Succes, Onlyonecece">(3 NR)</span></td><td data-label="Winning time">4m 30.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1225.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:55</td><td class="rc wrap" data-label="Race"><a href="cork-1255.html">BAR 1 Betting Maiden Hurdle (Div 2)</a></td><td data-label="Dist">2m 1f 75y</td><td data-label="Type"></td><td class="num" data-label="Runners">20 <span title="Toor Beag, Builtforglory, Two Tall">(3 NR)</span></td><td data-label="Winning time">4m 29.40s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1255.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:25</td><td class="rc wrap" data-label="Race"><a href="cork-1325.html">Joe Buckley Construction Stayers Novice Hurdle (Grade 3)</a></td><td data-label="Dist">3m 80y</td><td data-label="Type">C1</td><td class="num" data-label="Runners">8 <span title="Zambezi Moon">(1 NR)</span></td><td data-label="Winning time">6m 35.20s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1325.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:55</td><td class="rc wrap" data-label="Race"><a href="cork-1355.html">Coolmore N.H. Sires Luxembourg Irish EBF Mares Novice Chase (Grade 2)</a></td><td data-label="Dist">2m 200y</td><td data-label="Type">C1</td><td class="num" data-label="Runners">5 <span title="Torpille Dagrostis">(1 NR)</span></td><td data-label="Winning time">4m 17.60s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1355.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:30</td><td class="rc wrap" data-label="Race"><a href="cork-1430.html">BAR 1 Betting Hilly Way Chase (Grade 2)</a></td><td data-label="Dist">2m 200y</td><td data-label="Type">C1</td><td class="num" data-label="Runners">6</td><td data-label="Winning time">4m 13.70s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1430.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:08</td><td class="rc wrap" data-label="Race"><a href="cork-1508.html">BAR 1 Betting Handicap Hurdle</a></td><td data-label="Dist">2m 4f</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">24 <span title="Airds Moss, Man Down, Sock It To Me">(3 NR)</span></td><td data-label="Winning time">5m 18.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1508.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:38</td><td class="rc wrap" data-label="Race"><a href="cork-1538.html">BAR 1 Betting Novice Handicap Hurdle (0-100)</a></td><td data-label="Dist">2m 4f</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">24 <span title="Chef&#39;s Kiss, The Eggler, Youknowthecode">(3 NR)</span></td><td data-label="Winning time">5m 28.40s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="cork-1538.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
-  <h2>Huntingdon<span class="sub">Good-good to soft in places · 7 of 7 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <h2 id="m-huntingdon" class="meeting">Huntingdon<span class="sub">Good-good to soft in places · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>12:15</td><td class="wrap">Sky Bet For The Fans Conditional Jockeys&#39; Handicap Hurdle</td><td>2m 4f 145y</td><td>C4 Hcp</td><td class="num">6</td><td>4m 59.25s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1215.html">Analysis →</a></td></tr>
-<tr class=""><td>12:45</td><td class="wrap">Sky Bet Build A Bet Maiden Hurdle (GBB Race)</td><td>2m 4f 145y</td><td>C4</td><td class="num">9 <span title="Clondaw Buster">(1 NR)</span></td><td>4m 55.88s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1245.html">Analysis →</a></td></tr>
-<tr class=""><td>13:18</td><td class="wrap">Sky Bet Acca Freeze Novices&#39; Hurdle (GBB Race)</td><td>1m 7f 171y</td><td>C4</td><td class="num">15 <span title="Emerald Quest">(1 NR)</span></td><td>3m 39.53s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1318.html">Analysis →</a></td></tr>
-<tr class=""><td>13:48</td><td class="wrap">Sky Bet Extra Places Handicap Chase (GBB Race)</td><td>2m 7f 129y</td><td>C4 Hcp</td><td class="num">10 <span title="Grand Teton">(1 NR)</span></td><td>6m 0.26s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1348.html">Analysis →</a></td></tr>
-<tr class=""><td>14:20</td><td class="wrap">Sky Bet Extra Places Handicap Hurdle</td><td>1m 7f 171y</td><td>C3 Hcp</td><td class="num">5 <span title="Serienmond, Dark Tide Rising">(2 NR)</span></td><td>3m 47.02s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1420.html">Analysis →</a></td></tr>
-<tr class=""><td>15:00</td><td class="wrap">Sky Bet Peterborough Chase (Grade 2) (GBB Race)</td><td>2m 3f 189y</td><td>C1</td><td class="num">6</td><td>4m 48.04s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1500.html">Analysis →</a></td></tr>
-<tr class=""><td>15:30</td><td class="wrap">Sky Bet, For The Fans Henrietta Knight Mares&#39; Open NH Flat Race (Listed) (GBB Race)</td><td>1m 7f 171y</td><td>C1</td><td class="num">10 <span title="Stars Align">(1 NR)</span></td><td>3m 43.51s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1530.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:15</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1215.html">Sky Bet For The Fans Conditional Jockeys&#39; Handicap Hurdle</a></td><td data-label="Dist">2m 4f 145y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">6</td><td data-label="Winning time">4m 59.25s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1215.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:45</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1245.html">Sky Bet Build A Bet Maiden Hurdle (GBB Race)</a></td><td data-label="Dist">2m 4f 145y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">9 <span title="Clondaw Buster">(1 NR)</span></td><td data-label="Winning time">4m 55.88s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1245.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:18</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1318.html">Sky Bet Acca Freeze Novices&#39; Hurdle (GBB Race)</a></td><td data-label="Dist">1m 7f 171y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">15 <span title="Emerald Quest">(1 NR)</span></td><td data-label="Winning time">3m 39.53s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1318.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:48</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1348.html">Sky Bet Extra Places Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m 7f 129y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">10 <span title="Grand Teton">(1 NR)</span></td><td data-label="Winning time">6m 0.26s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1348.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:20</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1420.html">Sky Bet Extra Places Handicap Hurdle</a></td><td data-label="Dist">1m 7f 171y</td><td data-label="Type">C3 Hcp</td><td class="num" data-label="Runners">5 <span title="Serienmond, Dark Tide Rising">(2 NR)</span></td><td data-label="Winning time">3m 47.02s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1420.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:00</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1500.html">Sky Bet Peterborough Chase (Grade 2) (GBB Race)</a></td><td data-label="Dist">2m 3f 189y</td><td data-label="Type">C1</td><td class="num" data-label="Runners">6</td><td data-label="Winning time">4m 48.04s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1500.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:30</td><td class="rc wrap" data-label="Race"><a href="huntingdon-1530.html">Sky Bet, For The Fans Henrietta Knight Mares&#39; Open NH Flat Race (Listed) (GBB Race)</a></td><td data-label="Dist">1m 7f 171y</td><td data-label="Type">C1</td><td class="num" data-label="Runners">10 <span title="Stars Align">(1 NR)</span></td><td data-label="Winning time">3m 43.51s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="huntingdon-1530.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
-  <h2>Kelso<span class="sub">Good to soft-good in places (prec inspection 8am) · 7 of 7 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <h2 id="m-kelso" class="meeting">Kelso<span class="sub">Good to soft-good in places (prec inspection 8am) · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>12:05</td><td class="wrap">Alan Clarkson Big Birthday Celebration &#39;National Hunt&#39; Maiden Hurdle (GBB Race)</td><td>2m 51y</td><td>C4</td><td class="num">14</td><td>3m 52.11s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1205.html">Analysis →</a></td></tr>
-<tr class=""><td>12:35</td><td class="wrap">EBF Mares&#39; &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 4f 189y</td><td>C4</td><td class="num">10 <span title="Loveatfirstglance">(1 NR)</span></td><td>5m 11.57s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1235.html">Analysis →</a></td></tr>
-<tr class=""><td>13:10</td><td class="wrap">CSY Architects Handicap Hurdle</td><td>2m 6f 151y</td><td>C4 Hcp</td><td class="num">16</td><td>5m 38.41s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1310.html">Analysis →</a></td></tr>
-<tr class=""><td>13:40</td><td class="wrap">Bruce Farms Scottish Borders National Handicap Chase (GBB Race)</td><td>4m 90y</td><td>C3 Hcp</td><td class="num">10</td><td>8m 33.20s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1340.html">Analysis →</a></td></tr>
-<tr class=""><td>14:10</td><td class="wrap">Tradesmen&#39;s Plate Handicap Hurdle (Premier Handicap) (GBB Race)</td><td>2m 4f 189y</td><td>C1 Hcp</td><td class="num">11</td><td>5m 6.83s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1410.html">Analysis →</a></td></tr>
-<tr class=""><td>14:45</td><td class="wrap">Paxtons Are No.1 For Kverneland Machinery Novices&#39; Limited Handicap Chase (GBB Race)</td><td>2m 7f 96y</td><td>C3 Hcp</td><td class="num">5</td><td>6m 9.93s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1445.html">Analysis →</a></td></tr>
-<tr class=""><td>15:15</td><td class="wrap">Tamdhu Richard Landale Handicap Chase (GBB Race)</td><td>2m 1f 14y</td><td>C2 Hcp</td><td class="num">8</td><td>4m 18.00s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1515.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:05</td><td class="rc wrap" data-label="Race"><a href="kelso-1205.html">Alan Clarkson Big Birthday Celebration &#39;National Hunt&#39; Maiden Hurdle (GBB Race)</a></td><td data-label="Dist">2m 51y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">14</td><td data-label="Winning time">3m 52.11s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1205.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:35</td><td class="rc wrap" data-label="Race"><a href="kelso-1235.html">EBF Mares&#39; &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</a></td><td data-label="Dist">2m 4f 189y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">10 <span title="Loveatfirstglance">(1 NR)</span></td><td data-label="Winning time">5m 11.57s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1235.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:10</td><td class="rc wrap" data-label="Race"><a href="kelso-1310.html">CSY Architects Handicap Hurdle</a></td><td data-label="Dist">2m 6f 151y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">16</td><td data-label="Winning time">5m 38.41s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1310.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:40</td><td class="rc wrap" data-label="Race"><a href="kelso-1340.html">Bruce Farms Scottish Borders National Handicap Chase (GBB Race)</a></td><td data-label="Dist">4m 90y</td><td data-label="Type">C3 Hcp</td><td class="num" data-label="Runners">10</td><td data-label="Winning time">8m 33.20s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1340.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:10</td><td class="rc wrap" data-label="Race"><a href="kelso-1410.html">Tradesmen&#39;s Plate Handicap Hurdle (Premier Handicap) (GBB Race)</a></td><td data-label="Dist">2m 4f 189y</td><td data-label="Type">C1 Hcp</td><td class="num" data-label="Runners">11</td><td data-label="Winning time">5m 6.83s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1410.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:45</td><td class="rc wrap" data-label="Race"><a href="kelso-1445.html">Paxtons Are No.1 For Kverneland Machinery Novices&#39; Limited Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m 7f 96y</td><td data-label="Type">C3 Hcp</td><td class="num" data-label="Runners">5</td><td data-label="Winning time">6m 9.93s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1445.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:15</td><td class="rc wrap" data-label="Race"><a href="kelso-1515.html">Tamdhu Richard Landale Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m 1f 14y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time">4m 18.00s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="kelso-1515.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
+  <nav class="daynav"><a class="prev" href="../2026-12-05/index.html" rel="prev">← Sat 5 Dec</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-12-07/index.html" rel="next">Mon 7 Dec →</a></nav>
 </main>
 </body>
 </html>

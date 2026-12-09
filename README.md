@@ -27,7 +27,9 @@ archive/<year>/<date>.csv  every UK & IRE flat runner that day: draw,
                         finishing position, beaten lengths, SP, early position
 docs/                   the published site (generated; don't hand-edit)
   index.html            home: every race day, newest first
-  <date>/index.html     race day: each meeting's races, linked when analysed
+  <date>/index.html     race day: each meeting's races, linked when analysed,
+                        with prev/next-day links and a sticky meeting jump-nav;
+                        the race table becomes a stack of cards on a phone
   <date>/<course>-<HHMM>.html   single race
 ```
 

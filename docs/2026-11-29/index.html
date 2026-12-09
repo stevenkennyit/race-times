@@ -334,6 +334,53 @@
   body.view-cards #colmenu { display: none; }
   body.view-cards .cardsort { display: inline-flex; }
   body.view-cards .rotate-hint { display: none !important; }
+
+  /* Race-day page: prev/next day nav, sticky meeting jump-nav, and a race
+     table that becomes a stack of cards on a phone (no horizontal scroll). */
+  .daynav { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; }
+  .daynav a, .daynav .nolink {
+    text-decoration: none; padding: 6px 12px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--surface); color: var(--fg); white-space: nowrap;
+  }
+  .daynav a:hover { border-color: var(--accent); }
+  .daynav .nolink { color: var(--fg-muted); opacity: 0.5; border-style: dashed; }
+  .daynav .home { font-weight: 600; }
+  .daynav .spacer { flex: 1 1 auto; }
+  .meetnav {
+    position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 6px;
+    padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .meetnav a {
+    text-decoration: none; font-size: 12px; font-weight: 500; white-space: nowrap;
+    padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--fg-muted); background: var(--surface);
+  }
+  .meetnav a:hover { color: var(--fg); border-color: var(--accent); }
+  .meetnav a .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 3px; }
+  h2.meeting { scroll-margin-top: 54px; }
+  table.idx td.rc a { color: var(--fg); text-decoration: none; font-weight: 500; }
+  table.idx td.rc a:hover { color: var(--accent); text-decoration: underline; }
+  table.idx td.go a { white-space: nowrap; font-weight: 600; }
+  table.idx td.go .notyet { color: var(--fg-muted); font-size: 12px; }
+  @media (max-width: 640px) {
+    .idxwrap { overflow: visible; border: 0; background: transparent; border-radius: 0; }
+    table.idx, table.idx tbody, table.idx tr, table.idx td { display: block; }
+    table.idx thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    table.idx tr, table.idx tr:nth-child(even) {
+      position: relative; margin: 0 0 8px; padding: 10px 12px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+    }
+    table.idx tr.off { opacity: 0.62; }
+    table.idx td { border: 0; padding: 1px 0; white-space: normal; text-align: left; }
+    table.idx td:empty { display: none; }
+    table.idx td.num { text-align: left; }
+    table.idx td.tm { position: absolute; top: 10px; right: 12px; font-weight: 600; color: var(--fg-muted); font-size: 13px; }
+    table.idx td.rc { font-size: 15px; padding-right: 60px; padding-bottom: 3px; }
+    table.idx td.rc a { font-weight: 600; }
+    table.idx td[data-label]:not(.rc):not(.tm):not(.go)::before { content: attr(data-label) ": "; color: var(--fg-muted); }
+    table.idx td.go { margin-top: 8px; }
+    table.idx td.go a { display: inline-block; padding: 5px 13px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); }
+  }
 </style>
 
 </head>
@@ -342,46 +389,49 @@
   <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <span>Sunday, 29 November 2026</span></nav>
   <h1>Sunday, 29 November 2026</h1>
   <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
-  <h2>Carlisle<span class="sub">Good to soft-good in places · 7 of 7 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <nav class="daynav"><a class="prev" href="../2026-11-28/index.html" rel="prev">← Sat 28 Nov</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-11-30/index.html" rel="next">Mon 30 Nov →</a></nav>
+  <nav class="meetnav"><a href="#m-carlisle">Carlisle <span class="n" title="7 of 7 analysed">7</span></a><a href="#m-fairyhouse">Fairyhouse <span class="n" title="8 of 8 analysed">8</span></a><a href="#m-ffos-las">Ffos Las <span class="n" title="7 of 7 analysed">7</span></a></nav>
+  <h2 id="m-carlisle" class="meeting">Carlisle<span class="sub">Good to soft-good in places · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>12:10</td><td class="wrap">Army Benevolent Fund Supporting Elderly Care &#39;Chasing Excellence&#39; Novices&#39; Chase (GBB Race)</td><td>1m 7f 207y</td><td>C3</td><td class="num">3</td><td>4m 1.75s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1210.html">Analysis →</a></td></tr>
-<tr class=""><td>12:40</td><td class="wrap">Army Benevolent Fund Supporting Mental Health Handicap Hurdle</td><td>2m 1f</td><td>C3 Hcp</td><td class="num">3</td><td>4m 21.45s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1240.html">Analysis →</a></td></tr>
-<tr class=""><td>13:10</td><td class="wrap">Army Benevolent Fund British EBF &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 3f 61y</td><td>C4</td><td class="num">8</td><td>4m 55.45s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1310.html">Analysis →</a></td></tr>
-<tr class=""><td>13:40</td><td class="wrap">Army Benevolent Fund Supporting Independent Living Conditional Jockeys&#39; Handicap Hurdle</td><td>2m 3f 61y</td><td>C4 Hcp</td><td class="num">9 <span title="Summergrounds">(1 NR)</span></td><td>4m 58.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1340.html">Analysis →</a></td></tr>
-<tr class=""><td>14:10</td><td class="wrap">Army Benevolent Fund Supporting Education Employability Handicap Chase (GBB Race)</td><td>3m 110y</td><td>C3 Hcp</td><td class="num">10</td><td>6m 27.00s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1410.html">Analysis →</a></td></tr>
-<tr class=""><td>14:43</td><td class="wrap">Army Benevolent Fund Supporting Families Handicap Chase</td><td>3m 2f 19y</td><td>C5 Hcp</td><td class="num">9 <span title="No Regrets, Uncle Al">(2 NR)</span></td><td>7m 11.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1443.html">Analysis →</a></td></tr>
-<tr class=""><td>15:18</td><td class="wrap">Army Benevolent Fund Supporting Housing Open NH Flat Race (GBB Race)</td><td>2m 1f</td><td>C5</td><td class="num">6</td><td>4m 15.50s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1518.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:10</td><td class="rc wrap" data-label="Race"><a href="carlisle-1210.html">Army Benevolent Fund Supporting Elderly Care &#39;Chasing Excellence&#39; Novices&#39; Chase (GBB Race)</a></td><td data-label="Dist">1m 7f 207y</td><td data-label="Type">C3</td><td class="num" data-label="Runners">3</td><td data-label="Winning time">4m 1.75s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1210.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:40</td><td class="rc wrap" data-label="Race"><a href="carlisle-1240.html">Army Benevolent Fund Supporting Mental Health Handicap Hurdle</a></td><td data-label="Dist">2m 1f</td><td data-label="Type">C3 Hcp</td><td class="num" data-label="Runners">3</td><td data-label="Winning time">4m 21.45s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1240.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:10</td><td class="rc wrap" data-label="Race"><a href="carlisle-1310.html">Army Benevolent Fund British EBF &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</a></td><td data-label="Dist">2m 3f 61y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">8</td><td data-label="Winning time">4m 55.45s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1310.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:40</td><td class="rc wrap" data-label="Race"><a href="carlisle-1340.html">Army Benevolent Fund Supporting Independent Living Conditional Jockeys&#39; Handicap Hurdle</a></td><td data-label="Dist">2m 3f 61y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">9 <span title="Summergrounds">(1 NR)</span></td><td data-label="Winning time">4m 58.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1340.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:10</td><td class="rc wrap" data-label="Race"><a href="carlisle-1410.html">Army Benevolent Fund Supporting Education Employability Handicap Chase (GBB Race)</a></td><td data-label="Dist">3m 110y</td><td data-label="Type">C3 Hcp</td><td class="num" data-label="Runners">10</td><td data-label="Winning time">6m 27.00s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1410.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:43</td><td class="rc wrap" data-label="Race"><a href="carlisle-1443.html">Army Benevolent Fund Supporting Families Handicap Chase</a></td><td data-label="Dist">3m 2f 19y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">9 <span title="No Regrets, Uncle Al">(2 NR)</span></td><td data-label="Winning time">7m 11.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1443.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:18</td><td class="rc wrap" data-label="Race"><a href="carlisle-1518.html">Army Benevolent Fund Supporting Housing Open NH Flat Race (GBB Race)</a></td><td data-label="Dist">2m 1f</td><td data-label="Type">C5</td><td class="num" data-label="Runners">6</td><td data-label="Winning time">4m 15.50s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="carlisle-1518.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
-  <h2>Fairyhouse<span class="sub">Yielding-good to yielding in places on chase course · 8 of 8 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <h2 id="m-fairyhouse" class="meeting">Fairyhouse<span class="sub">Yielding-good to yielding in places on chase course · 8 of 8 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>12:00</td><td class="wrap">BAR 1 Betting Ladies Handicap Chase</td><td>2m 5f 30y</td><td> Hcp</td><td class="num">11 <span title="Scalpnagoon, Casey West">(2 NR)</span></td><td>5m 29.20s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1200.html">Analysis →</a></td></tr>
-<tr class=""><td>12:30</td><td class="wrap">BAR 1 Betting Juvenile Hurdle (Grade 3)</td><td>2m</td><td>C1</td><td class="num">8</td><td>3m 57.40s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1230.html">Analysis →</a></td></tr>
-<tr class=""><td>13:00</td><td class="wrap">BAR 1 Betting Porterstown Handicap Chase (Listed)</td><td>3m 5f 110y</td><td>C1 Hcp</td><td class="num">14 <span title="Better Days Ahead, Built By Ballymore">(2 NR)</span></td><td>7m 47.60s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1300.html">Analysis →</a></td></tr>
-<tr class=""><td>13:30</td><td class="wrap">BAR 1 Betting Royal Bond Novice Hurdle (Grade 2)</td><td>2m</td><td>C1</td><td class="num">6 <span title="Huntin Boots">(1 NR)</span></td><td>3m 50.50s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1330.html">Analysis →</a></td></tr>
-<tr class=""><td>14:00</td><td class="wrap">BAR 1 Betting Drinmore Novice Chase (Grade 1)</td><td>2m 4f</td><td>C1</td><td class="num">9</td><td>5m 9.50s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1400.html">Analysis →</a></td></tr>
-<tr class=""><td>14:30</td><td class="wrap">BAR 1 Betting Hatton&#39;s Grace Hurdle (Grade 1)</td><td>2m 4f</td><td>C1</td><td class="num">5 <span title="Blake">(1 NR)</span></td><td>5m 1.40s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1430.html">Analysis →</a></td></tr>
-<tr class=""><td>15:07</td><td class="wrap">BAR 1 Casino Handicap Hurdle (Listed)</td><td>2m</td><td>C1 Hcp</td><td class="num">15</td><td>3m 52.60s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1507.html">Analysis →</a></td></tr>
-<tr class=""><td>15:41</td><td class="wrap">BAR 1 Casino (Pro/Am) Flat Race</td><td>2m</td><td></td><td class="num">16 <span title="Gain Line, Monster Truck, The Aussie Warbler">(3 NR)</span></td><td>3m 54.80s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1541.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:00</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1200.html">BAR 1 Betting Ladies Handicap Chase</a></td><td data-label="Dist">2m 5f 30y</td><td data-label="Type"> Hcp</td><td class="num" data-label="Runners">11 <span title="Scalpnagoon, Casey West">(2 NR)</span></td><td data-label="Winning time">5m 29.20s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1200.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:30</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1230.html">BAR 1 Betting Juvenile Hurdle (Grade 3)</a></td><td data-label="Dist">2m</td><td data-label="Type">C1</td><td class="num" data-label="Runners">8</td><td data-label="Winning time">3m 57.40s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1230.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:00</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1300.html">BAR 1 Betting Porterstown Handicap Chase (Listed)</a></td><td data-label="Dist">3m 5f 110y</td><td data-label="Type">C1 Hcp</td><td class="num" data-label="Runners">14 <span title="Better Days Ahead, Built By Ballymore">(2 NR)</span></td><td data-label="Winning time">7m 47.60s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1300.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:30</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1330.html">BAR 1 Betting Royal Bond Novice Hurdle (Grade 2)</a></td><td data-label="Dist">2m</td><td data-label="Type">C1</td><td class="num" data-label="Runners">6 <span title="Huntin Boots">(1 NR)</span></td><td data-label="Winning time">3m 50.50s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1330.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:00</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1400.html">BAR 1 Betting Drinmore Novice Chase (Grade 1)</a></td><td data-label="Dist">2m 4f</td><td data-label="Type">C1</td><td class="num" data-label="Runners">9</td><td data-label="Winning time">5m 9.50s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1400.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:30</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1430.html">BAR 1 Betting Hatton&#39;s Grace Hurdle (Grade 1)</a></td><td data-label="Dist">2m 4f</td><td data-label="Type">C1</td><td class="num" data-label="Runners">5 <span title="Blake">(1 NR)</span></td><td data-label="Winning time">5m 1.40s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1430.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:07</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1507.html">BAR 1 Casino Handicap Hurdle (Listed)</a></td><td data-label="Dist">2m</td><td data-label="Type">C1 Hcp</td><td class="num" data-label="Runners">15</td><td data-label="Winning time">3m 52.60s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1507.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:41</td><td class="rc wrap" data-label="Race"><a href="fairyhouse-1541.html">BAR 1 Casino (Pro/Am) Flat Race</a></td><td data-label="Dist">2m</td><td data-label="Type"></td><td class="num" data-label="Runners">16 <span title="Gain Line, Monster Truck, The Aussie Warbler">(3 NR)</span></td><td data-label="Winning time">3m 54.80s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="fairyhouse-1541.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
-  <h2>Ffos Las<span class="sub">Good to soft · 7 of 7 races analysed</span></h2>
-  <div class="tablewrap"><table class="idx">
+  <h2 id="m-ffos-las" class="meeting">Ffos Las<span class="sub">Good to soft · 7 of 7 races analysed</span></h2>
+  <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
-<tr class=""><td>12:20</td><td class="wrap">3As Leisure &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</td><td>2m 4f</td><td>C4</td><td class="num">14</td><td>4m 58.53s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1220.html">Analysis →</a></td></tr>
-<tr class=""><td>12:50</td><td class="wrap">Barry Murphy Racing Mares&#39; Novices&#39; Hurdle (GBB Race)</td><td>1m 7f 182y</td><td>C4</td><td class="num">15 <span title="Megatothemax">(1 NR)</span></td><td>3m 53.19s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1250.html">Analysis →</a></td></tr>
-<tr class=""><td>13:20</td><td class="wrap">Paned At 3As Novices&#39; Handicap Chase (GBB Race)</td><td>2m 3f 83y</td><td>C4 Hcp</td><td class="num">10 <span title="Jukebox Fury">(1 NR)</span></td><td>4m 59.92s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1320.html">Analysis →</a></td></tr>
-<tr class=""><td>13:50</td><td class="wrap">3As Wales Largest Motorhome Dealer &#39;Chasing Excellence&#39; Beginners&#39; Chase (GBB Race)</td><td>2m 5f 110y</td><td>C3</td><td class="num">9</td><td>5m 37.04s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1350.html">Analysis →</a></td></tr>
-<tr class=""><td>14:20</td><td class="wrap">3As Over 30 Years In Business Novices&#39; Handicap Chase (GBB Race)</td><td>2m</td><td>C4 Hcp</td><td class="num">8</td><td>4m 2.30s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1420.html">Analysis →</a></td></tr>
-<tr class=""><td>14:55</td><td class="wrap">3As Leisure Service And Repairs Novices&#39; Handicap Chase (GBB Race)</td><td>2m 7f 177y</td><td>C4 Hcp</td><td class="num">11 <span title="Kayf Dancer">(1 NR)</span></td><td>6m 20.84s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1455.html">Analysis →</a></td></tr>
-<tr class=""><td>15:30</td><td class="wrap">3As Wales Largest Caravan Dealer Handicap Hurdle</td><td>2m 4f</td><td>C5 Hcp</td><td class="num">13</td><td>5m 3.24s</td><td class="vf vf-confirmed" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1530.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:20</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1220.html">3As Leisure &#39;National Hunt&#39; Novices&#39; Hurdle (GBB Race)</a></td><td data-label="Dist">2m 4f</td><td data-label="Type">C4</td><td class="num" data-label="Runners">14</td><td data-label="Winning time">4m 58.53s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1220.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:50</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1250.html">Barry Murphy Racing Mares&#39; Novices&#39; Hurdle (GBB Race)</a></td><td data-label="Dist">1m 7f 182y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">15 <span title="Megatothemax">(1 NR)</span></td><td data-label="Winning time">3m 53.19s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1250.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:20</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1320.html">Paned At 3As Novices&#39; Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m 3f 83y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">10 <span title="Jukebox Fury">(1 NR)</span></td><td data-label="Winning time">4m 59.92s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1320.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:50</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1350.html">3As Wales Largest Motorhome Dealer &#39;Chasing Excellence&#39; Beginners&#39; Chase (GBB Race)</a></td><td data-label="Dist">2m 5f 110y</td><td data-label="Type">C3</td><td class="num" data-label="Runners">9</td><td data-label="Winning time">5m 37.04s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1350.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:20</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1420.html">3As Over 30 Years In Business Novices&#39; Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time">4m 2.30s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1420.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:55</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1455.html">3As Leisure Service And Repairs Novices&#39; Handicap Chase (GBB Race)</a></td><td data-label="Dist">2m 7f 177y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">11 <span title="Kayf Dancer">(1 NR)</span></td><td data-label="Winning time">6m 20.84s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1455.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:30</td><td class="rc wrap" data-label="Race"><a href="ffos-las-1530.html">3As Wales Largest Caravan Dealer Handicap Hurdle</a></td><td data-label="Dist">2m 4f</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">13</td><td data-label="Winning time">5m 3.24s</td><td class="vf vf-confirmed" data-label="Field" title="Field confirmed by the official result">✓ Result</td><td class="go"><a href="ffos-las-1530.html">Analysis →</a></td></tr>
     </tbody>
   </table></div>
+  <nav class="daynav"><a class="prev" href="../2026-11-28/index.html" rel="prev">← Sat 28 Nov</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><a class="next" href="../2026-11-30/index.html" rel="next">Mon 30 Nov →</a></nav>
 </main>
 </body>
 </html>
