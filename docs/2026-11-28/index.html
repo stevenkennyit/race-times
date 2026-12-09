@@ -309,10 +309,15 @@
   }
   .card .chead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
   .card .chead .horse { font-size: 15px; }
+  .card .ctimewrap { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; white-space: nowrap; }
   .card .ctime {
     font: 600 16px/1 "Space Grotesk", Inter, system-ui, sans-serif;
     font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--fg);
   }
+  .card .cpar { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .card .cpar-fast { color: var(--accent); }
+  .card .cpar-slow { color: var(--warn); }
+  .card .cpar-par { color: var(--fg-muted); font-weight: 500; }
   .card .cmeta { color: var(--fg-muted); font-size: 12px; margin-top: 3px; }
   .card .ctags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; align-items: baseline; }
   .card .cpos {

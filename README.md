@@ -257,8 +257,10 @@ The page has:
 - Light + dark theme via `prefers-color-scheme`
 - Optional mobile card view: a **Table / Cards** toggle in the filter bar.
   "Cards" lays each run out as a phone-friendly card (horse and inferred time
-  on top, then the run's details, finishing position, weight vs today and
-  jockey, with a speed bar along the bottom) instead of the wide table. It
+  on top — with how many seconds faster or slower that time is than a typical
+  winner over the same course, surface and trip, from the results archive —
+  then the run's details, finishing position, weight vs today and jockey, with
+  a speed bar along the bottom) instead of the wide table. It
   uses the same search, chip filters and sort as the table, plus a compact
   "Sort" menu for touch. Cards are the default on narrow screens and the
   table on wider ones; the choice is remembered per browser. With JavaScript

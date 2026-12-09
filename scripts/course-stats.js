@@ -150,6 +150,35 @@ function timeStats(races, ctx) {
     classMedian: cls.length >= 5 ? cls[Math.floor(cls.length / 2)] : null, classRaces: cls.length };
 }
 
+// Standard/"par" winning time for a course + surface + trip, as the median
+// winning time of comparable archive races (same course and surface, trip
+// within `tol` yards). Used to label each past run on a race page as so many
+// seconds faster or slower than a typical winner there. Returns null when the
+// archive has fewer than `min` comparable races. Indexed once, then O(1)-ish.
+let parIndex = null;
+function buildParIndex() {
+  if (parIndex) return parIndex;
+  parIndex = new Map();
+  for (const r of loadArchive()) {
+    if (r.time == null) continue;
+    const k = r.course + '\u0001' + r.surface;
+    let a = parIndex.get(k);
+    if (!a) parIndex.set(k, (a = []));
+    a.push({ yards: r.yards, time: r.time });
+  }
+  return parIndex;
+}
+function parTime(course, surface, yards, tol = 15, min = 5) {
+  if (!course || !surface || !(yards > 0)) return null;
+  const a = buildParIndex().get(course + '\u0001' + surface);
+  if (!a) return null;
+  const ts = [];
+  for (const x of a) if (Math.abs(x.yards - yards) <= tol) ts.push(x.time);
+  if (ts.length < min) return null;
+  ts.sort((p, q) => p - q);
+  return ts[Math.floor(ts.length / 2)];
+}
+
 function cdForm(races, ctx) {
   const ids = new Map((ctx.field || []).map((h) => [String(h.id), h.name]));
   const by = new Map();
@@ -278,4 +307,4 @@ function insightsHtml(ins, ctx) {
   </details>`;
 }
 
-module.exports = { forRace, loadArchive, insightsHtml };
+module.exports = { forRace, loadArchive, insightsHtml, parTime };

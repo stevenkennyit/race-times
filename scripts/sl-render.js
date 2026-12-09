@@ -206,7 +206,33 @@ function verifyBadge(v) {
     (v.status === 'checked' && v.source ? ` against ${htmlEsc(v.source)}` : '') + (when ? ` · ${htmlEsc(when)}` : '') + '</span>';
 }
 
+// A past run's going key (AF/AS/AL for all-weather, else a turf key), from its
+// going text or SL code — the same mapping the client uses.
+function goingKeyFor(text, code) {
+  const t = String(text || '').split('(')[0].toLowerCase().replace(/\s*\/\s*/g, ' to ').replace(/\s+/g, ' ').trim();
+  return GOING_TEXT[t] || GOING_CODE[code] || '';
+}
+
+// Seconds this flat run's inferred time is faster (−) or slower (+) than a
+// typical winner over the same course, surface and trip (from the archive).
+// Null for jumps, unknown surface, or too little archive data.
+function runParDelta(r) {
+  if (r.race_type !== 'F') return null;
+  const t = r.est_horse_time_sec;
+  const y = r.distance_yards;
+  if (!(typeof t === 'number' && t > 0) || !(typeof y === 'number' && y > 0)) return null;
+  const key = goingKeyFor(r.going, r.going_code);
+  const surface = (key === 'AF' || key === 'AS' || key === 'AL') ? 'aw' : (key ? 'turf' : null);
+  if (!surface) return null;
+  try {
+    const par = require('./course-stats.js').parTime(r.course, surface, y);
+    return par == null ? null : Math.round((t - par) * 100) / 100;
+  } catch (e) { return null; }
+}
+
 function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
+  // Label each flat run fast/slow vs a typical winner over its course & trip.
+  data.forEach((r) => { const d = runParDelta(r); if (d != null) r.par_delta = d; });
   const targetYards = ctx ? yardsForDistance(ctx.distance) : null;
   const today = ctx ? ctx.today : null;
   const payload = JSON.stringify({
@@ -663,10 +689,15 @@ const STYLE = `<style>
   }
   .card .chead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
   .card .chead .horse { font-size: 15px; }
+  .card .ctimewrap { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; white-space: nowrap; }
   .card .ctime {
     font: 600 16px/1 "Space Grotesk", Inter, system-ui, sans-serif;
     font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--fg);
   }
+  .card .cpar { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .card .cpar-fast { color: var(--accent); }
+  .card .cpar-slow { color: var(--warn); }
+  .card .cpar-par { color: var(--fg-muted); font-weight: 500; }
   .card .cmeta { color: var(--fg-muted); font-size: 12px; margin-top: 3px; }
   .card .ctags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; align-items: baseline; }
   .card .cpos {
@@ -1011,6 +1042,8 @@ const CLIENT_JS = [
   "    var posCls = pos===1?'pos-1':pos===2?'pos-2':pos===3?'pos-3':'';",
   "    var g = GOING[r.going_key], goingLabel = g ? g.label : (r.going_code||'');",
   "    var timeTxt = r.est_horse_time_str || (typeof r.est_horse_time_sec === 'number' && !isNaN(r.est_horse_time_sec) ? r.est_horse_time_sec.toFixed(2) + 's' : '');",
+  "    var par = '';",
+  "    if (typeof r.par_delta === 'number') { var d2 = r.par_delta; par = Math.abs(d2) < 0.05 ? '<span class=\"cpar cpar-par\" title=\"About a typical winning time for this course and trip\">on par</span>' : '<span class=\"cpar ' + (d2 < 0 ? 'cpar-fast' : 'cpar-slow') + '\" title=\"' + (d2 < 0 ? Math.abs(d2).toFixed(2) + 's faster' : d2.toFixed(2) + 's slower') + ' than a typical winner over this course &amp; trip\">' + (d2 < 0 ? Math.abs(d2).toFixed(2) + 's fast' : d2.toFixed(2) + 's slow') + '</span>'; }",
   "    var meta = [fmtDate(r.date), esc(r.course), esc(r.distance), esc(goingLabel), (r['class'] ? 'Cl ' + esc(r['class']) : ''), esc(r.handicap)].filter(Boolean).join(' \\u00b7 ');",
   "    var tags = ['<span class=\"cpos ' + posCls + '\">' + esc(posTxt) + '</span>'];",
   "    if (typeof r.weight_lb === 'number' && r.weight_lb > 0) {",
@@ -1022,7 +1055,7 @@ const CLIENT_JS = [
   "    if (r.jockey) tags.push('<span class=\"ctag cjock\">' + esc(r.jockey) + (r.claim_lb ? ' (' + esc(r.claim_lb) + ')' : '') + '</span>');",
   "    var bar = '';",
   "    if (hasTimes && typeof r.est_horse_time_sec === 'number' && !isNaN(r.est_horse_time_sec)) { var p = 1 - (r.est_horse_time_sec - tmin) / span; bar = '<div class=\"cbar\"><i style=\"width:' + (p*100).toFixed(1) + '%\"></i></div>'; }",
-  "    return '<article class=\"card\"><div class=\"chead\"><span class=\"horse\">' + esc(r.horse_name) + '</span><span class=\"ctime\">' + esc(timeTxt) + '</span></div><div class=\"cmeta\">' + meta + '</div><div class=\"ctags\">' + tags.join('') + '</div>' + bar + '</article>';",
+  "    return '<article class=\"card\"><div class=\"chead\"><span class=\"horse\">' + esc(r.horse_name) + '</span><span class=\"ctimewrap\"><span class=\"ctime\">' + esc(timeTxt) + '</span>' + par + '</span></div><div class=\"cmeta\">' + meta + '</div><div class=\"ctags\">' + tags.join('') + '</div>' + bar + '</article>';",
   "  }",
   "  function syncCardSort(){ var cs = document.getElementById('cardsort'); if (!cs) return; var want = sortKey + ':' + sortDir; for (var i=0;i<cs.options.length;i++){ if (cs.options[i].value === want) { cs.selectedIndex = i; return; } } cs.selectedIndex = -1; }",
   "  function render(){",
@@ -1125,7 +1158,7 @@ const CLIENT_JS = [
   "})();",
 ].join('\n');
 
-module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL };
+module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL, runParDelta };
 
 if (require.main === module) {
   main().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); });
