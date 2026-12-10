@@ -16,7 +16,7 @@ const path = require('path');
 const { htmlDoc, crumbsHtml, htmlEsc } = require('./sl-render.js');
 
 // Field-check status for the race-day table (full text on hover).
-const FIELD_SHORT = { confirmed: '✓ Result', checked: '✓ Checked', mismatch: '⚠ Mismatch', unchecked: '? Not checked' };
+const FIELD_SHORT = { confirmed: '✓ Result', checked: '✓ Checked', mismatch: '⚠ Mismatch', unchecked: '? Not cross-checked' };
 function fieldCell(p) {
   const v = p && p.verify;
   if (!v) return '<td data-label="Field"></td>';

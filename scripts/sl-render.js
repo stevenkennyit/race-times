@@ -197,7 +197,7 @@ function yardsForDistance(distStr) {
 }
 
 // The field-check status (scripts/verify.js) as a short badge.
-const VERIFY_LABEL = { confirmed: '✓ Field confirmed by result', checked: '✓ Field checked', mismatch: '⚠ Field mismatch', unchecked: '? Field not checked' };
+const VERIFY_LABEL = { confirmed: '✓ Field confirmed by result', checked: '✓ Field checked', mismatch: '⚠ Field mismatch', unchecked: '? Field not cross-checked' };
 function verifyBadge(v) {
   if (!v) return '';
   const when = v.at ? new Date(v.at).toLocaleString('en-GB', { timeZone: 'Europe/London', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';

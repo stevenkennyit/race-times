@@ -98,7 +98,7 @@ async function irCard(date, course, slTime) {
   const day = irDay(date);
   const key = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
   const index = await getText(`${IR}/racecards/${day}`);
-  if (index == null) return { note: 'IrishRacing unreachable' };
+  if (index == null) return { note: 'IrishRacing blocked automated access' };
   const slugs = [...new Set([...index.matchAll(new RegExp(`/racecards/${day}/([^"/'\\s]+)/\\d{4}`, 'g'))].map((m) => m[1]))];
   const want = key(course === 'Royal Ascot' ? 'Ascot' : course);
   const slug = slugs.find((s) => key(s) === want) || slugs.find((s) => key(s).startsWith(want) || want.startsWith(key(s)));
@@ -110,7 +110,7 @@ async function irCard(date, course, slTime) {
   if (!best || Math.abs(toMin(best) - toMin(target)) > 5) return { note: `IrishRacing has no ${course} race at ${target}` };
   const url = `${IR}/racecards/${day}/${slug}/${best}`;
   const html = await getText(url);
-  if (!html) return { note: 'IrishRacing racecard unreachable' };
+  if (!html) return { note: 'IrishRacing racecard blocked automated access' };
   const runners = [], nonRunners = [];
   // Each runner: <a id="hxfrmN" href="/horse/..." ...>...<strong>Name (GB)</strong></a>;
   // a non-runner's name is wrapped in a red line-through span.
@@ -181,7 +181,7 @@ async function verifyRace({ date, raceId, field }) {
 
 // One line for logs and the page, e.g. "Field checked against IrishRacing".
 function describe(v) {
-  if (!v) return 'Field not checked';
+  if (!v) return 'Field not cross-checked';
   const names = (a) => a && a.length ? a.join(', ') : '';
   switch (v.status) {
     case 'confirmed': return 'Field confirmed by the official result';
@@ -189,7 +189,7 @@ function describe(v) {
     case 'mismatch': return `Field mismatch (${v.note})` +
       (v.missing.length ? `: not analysed ${names(v.missing)}` : '') +
       (v.extra.length ? `${v.missing.length ? ';' : ':'} not running ${names(v.extra)}` : '');
-    default: return `Field not checked${v.note ? ` (${v.note})` : ''}`;
+    default: return `Field not cross-checked against an independent source${v.note ? ` (${v.note})` : ''}`;
   }
 }
 
