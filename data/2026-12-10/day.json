@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-10",
+  "meetings": {
+    "Chelmsford City": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 952662,
+          "time": "16:30",
+          "name": "Midnite A Next Generation Betting App Amateur Jockeys' Handicap",
+          "distance": "1m 6f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952663,
+          "time": "17:00",
+          "name": "All-Weather Championship Is Back Nursery",
+          "distance": "6f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952664,
+          "time": "17:30",
+          "name": "Chelmsford Now Included In ARC 1M Bonus Classified Claiming Stakes",
+          "distance": "7f",
+          "raceClass": "6",
+          "handicap": false,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952665,
+          "time": "18:00",
+          "name": "ARC All Weather Bonus Is Back Irish EBF Future Stayers' Novice Stakes (GBB Race)",
+          "distance": "7f",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952666,
+          "time": "18:30",
+          "name": "ARC 1M Bonus Restricted Novice Stakes (GBB/GBBPlus Race)",
+          "distance": "1m 2f",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952667,
+          "time": "19:00",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "1m 2f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952668,
+          "time": "19:30",
+          "name": "AWC Finals Day At Newcastle 26th March Novice Stakes (GBB Race)",
+          "distance": "7f 162y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952669,
+          "time": "20:00",
+          "name": "AWC Season 14 Has Begun Handicap",
+          "distance": "7f 162y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 952670,
+          "time": "20:30",
+          "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "distance": "7f 162y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 14,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "952662": {
+      "file": "chelmsford-city-1630.html",
+      "csv": "chelmsford-city-1630.csv",
+      "course": "Chelmsford City",
+      "time": "16:30",
+      "distance": "1m 6f",
+      "name": "Midnite A Next Generation Betting App Amateur Jockeys' Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 34,
+      "generated": "10 Dec 2026, 09:58",
+      "field": [
+        "Golden Garden",
+        "Raider",
+        "Glitter Code",
+        "Flamingo Rose",
+        "Ocean Heights",
+        "Nelson Gate"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T09:58:47.050Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952663": {
+      "file": "chelmsford-city-1700.html",
+      "csv": "chelmsford-city-1700.csv",
+      "course": "Chelmsford City",
+      "time": "17:00",
+      "distance": "6f",
+      "name": "All-Weather Championship Is Back Nursery",
+      "runners": 11,
+      "nonRunners": [
+        "Bad Baker",
+        "Independent Roze"
+      ],
+      "rows": 53,
+      "generated": "10 Dec 2026, 10:03",
+      "field": [
+        "Lilywhite Hart",
+        "Seathegulls",
+        "Hemustbeanangel",
+        "Black Cuillin",
+        "Pride's Queen",
+        "Get On That Baby",
+        "Sovereign Dawn",
+        "Adelaides Turn",
+        "Steamy Wonder",
+        "Dancingonthestars",
+        "Lucky Larry"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:03:47.204Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952664": {
+      "file": "chelmsford-city-1730.html",
+      "csv": "chelmsford-city-1730.csv",
+      "course": "Chelmsford City",
+      "time": "17:30",
+      "distance": "7f",
+      "name": "Chelmsford Now Included In ARC 1M Bonus Classified Claiming Stakes",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "10 Dec 2026, 09:57",
+      "field": [
+        "One Nine Seven",
+        "Hoosier",
+        "Turbo Shandy",
+        "Alfey Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T09:57:57.316Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952665": {
+      "file": "chelmsford-city-1800.html",
+      "csv": "chelmsford-city-1800.csv",
+      "course": "Chelmsford City",
+      "time": "18:00",
+      "distance": "7f",
+      "name": "ARC All Weather Bonus Is Back Irish EBF Future Stayers' Novice Stakes (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 11,
+      "generated": "10 Dec 2026, 09:59",
+      "field": [
+        "Vallejo",
+        "Idealise",
+        "Speed Basilica",
+        "Storm Bolt",
+        "Yellow Mission",
+        "Divine Concerto"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T09:59:52.130Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952666": {
+      "file": "chelmsford-city-1830.html",
+      "csv": "chelmsford-city-1830.csv",
+      "course": "Chelmsford City",
+      "time": "18:30",
+      "distance": "1m 2f",
+      "name": "ARC 1M Bonus Restricted Novice Stakes (GBB/GBBPlus Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 13,
+      "generated": "10 Dec 2026, 10:00",
+      "field": [
+        "Civilon",
+        "Dubaian Knight",
+        "Joseph Banks",
+        "Mac's Pride",
+        "Pride's King",
+        "Time To Spare",
+        "Ice River",
+        "Perfect Pairs",
+        "The Joy Of Sax",
+        "What A Go I've Had",
+        "Queens Bandit"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:00:05.032Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952667": {
+      "file": "chelmsford-city-1900.html",
+      "csv": "chelmsford-city-1900.csv",
+      "course": "Chelmsford City",
+      "time": "19:00",
+      "distance": "1m 2f",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 61,
+      "generated": "10 Dec 2026, 10:11",
+      "field": [
+        "R P Mcmurphy",
+        "Solanna",
+        "Show Biz Kid",
+        "American State",
+        "Train In Vain",
+        "Exotic Baby",
+        "Super Hit",
+        "Hexagonal",
+        "La Mariposa",
+        "Forca Timao",
+        "Now U Have It"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:11:03.171Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952668": {
+      "file": "chelmsford-city-1930.html",
+      "csv": "chelmsford-city-1930.csv",
+      "course": "Chelmsford City",
+      "time": "19:30",
+      "distance": "7f 162y",
+      "name": "AWC Finals Day At Newcastle 26th March Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 23,
+      "generated": "10 Dec 2026, 10:03",
+      "field": [
+        "Allthemcs",
+        "All You Can Be",
+        "Big Money",
+        "Crack O'nine",
+        "Lean D'aislingean",
+        "Micro Flame",
+        "Quipster",
+        "Annie Sioux",
+        "Nada Two"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:03:45.218Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952669": {
+      "file": "chelmsford-city-2000.html",
+      "csv": "chelmsford-city-2000.csv",
+      "course": "Chelmsford City",
+      "time": "20:00",
+      "distance": "7f 162y",
+      "name": "AWC Season 14 Has Begun Handicap",
+      "runners": 7,
+      "nonRunners": [
+        "Fantastic Fox"
+      ],
+      "rows": 42,
+      "generated": "10 Dec 2026, 10:12",
+      "field": [
+        "Asuka",
+        "Cosi Bello",
+        "Hard Endeavor",
+        "Two Tempting",
+        "Advancing",
+        "Tarkhan",
+        "Elan D'or"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:12:49.815Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    },
+    "952670": {
+      "file": "chelmsford-city-2030.html",
+      "csv": "chelmsford-city-2030.csv",
+      "course": "Chelmsford City",
+      "time": "20:30",
+      "distance": "7f 162y",
+      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 84,
+      "generated": "10 Dec 2026, 10:16",
+      "field": [
+        "Red Hat Eagle",
+        "Madame De Sevigne",
+        "H Key Lails",
+        "Spy Kingdom",
+        "Musical Soldier",
+        "Thankuappreciate",
+        "Rey De La Batalla",
+        "Because We Can",
+        "Flag Carrier",
+        "Token Gesture",
+        "Shades Of May",
+        "Didaar",
+        "Tofino",
+        "Cixi"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "checked",
+        "source": "IrishRacing",
+        "at": "2026-12-10T10:16:55.076Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field checked against IrishRacing"
+      },
+      "reanalysed": 0
+    }
+  }
+}
