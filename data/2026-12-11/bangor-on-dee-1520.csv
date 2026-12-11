@@ -1,0 +1,4 @@
+horse_id,horse_name,date,course,course_code,race_type,distance,distance_yards,going,going_code,class,handicap,position,field_size,btn_winner_lengths,winner_time_sec,inferred__time_sec,est_horse_time_sec,winner_time_str,est_horse_time_str,official_rating,weight_lb,weight_st,jockey,race_id,race_name,note,claim_lb,overweight_lb,ir_time_sec
+1245350,Folkham,2026-11-14,Windsor,WDR,B,2m,3520,Good (Good to Soft in places),Gd,5,,2,9,4.50,230.00,=P2+O2/6,230.75,3m 50.00s,3m 50.75s,,156,11st 2,Ben Jones,948549,Download The Fitzdares App 'Junior' NH Flat Race (GBB Race),,,,
+1245039,Sunshine Sheila,2026-11-11,Warwick,WAR,B,2m,3520,Good,Gd,5,,1,7,0.00,240.44,=P3+O3/6,240.44,4m 0.44s,4m 0.44s,,149,10st 9,Harry Brown,948019,Farol Fillies' 'Junior' NH Flat Race (GBB Race),,7,,
+1243600,Lady Inca,2026-11-11,Warwick,WAR,B,2m,3520,Good,Gd,5,,5,7,18.25,240.44,=P4+O4/6,243.48,4m 0.44s,4m 3.48s,,156,11st 2,Sean Houlihan,948019,Farol Fillies' 'Junior' NH Flat Race (GBB Race),,,,
