@@ -116,8 +116,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 6,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 10.61s"
         },
         {
           "id": 953239,
@@ -127,7 +127,7 @@
           "raceClass": "3",
           "handicap": false,
           "declared": 7,
-          "stage": "DORMANT",
+          "stage": "PARADING",
           "winningTime": ""
         },
         {
@@ -301,7 +301,7 @@
           "distance": "2m 4f",
           "raceClass": "",
           "handicap": false,
-          "declared": 21,
+          "declared": 18,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -323,7 +323,7 @@
           "distance": "2m 1f 40y",
           "raceClass": "",
           "handicap": false,
-          "declared": 13,
+          "declared": 12,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -345,7 +345,7 @@
           "distance": "2m 3f",
           "raceClass": "",
           "handicap": false,
-          "declared": 13,
+          "declared": 11,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -356,7 +356,7 @@
           "distance": "2m 3f",
           "raceClass": "",
           "handicap": false,
-          "declared": 22,
+          "declared": 19,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -367,7 +367,7 @@
           "distance": "2m",
           "raceClass": "",
           "handicap": false,
-          "declared": 23,
+          "declared": 20,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -1184,10 +1184,14 @@
       "time": "11:50",
       "distance": "2m 4f",
       "name": "BAR 1 Betting Download The App Beginners Chase",
-      "runners": 21,
-      "nonRunners": [],
-      "rows": 102,
-      "generated": "14 Dec 2026, 00:54",
+      "runners": 18,
+      "nonRunners": [
+        "Road Exile",
+        "Farnahoe Rebel",
+        "Bloomhill"
+      ],
+      "rows": 89,
+      "generated": "14 Dec 2026, 11:29",
       "field": [
         "Court Compliance",
         "Espresso Milan",
@@ -1202,27 +1206,24 @@
         "Mojoe",
         "Powerful",
         "Raise You Up",
-        "Road Exile",
         "Sekakarma",
         "Sept Etoiles",
         "Sortudo",
         "Thedeviluno",
-        "Farnahoe Rebel",
-        "Bloomhill",
         "Shortt Fuse"
       ],
       "fieldRecorded": true,
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-14T00:54:45.383Z",
+        "at": "2026-12-14T11:29:25.015Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
         "fieldChanged": false,
         "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "953381": {
       "file": "naas-1220.html",
@@ -1277,15 +1278,16 @@
       "time": "12:50",
       "distance": "2m 1f 40y",
       "name": "Irish Stallion Farms EBF Academy Hurdle",
-      "runners": 13,
-      "nonRunners": [],
+      "runners": 12,
+      "nonRunners": [
+        "Gynto"
+      ],
       "rows": 14,
-      "generated": "14 Dec 2026, 00:54",
+      "generated": "14 Dec 2026, 11:29",
       "field": [
         "Corporal Wojtek",
         "Downings Bay",
         "Flip A Coin",
-        "Gynto",
         "Hansel The Purse",
         "Howya Lad",
         "Lead By Example",
@@ -1300,14 +1302,14 @@
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-14T00:54:11.853Z",
+        "at": "2026-12-14T11:29:41.604Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
         "fieldChanged": false,
         "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "953383": {
       "file": "naas-1320.html",
@@ -1358,15 +1360,16 @@
       "time": "13:50",
       "distance": "2m 3f",
       "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
-      "runners": 13,
-      "nonRunners": [],
-      "rows": 33,
-      "generated": "14 Dec 2026, 00:55",
+      "runners": 11,
+      "nonRunners": [
+        "Idaho Sunrise",
+        "Last Apache"
+      ],
+      "rows": 30,
+      "generated": "14 Dec 2026, 11:30",
       "field": [
         "Don't Hold Back",
         "Gonewild",
-        "Idaho Sunrise",
-        "Last Apache",
         "Luxor Love",
         "Marble Hill",
         "Mon Sheriffe",
@@ -1381,14 +1384,14 @@
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-14T00:55:33.271Z",
+        "at": "2026-12-14T11:30:13.676Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
         "fieldChanged": false,
         "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "953385": {
       "file": "naas-1420.html",
@@ -1397,13 +1400,16 @@
       "time": "14:20",
       "distance": "2m 3f",
       "name": "BAR 1 Casino Maiden Hurdle",
-      "runners": 22,
-      "nonRunners": [],
-      "rows": 64,
-      "generated": "14 Dec 2026, 00:55",
+      "runners": 19,
+      "nonRunners": [
+        "Cross Of Moanrue",
+        "Coq Noir",
+        "Creevybeg"
+      ],
+      "rows": 57,
+      "generated": "14 Dec 2026, 11:30",
       "field": [
         "Attack Or Defend",
-        "Cross Of Moanrue",
         "Ellis Redding",
         "Finest Band",
         "Gerrymadiddler",
@@ -1421,22 +1427,20 @@
         "Deadly Diva",
         "Found It",
         "Park On The Green",
-        "Rock On Suzie",
-        "Coq Noir",
-        "Creevybeg"
+        "Rock On Suzie"
       ],
       "fieldRecorded": true,
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-14T00:55:50.160Z",
+        "at": "2026-12-14T11:30:59.694Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
         "fieldChanged": false,
         "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
       },
-      "reanalysed": 0
+      "reanalysed": 1
     },
     "953386": {
       "file": "naas-1450.html",
@@ -1578,14 +1582,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-14T00:46:01.356Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-14T11:31:05.442Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
