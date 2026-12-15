@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-15",
+  "meetings": {
+    "Wolverhampton": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 954111,
+          "time": "16:30",
+          "name": "AWC Apprentice Handicap",
+          "distance": "1m 142y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953396,
+          "time": "17:00",
+          "name": "AWC Finals Day - Newcastle 26th March EBF Novice Stakes (GBB Race)",
+          "distance": "1m 142y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953397,
+          "time": "17:30",
+          "name": "AWC Season 14 EBF Fillies' Restricted Novice Stakes (GBB Race)",
+          "distance": "7f 36y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953398,
+          "time": "18:00",
+          "name": "AW Trials Day - Lingfield 2nd January Handicap",
+          "distance": "7f 36y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953399,
+          "time": "18:30",
+          "name": "All Weather Championships Handicap (Div 1)",
+          "distance": "7f 36y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953400,
+          "time": "19:00",
+          "name": "All Weather Championships Handicap (Div 2)",
+          "distance": "7f 36y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953401,
+          "time": "19:30",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "distance": "6f 20y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953402,
+          "time": "20:00",
+          "name": "AWC 14 Handicap",
+          "distance": "1m 142y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953403,
+          "time": "20:30",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "distance": "1m 4f 51y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "953396": {
+      "file": "wolverhampton-1700.html",
+      "csv": "wolverhampton-1700.csv",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "distance": "1m 142y",
+      "name": "AWC Finals Day - Newcastle 26th March EBF Novice Stakes (GBB Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "15 Dec 2026, 06:31",
+      "field": [
+        "Crown Knott",
+        "Galactic Force",
+        "Gods Watching",
+        "Khachaturian",
+        "Mohave Desert",
+        "Liblex Dream",
+        "All Shall Be Well",
+        "Madam Zaza",
+        "Miss Gold",
+        "Moonlight Romance",
+        "Stay In Your Lane"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:31:07.308Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953397": {
+      "file": "wolverhampton-1730.html",
+      "csv": "wolverhampton-1730.csv",
+      "course": "Wolverhampton",
+      "time": "17:30",
+      "distance": "7f 36y",
+      "name": "AWC Season 14 EBF Fillies' Restricted Novice Stakes (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 11,
+      "generated": "15 Dec 2026, 06:31",
+      "field": [
+        "Mashooga",
+        "Aintnostoppinusnow",
+        "Amorance",
+        "Atina Superiore",
+        "Black Magician",
+        "Holy Roman Star",
+        "Mega Puzzle",
+        "True Heart"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:31:04.701Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953398": {
+      "file": "wolverhampton-1800.html",
+      "csv": "wolverhampton-1800.csv",
+      "course": "Wolverhampton",
+      "time": "18:00",
+      "distance": "7f 36y",
+      "name": "AW Trials Day - Lingfield 2nd January Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 58,
+      "generated": "15 Dec 2026, 06:32",
+      "field": [
+        "Sapphire Steps",
+        "Abduction",
+        "Foothold",
+        "Slack Bob",
+        "Reader",
+        "Get An Attitude",
+        "Mighty Vega",
+        "Ribble Emperor",
+        "Banner Beauty",
+        "Good Karma"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:32:26.561Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953399": {
+      "file": "wolverhampton-1830.html",
+      "csv": "wolverhampton-1830.csv",
+      "course": "Wolverhampton",
+      "time": "18:30",
+      "distance": "7f 36y",
+      "name": "All Weather Championships Handicap (Div 1)",
+      "runners": 11,
+      "nonRunners": [
+        "Mintana"
+      ],
+      "rows": 66,
+      "generated": "15 Dec 2026, 06:32",
+      "field": [
+        "Searchingtheblues",
+        "Ahead Of Fashion",
+        "Based",
+        "Neptune Legend",
+        "Rianka",
+        "Tam Lin",
+        "Romanovich",
+        "Candy Warhol",
+        "Blue Jay Way",
+        "Jackson Street",
+        "Indy's Angel"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:32:14.427Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953400": {
+      "file": "wolverhampton-1900.html",
+      "csv": "wolverhampton-1900.csv",
+      "course": "Wolverhampton",
+      "time": "19:00",
+      "distance": "7f 36y",
+      "name": "All Weather Championships Handicap (Div 2)",
+      "runners": 11,
+      "nonRunners": [
+        "Bungle Bay"
+      ],
+      "rows": 66,
+      "generated": "15 Dec 2026, 06:32",
+      "field": [
+        "On Key",
+        "Barry The Worm",
+        "Fistral Beach",
+        "Park Lane Penny",
+        "Elemma",
+        "Cloch Nua",
+        "Able Astra",
+        "Macs Dilemma",
+        "Mister Sky Blue",
+        "Spirited Dancer",
+        "Toy Soldier"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:32:50.878Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953401": {
+      "file": "wolverhampton-1930.html",
+      "csv": "wolverhampton-1930.csv",
+      "course": "Wolverhampton",
+      "time": "19:30",
+      "distance": "6f 20y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "runners": 12,
+      "nonRunners": [
+        "Em Jay Kay"
+      ],
+      "rows": 72,
+      "generated": "15 Dec 2026, 06:33",
+      "field": [
+        "Zoulu Warrior",
+        "Pop Dancer",
+        "Mister Moet",
+        "Penny's Spirit",
+        "Masai Angel",
+        "Due Date",
+        "Havana Joy",
+        "Just Dreaming",
+        "Luna Beaux",
+        "Basholo",
+        "The Bear Of Saints",
+        "Warrnambool"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:33:34.400Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953402": {
+      "file": "wolverhampton-2000.html",
+      "csv": "wolverhampton-2000.csv",
+      "course": "Wolverhampton",
+      "time": "20:00",
+      "distance": "1m 142y",
+      "name": "AWC 14 Handicap",
+      "runners": 13,
+      "nonRunners": [],
+      "rows": 78,
+      "generated": "15 Dec 2026, 06:34",
+      "field": [
+        "Merapi",
+        "Popeye Doyle",
+        "Pitney",
+        "Bass Player",
+        "African Spirit",
+        "Man Is King",
+        "Fozzy Osbourne",
+        "Book Of Life",
+        "Cy Twombly",
+        "King Of Speed",
+        "Northern Cracksman",
+        "Create",
+        "Tortola"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:34:03.109Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953403": {
+      "file": "wolverhampton-2030.html",
+      "csv": "wolverhampton-2030.csv",
+      "course": "Wolverhampton",
+      "time": "20:30",
+      "distance": "1m 4f 51y",
+      "name": "Midnite It's Actually Pretty Good Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 59,
+      "generated": "15 Dec 2026, 06:33",
+      "field": [
+        "Imola",
+        "Sevenkingsmustdie",
+        "Pseudonym",
+        "Far Far Out",
+        "Five Moons",
+        "Bluenose Belle",
+        "Cavalry Call",
+        "Virtual Hug",
+        "Late Claim",
+        "Blazing Gaden"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:33:54.320Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954111": {
+      "file": "wolverhampton-1630.html",
+      "csv": "wolverhampton-1630.csv",
+      "course": "Wolverhampton",
+      "time": "16:30",
+      "distance": "1m 142y",
+      "name": "AWC Apprentice Handicap",
+      "runners": 7,
+      "nonRunners": [
+        "Mini Mac"
+      ],
+      "rows": 41,
+      "generated": "15 Dec 2026, 06:31",
+      "field": [
+        "Oratorical",
+        "Mr Nugget",
+        "Danehill Star",
+        "Galba",
+        "Knowledge",
+        "Viking Glory",
+        "Lunella"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-15T06:31:24.403Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    }
+  }
+}
