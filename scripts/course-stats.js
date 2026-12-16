@@ -42,6 +42,8 @@ function loadArchive() {
         if (!race) {
           race = { id: o.race_id, date: o.date, course: o.course, surface: surf(o.surface), distance: o.distance,
             yards: +o.distance_yards, going: o.going, cls: o.class, runners: +o.runners,
+            // Older archive files have no `code` column: those are all flat.
+            code: o.code || 'F',
             time: o.winning_time_sec ? +o.winning_time_sec : null, field: [] };
           races.set(o.race_id, race);
         }
@@ -58,6 +60,17 @@ function loadArchive() {
 
 const third = (eff, n) => (eff <= n / 3 ? 'low' : eff > (2 * n) / 3 ? 'high' : 'mid');
 const goingMain = (g) => String(g || '').split('(')[0].trim().toLowerCase();
+
+// Race code (Flat / Hurdle / Chase / NH-flat) from the race name, so each
+// race is compared only with its own code. Must match results-archive's copy.
+function raceCode(name) {
+  const n = String(name || '').toLowerCase();
+  if (/\bchase\b|steeple|point-to-point/.test(n)) return 'C';
+  if (/\bhurdle\b/.test(n)) return 'H';
+  if (/\b(nh flat|national hunt flat|bumper|flat race)\b/.test(n)) return 'B';
+  return 'F';
+}
+const CODE_WORD = { H: 'hurdles', C: 'chases', B: 'NH flat' };
 
 // Tally of runners: wins and top-3 finishes against their fair share.
 function tally(list) {
@@ -199,6 +212,9 @@ function buildParIndex() {
   parIndex = new Map();
   for (const r of loadArchive()) {
     if (r.time == null) continue;
+    // Par times label flat runs only (sl-render's runParDelta); jumps winning
+    // times are much slower, so they must not enter the flat par.
+    if (r.code !== 'F') continue;
     const k = r.course + '\u0001' + r.surface;
     let a = parIndex.get(k);
     if (!a) parIndex.set(k, (a = []));
@@ -231,21 +247,27 @@ function cdForm(races, ctx) {
 }
 
 function forRace(ctx) {
-  // Jumps races (no stalls) get no panel: the archive is flat only.
-  if (!ctx || !ctx.runnersWithDraw) return null;
-  // Only results from before the race day, so an older page doesn't count its own race.
-  const all = loadArchive().filter((r) => !ctx.date || r.date < ctx.date);
+  if (!ctx) return null;
+  const code = raceCode(ctx.raceName);
+  const isFlat = code === 'F';
+  // Flat races need stalls for the draw analysis. Jumps races have none, but
+  // still get pace, winning times and course-and-distance form.
+  if (isFlat && !ctx.runnersWithDraw) return null;
+  // Only results from before the race day, so an older page doesn't count its
+  // own race, and only the same code: flat with flat, hurdles with hurdles,
+  // chases with chases, so winning times and pace compare like with like.
+  const all = loadArchive().filter((r) => (!ctx.date || r.date < ctx.date) && r.code === code);
   if (!all.length) return null;
   const c = { ...ctx, surface: surf(ctx.surface), yards: ctx.yards };
   // Same course and surface, at any trip — for the nearby-distance time guide.
   const courseRaces = all.filter((r) => r.course === ctx.course && r.surface === c.surface);
   const races = courseRaces.filter((r) => Math.abs(r.yards - c.yards) <= 15);
-  if (!races.length) return { races: 0, course: ctx.course, distance: ctx.distance };
+  if (!races.length) return { races: 0, course: ctx.course, distance: ctx.distance, code };
   const dates = races.map((r) => r.date).sort();
   return {
-    course: ctx.course, distance: ctx.distance, surface: c.surface, races: races.length, from: dates[0], to: dates[dates.length - 1],
+    course: ctx.course, distance: ctx.distance, surface: c.surface, code, races: races.length, from: dates[0], to: dates[dates.length - 1],
     archiveFrom: all.reduce((a, r) => (r.date < a ? r.date : a), '9999'),
-    draw: drawStats(races, c),
+    draw: isFlat ? drawStats(races, c) : null,
     pace: paceStats(races, all, c),
     times: timeStats(races, c, courseRaces),
     cd: cdForm(races, c),
@@ -341,8 +363,9 @@ function insightsHtml(ins, ctx) {
   if (!ins || !ins.races) return '';
   const { htmlEsc: esc } = require('./sl-render.js');
   const surfaceTxt = ins.surface === 'aw' ? 'all-weather' : 'turf';
+  const codeTxt = CODE_WORD[ins.code] ? ' ' + CODE_WORD[ins.code] : '';
   return `  <details class="insights" open>
-    <summary><h2>Course insights</h2><span class="ins-sub">${esc(ins.course)} ${surfaceTxt}, ${esc(ins.distance)} · ${ins.races} race${ins.races > 1 ? 's' : ''}, ${monthYear(ins.from)} – ${monthYear(ins.to)}</span></summary>
+    <summary><h2>Course insights</h2><span class="ins-sub">${esc(ins.course)} ${surfaceTxt}${codeTxt}, ${esc(ins.distance)} · ${ins.races} race${ins.races > 1 ? 's' : ''}, ${monthYear(ins.from)} – ${monthYear(ins.to)}</span></summary>
     ${ins.races < 15 ? '<p class="vf-note">Only a handful of races over this course and trip, so treat these as a rough guide.</p>' : ''}
     <div class="ins-grid">
       ${drawCard(ins.draw, esc)}

@@ -18,13 +18,13 @@ scripts/
   sl-site.js     rebuilds docs/index.html and docs/<date>/index.html
   sl.js          racecards, results, profiles on the command line
   serve.js       local preview of docs/ at http://localhost:8765/
-  results-archive.js  UK & IRE flat results, one CSV per day, into archive/
+  results-archive.js  UK & IRE flat and jumps results, one CSV per day, into archive/
   course-stats.js     course insights for a race page, from archive/
 data/<date>/
   <course>-<HHMM>.csv   one CSV per analysed race (opens in Excel)
   day.json              the day's meetings, race lists, analysed races
-archive/<year>/<date>.csv  every UK & IRE flat runner that day: draw,
-                        finishing position, beaten lengths, SP, early position
+archive/<year>/<date>.csv  every UK & IRE runner that day: code (F/H/C/B),
+                        draw, finishing position, beaten lengths, SP, early position
 docs/                   the published site (generated; don't hand-edit)
   index.html            home: every race day, newest first
   <date>/index.html     race day: each meeting's races, linked when analysed,
@@ -108,13 +108,14 @@ node scripts/verify.js 2026-11-29:950796                 # check one race's fiel
 ## Course insights
 
 Each race page opens with a "Course insights" panel, worked out from every
-UK & Irish flat race in `archive/` over the same course, surface
-(all-weather or turf) and trip (within 15 yards), before the race date:
+UK & Irish race in `archive/` of the same code (flat, hurdle, chase or NH
+flat) over the same course, surface (all-weather or turf) and trip (within
+15 yards), before the race date:
 
-- **Draw**: the field split into thirds by stall (counting only the stalls
-  in use, so non-runners don't shift anyone), with win and top-3 rates
-  against each third's fair share, a stall-by-stall chart from races of a
-  similar size, and where today's runners are drawn.
+- **Draw** (flat only): the field split into thirds by stall (counting only
+  the stalls in use, so non-runners don't shift anyone), with win and top-3
+  rates against each third's fair share, a stall-by-stall chart from races
+  of a similar size, and where today's runners are drawn.
 - **Pace**: how often horses that led, raced prominently, in mid-division
   or at the rear won, against the same trip at every other course (early
   position is read from the in-running comment).
@@ -126,8 +127,11 @@ UK & Irish flat race in `archive/` over the same course, surface
   trip.
 
 Each verdict is labelled by how likely it is to be more than chance:
-strong, clear or weak evidence, or nothing notable. Jumps races have no
-panel (no stalls, and the archive is flat only).
+strong, clear or weak evidence, or nothing notable. Jumps races get the
+same panel minus the Draw card (no stalls); their pace, times and
+course-and-distance form are compared only with races of the same code.
+The archive built jumps results only from Dec 2026, so jumps panels fill
+in as that history accrues (no backfill of older jumps results).
 
 **Results archive**: the Results workflow also archives the last four days
 on every run (days already archived are skipped without fetching).
@@ -139,6 +143,11 @@ node scripts/results-archive.js 2024-12-01 2026-11-30   # backfill a range
 node scripts/results-archive.js recent                  # the last four days
 node scripts/results-archive.js 2024-12-01 2026-11-30 --add-missing  # fetch only races a day's file lacks
 ```
+
+Files written before the archive gained jumps (no `code` column) are
+flat-only. `--add-missing` can't extend them (it would misalign columns), so
+it skips them with a note; rebuild one with `--force` to pull in its jumps
+races. New days get flat and jumps together.
 
 ## Publishing (GitHub Pages)
 
