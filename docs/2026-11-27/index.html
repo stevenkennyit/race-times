@@ -334,6 +334,16 @@
   .card .vssame { color: var(--fg-muted); }
   .card .cbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; }
   .card .cbar i { display: block; height: 100%; background: var(--accent); opacity: 0.85; }
+  .card .ch2h { margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--line); font-size: 12px; color: var(--fg-muted); line-height: 1.5; }
+  .card .ch2h .h2h-lbl {
+    font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--fg-muted); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; margin-right: 5px;
+  }
+  .card .ch2h .h2h-o { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .card .ch2h .h2h-o + .h2h-o::before { content: ", "; color: var(--fg-muted); }
+  .card .ch2h .h2h-won { color: var(--accent); font-weight: 600; }
+  .card .ch2h .h2h-lost { color: var(--warn); font-weight: 600; }
+  .card .ch2h .h2h-unk { color: var(--fg-muted); }
   body.view-cards .runswrap { display: none; }
   body.view-cards .cards { display: flex; }
   body.view-cards #colmenu { display: none; }
