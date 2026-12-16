@@ -135,7 +135,44 @@ function paceStats(races, all, ctx) {
   return { groups, verdict, front, frontBase };
 }
 
-function timeStats(races, ctx) {
+// A trip in yards as a race-card label: "6f", "7f 36y", "1m", "1m 142y".
+function distLabel(yards) {
+  const mi = Math.floor(yards / 1760), r = yards - mi * 1760;
+  const f = Math.floor(r / 220), y = r - f * 220;
+  const parts = [];
+  if (mi) parts.push(mi + 'm');
+  if (f) parts.push(f + 'f');
+  if (y) parts.push(y + 'y');
+  return parts.length ? parts.join(' ') : '0f';
+}
+const median = (xs) => xs.slice().sort((a, b) => a - b)[Math.floor(xs.length / 2)];
+
+// Guide winning times at nearby trips over the same course and surface: the
+// course's own distances from two furlongs shorter to two longer than today's,
+// each with its median winning time over all goings. Lets a 7f race show the
+// going rate at the course's 5f, 6f, 7f, 1m and so on. Races are bucketed to
+// the nearest furlong (so tiny rail-move differences in a turf trip group
+// together) but each row is labelled with the bucket's real median distance,
+// since a course's "1 mile" is often a few yards over (e.g. Wolverhampton's
+// 1m 142y). `courseRaces` is every comparable-surface race at the course.
+function nearbyTimeGuide(courseRaces, ctx) {
+  const timed = courseRaces.filter((r) => r.time && r.yards > 0);
+  if (!timed.length) return null;
+  const todayF = Math.round(ctx.yards / 220);
+  const out = [];
+  for (let f = todayF - 2; f <= todayF + 2; f++) {
+    if (f < 1) continue;
+    const bucket = timed.filter((r) => Math.round(r.yards / 220) === f);
+    if (!bucket.length) continue;
+    out.push({ furlongs: f, yards: median(bucket.map((r) => r.yards)),
+      label: distLabel(median(bucket.map((r) => r.yards))),
+      median: median(bucket.map((r) => r.time)), races: bucket.length, isToday: f === todayF });
+  }
+  // Only worth showing when there is at least one neighbour beyond today's trip.
+  return out.length > 1 ? out : null;
+}
+
+function timeStats(races, ctx, courseRaces) {
   const timed = races.filter((r) => r.time);
   if (!timed.length) return null;
   const g = goingMain(ctx.going);
@@ -147,7 +184,8 @@ function timeStats(races, ctx) {
   const cls = use.filter((r) => String(r.cls) === String(ctx.raceClass)).map((r) => r.time).sort((a, b) => a - b);
   return { going: same.length >= 5 ? ctx.going : 'all goings', races: use.length, median: med,
     fastest: { time: fastest.time, date: fastest.date, winner: (fastest.field.find((h) => h.pos === 1) || {}).name },
-    classMedian: cls.length >= 5 ? cls[Math.floor(cls.length / 2)] : null, classRaces: cls.length };
+    classMedian: cls.length >= 5 ? cls[Math.floor(cls.length / 2)] : null, classRaces: cls.length,
+    nearby: nearbyTimeGuide(courseRaces || races, ctx) };
 }
 
 // Standard/"par" winning time for a course + surface + trip, as the median
@@ -199,7 +237,9 @@ function forRace(ctx) {
   const all = loadArchive().filter((r) => !ctx.date || r.date < ctx.date);
   if (!all.length) return null;
   const c = { ...ctx, surface: surf(ctx.surface), yards: ctx.yards };
-  const races = all.filter((r) => r.course === ctx.course && r.surface === c.surface && Math.abs(r.yards - c.yards) <= 15);
+  // Same course and surface, at any trip — for the nearby-distance time guide.
+  const courseRaces = all.filter((r) => r.course === ctx.course && r.surface === c.surface);
+  const races = courseRaces.filter((r) => Math.abs(r.yards - c.yards) <= 15);
   if (!races.length) return { races: 0, course: ctx.course, distance: ctx.distance };
   const dates = races.map((r) => r.date).sort();
   return {
@@ -207,7 +247,7 @@ function forRace(ctx) {
     archiveFrom: all.reduce((a, r) => (r.date < a ? r.date : a), '9999'),
     draw: drawStats(races, c),
     pace: paceStats(races, all, c),
-    times: timeStats(races, c),
+    times: timeStats(races, c, courseRaces),
     cd: cdForm(races, c),
   };
 }
@@ -275,12 +315,18 @@ function paceCard(p, esc) {
 
 function timesCard(t, ctx, esc) {
   if (!t) return '';
+  const nearby = (t.nearby && t.nearby.length > 1) ? `
+    <div class="tablewrap"><table class="ins-t ins-near"><thead><tr><th>Distance</th><th class="n">Typical winner</th><th class="n sm-hide">Races</th></tr></thead><tbody>${
+      t.nearby.map((d) => `<tr${d.isToday ? ' class="ins-near-today"' : ''}><td>${esc(d.label)}${d.isToday ? ' <span class="fair">today</span>' : ''}</td>` +
+        `<td class="n">${fmtTime(d.median)}</td><td class="n sm-hide">${d.races}</td></tr>`).join('')
+    }</tbody></table></div>
+    <p class="ins-foot">Guide median winning time at nearby trips over this course and surface (all goings), to compare ${esc(ctx.distance)} with the distances either side.</p>` : '';
   return `<div class="ins-card"><h3>Winning times</h3>
     <dl class="ins-dl">
       <dt>Typical (median)</dt><dd><b>${fmtTime(t.median)}</b> <span class="fair">${t.races} races, ${esc(t.going)}</span></dd>
       ${t.classMedian != null ? `<dt>Class ${esc(ctx.raceClass)} median</dt><dd><b>${fmtTime(t.classMedian)}</b> <span class="fair">${t.classRaces} races</span></dd>` : ''}
       <dt>Fastest</dt><dd><b>${fmtTime(t.fastest.time)}</b> <span class="fair">${esc(t.fastest.winner || '')}, ${shortDate(t.fastest.date)}</span></dd>
-    </dl></div>`;
+    </dl>${nearby}</div>`;
 }
 
 function cdCard(cd, esc) {

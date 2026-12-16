@@ -119,7 +119,9 @@ UK & Irish flat race in `archive/` over the same course, surface
   or at the rear won, against the same trip at every other course (early
   position is read from the in-running comment).
 - **Winning times**: the median and fastest winning time on today's going,
-  and the median for today's class.
+  and the median for today's class, plus a guide to the median winning time
+  at the course's nearby trips (up to two furlongs either side of today's,
+  so a 7f race also shows 5f, 6f, 1m and so on).
 - **Today's runners here**: each runner's earlier runs over the course and
   trip.
 
