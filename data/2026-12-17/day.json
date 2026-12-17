@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-17",
+  "meetings": {
+    "Chelmsford City": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 953815,
+          "time": "17:00",
+          "name": "All-Weather Championships Nursery",
+          "distance": "5f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953816,
+          "time": "17:30",
+          "name": "AWC Finals Day At Newcastle 26th March EBF 'Confined' Novice Stakes (GBB Race)",
+          "distance": "7f 162y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953817,
+          "time": "18:00",
+          "name": "AWC Season 14 Restricted Novice Stakes (GBB Race)",
+          "distance": "7f",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953818,
+          "time": "18:30",
+          "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+          "distance": "7f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953819,
+          "time": "19:00",
+          "name": "ARC All Weather Bonus Handicap",
+          "distance": "6f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953820,
+          "time": "19:30",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "6f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953821,
+          "time": "20:00",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "5f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953822,
+          "time": "20:30",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "distance": "1m 2f",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Lingfield": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 954357,
+          "time": "11:10",
+          "name": "Midnite A Next Generation Betting App 'Hands And Heels' Apprentice Handicap",
+          "distance": "1m 4f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953823,
+          "time": "11:40",
+          "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 1)",
+          "distance": "1m 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953824,
+          "time": "12:10",
+          "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+          "distance": "1m 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953825,
+          "time": "12:40",
+          "name": "All-Weather Championship Nursery",
+          "distance": "7f 1y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953826,
+          "time": "13:10",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB Race)",
+          "distance": "5f 6y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953827,
+          "time": "13:40",
+          "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+          "distance": "1m 7f 169y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953828,
+          "time": "14:10",
+          "name": "AWC Season 14 Handicap",
+          "distance": "7f 1y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953829,
+          "time": "14:40",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "distance": "6f 1y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 953830,
+          "time": "15:10",
+          "name": "Midnite Built Different Handicap",
+          "distance": "6f 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "953815": {
+      "file": "chelmsford-city-1700.html",
+      "csv": "chelmsford-city-1700.csv",
+      "course": "Chelmsford City",
+      "time": "17:00",
+      "distance": "5f",
+      "name": "All-Weather Championships Nursery",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 22,
+      "generated": "17 Dec 2026, 09:54",
+      "field": [
+        "Urumita",
+        "Quantum Swift",
+        "Terry O",
+        "Naval Cop"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:54:37.099Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953816": {
+      "file": "chelmsford-city-1730.html",
+      "csv": "chelmsford-city-1730.csv",
+      "course": "Chelmsford City",
+      "time": "17:30",
+      "distance": "7f 162y",
+      "name": "AWC Finals Day At Newcastle 26th March EBF 'Confined' Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 13,
+      "generated": "17 Dec 2026, 09:54",
+      "field": [
+        "Berkshire Dream",
+        "Frankenstyne",
+        "Global Twilight",
+        "Haunting",
+        "Savingprivateparry",
+        "Shiyam",
+        "Simply George",
+        "Synchronistic",
+        "Third Chapter"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:54:49.768Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953817": {
+      "file": "chelmsford-city-1800.html",
+      "csv": "chelmsford-city-1800.csv",
+      "course": "Chelmsford City",
+      "time": "18:00",
+      "distance": "7f",
+      "name": "AWC Season 14 Restricted Novice Stakes (GBB Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 10,
+      "generated": "17 Dec 2026, 09:55",
+      "field": [
+        "Ezz Al Leith",
+        "Solar Major",
+        "Chedi",
+        "Son Of Vega",
+        "True Knight",
+        "Milky Way Kid",
+        "Good Bye Girl",
+        "Rosewood Boy",
+        "Sir Digsby",
+        "Voyager One"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:55:10.130Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953818": {
+      "file": "chelmsford-city-1830.html",
+      "csv": "chelmsford-city-1830.csv",
+      "course": "Chelmsford City",
+      "time": "18:30",
+      "distance": "7f",
+      "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 44,
+      "generated": "17 Dec 2026, 09:55",
+      "field": [
+        "El Presidente",
+        "Metaverse",
+        "Missmisfortune",
+        "Bell Shot",
+        "Commander Of Life",
+        "Enricher",
+        "Reciprocated",
+        "Kanishka"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:55:49.028Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953819": {
+      "file": "chelmsford-city-1900.html",
+      "csv": "chelmsford-city-1900.csv",
+      "course": "Chelmsford City",
+      "time": "19:00",
+      "distance": "6f",
+      "name": "ARC All Weather Bonus Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 33,
+      "generated": "17 Dec 2026, 09:56",
+      "field": [
+        "Burdett Estate",
+        "Stellar Vision",
+        "Head For Freedom",
+        "Numero Vingt",
+        "Carefree Dream",
+        "Cosmic Bond"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:56:06.072Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953820": {
+      "file": "chelmsford-city-1930.html",
+      "csv": "chelmsford-city-1930.csv",
+      "course": "Chelmsford City",
+      "time": "19:30",
+      "distance": "6f",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "17 Dec 2026, 09:56",
+      "field": [
+        "Alondra",
+        "Alpine Girl",
+        "Red Hat Eagle",
+        "Merrimack",
+        "Royal Accord",
+        "Dark Side Thunder",
+        "Flag Carrier"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:56:16.067Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953821": {
+      "file": "chelmsford-city-2000.html",
+      "csv": "chelmsford-city-2000.csv",
+      "course": "Chelmsford City",
+      "time": "20:00",
+      "distance": "5f",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "17 Dec 2026, 09:57",
+      "field": [
+        "Level Up",
+        "Shalaa Asker",
+        "Mick's Spirit",
+        "Rebel Path",
+        "Albert Cee",
+        "Man On A Mission",
+        "Buraback",
+        "Keskon",
+        "Global Effort",
+        "Poetic Jack"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:57:01.245Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953822": {
+      "file": "chelmsford-city-2030.html",
+      "csv": "chelmsford-city-2030.csv",
+      "course": "Chelmsford City",
+      "time": "20:30",
+      "distance": "1m 2f",
+      "name": "Midnite It's Actually Pretty Good Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 57,
+      "generated": "17 Dec 2026, 09:57",
+      "field": [
+        "Exotic Baby",
+        "Solanna",
+        "Marhaba The Champ",
+        "Lucky Luna",
+        "Romance Spirit",
+        "Look Back Smiling",
+        "City Of Kings",
+        "Train In Vain",
+        "Meet Me In Meraki",
+        "Expound"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:57:03.892Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953823": {
+      "file": "lingfield-1140.html",
+      "csv": "lingfield-1140.csv",
+      "course": "Lingfield",
+      "time": "11:40",
+      "distance": "1m 1y",
+      "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 1)",
+      "runners": 10,
+      "nonRunners": [
+        "Nine Petals"
+      ],
+      "rows": 5,
+      "generated": "17 Dec 2026, 09:52",
+      "field": [
+        "Blue Odyssey",
+        "Clear Code",
+        "Fashion Wiz",
+        "Imperial Envoy",
+        "Quavo",
+        "Green Currency",
+        "Sunday In The Park",
+        "The Great Karoo",
+        "Minzaal Euthenia",
+        "Marquis de Sade"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:52:16.291Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953824": {
+      "file": "lingfield-1210.html",
+      "csv": "lingfield-1210.csv",
+      "course": "Lingfield",
+      "time": "12:10",
+      "distance": "1m 1y",
+      "name": "ARC All Weather Bonus Is Back EBF 'Confined' Restricted Novice Stakes (GBB/GBBPlus Race) (Div 2)",
+      "runners": 9,
+      "nonRunners": [
+        "Ocean Rush"
+      ],
+      "rows": 10,
+      "generated": "17 Dec 2026, 09:52",
+      "field": [
+        "Il Suolo",
+        "Victory Max",
+        "St Jude Of Galilee",
+        "Watchem",
+        "Parisian",
+        "Carry You Home",
+        "St Peter's Cross",
+        "Bet You Can't",
+        "Cantabria"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:52:11.717Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953825": {
+      "file": "lingfield-1240.html",
+      "csv": "lingfield-1240.csv",
+      "course": "Lingfield",
+      "time": "12:40",
+      "distance": "7f 1y",
+      "name": "All-Weather Championship Nursery",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 28,
+      "generated": "17 Dec 2026, 09:53",
+      "field": [
+        "Tredegar Square",
+        "Huwa Baree",
+        "Palms Oasis",
+        "Yellow Mission",
+        "Friendly Force",
+        "Potters Margot",
+        "Sioux Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:53:07.462Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953826": {
+      "file": "lingfield-1310.html",
+      "csv": "lingfield-1310.csv",
+      "course": "Lingfield",
+      "time": "13:10",
+      "distance": "5f 6y",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Novice Stakes (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 10,
+      "generated": "17 Dec 2026, 09:52",
+      "field": [
+        "Namrood",
+        "Raw Speed",
+        "The Honey Thief",
+        "Crimson Blaze",
+        "Cuban Cloud",
+        "Time To Try"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:52:53.006Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953827": {
+      "file": "lingfield-1340.html",
+      "csv": "lingfield-1340.csv",
+      "course": "Lingfield",
+      "time": "13:40",
+      "distance": "1m 7f 169y",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "runners": 8,
+      "nonRunners": [
+        "Barenboim"
+      ],
+      "rows": 48,
+      "generated": "17 Dec 2026, 09:53",
+      "field": [
+        "Digger One",
+        "Brosna Town",
+        "Mr Freedom",
+        "Rogue Empire",
+        "Division Day",
+        "Viyanni",
+        "Youthful King",
+        "Gaelic Approach"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:53:38.267Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953828": {
+      "file": "lingfield-1410.html",
+      "csv": "lingfield-1410.csv",
+      "course": "Lingfield",
+      "time": "14:10",
+      "distance": "7f 1y",
+      "name": "AWC Season 14 Handicap",
+      "runners": 5,
+      "nonRunners": [
+        "Reader"
+      ],
+      "rows": 30,
+      "generated": "17 Dec 2026, 09:53",
+      "field": [
+        "Up The Agenda",
+        "Musical Soldier",
+        "London Is Blue",
+        "Dark Mandate",
+        "Credit Forgedd It"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:53:47.425Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953829": {
+      "file": "lingfield-1440.html",
+      "csv": "lingfield-1440.csv",
+      "course": "Lingfield",
+      "time": "14:40",
+      "distance": "6f 1y",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "17 Dec 2026, 09:54",
+      "field": [
+        "Veil Of Clouds",
+        "Atticum",
+        "Star Chorus",
+        "Seven Questions",
+        "Combustion",
+        "Tenbob Tommy",
+        "Romeo Montague"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:54:07.616Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "953830": {
+      "file": "lingfield-1510.html",
+      "csv": "lingfield-1510.csv",
+      "course": "Lingfield",
+      "time": "15:10",
+      "distance": "6f 1y",
+      "name": "Midnite Built Different Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 57,
+      "generated": "17 Dec 2026, 09:55",
+      "field": [
+        "Stock Market",
+        "Roman Spring",
+        "Whazzimo",
+        "Beach Partee",
+        "Canderelly",
+        "Bungle Bay",
+        "Mintana",
+        "Henry Tudor",
+        "Barnsnape Boy",
+        "Bluesy Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:55:15.009Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954357": {
+      "file": "lingfield-1110.html",
+      "csv": "lingfield-1110.csv",
+      "course": "Lingfield",
+      "time": "11:10",
+      "distance": "1m 4f",
+      "name": "Midnite A Next Generation Betting App 'Hands And Heels' Apprentice Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "17 Dec 2026, 09:52",
+      "field": [
+        "Raintown",
+        "Blue Universe",
+        "Market House",
+        "Deep Sleep",
+        "Kashel Spring",
+        "Eighty Eight",
+        "Aiteall",
+        "Pure Theory"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-17T09:52:42.145Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    }
+  }
+}
