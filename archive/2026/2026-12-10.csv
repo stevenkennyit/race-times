@@ -1,83 +1,289 @@
-date,course,surface,race_id,time,distance,distance_yards,going,going_code,class,handicap,age,runners,winning_time_sec,horse_id,horse,status,draw,eff_draw,position,btn_lengths,sp,sp_dec,fav,style,comment
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1014656,Ocean Heights,ran,2,2,1,0.00,2/1,3,,,
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1238446,Raider,ran,6,6,2,7.00,4/1,5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,990726,Flamingo Rose,ran,4,4,3,8.25,9/2,5.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1146921,Glitter Code,ran,3,3,4,16.75,13/2,7.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1160524,Nelson Gate,ran,1,1,5,17.25,22/1,23,,,
-2026-12-10,Chelmsford City,POLYTRACK,952662,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1163209,Golden Garden,ran,5,5,6,30.25,10/3,4.333,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212865,Seathegulls,ran,3,2,1,0.00,5/2,3.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1221466,Black Cuillin,ran,8,7,2,0.50,85/40,3.125,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1229346,Hemustbeanangel,ran,4,3,3,2.00,6/1,7,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1228437,Lilywhite Hart,ran,7,6,4,2.10,10/3,4.333,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1225162,Pride's Queen,ran,11,10,5,5.60,12/1,13,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1236815,Get On That Baby,ran,5,4,6,5.80,14/1,15,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1226083,Sovereign Dawn,ran,9,8,7,7.30,25/1,26,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212853,Dancingonthestars,ran,13,11,8,8.80,22/1,23,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1235772,Adelaides Turn,ran,1,1,9,12.55,28/1,29,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1226573,Lucky Larry,ran,6,5,10,18.05,80/1,81,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1223658,Steamy Wonder,ran,10,9,11,20.30,80/1,81,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1227598,Independent Roze,NONRUNNER,12,,,,50/1,51,,,
-2026-12-10,Chelmsford City,POLYTRACK,952663,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212908,Bad Baker,NONRUNNER,2,,,,16/1,17,,,
-2026-12-10,Chelmsford City,POLYTRACK,952664,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1222561,Hoosier,ran,3,3,1,0.00,13/2,7.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952664,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1224855,Alfey Moon,ran,1,1,2,1.00,4/5,1.8,,,
-2026-12-10,Chelmsford City,POLYTRACK,952664,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1227500,Turbo Shandy,ran,4,4,3,1.30,7/2,4.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952664,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1242804,One Nine Seven,ran,2,2,4,6.80,4/1,5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1231732,Yellow Mission,ran,3,3,1,0.00,9/2,5.5,,prominent,"Chased leader, ridden over 1f out, led inside final furlong"
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1247860,Storm Bolt,ran,6,6,2,0.30,28/1,29,,rear,"Slowly into stride, in rear, ridden and stayed on well from over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1242900,Vallejo,ran,1,1,3,1.80,2/5,1.4,,led,"Early pace, led, ridden over 2f out"
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1242891,Idealise,ran,4,4,4,2.55,17/2,9.5,,rear,"Held up towards rear, ridden over 2f out, headway to chase leaders over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1221583,Speed Basilica,ran,2,2,5,7.55,17/2,9.5,,prominent,"Chased leaders, pulled hard, ridden over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952665,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1226746,Divine Concerto,ran,5,5,6,11.55,125/1,126,,mid,"Mid-division, strongly ridden over 2f out, weakened quickly over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248204,Dubaian Knight,ran,9,9,1,0.00,3/1,4,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1223674,Queens Bandit,ran,1,1,2,0.10,3/1,4,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1247209,Ice River,ran,7,7,3,0.30,20/1,21,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1243616,Civilon,ran,4,4,4,2.55,9/1,10,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248206,Pride's King,ran,6,6,5,4.55,5/1,6,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248205,Mac's Pride,ran,10,10,6,4.85,11/1,12,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1245712,Perfect Pairs,ran,11,11,7,6.60,8/1,9,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1241316,Time To Spare,ran,8,8,8,12.60,125/1,126,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1243364,Joseph Banks,ran,5,5,9,13.85,250/1,251,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1241037,What A Go I've Had,ran,3,3,10,16.85,80/1,81,,,
-2026-12-10,Chelmsford City,POLYTRACK,952666,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248207,The Joy Of Sax,ran,2,2,11,17.15,4/1,5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1197507,Exotic Baby,ran,10,10,1,0.00,5/2,3.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1238032,Train In Vain,ran,6,6,2,1.25,2/1,3,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1099236,Show Biz Kid,ran,11,11,3,2.25,40/1,41,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1112836,Super Hit,ran,2,2,4,3.00,7/2,4.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1183314,R P Mcmurphy,ran,4,4,5,6.00,10/1,11,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1176110,American State,ran,3,3,6,6.50,12/1,13,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1025380,Solanna,ran,1,1,7,8.00,18/1,19,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1163297,Now U Have It,ran,7,7,8,11.00,33/1,34,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1208139,La Mariposa,ran,9,9,9,13.25,300/1,301,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1061107,Forca Timao,ran,8,8,10,16.25,11/1,12,,,
-2026-12-10,Chelmsford City,POLYTRACK,952667,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1200142,Hexagonal,ran,5,5,11,24.25,33/1,34,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1212599,All You Can Be,ran,8,8,1,0.00,6/4,2.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1223470,Lean D'aislingean,ran,1,1,2,3.25,7/2,4.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1196295,Nada Two,ran,7,7,3,6.75,9/2,5.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1181674,Annie Sioux,ran,6,6,4,8.75,50/1,51,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1207335,Big Money,ran,3,3,5,9.05,2/1,3,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1245831,Quipster,ran,2,2,6,14.55,300/1,301,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1243217,Crack O'nine,ran,5,5,7,17.55,300/1,301,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1246528,Allthemcs,ran,9,9,8,23.05,50/1,51,,,
-2026-12-10,Chelmsford City,POLYTRACK,952668,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1246530,Micro Flame,ran,4,4,9,35.05,250/1,251,,,
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1192023,Elan D'or,ran,1,1,1,0.00,11/1,12,,rear,"Held up behind leaders, ridden over 2f out, headway to lead over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1181224,Hard Endeavor,ran,3,3,2,0.50,7/2,4.5,,mid,"Held up mid-division, ridden over 2f out, stayed on well from over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1168311,Cosi Bello,ran,6,6,3,5.50,9/4,3.25,,prominent,"Chased leader, ridden over 2f out, kept on one pace from over 1f out"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1174354,Advancing,ran,7,7,4,6.50,13/2,7.5,,led,"Led, ridden and headed over 1f out, weakened final furlong"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1151015,Asuka,ran,2,2,5,7.75,11/4,3.75,,rear,"Held up behind leaders, ridden over 1f out, weakened final furlong"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1046323,Two Tempting,ran,4,4,6,7.80,7/1,8,,rear,"Held up towards rear, ridden 2f out, kept on"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1183426,Tarkhan,ran,5,5,7,12.05,200/1,201,,rear,"Slowly into stride, raced keenly in rear, ridden over 2f out and soon beaten"
-2026-12-10,Chelmsford City,POLYTRACK,952669,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,993907,Fantastic Fox,NONRUNNER,8,,,,10/1,11,,,NonRunner
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1200518,Cixi,ran,1,1,1,0.00,18/1,19,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1081116,Red Hat Eagle,ran,2,2,2,1.00,15/8,2.875,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1111282,Flag Carrier,ran,10,10,3,1.30,12/1,13,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1115578,Madame De Sevigne,ran,11,11,4,1.60,5/1,6,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1163453,Shades Of May,ran,3,3,5,2.85,20/1,21,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1186736,Musical Soldier,ran,7,7,6,3.85,33/1,34,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1178887,Spy Kingdom,ran,6,6,7,4.15,80/1,81,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1104156,Rey De La Batalla,ran,9,9,8,4.45,5/1,6,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1191233,Because We Can,ran,13,13,9,5.70,11/2,6.5,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1067234,Thankuappreciate,ran,8,8,10,6.00,20/1,21,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1068811,H Key Lails,ran,14,14,11,8.25,20/1,21,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1150763,Token Gesture,ran,4,4,12,14.25,40/1,41,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1109719,Didaar,ran,5,5,13,14.55,10/1,11,,,
-2026-12-10,Chelmsford City,POLYTRACK,952670,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1151488,Tofino,ran,12,12,14,28.55,80/1,81,,,
+date,course,surface,race_id,code,time,distance,distance_yards,going,going_code,class,handicap,age,runners,winning_time_sec,horse_id,horse,status,draw,eff_draw,position,btn_lengths,sp,sp_dec,fav,style,comment
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1014656,Ocean Heights,ran,2,2,1,0.00,2/1,3,,,
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1238446,Raider,ran,6,6,2,7.00,4/1,5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,990726,Flamingo Rose,ran,4,4,3,8.25,9/2,5.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1146921,Glitter Code,ran,3,3,4,16.75,13/2,7.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1160524,Nelson Gate,ran,1,1,5,17.25,22/1,23,,,
+2026-12-10,Chelmsford City,POLYTRACK,952662,F,16:30,1m 6f,3080,Standard,ST,5,1,3YO plus,6,188.76,1163209,Golden Garden,ran,5,5,6,30.25,10/3,4.333,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212865,Seathegulls,ran,3,2,1,0.00,5/2,3.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1221466,Black Cuillin,ran,8,7,2,0.50,85/40,3.125,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1229346,Hemustbeanangel,ran,4,3,3,2.00,6/1,7,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1228437,Lilywhite Hart,ran,7,6,4,2.10,10/3,4.333,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1225162,Pride's Queen,ran,11,10,5,5.60,12/1,13,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1236815,Get On That Baby,ran,5,4,6,5.80,14/1,15,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1226083,Sovereign Dawn,ran,9,8,7,7.30,25/1,26,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212853,Dancingonthestars,ran,13,11,8,8.80,22/1,23,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1235772,Adelaides Turn,ran,1,1,9,12.55,28/1,29,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1226573,Lucky Larry,ran,6,5,10,18.05,80/1,81,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1223658,Steamy Wonder,ran,10,9,11,20.30,80/1,81,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1227598,Independent Roze,NONRUNNER,12,,,,50/1,51,,,
+2026-12-10,Chelmsford City,POLYTRACK,952663,F,17:00,6f,1320,Standard,ST,6,1,2YO only,11,73.03999999999999,1212908,Bad Baker,NONRUNNER,2,,,,16/1,17,,,
+2026-12-10,Chelmsford City,POLYTRACK,952664,F,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1222561,Hoosier,ran,3,3,1,0.00,13/2,7.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952664,F,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1224855,Alfey Moon,ran,1,1,2,1.00,4/5,1.8,,,
+2026-12-10,Chelmsford City,POLYTRACK,952664,F,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1227500,Turbo Shandy,ran,4,4,3,1.30,7/2,4.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952664,F,17:30,7f,1540,Standard,ST,6,0,2YO only,4,88.32,1242804,One Nine Seven,ran,2,2,4,6.80,4/1,5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1231732,Yellow Mission,ran,3,3,1,0.00,9/2,5.5,,prominent,"Chased leader, ridden over 1f out, led inside final furlong"
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1247860,Storm Bolt,ran,6,6,2,0.30,28/1,29,,rear,"Slowly into stride, in rear, ridden and stayed on well from over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1242900,Vallejo,ran,1,1,3,1.80,2/5,1.4,,led,"Early pace, led, ridden over 2f out"
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1242891,Idealise,ran,4,4,4,2.55,17/2,9.5,,rear,"Held up towards rear, ridden over 2f out, headway to chase leaders over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1221583,Speed Basilica,ran,2,2,5,7.55,17/2,9.5,,prominent,"Chased leaders, pulled hard, ridden over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952665,F,18:00,7f,1540,Standard,ST,3,0,2YO only,6,86.78999999999999,1226746,Divine Concerto,ran,5,5,6,11.55,125/1,126,,mid,"Mid-division, strongly ridden over 2f out, weakened quickly over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248204,Dubaian Knight,ran,9,9,1,0.00,3/1,4,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1223674,Queens Bandit,ran,1,1,2,0.10,3/1,4,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1247209,Ice River,ran,7,7,3,0.30,20/1,21,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1243616,Civilon,ran,4,4,4,2.55,9/1,10,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248206,Pride's King,ran,6,6,5,4.55,5/1,6,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248205,Mac's Pride,ran,10,10,6,4.85,11/1,12,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1245712,Perfect Pairs,ran,11,11,7,6.60,8/1,9,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1241316,Time To Spare,ran,8,8,8,12.60,125/1,126,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1243364,Joseph Banks,ran,5,5,9,13.85,250/1,251,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1241037,What A Go I've Had,ran,3,3,10,16.85,80/1,81,,,
+2026-12-10,Chelmsford City,POLYTRACK,952666,F,18:30,1m 2f,2200,Standard,ST,4,0,2YO only,11,134.92,1248207,The Joy Of Sax,ran,2,2,11,17.15,4/1,5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1197507,Exotic Baby,ran,10,10,1,0.00,5/2,3.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1238032,Train In Vain,ran,6,6,2,1.25,2/1,3,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1099236,Show Biz Kid,ran,11,11,3,2.25,40/1,41,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1112836,Super Hit,ran,2,2,4,3.00,7/2,4.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1183314,R P Mcmurphy,ran,4,4,5,6.00,10/1,11,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1176110,American State,ran,3,3,6,6.50,12/1,13,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1025380,Solanna,ran,1,1,7,8.00,18/1,19,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1163297,Now U Have It,ran,7,7,8,11.00,33/1,34,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1208139,La Mariposa,ran,9,9,9,13.25,300/1,301,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1061107,Forca Timao,ran,8,8,10,16.25,11/1,12,,,
+2026-12-10,Chelmsford City,POLYTRACK,952667,F,19:00,1m 2f,2200,Standard,ST,5,1,3YO plus,11,129.36,1200142,Hexagonal,ran,5,5,11,24.25,33/1,34,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1212599,All You Can Be,ran,8,8,1,0.00,6/4,2.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1223470,Lean D'aislingean,ran,1,1,2,3.25,7/2,4.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1196295,Nada Two,ran,7,7,3,6.75,9/2,5.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1181674,Annie Sioux,ran,6,6,4,8.75,50/1,51,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1207335,Big Money,ran,3,3,5,9.05,2/1,3,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1245831,Quipster,ran,2,2,6,14.55,300/1,301,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1243217,Crack O'nine,ran,5,5,7,17.55,300/1,301,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1246528,Allthemcs,ran,9,9,8,23.05,50/1,51,,,
+2026-12-10,Chelmsford City,POLYTRACK,952668,F,19:30,7f 162y,1702,Standard,ST,4,0,3YO plus,9,96.41,1246530,Micro Flame,ran,4,4,9,35.05,250/1,251,,,
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1192023,Elan D'or,ran,1,1,1,0.00,11/1,12,,rear,"Held up behind leaders, ridden over 2f out, headway to lead over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1181224,Hard Endeavor,ran,3,3,2,0.50,7/2,4.5,,mid,"Held up mid-division, ridden over 2f out, stayed on well from over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1168311,Cosi Bello,ran,6,6,3,5.50,9/4,3.25,,prominent,"Chased leader, ridden over 2f out, kept on one pace from over 1f out"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1174354,Advancing,ran,7,7,4,6.50,13/2,7.5,,led,"Led, ridden and headed over 1f out, weakened final furlong"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1151015,Asuka,ran,2,2,5,7.75,11/4,3.75,,rear,"Held up behind leaders, ridden over 1f out, weakened final furlong"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1046323,Two Tempting,ran,4,4,6,7.80,7/1,8,,rear,"Held up towards rear, ridden 2f out, kept on"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,1183426,Tarkhan,ran,5,5,7,12.05,200/1,201,,rear,"Slowly into stride, raced keenly in rear, ridden over 2f out and soon beaten"
+2026-12-10,Chelmsford City,POLYTRACK,952669,F,20:00,7f 162y,1702,Standard,ST,2,1,3YO plus,7,94.39,993907,Fantastic Fox,NONRUNNER,8,,,,10/1,11,,,NonRunner
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1200518,Cixi,ran,1,1,1,0.00,18/1,19,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1081116,Red Hat Eagle,ran,2,2,2,1.00,15/8,2.875,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1111282,Flag Carrier,ran,10,10,3,1.30,12/1,13,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1115578,Madame De Sevigne,ran,11,11,4,1.60,5/1,6,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1163453,Shades Of May,ran,3,3,5,2.85,20/1,21,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1186736,Musical Soldier,ran,7,7,6,3.85,33/1,34,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1178887,Spy Kingdom,ran,6,6,7,4.15,80/1,81,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1104156,Rey De La Batalla,ran,9,9,8,4.45,5/1,6,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1191233,Because We Can,ran,13,13,9,5.70,11/2,6.5,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1067234,Thankuappreciate,ran,8,8,10,6.00,20/1,21,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1068811,H Key Lails,ran,14,14,11,8.25,20/1,21,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1150763,Token Gesture,ran,4,4,12,14.25,40/1,41,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1109719,Didaar,ran,5,5,13,14.55,10/1,11,,,
+2026-12-10,Chelmsford City,POLYTRACK,952670,F,20:30,7f 162y,1702,Standard,ST,5,1,3YO plus,14,96.33,1151488,Tofino,ran,12,12,14,28.55,80/1,81,,,
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1210782,Millstatt Abbey,ran,,,1,0.00,4/6,1.667,,prominent,"Tracked leader, led before 2 out, clear last"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1181438,Sheezer Dancer,ran,,,2,12.00,3/1,4,,led,"Led, headed before 2 out, well held by winner last"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1219353,Numero Ventotto,ran,,,3,13.50,15/2,8.5,,prominent,"Chased leaders, closed on front pair 2 out, no chance with winner last"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1177543,Seven Stars,ran,,,4,27.50,4/1,5,,mid,"Mid-division on inside, not fluent 3rd, some headway 4th"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1212310,Crystalate,ran,,,5,27.80,14/1,15,,mid,"In touch, fourth and outpaced when not fluent 4 out, lost fourth and no impression on leaders next"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1219349,Gaelic Heather,ran,,,6,40.80,300/1,301,,rear,"Held up towards rear, went modest seventh 4 out, no impression"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1224182,Island Jetaway,ran,,,7,46.30,125/1,126,,prominent,"Keen and prominent early, in touch behind leaders 2nd, struggling before 4 out"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1215535,Blue's Secret Gem,ran,,,8,55.30,80/1,81,,mid,"Held up in mid-division, not fluent 5th, disputing well held eight 4 out"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1218631,Roxy Rocks,ran,,,9,76.30,300/1,301,,mid,"Mid-division, sixth 4 out, soon weakened"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1219874,Crescendo Lady,ran,,,10,88.30,300/1,301,,mid,"Mid-division, behind from 4th"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1231110,Hey Stella,ran,,,11,89.80,200/1,201,,rear,Always towards rear
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1225942,La Fille Friday,ran,,,12,93.05,300/1,301,,rear,Always in rear
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1163637,Boombox Baby,ran,,,13,101.55,300/1,301,,rear,"Slowly away after giving trouble at start, soon tailed off"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1244920,Sightforsoreeyes,ran,,,14,109.55,250/1,251,,rear,"Jumped right and slowly, always in rear"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1221700,Bonnie Lazarevic,ran,,,15,112.80,500/1,501,,rear,"Jumped right and slowly, soon tailed off"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1213755,Jota's Gold,WITHDRAWN,,,,,125/1,126,,,Withdrawn
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1152145,Lady Kameko,PulledUp,,,,,300/1,301,,prominent,"Not fluent, chased leaders, lost place before 4th"
+2026-12-10,Warwick,TURF,953208,H,11:55,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,16,228.1,1209352,Wait For This,WITHDRAWN,,,,,20/1,21,,,Withdrawn
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1171989,Jem's Lilly,ran,,,1,0.00,6/4,2.5,,prominent,"Chased leader, led before 2 out, edged right flat"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1204100,Burds Of A Feather,ran,,,2,1.25,1/1,2,,led,"Led, ridden and headed before 2 out, held by winner after"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1245820,Fiercestone,ran,,,3,29.25,9/1,10,,prominent,"Chased leaders, fourth after 4 out, no chance with front pair"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1221702,Iconic Elsa,ran,,,4,30.00,66/1,67,,mid,"Mid-division, headway before 4 out, went third before 3 out"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1213756,Martini Majesty,ran,,,5,32.25,50/1,51,,mid,"Mid-division, some headway before 2 out, never involved"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1212311,Golden Sanjida,ran,,,6,36.50,33/1,34,,mid,"Mid-division, some headway on outside 4th, well held before 3 out"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1213760,Sparkling Water,ran,,,7,39.25,125/1,126,,rear,"Held up, some headway 4th, fifth but no chance with front pair 3 out"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1216800,Donwell Abbey,ran,,,8,39.75,200/1,201,,rear,"Held up in rear, mistake 4th, no impression"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1245145,Made For Mary,ran,,,9,42.75,40/1,41,,rear,"Jumped left, always towards rear"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1188519,Pepper Fizz,ran,,,10,43.75,200/1,201,,rear,Always towards rear
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1222897,Pixie Dust,ran,,,11,45.25,250/1,251,,rear,Always towards rear
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1227260,Queens Glance,ran,,,12,47.25,250/1,251,,mid,"Held up in mid-division, no chance from 4th"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1219356,Rose Of Knocknamoe,ran,,,13,48.75,250/1,251,,mid,"Took keen hold, in touch on outside after 2nd, lost place 4 out"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1217158,She's A Driver,ran,,,14,73.75,300/1,301,,mid,Never better than mid-division
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1143627,Handfulofpromises,ran,,,15,76.75,300/1,301,,rear,Always towards rear
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1225150,Lady Coco,PulledUp,,,,,13/2,7.5,,prominent,"Chased leaders, jumped left 1st, lost action and pulled up after 4 out"
+2026-12-10,Warwick,TURF,952671,H,12:25,2m,3520,Good to Soft (Good in places),GS,4,0,3YO plus,17,234.1,1167254,Soizick,PulledUp,,,,,300/1,301,,prominent,"Chased leaders, lost place before 5th, soon in rear"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1243843,Little Patience,ran,,,1,0.00,5/6,1.833,,prominent,"Chased leaders, went second after 4 out, not fluent 3 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1218878,Baron Du Brizais,ran,,,2,0.75,9/4,3.25,,led,"Led, pressed before 2 out, ridden and headed last"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1245947,Musical Chairs,ran,,,3,22.75,5/1,6,,rear,"Took keen hold, held up in rear, headway on inside after 3rd"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1240612,Orchard County,ran,,,4,26.75,40/1,41,,prominent,"Prominent on outside, lost second after 4 out, dropped into well held sixth 2 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1221287,Longlands,ran,,,5,27.05,11/1,12,,prominent,"Chased leaders, lost place 5th, not fluent 6th"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1219722,Jack The Master,ran,,,6,29.30,20/1,21,,rear,"In rear, pushed along before 7th, ninth when mistake 2 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1245036,Talktotherocks,ran,,,7,29.60,200/1,201,,mid,"Mid-division, headway before 7th, well held by leaders after 3 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1245229,The Bardman,ran,,,8,35.60,300/1,301,,rear,"Towards rear, not fluent 5th, some headway before 2 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1217219,Navy Boy,ran,,,9,43.60,14/1,15,,prominent,"Chased leaders, not always fluent, weakened before 3 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1102012,Gone Away Madam,ran,,,10,44.10,250/1,251,,prominent,"Prominent early, chased leaders, not fluent 3 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1213690,Soldier In Defence,ran,,,11,46.35,300/1,301,,mid,"Mid-division, some headway before 7th, well beaten 3 out"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1182107,Clemcos Revenge,PulledUp,,,,,300/1,301,,rear,"Always towards rear, tailed off 3 out, pulled up after"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1244666,Itsyourcall,PulledUp,,,,,150/1,151,,mid,"Never better than mid-division, well beaten 3 out, soon pulled up"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1243842,Georgie Simmons,PulledUp,,,,,300/1,301,,rear,"Held up in rear, struggling 4 out, tailed off next"
+2026-12-10,Warwick,TURF,952672,H,12:55,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,0,4YO plus,15,315.4,1215635,Barascaria Ten,PulledUp,,,,,250/1,251,,mid,"Held up in mid-division, not fluent 4 out, well beaten after next"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1198326,Modus Operendi,ran,,,1,0.00,9/2,5.5,,prominent,"Chased leader, led 7th, pressed last"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1158622,Soldier's Leap,ran,,,2,1.25,4/1,5,,mid,"Mid-division, headway before 6th, went second 8th"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1205566,Minella Marathon,ran,,,3,6.00,9/2,5.5,,rear,"Held up towards rear, mistake 4th, headway 6th"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1120965,Across Earth,ran,,,4,6.75,12/1,13,,rear,"Held up towards rear, headway 7th, not fluent next"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1209341,Ionian,ran,,,5,26.75,9/2,5.5,,rear,"Held up in rear, backed off 5th and awkward, slow 7th"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1190155,Word For Word,ran,,,6,33.75,33/1,34,,led,"Not fluent, led until 7th, mistake and weakened 4 out"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1166049,Legal Weapon,PulledUp,,,,,17/2,9.5,,prominent,"Chased leaders, pushed along after 5th, lost place on outside before next"
+2026-12-10,Warwick,TURF,952673,C,13:25,2m 54y,3574,Good to Soft (Good in places),GS,4,1,4YO plus,8,247.6,1215880,Tap Tap Shamie,PulledUp,,,,,4/1,5,,prominent,"Chased leaders, outpaced after 3 out, soon weakened"
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1142216,Dream Shadow,ran,,,1,0.00,11/4,3.75,,prominent,"Pressed leader, led before 2 out, soon clear"
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1140135,Lau And Shaz,ran,,,2,10.00,12/1,13,,rear,"In rear, headway 12th, not fluent and outpaced in third by front pair 4 out"
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1144904,Miss Wood,ran,,,3,13.75,11/4,3.75,,prominent,"Chased leaders, not fluent and lost place 11th, not fluent and no impression 4 out"
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1122808,Sunset Marquesa,ran,,,4,17.75,9/2,5.5,,led,"Led, not fluent 4th, edged right before 6th"
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1161955,Getawhisky,NONRUNNER,,,,,4/1,5,,,NonRunner
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1142219,Mighty Fleur,NONRUNNER,,,,,11/2,6.5,,,NonRunner
+2026-12-10,Warwick,TURF,952674,C,13:55,2m 4f,4400,Good to Soft (Good in places),GS,1,0,4YO plus,5,312.1,1208718,Onefournine,PulledUp,,,,,9/4,3.25,,prominent,"Not fluent, chased leaders, lost place 2nd"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1207636,Blue Run,ran,,,1,0.00,9/2,5.5,,prominent,"Chased leaders, not fluent 6th, went second after 3 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1173006,Karma Police,ran,,,2,9.50,15/2,8.5,,rear,"Held up in rear, headway before 4 out, went third 2 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1173262,Sir Hobnob,ran,,,3,10.50,17/2,9.5,,led,"Led or prominent, headed before 2 out, soon outpaced by winner"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1162771,Sign Again,ran,,,4,14.25,33/1,34,,prominent,"Took keen hold, soon prominent on outside, led 6th"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1180768,Leo Wood,ran,,,5,15.50,7/2,4.5,,mid,"Mid-division, in touch after 5th, went fifth 2 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1017437,Firestream,ran,,,6,18.50,5/1,6,,rear,"In rear on outside, pushed along briefly after 3rd, not fluent 5th"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1185213,At Mangan Bridge,ran,,,7,21.00,8/1,9,,prominent,"Not always fluent, prominent until 3rd, struggling after 3 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1171062,Lovely Gino,ran,,,8,23.50,5/1,6,,mid,"Mid-division, towards rear before 3 out, went seventh 2 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1134885,Hot Goddess,ran,,,9,25.00,20/1,21,,rear,"Held up in rear, headway 4 out, weakened before 2 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1057518,Mostly Sunny,ran,,,10,29.00,16/1,17,,rear,"Held up, not fluent 2nd, headway 4 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1101079,Fresh Speculation,ran,,,11,57.00,33/1,34,,prominent,"Prominent early, chased leaders, lost place before 7th"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1094776,Zillow,NONRUNNER,,,,,20/1,21,,,NonRunner
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1064780,Golden Maverick,PulledUp,,,,,40/1,41,,led,"Led or prominent until after 6th, soon lost place, pulled up before 2 out"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,1190608,Theabsolutegov'nor,UnseatedRider,,,,,200/1,201,,rear,"Towards rear, not fluent 4th, last and detached when mistake and unseated rider 7th"
+2026-12-10,Warwick,TURF,952675,H,14:25,2m 5f 5y,4625,Good to Soft (Good in places),GS,4,1,3YO plus,14,313.6,410706,Super Saint,PulledUp,,,,,33/1,34,,mid,"Never better than mid-division, well beaten 3 out, pulled up before 2 out"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1207740,Chemoulin,ran,,,1,0.00,7/1,8,,mid,"Rear of mid-division on inside, closed before 9th, outpaced normal 3 out"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1209342,Vanderflier,ran,,,2,0.50,14/1,15,,led,"Led, clear 6th until before 12th, pressed before last"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1109089,Saint Bath,ran,,,3,3.25,10/1,11,,rear,"Held up in rear, headway 9th, went second 14th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1044698,Thruthelookinglass,ran,,,4,3.45,11/1,12,,prominent,"Chased leaders, went second before 7th until not fluent 9th, went second again 12th until 14th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1101863,The Grey Man,ran,,,5,20.45,20/1,21,,prominent,"Prominent 1st, chased leaders, weakened before 15th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1168435,The Magus,ran,,,6,27.95,20/1,21,,mid,"Held up in mid-division, behind before 9th, mistake 13th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1098914,Yes And Yes,ran,,,7,38.95,16/1,17,,rear,"Mistake 3rd, always behind"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1012306,Nine Nine Nine,ran,,,8,43.70,66/1,67,,rear,"Took keen hold, towards rear, headway 9th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1058395,John W Creasy,PulledUp,,,,,66/1,67,,mid,"Held up in mid-division, headway before 12th, mistake and weakened next"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1101861,Gustoso,PulledUp,,,,,5/1,6,,prominent,"Not fluent, chased leader until 7th, weakened before 14th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1169606,Le Soleil Reve,PulledUp,,,,,10/1,11,,mid,"Held up in mid-division headway 5th, went second before 9th until 12th, weakened 15th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1191043,Onehundredneighty,PulledUp,,,,,7/2,4.5,,prominent,"Mistakes, prominent 1st, in touch"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1168426,Girls Best Friend,PulledUp,,,,,7/2,4.5,,rear,"Towards rear, well behind 9th, pulled up before 12th"
+2026-12-10,Warwick,TURF,952676,C,14:55,3m,5280,Good to Soft (Good in places),GS,4,1,4YO plus,14,388.1,1102024,Jongleur D'etoiles,PulledUp,,,,,18/1,19,,mid,"In touch in mid-division, not fluent 4th, mistake and lost place 7th"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1245963,Highstool Jury,ran,,,1,0.00,13/2,7.5,,mid,"Held up in touch, challenged 2f out, carried left and led 1f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1216493,Iceman Harry,ran,,,2,0.05,10/3,4.333,,prominent,"Prominent, led 2f out, soon edged left"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1246507,Dewk,ran,,,3,3.05,8/1,9,,mid,"Held up in touch, challenged over 2f out, soon ran green"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248216,Milford Road,ran,,,4,14.05,6/1,7,,rear,"In rear, headway from 7f out, outpaced 3f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248211,Drumlee Jet,ran,,,5,15.30,11/2,6.5,,led,"Led, headed 2f out, weakened inside final furlong"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1245970,Whispering Waves,ran,,,6,19.80,33/1,34,,mid,"Held up in mid-division, outpaced over 5f out, kept on from over 1f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248214,Hillsyde Hope,ran,,,7,21.30,11/2,6.5,,prominent,"Prominent, outpaced over 2f out, weakened over 1f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1244334,Magimax,ran,,,8,22.55,4/1,5,,mid,"Held up in touch, outpaced over 2f out, weakened over 1f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1246355,Tir Chonaill Chief,ran,,,9,27.05,16/1,17,,mid,"Held up in mid-division, headway 5f out, outpaced over 3f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1243848,Givemeyourword,ran,,,10,29.80,50/1,51,,prominent,"Prominent, weakened over 4f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1241527,It's Luna Sea,ran,,,11,55.80,150/1,151,,mid,"In touch on inside, weakened over 4f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248212,Frontara,ran,,,12,59.55,300/1,301,,rear,"Always towards rear, struggling 5f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248217,Mr Toffee,ran,,,13,61.55,80/1,81,,rear,"Towards rear, outpaced 5f out, well beaten final 3f"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248218,Yorgunnabestella,ran,,,14,72.55,50/1,51,,rear,"In rear, some headway 6f out, lost place 4f out"
+2026-12-10,Warwick,TURF,952677,B,15:25,2m,3520,Good to Soft (Good in places),GS,5,0,4YO to 5YO,15,232.1,1248213,G'day Yeats,ran,,,15,98.55,200/1,201,,mid,"Held up in mid-division, well beaten over 5f out"
+2026-12-10,Taunton,TURF,952650,H,12:35,2m 104y,3624,Good to Firm (Good in places),GF,4,0,3YO only,4,257.49,1245809,Hera D'inor,ran,,,1,0.00,2/5,1.4,,,
+2026-12-10,Taunton,TURF,952650,H,12:35,2m 104y,3624,Good to Firm (Good in places),GF,4,0,3YO only,4,257.49,1243603,Poppy's Mist,ran,,,2,23.00,80/1,81,,prominent,"Took keen hold, chased leading pair, not fluent 1st"
+2026-12-10,Taunton,TURF,952650,H,12:35,2m 104y,3624,Good to Firm (Good in places),GF,4,0,3YO only,4,257.49,1248193,Mighty Mouse,UnseatedRider,,,,,4/1,5,,,
+2026-12-10,Taunton,TURF,952650,H,12:35,2m 104y,3624,Good to Firm (Good in places),GF,4,0,3YO only,4,257.49,1246927,Catch Your Dreams,Fell,,,,,11/2,6.5,,,
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1203155,Great Dance,ran,,,1,0.00,1/7,1.143,,led,"Made all, soon went clear with one other rival, asserted before 2 out"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1210926,Mighty Mass,ran,,,2,8.00,9/2,5.5,,prominent,"Soon raced in second, soon went clear with winner, chased winner from 3 out"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1156260,Orchard,ran,,,3,38.00,12/1,13,,rear,"Raced keenly early, held up in rear, hit 6th"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1242212,Finisk Wings,ran,,,4,56.00,125/1,126,,rear,"Towards rear, outpaced after 3 out, tailed off when took remote fourth 2 out"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1213762,West Hill Rosie,ran,,,5,63.50,100/1,101,,rear,"Always in rear, tailed off after 3 out"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1215399,Thunderous Sea,ran,,,6,63.80,80/1,81,,mid,"In touch with leaders, outpaced 4 out, tailed off after 2 out"
+2026-12-10,Taunton,TURF,952651,H,13:05,2m 104y,3624,Good to Firm (Good in places),GF,4,0,4YO plus,7,242.44,1246677,Gaelic Storm,PulledUp,,,,,50/1,51,,rear,"Held up in rear, outpaced after 3 out, weakened quickly"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1206782,Crest of Arms,ran,,,1,0.00,5/6,1.833,,rear,"Held up in rear, headway to rear of midfield after 3rd, travelled strongly and led 2 out"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1213502,Thepassingcyclone,ran,,,2,2.00,10/1,11,,rear,"Towards rear, headway to close on leaders 3 out, soon led"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1149809,Louie The Legend,ran,,,3,2.50,11/2,6.5,,rear,"Towards rear, headway 3 out, took third before 2 out"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1066468,Future Times,ran,,,4,9.00,22/1,23,,rear,"Held up towards rear, ridden to make some headway after 2 out, stayed on after last"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1109188,Happy Chandler,ran,,,5,9.30,14/1,15,,led,"Led, ridden when headed before 2 out, outpaced before last"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1058201,Freddie Fleetfoot,ran,,,6,10.55,40/1,41,,prominent,"Soon raced in second, mistake 4 out, chased leaders 2 out"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1209870,Jerseygeordie,ran,,,7,14.30,9/1,10,,prominent,"Prominent, soon raced in third, outpaced after 3 out"
+2026-12-10,Taunton,TURF,952652,H,13:35,2m 104y,3624,Good to Firm (Good in places),GF,5,1,3YO plus,8,246.49,1136133,Devon Dude,PulledUp,,,,,11/2,6.5,,rear,"Towards rear, outpaced and dropped to rear after halfway, struggling and lost ground after 3 out"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1095741,Ellerton,ran,,,1,0.00,10/3,4.333,,prominent,"Prominent, led approaching 2 out, steadily asserted before last"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1142208,Fidendum,ran,,,2,6.50,4/1,5,,led,"Taken down early, led, headed approaching 2 out"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1122941,Lightning Flash,ran,,,3,10.50,9/4,3.25,,prominent,"Prominent, soon raced in second, outpaced and lost position after 3 out"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1203442,Dakota Star,ran,,,4,13.75,7/2,4.5,,rear,"Towards rear, pushed along 3 out, outpaced before 2 out"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1200119,Arms Park,ran,,,5,13.85,16/1,17,,rear,"Towards rear, pushed along after 4 out, chased leaders 2 out"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1175944,Martin's Denuo,ran,,,6,14.35,66/1,67,,rear,"Held up in rear, outpaced from 2 out, ridden after last"
+2026-12-10,Taunton,TURF,952653,H,14:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,3,1,3YO plus,7,283.40999999999997,1186580,Bandjo,ran,,,7,14.65,17/2,9.5,,prominent,"Prominent, outpaced after 2 out, not fluent last"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1103851,Jefe Triunfo,ran,,,1,0.00,9/1,10,,rear,"Towards rear, headway to close on leaders 7th, tracked leaders before 2 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1221575,Black Dakota,ran,,,2,0.30,3/1,4,,rear,"Towards rear, headway 7th, not fluent 4 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1184967,Anothermanicmonday,ran,,,3,8.30,4/1,5,,mid,"Awkward start, soon in touch with leaders, tracked leader 6th"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1205086,Dalcassian Girl,ran,,,4,32.30,9/2,5.5,,rear,"Towards rear, ridden after 7th, not fluent and raced wide 3 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1163772,Diamond Days,ran,,,5,32.80,4/1,5,,mid,"Midfield, hit 7th, outpaced on bend before 2 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1213425,Makinbecon,ran,,,6,33.10,7/1,8,,mid,"Rear of midfield, some headway 3 out, outpaced before 2 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,920888,Poet's Reflection,ran,,,7,90.10,250/1,251,,prominent,"Prominent, lost ground before 4 out, not fluent 4 out"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,934339,Jack's A Legend,PulledUp,,,,,20/1,21,,prominent,"Prominent, led before 2nd, soon headed"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,947210,Talap,PulledUp,,,,,80/1,81,,led,"Led, headed before 2nd, led again 2nd"
+2026-12-10,Taunton,TURF,952654,H,14:35,2m 7f 198y,5258,Good to Firm (Good in places),GF,5,1,3YO plus,10,362.48,1094622,Katana,PulledUp,,,,,20/1,21,,rear,"Held up in rear, outpaced from 4 out, tailing off when pulled up before 3 out"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1119340,Barafundle Bay,ran,,,1,0.00,7/4,2.75,,led,"Disputed lead early, led 1st, soon went five lengths clear"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1169590,Freddiemissmolli,ran,,,2,5.00,6/1,7,,mid,"Midfield, closed on leaders 4th, closed on leader 3 out"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1209357,Ashpriors,ran,,,3,6.25,14/1,15,,mid,"Midfield, pushed along 3 out, chased leaders 2 out"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1189200,Yanka Blue,ran,,,4,9.00,7/2,4.5,,rear,"Towards rear, headway 3 out, chased leaders 2 out"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1144440,Reel Orange,ran,,,5,9.20,6/1,7,,prominent,"Prominent, soon took second, not fluent 5th"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1176309,Rhythm Of Life,ran,,,6,18.70,11/1,12,,rear,"Held up in rear, detached after 6th, some headway 3 out"
+2026-12-10,Taunton,TURF,952655,H,15:05,2m 3f 1y,4181,Good to Firm (Good in places),GF,5,1,3YO plus,7,287.23,1066210,Leave Her To Me,ran,,,7,24.70,17/2,9.5,,led,"Taken down early, disputed lead early, soon settled to race in second"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1141909,Imperial Trooper,ran,,,1,0.00,7/2,4.5,,prominent,"Chased leaders, untidy 4th, led before 2 out"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1127493,Jolyjump,ran,,,2,2.25,28/1,29,,rear,"In rear, good headway 3 out, ridden and went second before last"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1058422,Jeepydoff Meel,ran,,,3,7.25,20/1,21,,mid,"Midfield, ridden and headway 3 out, went fourth before last"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1144133,Snapaudaciaheros,ran,,,4,10.50,9/1,10,,prominent,"Prominent, ridden 3 out, went second 2 out"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1055740,National Question,ran,,,5,16.50,12/1,13,,mid,"Midfield, headway 3 out, ridden 2 out"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1164375,Travis Wheatley,ran,,,6,18.75,2/1,3,,led,"Took keen hold, led, untidy 3rd"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1177891,Born Like Me,ran,,,7,19.50,11/2,6.5,,prominent,"Chased leader, ridden and lost position before 3 out, no further impression 2 out"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1217042,Betteryouthanme,ran,,,8,20.25,20/1,21,,rear,"Towards rear, headway and untidy 3 out and 2 out, ridden and soon beaten when mistake last"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1176115,Jedhi Knight,ran,,,9,61.25,28/1,29,,rear,"Towards rear, not fluent 5th, ridden and lost touch before 3 out"
+2026-12-10,Newcastle,TURF,952656,H,12:45,2m 190y,3710,Good (Good to Soft in places ),GD,5,1,3YO plus,10,251.38,1151557,Donegal,PulledUp,,,,,8/1,9,,prominent,"Prominent, went second 6th, challenged and mistake and pecked 3 out"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1245578,Twentysixsoldiers,ran,,,1,0.00,3/1,4,,led,"Made all, clear with one other 4th, went further clear 2 out"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1176778,Kaldoun Des Rocs,ran,,,2,11.00,9/4,3.25,,prominent,"Chased leader, went clear with winner 4th, pushed along and outpaced when untidy 3 out"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,989744,Vino Victrix,ran,,,3,16.50,16/1,17,,rear,"Towards rear, ridden and plenty to do 3 out, stayed on before last"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1166990,Avide,ran,,,4,20.75,11/1,12,,prominent,"Prominent, not fluent 3rd, went modest third after 6th"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1174175,Chisum,ran,,,5,38.75,6/5,2.2,,prominent,"Chased leaders, untidy 4th, lost position after 6th"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1180920,Red Savannah,ran,,,6,42.00,200/1,201,,mid,"Raced freely, midfield, hung left and awkward 1st"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1244431,Beluga Lagoon,ran,,,7,44.75,66/1,67,,prominent,"Chased leaders, lost position and soon beaten after 6th"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1244566,Forbidden Cargo,ran,,,8,52.25,300/1,301,,mid,"Midfield, ridden 6th, soon beaten and no further impression"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1227503,Who's The Goat,ran,,,9,81.25,250/1,251,,rear,"In rear, ridden 4 out, never involved"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1203011,Icy Glen,ran,,,10,83.50,150/1,151,,mid,"Midfield, ridden and weakened over 3 out"
+2026-12-10,Newcastle,TURF,952657,H,13:15,2m 190y,3710,Good (Good to Soft in places ),GD,4,0,4YO plus,11,249.07,1204825,Pedro The Poet,PulledUp,,,,,66/1,67,,mid,"Rear of midfield, not fluent 5th, lost touch after 6th"
+2026-12-10,Newcastle,TURF,952658,C,13:45,3m,5280,Good (Good to Soft in places ),GD,3,0,4YO plus,4,374.18,1177546,Carlenrig,ran,,,1,0.00,4/7,1.571,,led,"Made all, unchallenged, comfortably"
+2026-12-10,Newcastle,TURF,952658,C,13:45,3m,5280,Good (Good to Soft in places ),GD,3,0,4YO plus,4,374.18,1164052,Joltin N Jiving,ran,,,2,42.00,12/1,13,,prominent,"Chased leader, outpaced 10th, ridden when jumped right 4 out"
+2026-12-10,Newcastle,TURF,952658,C,13:45,3m,5280,Good (Good to Soft in places ),GD,3,0,4YO plus,4,374.18,1126543,Lawrenny,PulledUp,,,,,5/1,6,,rear,"In rear, not fluent 11th, hampered 12th"
+2026-12-10,Newcastle,TURF,952658,C,13:45,3m,5280,Good (Good to Soft in places ),GD,3,0,4YO plus,4,374.18,1209949,Green Angel,Fell,,,,,7/2,4.5,,,"Mistakes throughout, raced in third, not fluent 9th"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,984466,Evaluation,ran,,,1,0.00,1/1,2,,prominent,"Chased leader, going well and pressed leader 2 out, led before last"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1193060,Largy Meadow,ran,,,2,7.50,16/1,17,,rear,"In rear, good headway 3 out, pushed along when untidy 2 out"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1139151,Glen Road,ran,,,3,8.50,20/1,21,,led,"Led, untidy 3rd, not fluent 5th"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1123775,Just Call Me Lucy,ran,,,4,10.25,12/1,13,,rear,"Towards rear, headway and chased leaders 3 out, ridden and lost position last"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1172279,Double Digits,ran,,,5,10.75,9/2,5.5,,prominent,"Prominent, every chance 3 out, ridden and outpaced 2 out"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1142272,El Gavilan,ran,,,6,19.25,7/1,8,,rear,"Towards rear, not fluent 5th, ridden and lost position 2 out"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1204565,Flaming Norman,ran,,,7,31.25,18/1,19,,mid,"Midfield, untidy 8th, ridden and no further impression before 2 out"
+2026-12-10,Newcastle,TURF,952659,H,14:15,2m 4f 62y,4462,Good (Good to Soft in places ),GD,4,1,3YO plus,8,314.08,1104015,Vanilla Dancer,ran,,,8,33.00,7/1,8,,mid,"Midfield, mistake 8th, ridden and dropped to last 3 out"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1138213,Irish Champ,ran,,,1,0.00,3/1,4,,mid,"Jumped well, rear of midfield, headway 9th"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1083133,Looking Splendid,ran,,,2,3.25,7/2,4.5,,prominent,"Prominent, went clear with front pair after 6th, went second before 11th"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1099642,Diamond Dealer,ran,,,3,17.25,11/4,3.75,,led,"Led, went clear with two others after 6th, awkward 12th"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1087847,Hombre De Guerra,ran,,,4,26.75,10/1,11,,mid,"Rear of midfield, ridden and went fourth 3 out, no further impression 2 out"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,949840,Geryville,ran,,,5,27.05,33/1,34,,mid,"Midfield, untidy 2nd, ridden and headway 3 out"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1166349,Always A Reason,ran,,,6,34.55,7/1,8,,rear,"Towards rear, ridden and headway 3 out, no further impression before last"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1120001,Tommys Law,ran,,,7,40.05,33/1,34,,rear,"Towards rear, struggling 10th, rallied and some headway 2 out"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1132365,Tanking Along,ran,,,8,41.05,8/1,9,,prominent,"Chased leader, went clear with two others after 6th, ridden and lost position after 11th"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1006776,Twoshotsoftequila,ran,,,9,41.15,66/1,67,,rear,"In rear, ridden 3 out, always behind"
+2026-12-10,Newcastle,TURF,952660,C,14:45,2m 4f 19y,4419,Good (Good to Soft in places ),GD,4,1,4YO plus,10,311.01,1095543,Move With The Beat,PulledUp,,,,,20/1,21,,prominent,"Chased leaders, mistake and lost position 10th, no further impression and tailed off when pulled up before 2 out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1246947,York Hall,ran,,,1,0.00,7/2,4.5,,mid,"Midfield, headway over 3f out, pushed along and pressed leader over 2f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1246946,Sometouch,ran,,,2,4.00,5/1,6,,mid,"Midfield, headway to lead well over 3f out, ridden when pressed 2f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1242815,Maliko Des Pins,ran,,,3,6.50,3/1,4,,rear,"Towards rear, headway 3f out, ridden over 2f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1247019,Timberwacker,ran,,,4,7.00,3/1,4,,rear,"Towards rear, ridden and headway over 3f out, went third 2f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1245227,I'll Start Monday,ran,,,5,8.50,4/1,5,,prominent,"Prominent, outpaced and lost position well over 3f out, ridden and rallied 2f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1201988,Milano Lady,ran,,,6,21.50,40/1,41,,led,"Led, ridden and headed well over 3f out, soon beaten"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1248199,Cashmere Baby,ran,,,7,24.00,14/1,15,,prominent,"Prominent, ridden and no further impression over 2 out, weakened quickly over 1f out"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1248200,Delta Lion,ran,,,8,33.50,200/1,201,,rear,"In rear, ridden and struggling well over 3f out, tailed off"
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1184688,Fleet Street Flyer,NONRUNNER,,,,,20/1,21,,,NonRunner
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1248201,Le Sebliarno,NONRUNNER,,,,,12/1,13,,,NonRunner
+2026-12-10,Newcastle,TURF,952661,B,15:15,2m 190y,3710,Good (Good to Soft in places ),GD,5,0,4YO to 5YO,8,257.23,1247017,Master Jo,WITHDRAWN,,,,,10/1,11,,,Withdrawn
