@@ -1,11 +1,14 @@
-# Keep the flat results archive (archive/<year>/<date>.csv) up to date for
-# the course insights on race pages (scripts/course-stats.js).
+# Keep the results archive (archive/<year>/<date>.csv), flat and jumps, up to
+# date for the course insights on race pages (scripts/course-stats.js).
 #
 # Daily at 07:37 Irish time, before the race-day run: archives the last four
 # days (scripts/results-archive.js recent). Days already archived are
 # skipped, so the extra days only catch up after a missed or failed run.
 #
 # Run it by hand with a date range to backfill, e.g. 2024-12-01 2025-11-30.
+# A range runs with --add-missing, so it fills gaps in days already archived
+# (e.g. the jumps races in days first archived flat-only) without re-fetching
+# what is already there.
 
 name: Results archive
 
@@ -42,8 +45,14 @@ jobs:
         env:
           RANGE: ${{ inputs.range }}
         run: |
-          # RANGE is split into dates on purpose (unquoted).
-          node scripts/results-archive.js ${RANGE:-recent}
+          # RANGE is split into dates on purpose (unquoted). A hand-run range
+          # backfills additively (--add-missing); the daily run archives only
+          # whole new days.
+          if [ -n "$RANGE" ]; then
+            node scripts/results-archive.js $RANGE --add-missing
+          else
+            node scripts/results-archive.js recent
+          fi
       - name: Commit and push
         run: |
           bash scripts/ci-commit.sh "Results archive: ${{ inputs.range || 'last four days' }}"

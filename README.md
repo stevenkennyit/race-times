@@ -145,9 +145,11 @@ node scripts/results-archive.js 2024-12-01 2026-11-30 --add-missing  # fetch onl
 ```
 
 Files written before the archive gained jumps (no `code` column) are
-flat-only. `--add-missing` can't extend them (it would misalign columns), so
-it skips them with a note; rebuild one with `--force` to pull in its jumps
-races. New days get flat and jumps together.
+flat-only. `--add-missing` upgrades such a file in place (its rows are all
+flat, so they take code `F`) and then appends only the races it is missing —
+so it backfills the jumps races into days already archived without
+re-fetching the flat ones. The "Results archive" workflow passes
+`--add-missing` whenever it is run by hand with a date range.
 
 ## Publishing (GitHub Pages)
 

@@ -133,6 +133,16 @@ async function pool(items, n, fn) {
   return out;
 }
 
+// Insert a value as the n-th field of a CSV line (0-based), splicing at the
+// n-th comma so quoted fields further along (e.g. the comment) aren't touched.
+// Only safe when fields 0..n-1 hold no commas — here date, course, surface,
+// race_id do not.
+function insertField(line, n, value) {
+  let i = 0, c = 0;
+  for (; i < line.length && c < n; i++) if (line[i] === ',') c++;
+  return line.slice(0, i) + value + ',' + line.slice(i);
+}
+
 const fileFor = (date) => path.join(ROOT, date.slice(0, 4), date + '.csv');
 const ukToday = () => new Date().toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
 const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toISOString().slice(0, 10);
@@ -140,14 +150,17 @@ const addDays = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 864e5).toI
 async function archiveDay(date, conc) {
   const file = fileFor(date);
   // --add-missing: for days already archived, fetch only the races the file
-  // doesn't have yet and append them (e.g. after widening the course filter).
+  // doesn't have yet and append them (e.g. to backfill jumps into days that
+  // were archived flat-only).
   const adding = fs.existsSync(file) && flag('add-missing') && !flag('force');
   if (fs.existsSync(file) && !flag('force') && !adding) return 'skip';
-  // --add-missing appends rows in the current column order, so it can only
-  // extend a file already written in that schema. An older flat-only file
-  // (no `code` column) must be rebuilt with --force instead.
+  // A file written before the archive gained jumps has no `code` column.
+  // Upgrade it in place first — its rows are all flat, so they take code F —
+  // so appended jumps rows line up with the header.
   if (adding && fs.readFileSync(file, 'utf8').split('\n', 1)[0] !== COLS.join(',')) {
-    return 'skip (old schema; re-run with --force to rebuild with jumps)';
+    const lines = fs.readFileSync(file, 'utf8').split('\n');
+    const up = [COLS.join(','), ...lines.slice(1).map((l) => (l ? insertField(l, 4, 'F') : l))];
+    fs.writeFileSync(file, up.join('\n'));
   }
   const have = adding ? new Set(fs.readFileSync(file, 'utf8').split('\n').slice(1).map((l) => l.split(',')[3]).filter(Boolean)) : new Set();
   const idx = await page(`/racing/results/${date}`);
