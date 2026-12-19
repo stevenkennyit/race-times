@@ -34,8 +34,8 @@
           "raceClass": "5",
           "handicap": false,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 13.30s"
         },
         {
           "id": 954218,
@@ -45,8 +45,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 5,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 13.32s"
         },
         {
           "id": 954219,
@@ -56,8 +56,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 7,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 43.59s"
         },
         {
           "id": 954220,
@@ -67,8 +67,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 28.27s"
         },
         {
           "id": 954221,
@@ -78,8 +78,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 12,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 12.98s"
         },
         {
           "id": 954222,
@@ -89,8 +89,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 13.02s"
         },
         {
           "id": 954602,
@@ -100,8 +100,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "59.90s"
         }
       ]
     },
@@ -160,8 +160,8 @@
           "raceClass": "2",
           "handicap": true,
           "declared": 8,
-          "stage": "RESULT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 0.66s"
         },
         {
           "id": 954242,
@@ -171,8 +171,8 @@
           "raceClass": "4",
           "handicap": true,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 26.92s"
         },
         {
           "id": 954243,
@@ -182,8 +182,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 59.05s"
         },
         {
           "id": 954244,
@@ -193,8 +193,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 26.75s"
         },
         {
           "id": 954603,
@@ -204,8 +204,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 10,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 27.68s"
         }
       ]
     },
@@ -815,14 +815,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T08:58:40.348Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:35.868Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -846,14 +846,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T08:59:32.113Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:37.516Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -881,14 +881,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T15:49:49.931Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:39.034Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 1
     },
@@ -917,14 +917,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:00:10.224Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:40.563Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -955,14 +955,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:00:56.670Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:42.143Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -992,14 +992,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:01:09.585Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:43.729Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1225,14 +1225,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:11:56.318Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:45.290Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1661,14 +1661,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:03:15.146Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:47.058Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1695,14 +1695,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:04:19.133Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:48.689Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1734,14 +1734,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:04:39.123Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:50.288Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -1770,14 +1770,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:04:25.618Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:51.785Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -2174,14 +2174,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:01:36.657Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:53.320Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -2210,14 +2210,14 @@
       ],
       "fieldRecorded": true,
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-19T09:06:06.799Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-19T19:41:54.808Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
