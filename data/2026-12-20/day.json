@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-20",
+  "meetings": {
+    "Lingfield": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 954935,
+          "time": "11:33",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap (Div 1)",
+          "distance": "6f 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 11.19s"
+        },
+        {
+          "id": 954245,
+          "time": "12:03",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap (Div 2)",
+          "distance": "6f 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 9,
+          "stage": "RESULT",
+          "winningTime": "1m 11.29s"
+        },
+        {
+          "id": 954246,
+          "time": "12:33",
+          "name": "AWC Finals Day At Newcastle 26th March EBF Restricted Novice Stakes (GBB Race)",
+          "distance": "6f 1y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954247,
+          "time": "13:03",
+          "name": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+          "distance": "7f 1y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954248,
+          "time": "13:33",
+          "name": "ARC All Weather Bonus Handicap",
+          "distance": "7f 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 14,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954249,
+          "time": "14:03",
+          "name": "All-Weather Championship Handicap",
+          "distance": "7f 1y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954250,
+          "time": "14:33",
+          "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
+          "distance": "1m 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954251,
+          "time": "15:03",
+          "name": "Midnite Built Different Handicap (GBBPlus Race)",
+          "distance": "1m 2f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954252,
+          "time": "15:33",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "1m 2f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 14,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "954245": {
+      "file": "lingfield-1203.html",
+      "csv": "lingfield-1203.csv",
+      "course": "Lingfield",
+      "time": "12:03",
+      "distance": "6f 1y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap (Div 2)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "20 Dec 2026, 12:09",
+      "field": [
+        "Fancy Dancer",
+        "Manhattan Chute",
+        "Em Jay Kay",
+        "Coolagh Magic",
+        "Dr Ali",
+        "Telling Time",
+        "Conquest Of Power",
+        "Petes Diamond",
+        "Bluesy Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-20T12:09:49.943Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "954246": {
+      "file": "lingfield-1233.html",
+      "csv": "lingfield-1233.csv",
+      "course": "Lingfield",
+      "time": "12:33",
+      "distance": "6f 1y",
+      "name": "AWC Finals Day At Newcastle 26th March EBF Restricted Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [
+        "Goldtrader"
+      ],
+      "rows": 18,
+      "generated": "20 Dec 2026, 12:09",
+      "field": [
+        "Kodi Morse",
+        "Major Looktwice",
+        "My Boy Ronnie",
+        "Saxon Crest",
+        "Maktoo",
+        "Go For It",
+        "Heart of Glass",
+        "Enalia",
+        "Empowered"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:09:21.192Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954247": {
+      "file": "lingfield-1303.html",
+      "csv": "lingfield-1303.csv",
+      "course": "Lingfield",
+      "time": "13:03",
+      "distance": "7f 1y",
+      "name": "AWC Season 14 EBF Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [
+        "Albion Beauty"
+      ],
+      "rows": 13,
+      "generated": "20 Dec 2026, 12:09",
+      "field": [
+        "Force Of Light",
+        "Bedford Benny Boy",
+        "Dad Dancer",
+        "Georges",
+        "Leo Cee",
+        "Sashimono",
+        "Wellington Square",
+        "East Mouse",
+        "Goldsmith Avenue"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:09:58.952Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954248": {
+      "file": "lingfield-1333.html",
+      "csv": "lingfield-1333.csv",
+      "course": "Lingfield",
+      "time": "13:33",
+      "distance": "7f 1y",
+      "name": "ARC All Weather Bonus Handicap",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 84,
+      "generated": "20 Dec 2026, 12:11",
+      "field": [
+        "Dandy Khan",
+        "Poke The Bear",
+        "Mount Mogan",
+        "Charlatan",
+        "Ararat",
+        "Mighty Ruler",
+        "Homme De Fer",
+        "Henriette Ronner",
+        "Rainbow Sign",
+        "Fulford Cross",
+        "Nubough",
+        "Vitalline",
+        "Real Gold",
+        "Harry Don't Bite"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:11:33.922Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954249": {
+      "file": "lingfield-1403.html",
+      "csv": "lingfield-1403.csv",
+      "course": "Lingfield",
+      "time": "14:03",
+      "distance": "7f 1y",
+      "name": "All-Weather Championship Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "20 Dec 2026, 12:11",
+      "field": [
+        "On The Inlet",
+        "Giorgio M",
+        "This Farh",
+        "Mister Mojito",
+        "Arantes Nascimento",
+        "Port Road",
+        "Uniting",
+        "Phoenix Moon"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:11:06.882Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954250": {
+      "file": "lingfield-1433.html",
+      "csv": "lingfield-1433.csv",
+      "course": "Lingfield",
+      "time": "14:33",
+      "distance": "1m 1y",
+      "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "20 Dec 2026, 12:10",
+      "field": [
+        "San Juanito",
+        "Cixi",
+        "Yehudi",
+        "Dancing Terror",
+        "Zipwire",
+        "Under The Sun"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:10:59.842Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954251": {
+      "file": "lingfield-1503.html",
+      "csv": "lingfield-1503.csv",
+      "course": "Lingfield",
+      "time": "15:03",
+      "distance": "1m 2f",
+      "name": "Midnite Built Different Handicap (GBBPlus Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 41,
+      "generated": "20 Dec 2026, 12:12",
+      "field": [
+        "King's Code",
+        "Duke's Command",
+        "Crossbar",
+        "Bintaziza",
+        "Rogue Encore",
+        "Fallacious Promise",
+        "Caledonian"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:12:01.385Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954252": {
+      "file": "lingfield-1533.html",
+      "csv": "lingfield-1533.csv",
+      "course": "Lingfield",
+      "time": "15:33",
+      "distance": "1m 2f",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 14,
+      "nonRunners": [],
+      "rows": 84,
+      "generated": "20 Dec 2026, 12:12",
+      "field": [
+        "Freda",
+        "Somkiyr",
+        "Star Of Dubai",
+        "Golden Circet",
+        "Bobacious",
+        "Platinum Prince",
+        "Oppenheimer",
+        "Senor Campanaro",
+        "Don Pablo Colina",
+        "Crimson Rambler",
+        "John Harrison",
+        "Wind Summer",
+        "Adores",
+        "Phidias Ovation"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:12:42.868Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954935": {
+      "file": "lingfield-1133.html",
+      "csv": "lingfield-1133.csv",
+      "course": "Lingfield",
+      "time": "11:33",
+      "distance": "6f 1y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap (Div 1)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "20 Dec 2026, 12:09",
+      "field": [
+        "Nordic Glory",
+        "Sir Rodneyredblood",
+        "Twilight Madness",
+        "Apple's Angel",
+        "Shaws Phoenix",
+        "Porfin",
+        "Bishop's Glory",
+        "De Songbird"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-20T12:09:59.713Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    }
+  }
+}
