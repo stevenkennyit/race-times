@@ -104,9 +104,317 @@
           "winningTime": ""
         }
       ]
+    },
+    "Fakenham": {
+      "going": "Good-good to soft in places",
+      "races": [
+        {
+          "id": 954208,
+          "time": "12:15",
+          "name": "Sky Bet Build A Bet Handicap Hurdle",
+          "distance": "2m 3y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "ATTHEPOST",
+          "winningTime": ""
+        },
+        {
+          "id": 954209,
+          "time": "12:45",
+          "name": "Sky Bet For The Fans Mares' Novices' Handicap Hurdle",
+          "distance": "2m 3y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954210,
+          "time": "13:15",
+          "name": "Sky Bet Mares' Handicap Chase (GBB Race)",
+          "distance": "2m 5f 44y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 4,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954211,
+          "time": "13:45",
+          "name": "Sky Bet Price Boosts Maiden Hurdle (GBB Race)",
+          "distance": "2m 4f 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954212,
+          "time": "14:15",
+          "name": "Happy Christmas From Sky Bet Handicap Chase (GBB Race)",
+          "distance": "3m 5f 24y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954213,
+          "time": "14:45",
+          "name": "Sky Bet Extra Places Female Jockeys' Handicap Chase (GBB Race)",
+          "distance": "2m 5f 44y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954214,
+          "time": "15:15",
+          "name": "Sky Bet Handicap Hurdle",
+          "distance": "2m 7f 95y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
+    "954208": {
+      "file": "fakenham-1215.html",
+      "csv": "fakenham-1215.csv",
+      "course": "Fakenham",
+      "time": "12:15",
+      "distance": "2m 3y",
+      "name": "Sky Bet Build A Bet Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Blackwater Lilly"
+      ],
+      "rows": 36,
+      "generated": "20 Dec 2026, 12:14",
+      "field": [
+        "Alibey",
+        "Hello Sweety",
+        "Sense Of Reason",
+        "Caelan",
+        "Gordon Grey",
+        "Takeit Easy"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:14:11.052Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954209": {
+      "file": "fakenham-1245.html",
+      "csv": "fakenham-1245.csv",
+      "course": "Fakenham",
+      "time": "12:45",
+      "distance": "2m 3y",
+      "name": "Sky Bet For The Fans Mares' Novices' Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Crystal Jet",
+        "Lets Go Mo"
+      ],
+      "rows": 33,
+      "generated": "20 Dec 2026, 12:13",
+      "field": [
+        "Chloe's Courage",
+        "Zaraquelle",
+        "Amberelli",
+        "Assured",
+        "Lilycala",
+        "Mc'flo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:13:56.394Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954210": {
+      "file": "fakenham-1315.html",
+      "csv": "fakenham-1315.csv",
+      "course": "Fakenham",
+      "time": "13:15",
+      "distance": "2m 5f 44y",
+      "name": "Sky Bet Mares' Handicap Chase (GBB Race)",
+      "runners": 4,
+      "nonRunners": [],
+      "rows": 21,
+      "generated": "20 Dec 2026, 12:13",
+      "field": [
+        "Lisnamurrican",
+        "Best Women",
+        "Gotthereintheend",
+        "Ever Ready"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:13:52.600Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954211": {
+      "file": "fakenham-1345.html",
+      "csv": "fakenham-1345.csv",
+      "course": "Fakenham",
+      "time": "13:45",
+      "distance": "2m 4f 1y",
+      "name": "Sky Bet Price Boosts Maiden Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 18,
+      "generated": "20 Dec 2026, 12:14",
+      "field": [
+        "Galashiels",
+        "Glenhead",
+        "Imperial Sea",
+        "Scotto",
+        "Potters Angeltiers"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:14:35.082Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954212": {
+      "file": "fakenham-1415.html",
+      "csv": "fakenham-1415.csv",
+      "course": "Fakenham",
+      "time": "14:15",
+      "distance": "3m 5f 24y",
+      "name": "Happy Christmas From Sky Bet Handicap Chase (GBB Race)",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "20 Dec 2026, 12:15",
+      "field": [
+        "Enjoy D'allen",
+        "Kayce Dutton",
+        "Emailandy",
+        "Brother Boris",
+        "Illogical Logic",
+        "Jukebox D'eddy"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:15:16.672Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954213": {
+      "file": "fakenham-1445.html",
+      "csv": "fakenham-1445.csv",
+      "course": "Fakenham",
+      "time": "14:45",
+      "distance": "2m 5f 44y",
+      "name": "Sky Bet Extra Places Female Jockeys' Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 30,
+      "generated": "20 Dec 2026, 12:15",
+      "field": [
+        "The Folkes Tiara",
+        "Onemorefortheroad",
+        "No But I Will",
+        "William Cody",
+        "One Last Glance"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:15:10.276Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954214": {
+      "file": "fakenham-1515.html",
+      "csv": "fakenham-1515.csv",
+      "course": "Fakenham",
+      "time": "15:15",
+      "distance": "2m 7f 95y",
+      "name": "Sky Bet Handicap Hurdle",
+      "runners": 5,
+      "nonRunners": [
+        "Crac De Megaudais"
+      ],
+      "rows": 30,
+      "generated": "20 Dec 2026, 12:15",
+      "field": [
+        "Breezethroughlife",
+        "Shengai Enki",
+        "Dartmouth Rose",
+        "Apieceovfortune",
+        "Gone In Sixty"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-20T12:15:24.308Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
     "954245": {
       "file": "lingfield-1203.html",
       "csv": "lingfield-1203.csv",
