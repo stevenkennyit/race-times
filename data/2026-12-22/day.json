@@ -104,6 +104,170 @@
           "winningTime": ""
         }
       ]
+    },
+    "Sedgefield": {
+      "going": "Good-good to firm in places",
+      "races": [
+        {
+          "id": 954522,
+          "time": "12:15",
+          "name": "Roxyfet Sports Lounge For Private Hire Novices' Hurdle (GBB Race)",
+          "distance": "2m 3f 188y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 5,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 53.50s"
+        },
+        {
+          "id": 954523,
+          "time": "12:45",
+          "name": "Sedgefield Racecourse For Outdoor Events EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+          "distance": "2m 178y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 3,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 5.07s"
+        },
+        {
+          "id": 954524,
+          "time": "13:15",
+          "name": "MW Civils And Groundworks Handicap Chase (GBB Race)",
+          "distance": "2m 3f 65y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954525,
+          "time": "13:45",
+          "name": "Winning Connections Conference Hire Handicap Hurdle",
+          "distance": "2m 178y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954526,
+          "time": "14:15",
+          "name": "Virtus FM Handicap Chase",
+          "distance": "2m 77y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954527,
+          "time": "14:45",
+          "name": "SG Petch Hyundai Durham Handicap Hurdle",
+          "distance": "2m 3f 188y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954528,
+          "time": "15:15",
+          "name": "Patricia Hodgson Is Nearly 70 Mares' Open NH Flat Race (GBB Race)",
+          "distance": "2m 178y",
+          "raceClass": "5",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Lingfield": {
+      "going": "Soft",
+      "races": [
+        {
+          "id": 954529,
+          "time": "12:30",
+          "name": "Ossie's 70th Birthday EBF Junior 'National Hunt' Hurdle (GBB Race)",
+          "distance": "2m",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 3,
+          "stage": "WEIGHEDIN",
+          "winningTime": "4m 18.43s"
+        },
+        {
+          "id": 954530,
+          "time": "13:00",
+          "name": "Stair And Banister Ltd Conditional Jockeys' Handicap Chase (GBB Race)",
+          "distance": "2m",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "PARADING",
+          "winningTime": ""
+        },
+        {
+          "id": 954531,
+          "time": "13:30",
+          "name": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+          "distance": "2m 3f 110y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954532,
+          "time": "14:00",
+          "name": "Surrey National Handicap Chase (GBB Race)",
+          "distance": "3m 4f 178y",
+          "raceClass": "3",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954533,
+          "time": "14:30",
+          "name": "James (Jimmy) Cumber Memorial Novices' Handicap Chase",
+          "distance": "2m 6f 10y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954534,
+          "time": "15:00",
+          "name": "Drainage Solutions (JP) Ltd Handicap Hurdle",
+          "distance": "2m 7f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954535,
+          "time": "15:30",
+          "name": "Sky Sports Racing Virgin 512 Handicap Hurdle",
+          "distance": "2m 3f 110y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
     }
   },
   "pages": {
@@ -375,6 +539,480 @@
         "status": "unchecked",
         "source": "",
         "at": "2026-12-22T12:51:49.623Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954522": {
+      "file": "sedgefield-1215.html",
+      "csv": "sedgefield-1215.csv",
+      "course": "Sedgefield",
+      "time": "12:15",
+      "distance": "2m 3f 188y",
+      "name": "Roxyfet Sports Lounge For Private Hire Novices' Hurdle (GBB Race)",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 19,
+      "generated": "22 Dec 2026, 12:55",
+      "field": [
+        "Midday Rendezvous",
+        "Mysterland",
+        "Doagh",
+        "Mhordart",
+        "Myluckymaker"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-22T12:55:02.684Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "954523": {
+      "file": "sedgefield-1245.html",
+      "csv": "sedgefield-1245.csv",
+      "course": "Sedgefield",
+      "time": "12:45",
+      "distance": "2m 178y",
+      "name": "Sedgefield Racecourse For Outdoor Events EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+      "runners": 3,
+      "nonRunners": [
+        "Poets Express"
+      ],
+      "rows": 11,
+      "generated": "22 Dec 2026, 12:55",
+      "field": [
+        "Close House",
+        "Junior Minister",
+        "Popton Point"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-22T12:55:17.423Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "954524": {
+      "file": "sedgefield-1315.html",
+      "csv": "sedgefield-1315.csv",
+      "course": "Sedgefield",
+      "time": "13:15",
+      "distance": "2m 3f 65y",
+      "name": "MW Civils And Groundworks Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Cowper Hall"
+      ],
+      "rows": 30,
+      "generated": "22 Dec 2026, 12:55",
+      "field": [
+        "Doctor Blue",
+        "Lewisham Grove",
+        "Away For The Night",
+        "Rock Dj",
+        "Nevershedatear"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:55:48.935Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954525": {
+      "file": "sedgefield-1345.html",
+      "csv": "sedgefield-1345.csv",
+      "course": "Sedgefield",
+      "time": "13:45",
+      "distance": "2m 178y",
+      "name": "Winning Connections Conference Hire Handicap Hurdle",
+      "runners": 9,
+      "nonRunners": [
+        "Silver Salver"
+      ],
+      "rows": 51,
+      "generated": "22 Dec 2026, 12:56",
+      "field": [
+        "Ez Tiger",
+        "Bruce Banner",
+        "Zenato",
+        "Character Testing",
+        "Inca Prince",
+        "Fedneys Park",
+        "Langton Wold",
+        "Snapaudaciaheros",
+        "Shah"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:56:22.270Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954526": {
+      "file": "sedgefield-1415.html",
+      "csv": "sedgefield-1415.csv",
+      "course": "Sedgefield",
+      "time": "14:15",
+      "distance": "2m 77y",
+      "name": "Virtus FM Handicap Chase",
+      "runners": 5,
+      "nonRunners": [
+        "Alidam"
+      ],
+      "rows": 30,
+      "generated": "22 Dec 2026, 12:56",
+      "field": [
+        "Yourcardismarked",
+        "Applejack Poet",
+        "Huit Reflets",
+        "Zara's Universe",
+        "Red Trail"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:56:35.082Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954527": {
+      "file": "sedgefield-1445.html",
+      "csv": "sedgefield-1445.csv",
+      "course": "Sedgefield",
+      "time": "14:45",
+      "distance": "2m 3f 188y",
+      "name": "SG Petch Hyundai Durham Handicap Hurdle",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 46,
+      "generated": "22 Dec 2026, 12:56",
+      "field": [
+        "T Or Coffey",
+        "Dramatic License",
+        "Farmer Jimmy",
+        "Natural Ability",
+        "Luckie Devil",
+        "The Foreman",
+        "Rupert The Prince",
+        "Charles Morin"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:56:53.001Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954528": {
+      "file": "sedgefield-1515.html",
+      "csv": "sedgefield-1515.csv",
+      "course": "Sedgefield",
+      "time": "15:15",
+      "distance": "2m 178y",
+      "name": "Patricia Hodgson Is Nearly 70 Mares' Open NH Flat Race (GBB Race)",
+      "runners": 11,
+      "nonRunners": [
+        "Grey Day"
+      ],
+      "rows": 6,
+      "generated": "22 Dec 2026, 12:56",
+      "field": [
+        "Betsy Bluesky",
+        "Brown Eyes Falco",
+        "Chiquita Milano",
+        "Fortuna Nova",
+        "Izzy Tin",
+        "Lily's Wish",
+        "Lucky Linda",
+        "Mini Kate",
+        "Sarah's Sister",
+        "Slainte Mo Chara",
+        "Yeats' Legacy"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:56:57.352Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954529": {
+      "file": "lingfield-1230.html",
+      "csv": "lingfield-1230.csv",
+      "course": "Lingfield",
+      "time": "12:30",
+      "distance": "2m",
+      "name": "Ossie's 70th Birthday EBF Junior 'National Hunt' Hurdle (GBB Race)",
+      "runners": 3,
+      "nonRunners": [],
+      "rows": 0,
+      "generated": "22 Dec 2026, 12:53",
+      "field": [
+        "Backstabber",
+        "Golden Chalice",
+        "Paddy Og"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-22T12:53:18.811Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    },
+    "954530": {
+      "file": "lingfield-1300.html",
+      "csv": "lingfield-1300.csv",
+      "course": "Lingfield",
+      "time": "13:00",
+      "distance": "2m",
+      "name": "Stair And Banister Ltd Conditional Jockeys' Handicap Chase (GBB Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Cuzco Du Mathan"
+      ],
+      "rows": 30,
+      "generated": "22 Dec 2026, 12:53",
+      "field": [
+        "Touquet",
+        "The Bellhop",
+        "Iskar D'airy",
+        "In Limbo",
+        "Just Forty"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:53:32.494Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954531": {
+      "file": "lingfield-1330.html",
+      "csv": "lingfield-1330.csv",
+      "course": "Lingfield",
+      "time": "13:30",
+      "distance": "2m 3f 110y",
+      "name": "Jim Wilds Little Christmas Cracker Mares' Maiden Hurdle (GBB Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 29,
+      "generated": "22 Dec 2026, 12:53",
+      "field": [
+        "Dairylane Daisy",
+        "Emerald Ocean",
+        "Kayleigh",
+        "Madam To You",
+        "Miss Spec",
+        "Queens Glance",
+        "Royale Navy",
+        "Shallow Bowles",
+        "St Marys Wantage",
+        "Western Charm"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:53:31.080Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954532": {
+      "file": "lingfield-1400.html",
+      "csv": "lingfield-1400.csv",
+      "course": "Lingfield",
+      "time": "14:00",
+      "distance": "3m 4f 178y",
+      "name": "Surrey National Handicap Chase (GBB Race)",
+      "runners": 8,
+      "nonRunners": [
+        "My Gift To You"
+      ],
+      "rows": 48,
+      "generated": "22 Dec 2026, 12:54",
+      "field": [
+        "Dartmoor Pirate",
+        "Karnaval Point",
+        "Passing Well",
+        "Ventura Highway",
+        "Jaccours",
+        "Miralago",
+        "Catch Catchfire",
+        "Gold Clermont"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:54:16.950Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954533": {
+      "file": "lingfield-1430.html",
+      "csv": "lingfield-1430.csv",
+      "course": "Lingfield",
+      "time": "14:30",
+      "distance": "2m 6f 10y",
+      "name": "James (Jimmy) Cumber Memorial Novices' Handicap Chase",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 55,
+      "generated": "22 Dec 2026, 12:54",
+      "field": [
+        "Le Galli Bier",
+        "Cauvicourt",
+        "Camshaft",
+        "Vicomte Le Brave",
+        "Pop's Folly",
+        "Jukebox Joker",
+        "Gorcombe And Wise",
+        "Wings Of Arion",
+        "Lady Harriett",
+        "Engaging Sam"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:54:39.561Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954534": {
+      "file": "lingfield-1500.html",
+      "csv": "lingfield-1500.csv",
+      "course": "Lingfield",
+      "time": "15:00",
+      "distance": "2m 7f",
+      "name": "Drainage Solutions (JP) Ltd Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "22 Dec 2026, 12:54",
+      "field": [
+        "Stratton Oakmont",
+        "Jukebox Fury",
+        "Glance Of Glory",
+        "Presenting Milan",
+        "Has Troke",
+        "Ami Bondhu"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:54:21.803Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954535": {
+      "file": "lingfield-1530.html",
+      "csv": "lingfield-1530.csv",
+      "course": "Lingfield",
+      "time": "15:30",
+      "distance": "2m 3f 110y",
+      "name": "Sky Sports Racing Virgin 512 Handicap Hurdle",
+      "runners": 6,
+      "nonRunners": [
+        "Laurier Des Obeaux"
+      ],
+      "rows": 31,
+      "generated": "22 Dec 2026, 12:55",
+      "field": [
+        "Lipstick",
+        "Affinitive",
+        "Don't Rein Me In",
+        "Emerald Tir",
+        "Lucky Rose",
+        "My Granny Lily"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:55:18.261Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
