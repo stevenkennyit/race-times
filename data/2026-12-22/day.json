@@ -1,0 +1,424 @@
+{
+  "date": "2026-12-22",
+  "meetings": {
+    "Wolverhampton": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 955141,
+          "time": "16:30",
+          "name": "Midnite A Next Generation Betting App Novice Stakes (GBB Race)",
+          "distance": "1m 1f 104y",
+          "raceClass": "3",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954514,
+          "time": "17:00",
+          "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+          "distance": "1m 4f 51y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954515,
+          "time": "17:30",
+          "name": "AWC Finals Day - Newcastle 26th March Fillies' Handicap",
+          "distance": "1m 1f 104y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954516,
+          "time": "18:00",
+          "name": "Midnite Built Different Handicap (Div 1)",
+          "distance": "6f 20y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954517,
+          "time": "18:30",
+          "name": "Midnite Built Different Handicap (Div 2)",
+          "distance": "6f 20y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954518,
+          "time": "19:00",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "6f 20y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954519,
+          "time": "19:30",
+          "name": "AW Trials Day - Lingfield 2nd January Handicap",
+          "distance": "7f 36y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954520,
+          "time": "20:00",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "distance": "5f 21y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 954521,
+          "time": "20:30",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "2m 120y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "954514": {
+      "file": "wolverhampton-1700.html",
+      "csv": "wolverhampton-1700.csv",
+      "course": "Wolverhampton",
+      "time": "17:00",
+      "distance": "1m 4f 51y",
+      "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "22 Dec 2026, 12:49",
+      "field": [
+        "Brasil Power",
+        "Way Of Life",
+        "Rajapour",
+        "Liam Mera Kai",
+        "Duc De Kent",
+        "The Resdev Tyke",
+        "Barachiel",
+        "Charlie's Choice",
+        "The Dark Baron"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:49:08.616Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954515": {
+      "file": "wolverhampton-1730.html",
+      "csv": "wolverhampton-1730.csv",
+      "course": "Wolverhampton",
+      "time": "17:30",
+      "distance": "1m 1f 104y",
+      "name": "AWC Finals Day - Newcastle 26th March Fillies' Handicap",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 29,
+      "generated": "22 Dec 2026, 12:49",
+      "field": [
+        "Samra Green",
+        "Al Durry",
+        "Sibling Rivelry",
+        "Melody De Vega",
+        "Lunella"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:49:15.141Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954516": {
+      "file": "wolverhampton-1800.html",
+      "csv": "wolverhampton-1800.csv",
+      "course": "Wolverhampton",
+      "time": "18:00",
+      "distance": "6f 20y",
+      "name": "Midnite Built Different Handicap (Div 1)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "22 Dec 2026, 12:49",
+      "field": [
+        "Noelies Dream",
+        "Far Too Fizzy",
+        "Macarone",
+        "Monsieur Patat",
+        "Fuseboard",
+        "Guernsey Angel",
+        "Macanudo",
+        "King Of Charm"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:49:53.568Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954517": {
+      "file": "wolverhampton-1830.html",
+      "csv": "wolverhampton-1830.csv",
+      "course": "Wolverhampton",
+      "time": "18:30",
+      "distance": "6f 20y",
+      "name": "Midnite Built Different Handicap (Div 2)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "22 Dec 2026, 12:50",
+      "field": [
+        "Nzuri",
+        "Present Times",
+        "Evocative Spark",
+        "Night Mission",
+        "Dark Mandate",
+        "Hk Fourteen",
+        "Surgeon Commander",
+        "Red Walls"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:50:23.868Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954518": {
+      "file": "wolverhampton-1900.html",
+      "csv": "wolverhampton-1900.csv",
+      "course": "Wolverhampton",
+      "time": "19:00",
+      "distance": "6f 20y",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "22 Dec 2026, 12:50",
+      "field": [
+        "American Style",
+        "Archer Royal",
+        "Tarkhan",
+        "Yes I'm Mali",
+        "Lipsink",
+        "Artagnan",
+        "Akirra",
+        "Mumayaz"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:50:31.907Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954519": {
+      "file": "wolverhampton-1930.html",
+      "csv": "wolverhampton-1930.csv",
+      "course": "Wolverhampton",
+      "time": "19:30",
+      "distance": "7f 36y",
+      "name": "AW Trials Day - Lingfield 2nd January Handicap",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "22 Dec 2026, 12:51",
+      "field": [
+        "Stanage",
+        "Giorgio M",
+        "Marlborough Place",
+        "Stratocracy",
+        "Follow Your Heart",
+        "City Cyclone",
+        "Knowledge",
+        "Variety Act",
+        "Mighty Vega"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:51:05.630Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954520": {
+      "file": "wolverhampton-2000.html",
+      "csv": "wolverhampton-2000.csv",
+      "course": "Wolverhampton",
+      "time": "20:00",
+      "distance": "5f 21y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "runners": 9,
+      "nonRunners": [
+        "Ellie's De Vega",
+        "Fancy Dancer"
+      ],
+      "rows": 54,
+      "generated": "22 Dec 2026, 12:51",
+      "field": [
+        "A Lott Of Kane",
+        "Dontwaste A Moment",
+        "Little Jaybee",
+        "Showtime Mahomes",
+        "Midnight Call",
+        "Mayflyer",
+        "Enjoy The Night",
+        "Kipp Kelly",
+        "Harry Mole"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:51:55.723Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "954521": {
+      "file": "wolverhampton-2030.html",
+      "csv": "wolverhampton-2030.csv",
+      "course": "Wolverhampton",
+      "time": "20:30",
+      "distance": "2m 120y",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 54,
+      "generated": "22 Dec 2026, 12:51",
+      "field": [
+        "Pappa Louis",
+        "Three Dons",
+        "Fram Castle",
+        "Tassarolo",
+        "Spooky Wooky",
+        "Stitching Wheel",
+        "Sneaky Blinder",
+        "Abila",
+        "Stopherandgo"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:51:49.623Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955141": {
+      "file": "wolverhampton-1630.html",
+      "csv": "wolverhampton-1630.csv",
+      "course": "Wolverhampton",
+      "time": "16:30",
+      "distance": "1m 1f 104y",
+      "name": "Midnite A Next Generation Betting App Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [
+        "Wild Rock"
+      ],
+      "rows": 22,
+      "generated": "22 Dec 2026, 12:48",
+      "field": [
+        "Fridaysman",
+        "Last Man Standing",
+        "Micro Flame",
+        "Mohave Desert",
+        "Mt Rushmore",
+        "Sergei Breeze",
+        "Why Not Win",
+        "Zaffiro",
+        "Provencal"
+      ],
+      "fieldRecorded": true,
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-22T12:48:47.346Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    }
+  }
+}
