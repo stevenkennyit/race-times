@@ -91,7 +91,12 @@ async function fetchRaceCtx(dateRaceId) {
     runners: d.rides.filter((x) => x.ride_status === 'RUNNER').length,
     nonRunners: d.rides.filter((x) => x.ride_status !== 'RUNNER').map((x) => x.horse.name),
     // The field as SL has it now; race.js analyses exactly these horses.
-    field: d.rides.filter((x) => x.ride_status === 'RUNNER').map((x) => ({ id: String(x.horse.horse_reference.id), name: x.horse.name })),
+    // Trainer (id + name) rides along so the page can count how many runners
+    // each trainer has across the meeting.
+    field: d.rides.filter((x) => x.ride_status === 'RUNNER').map((x) => ({
+      id: String(x.horse.horse_reference.id), name: x.horse.name,
+      trainer: x.trainer ? { id: String((x.trainer.business_reference && x.trainer.business_reference.id) || ''), name: x.trainer.name } : null,
+    })),
     // Today's weight carried per horse id: card weight minus the jockey's
     // claim (SL's `handicap` is pre-claim). Overweight isn't known until
     // raceday, so it isn't included.
@@ -253,6 +258,7 @@ function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
       (ctx && ctx.winningTime ? '<span>Won in ' + htmlEsc(ctx.winningTime) + '</span>' : '') + verifyBadge(verify) + '</div>',
     verify && verify.status === 'mismatch' ? '  <p class="vf-note">' + htmlEsc(verify.text || '') + '. Treat these times with care until the field is re-checked.</p>' : '',
     insightsPanel(ctx),
+    trainersPanel(ctx),
     '  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>',
     filterBar(ctx),
     '  <div class="tablewrap runswrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>',
@@ -277,6 +283,56 @@ function insightsPanel(ctx) {
     console.error(`[insights] ${e.message}`);
     return '';
   }
+}
+
+// How many runners each trainer has across a whole meeting (one course on a
+// day), from the per-race entrants race.js stores in day.json. Keyed by
+// trainer id (or name when SL gives no id). Each entry lists that trainer's
+// runners with the race time, so a page can show the others at a glance.
+function meetingTrainerEntries(day, course) {
+  const byTrainer = new Map();
+  const pages = (day && day.pages) || {};
+  const times = {};
+  const m = ((day && day.meetings) || {})[course];
+  if (m) for (const r of m.races || []) times[String(r.id)] = r.time;
+  for (const [raceId, p] of Object.entries(pages)) {
+    if (!p || p.course !== course || !Array.isArray(p.entrants)) continue;
+    for (const e of p.entrants) {
+      if (!e || !e.trainer) continue;
+      const key = e.trainerId || 'name:' + e.trainer;
+      let t = byTrainer.get(key);
+      if (!t) byTrainer.set(key, (t = { name: e.trainer, runners: [] }));
+      t.runners.push({ horse: e.horse, raceId: String(raceId), time: times[String(raceId)] || '' });
+    }
+  }
+  return byTrainer;
+}
+const trainerKey = (tr) => (tr ? (tr.id || 'name:' + tr.name) : '');
+
+// "Trainer entries" panel for a race page: for each of today's runners, how
+// many runners its trainer has at the meeting, with a lone runner flagged as
+// the likelier sincere try. ctx.meetingTrainers / ctx.meetingComplete are set
+// by race.js from day.json; shown only once the whole meeting is analysed, so
+// a count is never a partial (it fills in when the card is complete).
+function trainersPanel(ctx) {
+  if (!ctx || !ctx.meetingComplete || !ctx.meetingTrainers || !(ctx.field || []).length) return '';
+  const by = ctx.meetingTrainers;
+  const rows = ctx.field.map((h) => {
+    const t = by.get(trainerKey(h.trainer));
+    const n = t ? t.runners.length : 1;
+    const others = t ? t.runners.filter((r) => r.horse !== h.name) : [];
+    const tip = others.length
+      ? 'Also at ' + ctx.course + ' today: ' + others.map((r) => r.horse + (r.time ? ` (${r.time})` : '')).join(', ')
+      : 'Only runner at ' + ctx.course + ' today';
+    return `<tr class="${n === 1 ? 'tr-one' : ''}"><td>${htmlEsc(h.name)}</td>` +
+      `<td>${htmlEsc(h.trainer ? h.trainer.name : '–')}</td>` +
+      `<td class="n" title="${htmlEsc(tip)}">${n}${n === 1 ? ' <span class="tr-flag">lone runner</span>' : ''}</td></tr>`;
+  }).join('');
+  return `  <details class="insights trainers" open>
+    <summary><h2>Trainer entries</h2><span class="ins-sub">How many runners each trainer has at ${htmlEsc(ctx.course)} today · a lone runner is likelier to be a sincere try</span></summary>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Runner</th><th>Trainer</th><th class="n">At meeting</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="ins-foot">Counts today's declared runners at this meeting by trainer. A trainer saddling several can still be trying with each, but a single runner has no stablemate to aim at instead.</p>
+  </details>`;
 }
 
 // Going, fastest to slowest on turf, then all-weather. `rank` puts each one on
@@ -658,6 +714,12 @@ const STYLE = `<style>
   .ins-near { margin-top: 12px; }
   .ins-near-today { background: var(--row-hi, rgba(127,127,127,.12)); font-weight: 600; }
   .ins-near-today .fair { font-weight: 400; }
+  .trainers .tr-one { background: var(--surface-alt); }
+  .tr-flag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
+    background: var(--accent-soft); color: var(--accent); vertical-align: middle; }
+  .idx-trainers { margin: 2px 0 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }
+  .idx-trainers b { color: var(--fg); font-weight: 600; }
+  .idx-trainers .tr-flag { margin-left: 0; }
   .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
   .ins-cd span[title] { font-variant-numeric: tabular-nums; }
   .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
@@ -1192,7 +1254,7 @@ const CLIENT_JS = [
   "})();",
 ].join('\n');
 
-module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL, runParDelta };
+module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL, runParDelta, meetingTrainerEntries, trainerKey };
 
 if (require.main === module) {
   main().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); });

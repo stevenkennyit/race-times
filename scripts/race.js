@@ -24,7 +24,7 @@
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
-const { loadCsv, fetchRaceCtx, renderHtml } = require('./sl-render.js');
+const { loadCsv, fetchRaceCtx, renderHtml, meetingTrainerEntries } = require('./sl-render.js');
 const { buildSite, DATA, DOCS, SITE_TITLE, longDate } = require('./sl-site.js');
 const { verifyRace, describe } = require('./verify.js');
 
@@ -42,6 +42,20 @@ const N = opt('n', '6');
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ukTime = (d) => d.toLocaleString('en-GB', { timeZone: 'Europe/London', dateStyle: 'medium', timeStyle: 'short' });
 
+// Attach the meeting-wide trainer tally to ctx for the page. Shown only once
+// every carded race at the meeting is analysed, so a count is never partial:
+// in a per-race CI job day.json holds just this race, so the panel is hidden
+// until the re-render (results.yml) runs with the merged, complete day.json.
+function attachMeetingTrainers(ctx, day) {
+  // Complete only when every carded race has entrants recorded — a page that
+  // merely exists (analysed before this feature, or not yet reprocessed in
+  // this run) would make the tally a partial, so it doesn't count.
+  const withEntrants = Object.values(day.pages || {}).filter((p) => p.course === ctx.course && Array.isArray(p.entrants)).length;
+  ctx.meetingRaceCount = (ctx.meetingRaces || []).length;
+  ctx.meetingComplete = ctx.meetingRaceCount > 0 && withEntrants >= ctx.meetingRaceCount;
+  ctx.meetingTrainers = meetingTrainerEntries(day, ctx.course);
+}
+
 async function doRace(arg) {
   const [date] = arg.split(':');
   const ctx = await fetchRaceCtx(arg);
@@ -56,6 +70,7 @@ async function doRace(arg) {
   if (flag('render-only')) {
     if (!fs.existsSync(csv) || !prev.verify) throw new Error(`--render-only: ${base} has not been analysed`);
     const data = loadCsv(csv);
+    attachMeetingTrainers(ctx, day);
     writePage(ctx, date, docsDir, base, data, prev.generated || ukTime(fs.statSync(csv).mtime), prev.verify);
     return;
   }
@@ -93,18 +108,27 @@ async function doRace(arg) {
   verify.text = describe(verify);
   console.log(`[field] ${describe(verify)}`);
 
-  writePage(ctx, date, docsDir, base, data, generated, verify);
+  // Today's declared runners with their trainer, for the meeting-wide trainer
+  // tally (shown on the race page and the race-day page).
+  const entrants = (ctx.field || []).map((h) => ({
+    horse: h.name, horseId: h.id,
+    trainerId: h.trainer ? h.trainer.id : '', trainer: h.trainer ? h.trainer.name : '',
+  }));
 
   day.meetings[ctx.course] = { going: ctx.meetingGoing, races: ctx.meetingRaces };
   day.pages[String(ctx.raceId)] = {
     file: base + '.html', csv: base + '.csv',
     course: ctx.course, time: ctx.time, distance: ctx.distance, name: ctx.raceName,
     runners: ctx.runners, nonRunners: ctx.nonRunners, rows: data.length, generated,
-    field, fieldRecorded,
+    field, fieldRecorded, entrants,
     verify: { status: verify.status, source: verify.source || '', at: verify.at, missing: verify.missing || [],
       extra: verify.extra || [], note: verify.note || '', fieldChanged: !!verify.fieldChanged, text: verify.text },
     reanalysed: (prev.reanalysed || 0) + (flag('reanalyse') ? 1 : 0),
   };
+
+  // Count trainers from day.json now that this race's entrants are in it.
+  attachMeetingTrainers(ctx, day);
+  writePage(ctx, date, docsDir, base, data, generated, verify);
   fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
 }
 

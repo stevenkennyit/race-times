@@ -13,7 +13,23 @@
 
 const fs = require('fs');
 const path = require('path');
-const { htmlDoc, crumbsHtml, htmlEsc } = require('./sl-render.js');
+const { htmlDoc, crumbsHtml, htmlEsc, meetingTrainerEntries } = require('./sl-render.js');
+
+// Per-meeting trainer entries line: trainers with a lone runner (the "trying"
+// signal) and those with several. Empty when no entrants are recorded yet
+// (days archived before the feature, or a meeting not yet analysed).
+function trainerSummary(day, course) {
+  const te = meetingTrainerEntries(day, course);
+  if (!te.size) return '';
+  const all = [...te.values()];
+  const singles = all.filter((t) => t.runners.length === 1).map((t) => t.name).sort((a, b) => a.localeCompare(b));
+  const multi = all.filter((t) => t.runners.length > 1).sort((a, b) => b.runners.length - a.runners.length || a.name.localeCompare(b.name));
+  const parts = [];
+  if (singles.length) parts.push(`<b>Lone runner</b> <span title="One runner at the meeting — likelier a sincere try">(${singles.length})</span>: ` + singles.map(htmlEsc).join(', '));
+  if (multi.length) parts.push(`<b>Several</b>: ` + multi.map((t) => `${htmlEsc(t.name)} (${t.runners.length})`).join(', '));
+  if (!parts.length) return '';
+  return `  <p class="idx-trainers">${parts.join(' · ')}</p>`;
+}
 
 // Field-check status for the race-day table (full text on hover).
 const FIELD_SHORT = { confirmed: '✓ Result', checked: '✓ Checked', mismatch: '⚠ Mismatch', unchecked: '? Not cross-checked' };
@@ -97,6 +113,7 @@ function dayPage(day, nav) {
     }).join('\n');
     const { total, done } = countsFor(m);
     return `  <h2 id="m-${slug(course)}" class="meeting">${htmlEsc(course)}<span class="sub">${htmlEsc(m.going || '')} · ${done} of ${total} races analysed</span></h2>
+${trainerSummary(day, course)}
   <div class="tablewrap idxwrap"><table class="idx">
     <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
     <tbody>
