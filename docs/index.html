@@ -277,6 +277,12 @@
   .ins-near { margin-top: 12px; }
   .ins-near-today { background: var(--row-hi, rgba(127,127,127,.12)); font-weight: 600; }
   .ins-near-today .fair { font-weight: 400; }
+  .trainers .tr-one { background: var(--surface-alt); }
+  .tr-flag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
+    background: var(--accent-soft); color: var(--accent); vertical-align: middle; }
+  .idx-trainers { margin: 2px 0 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }
+  .idx-trainers b { color: var(--fg); font-weight: 600; }
+  .idx-trainers .tr-flag { margin-left: 0; }
   .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
   .ins-cd span[title] { font-variant-numeric: tabular-nums; }
   .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
@@ -407,15 +413,16 @@
   <h1>Race times</h1>
   <p class="lede">Each runner's recent form, ranked by finishing time. Times come from IrishRacing.com where it has them (Irish races); otherwise they are estimated from the winner's time and the distance beaten.</p>
   <section id="upcoming">
-  <h2>Upcoming<span class="sub" data-count>1</span></h2>
+  <h2>Upcoming<span class="sub" data-count>0</span></h2>
   <div class="daylist">
-    <a class="daycard" data-date="2026-12-22" href="2026-12-22/index.html"><div class="d">Tuesday, 22 December 2026</div><div class="m">Lingfield, Sedgefield, Wolverhampton · 23 races analysed</div></a>
+
   </div>
-  <p class="empty" hidden>No upcoming race days analysed yet.</p>
+  <p class="empty">No upcoming race days analysed yet.</p>
   </section>
   <section id="ran">
-  <h2>Ran<span class="sub" data-count>25</span></h2>
+  <h2>Ran<span class="sub" data-count>26</span></h2>
   <div class="daylist">
+    <a class="daycard" data-date="2026-12-22" href="2026-12-22/index.html"><div class="d">Tuesday, 22 December 2026</div><div class="m">Lingfield, Sedgefield, Wolverhampton · 23 races analysed</div></a>
     <a class="daycard" data-date="2026-12-21" href="2026-12-21/index.html"><div class="d">Monday, 21 December 2026</div><div class="m">Huntingdon, Musselburgh, Taunton, Wolverhampton · 29 races analysed</div></a>
     <a class="daycard" data-date="2026-12-20" href="2026-12-20/index.html"><div class="d">Sunday, 20 December 2026</div><div class="m">Fakenham, Lingfield · 16 races analysed</div></a>
     <a class="daycard" data-date="2026-12-19" href="2026-12-19/index.html"><div class="d">Saturday, 19 December 2026</div><div class="m">Ascot, Haydock, Hereford, Newcastle, Thurles, Wolverhampton · 46 races analysed</div></a>

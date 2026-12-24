@@ -294,10 +294,66 @@
         "The Dark Baron"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Brasil Power",
+          "horseId": "1029056",
+          "trainerId": "28988",
+          "trainer": "G Boughey"
+        },
+        {
+          "horse": "Way Of Life",
+          "horseId": "1002571",
+          "trainerId": "406",
+          "trainer": "J G Portman"
+        },
+        {
+          "horse": "Rajapour",
+          "horseId": "1072674",
+          "trainerId": "380",
+          "trainer": "D O'Meara"
+        },
+        {
+          "horse": "Liam Mera Kai",
+          "horseId": "1178906",
+          "trainerId": "113",
+          "trainer": "W Greatrex"
+        },
+        {
+          "horse": "Duc De Kent",
+          "horseId": "1073785",
+          "trainerId": "405",
+          "trainer": "Ian Williams"
+        },
+        {
+          "horse": "The Resdev Tyke",
+          "horseId": "1170601",
+          "trainerId": "343",
+          "trainer": "M & D Easterby"
+        },
+        {
+          "horse": "Barachiel",
+          "horseId": "1174043",
+          "trainerId": "1660",
+          "trainer": "R Stephens"
+        },
+        {
+          "horse": "Charlie's Choice",
+          "horseId": "1095981",
+          "trainerId": "333",
+          "trainer": "D M Simcock"
+        },
+        {
+          "horse": "The Dark Baron",
+          "horseId": "1151463",
+          "trainerId": "38175",
+          "trainer": "Kathy Turner"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:19.202Z",
+        "at": "2026-12-24T12:02:54.486Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -325,10 +381,42 @@
         "Lunella"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Samra Green",
+          "horseId": "1194712",
+          "trainerId": "194",
+          "trainer": "K R Burke"
+        },
+        {
+          "horse": "Al Durry",
+          "horseId": "1182735",
+          "trainerId": "5907",
+          "trainer": "Owen Burrows"
+        },
+        {
+          "horse": "Sibling Rivelry",
+          "horseId": "1175938",
+          "trainerId": "333",
+          "trainer": "D M Simcock"
+        },
+        {
+          "horse": "Melody De Vega",
+          "horseId": "1198737",
+          "trainerId": "39788",
+          "trainer": "J Insole"
+        },
+        {
+          "horse": "Lunella",
+          "horseId": "1223315",
+          "trainerId": "32842",
+          "trainer": "G Tutty"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:21.345Z",
+        "at": "2026-12-24T12:02:57.197Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -359,10 +447,60 @@
         "King Of Charm"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Noelies Dream",
+          "horseId": "1183754",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha"
+        },
+        {
+          "horse": "Far Too Fizzy",
+          "horseId": "1182056",
+          "trainerId": "404",
+          "trainer": "D Loughnane"
+        },
+        {
+          "horse": "Macarone",
+          "horseId": "1105129",
+          "trainerId": "155",
+          "trainer": "G Harris"
+        },
+        {
+          "horse": "Monsieur Patat",
+          "horseId": "976741",
+          "trainerId": "1662",
+          "trainer": "A Wintle"
+        },
+        {
+          "horse": "Fuseboard",
+          "horseId": "1205075",
+          "trainerId": "28997",
+          "trainer": "C Banham"
+        },
+        {
+          "horse": "Guernsey Angel",
+          "horseId": "1190745",
+          "trainerId": "183",
+          "trainer": "P D Evans"
+        },
+        {
+          "horse": "Macanudo",
+          "horseId": "1105711",
+          "trainerId": "405",
+          "trainer": "Ian Williams"
+        },
+        {
+          "horse": "King Of Charm",
+          "horseId": "1119324",
+          "trainerId": "35293",
+          "trainer": "Martin Dunne"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:34.424Z",
+        "at": "2026-12-24T12:02:58.314Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -393,10 +531,60 @@
         "Red Walls"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Nzuri",
+          "horseId": "1181707",
+          "trainerId": "156",
+          "trainer": "F Brennan"
+        },
+        {
+          "horse": "Present Times",
+          "horseId": "1160709",
+          "trainerId": "38585",
+          "trainer": "T Culhane & S Barclay"
+        },
+        {
+          "horse": "Evocative Spark",
+          "horseId": "1031618",
+          "trainerId": "23243",
+          "trainer": "J Riches"
+        },
+        {
+          "horse": "Night Mission",
+          "horseId": "1191236",
+          "trainerId": "401",
+          "trainer": "M Appleby"
+        },
+        {
+          "horse": "Dark Mandate",
+          "horseId": "1186906",
+          "trainerId": "1186",
+          "trainer": "Eve Johnson Houghton"
+        },
+        {
+          "horse": "Hk Fourteen",
+          "horseId": "1147950",
+          "trainerId": "132",
+          "trainer": "A W Carroll"
+        },
+        {
+          "horse": "Surgeon Commander",
+          "horseId": "1186552",
+          "trainerId": "1662",
+          "trainer": "A Wintle"
+        },
+        {
+          "horse": "Red Walls",
+          "horseId": "981385",
+          "trainerId": "1181",
+          "trainer": "L Williamson"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:35.867Z",
+        "at": "2026-12-24T12:02:59.821Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -427,10 +615,60 @@
         "Mumayaz"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "American Style",
+          "horseId": "1141957",
+          "trainerId": "383",
+          "trainer": "K A Ryan"
+        },
+        {
+          "horse": "Archer Royal",
+          "horseId": "1196826",
+          "trainerId": "32842",
+          "trainer": "G Tutty"
+        },
+        {
+          "horse": "Tarkhan",
+          "horseId": "1183426",
+          "trainerId": "197",
+          "trainer": "J A Osborne"
+        },
+        {
+          "horse": "Yes I'm Mali",
+          "horseId": "1141923",
+          "trainerId": "380",
+          "trainer": "D O'Meara"
+        },
+        {
+          "horse": "Lipsink",
+          "horseId": "950511",
+          "trainerId": "401",
+          "trainer": "M Appleby"
+        },
+        {
+          "horse": "Artagnan",
+          "horseId": "1146770",
+          "trainerId": "405",
+          "trainer": "Ian Williams"
+        },
+        {
+          "horse": "Akirra",
+          "horseId": "1190315",
+          "trainerId": "1122",
+          "trainer": "C Allen"
+        },
+        {
+          "horse": "Mumayaz",
+          "horseId": "1021380",
+          "trainerId": "132",
+          "trainer": "A W Carroll"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:37.425Z",
+        "at": "2026-12-24T12:03:01.828Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -462,10 +700,66 @@
         "Mighty Vega"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Stanage",
+          "horseId": "1142474",
+          "trainerId": "343",
+          "trainer": "M & D Easterby"
+        },
+        {
+          "horse": "Giorgio M",
+          "horseId": "1119520",
+          "trainerId": "363",
+          "trainer": "D M Loughnane"
+        },
+        {
+          "horse": "Marlborough Place",
+          "horseId": "1187247",
+          "trainerId": "1662",
+          "trainer": "A Wintle"
+        },
+        {
+          "horse": "Stratocracy",
+          "horseId": "1111958",
+          "trainerId": "1876",
+          "trainer": "K Frost"
+        },
+        {
+          "horse": "Follow Your Heart",
+          "horseId": "990412",
+          "trainerId": "363",
+          "trainer": "D M Loughnane"
+        },
+        {
+          "horse": "City Cyclone",
+          "horseId": "1075877",
+          "trainerId": "132",
+          "trainer": "A W Carroll"
+        },
+        {
+          "horse": "Knowledge",
+          "horseId": "1212602",
+          "trainerId": "39788",
+          "trainer": "J Insole"
+        },
+        {
+          "horse": "Variety Act",
+          "horseId": "1207321",
+          "trainerId": "2161",
+          "trainer": "G Hanmer"
+        },
+        {
+          "horse": "Mighty Vega",
+          "horseId": "1179128",
+          "trainerId": "464",
+          "trainer": "S Dixon"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:38.999Z",
+        "at": "2026-12-24T12:03:03.059Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -500,10 +794,66 @@
         "Harry Mole"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "A Lott Of Kane",
+          "horseId": "1198118",
+          "trainerId": "28997",
+          "trainer": "C Banham"
+        },
+        {
+          "horse": "Dontwaste A Moment",
+          "horseId": "1194271",
+          "trainerId": "38585",
+          "trainer": "T Culhane & S Barclay"
+        },
+        {
+          "horse": "Little Jaybee",
+          "horseId": "1182067",
+          "trainerId": "183",
+          "trainer": "P D Evans"
+        },
+        {
+          "horse": "Showtime Mahomes",
+          "horseId": "1017849",
+          "trainerId": "356",
+          "trainer": "Grant Tuer"
+        },
+        {
+          "horse": "Midnight Call",
+          "horseId": "1112725",
+          "trainerId": "132",
+          "trainer": "A W Carroll"
+        },
+        {
+          "horse": "Mayflyer",
+          "horseId": "1210842",
+          "trainerId": "38585",
+          "trainer": "T Culhane & S Barclay"
+        },
+        {
+          "horse": "Enjoy The Night",
+          "horseId": "1187219",
+          "trainerId": "23844",
+          "trainer": "J Tickle"
+        },
+        {
+          "horse": "Kipp Kelly",
+          "horseId": "1133167",
+          "trainerId": "387",
+          "trainer": "D Shaw"
+        },
+        {
+          "horse": "Harry Mole",
+          "horseId": "1186406",
+          "trainerId": "1883",
+          "trainer": "Steph Hollinshead"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:40.661Z",
+        "at": "2026-12-24T12:03:04.862Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -535,10 +885,66 @@
         "Stopherandgo"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Pappa Louis",
+          "horseId": "1144768",
+          "trainerId": "363",
+          "trainer": "D M Loughnane"
+        },
+        {
+          "horse": "Three Dons",
+          "horseId": "1006260",
+          "trainerId": "132",
+          "trainer": "A W Carroll"
+        },
+        {
+          "horse": "Fram Castle",
+          "horseId": "1126658",
+          "trainerId": "364",
+          "trainer": "M Wigham"
+        },
+        {
+          "horse": "Tassarolo",
+          "horseId": "1162717",
+          "trainerId": "434",
+          "trainer": "H Palmer"
+        },
+        {
+          "horse": "Spooky Wooky",
+          "horseId": "1189352",
+          "trainerId": "2014",
+          "trainer": "S G West"
+        },
+        {
+          "horse": "Stitching Wheel",
+          "horseId": "1159371",
+          "trainerId": "24161",
+          "trainer": "James Owen"
+        },
+        {
+          "horse": "Sneaky Blinder",
+          "horseId": "1118367",
+          "trainerId": "1660",
+          "trainer": "R Stephens"
+        },
+        {
+          "horse": "Abila",
+          "horseId": "1176588",
+          "trainerId": "405",
+          "trainer": "Ian Williams"
+        },
+        {
+          "horse": "Stopherandgo",
+          "horseId": "1088853",
+          "trainerId": "1886",
+          "trainer": "D Flood"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T22:54:42.178Z",
+        "at": "2026-12-24T12:03:06.114Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -566,10 +972,42 @@
         "Myluckymaker"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Midday Rendezvous",
+          "horseId": "1217833",
+          "trainerId": "170",
+          "trainer": "J Candlish"
+        },
+        {
+          "horse": "Mysterland",
+          "horseId": "1223241",
+          "trainerId": "429",
+          "trainer": "C E Longsdon"
+        },
+        {
+          "horse": "Doagh",
+          "horseId": "1245441",
+          "trainerId": "5812",
+          "trainer": "M Bowen"
+        },
+        {
+          "horse": "Mhordart",
+          "horseId": "1208769",
+          "trainerId": "946",
+          "trainer": "C Grant"
+        },
+        {
+          "horse": "Myluckymaker",
+          "horseId": "1209101",
+          "trainerId": "28195",
+          "trainer": "D Bourke"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T12:55:02.684Z",
+        "at": "2026-12-24T12:03:07.030Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -597,10 +1035,30 @@
         "Popton Point"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Close House",
+          "horseId": "1217422",
+          "trainerId": "946",
+          "trainer": "C Grant"
+        },
+        {
+          "horse": "Junior Minister",
+          "horseId": "1242229",
+          "trainerId": "462",
+          "trainer": "S England"
+        },
+        {
+          "horse": "Popton Point",
+          "horseId": "1207318",
+          "trainerId": "170",
+          "trainer": "J Candlish"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T12:55:17.423Z",
+        "at": "2026-12-24T12:03:09.086Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -630,10 +1088,42 @@
         "Nevershedatear"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Doctor Blue",
+          "horseId": "1138071",
+          "trainerId": "943",
+          "trainer": "S Thomas"
+        },
+        {
+          "horse": "Lewisham Grove",
+          "horseId": "1199070",
+          "trainerId": "170",
+          "trainer": "J Candlish"
+        },
+        {
+          "horse": "Away For The Night",
+          "horseId": "1167880",
+          "trainerId": "1375",
+          "trainer": "A M Hales"
+        },
+        {
+          "horse": "Rock Dj",
+          "horseId": "1200394",
+          "trainerId": "398",
+          "trainer": "M Walford"
+        },
+        {
+          "horse": "Nevershedatear",
+          "horseId": "1207019",
+          "trainerId": "137",
+          "trainer": "O Greenall & J Guerriero"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:23.241Z",
+        "at": "2026-12-24T12:03:10.128Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -667,10 +1157,60 @@
         "Shah"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Ez Tiger",
+          "horseId": "1012556",
+          "trainerId": "1375",
+          "trainer": "A M Hales"
+        },
+        {
+          "horse": "Bruce Banner",
+          "horseId": "1155461",
+          "trainerId": "339",
+          "trainer": "R Menzies"
+        },
+        {
+          "horse": "Zenato",
+          "horseId": "1123785",
+          "trainerId": "127",
+          "trainer": "F O'Brien"
+        },
+        {
+          "horse": "Character Testing",
+          "horseId": "1101433",
+          "trainerId": "398",
+          "trainer": "M Walford"
+        },
+        {
+          "horse": "Fedneys Park",
+          "horseId": "1203267",
+          "trainerId": "435",
+          "trainer": "B Haslam"
+        },
+        {
+          "horse": "Langton Wold",
+          "horseId": "1022451",
+          "trainerId": "120",
+          "trainer": "B Ellison"
+        },
+        {
+          "horse": "Snapaudaciaheros",
+          "horseId": "1144133",
+          "trainerId": "339",
+          "trainer": "R Menzies"
+        },
+        {
+          "horse": "Shah",
+          "horseId": "1240833",
+          "trainerId": "462",
+          "trainer": "S England"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:04.863Z",
+        "at": "2026-12-24T12:03:11.421Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -700,10 +1240,42 @@
         "Red Trail"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Yourcardismarked",
+          "horseId": "1208538",
+          "trainerId": "170",
+          "trainer": "J Candlish"
+        },
+        {
+          "horse": "Applejack Poet",
+          "horseId": "1064633",
+          "trainerId": "2808",
+          "trainer": "B J Murphy"
+        },
+        {
+          "horse": "Huit Reflets",
+          "horseId": "1017387",
+          "trainerId": "398",
+          "trainer": "M Walford"
+        },
+        {
+          "horse": "Zara's Universe",
+          "horseId": "957824",
+          "trainerId": "2732",
+          "trainer": "A Crook"
+        },
+        {
+          "horse": "Red Trail",
+          "horseId": "1055746",
+          "trainerId": "2814",
+          "trainer": "M E Sowersby"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:25.220Z",
+        "at": "2026-12-24T12:03:12.657Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -734,10 +1306,60 @@
         "Charles Morin"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "T Or Coffey",
+          "horseId": "1112305",
+          "trainerId": "170",
+          "trainer": "J Candlish"
+        },
+        {
+          "horse": "Dramatic License",
+          "horseId": "1140096",
+          "trainerId": "394",
+          "trainer": "J S Wainwright"
+        },
+        {
+          "horse": "Farmer Jimmy",
+          "horseId": "1138162",
+          "trainerId": "398",
+          "trainer": "M Walford"
+        },
+        {
+          "horse": "Natural Ability",
+          "horseId": "139497",
+          "trainerId": "946",
+          "trainer": "C Grant"
+        },
+        {
+          "horse": "Luckie Devil",
+          "horseId": "1172282",
+          "trainerId": "1356",
+          "trainer": "N G Richards"
+        },
+        {
+          "horse": "The Foreman",
+          "horseId": "1060655",
+          "trainerId": "142",
+          "trainer": "J Parkinson & S Smith"
+        },
+        {
+          "horse": "Rupert The Prince",
+          "horseId": "1175097",
+          "trainerId": "339",
+          "trainer": "R Menzies"
+        },
+        {
+          "horse": "Charles Morin",
+          "horseId": "1122954",
+          "trainerId": "2808",
+          "trainer": "B J Murphy"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:27.503Z",
+        "at": "2026-12-24T12:03:14.713Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -773,10 +1395,72 @@
         "Slainte Mo Chara"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Betsy Bluesky",
+          "horseId": "1244775",
+          "trainerId": "32107",
+          "trainer": "Ewan Whillans"
+        },
+        {
+          "horse": "Brown Eyes Falco",
+          "horseId": "1246511",
+          "trainerId": "398",
+          "trainer": "M Walford"
+        },
+        {
+          "horse": "Chiquita Milano",
+          "horseId": "1223593",
+          "trainerId": "6034",
+          "trainer": "T Ellis"
+        },
+        {
+          "horse": "Fortuna Nova",
+          "horseId": "1249434",
+          "trainerId": "30338",
+          "trainer": "J Bedi"
+        },
+        {
+          "horse": "Izzy Tin",
+          "horseId": "1249435",
+          "trainerId": "127",
+          "trainer": "F O'Brien"
+        },
+        {
+          "horse": "Lily's Wish",
+          "horseId": "1249436",
+          "trainerId": "142",
+          "trainer": "J Parkinson & S Smith"
+        },
+        {
+          "horse": "Lucky Linda",
+          "horseId": "1249437",
+          "trainerId": "5812",
+          "trainer": "M Bowen"
+        },
+        {
+          "horse": "Mini Kate",
+          "horseId": "1249438",
+          "trainerId": "943",
+          "trainer": "S Thomas"
+        },
+        {
+          "horse": "Sarah's Sister",
+          "horseId": "1245344",
+          "trainerId": "38400",
+          "trainer": "Nick Scholfield"
+        },
+        {
+          "horse": "Slainte Mo Chara",
+          "horseId": "1245945",
+          "trainerId": "946",
+          "trainer": "C Grant"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:17.051Z",
+        "at": "2026-12-24T12:03:15.861Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -802,10 +1486,30 @@
         "Paddy Og"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Backstabber",
+          "horseId": "1249442",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore"
+        },
+        {
+          "horse": "Golden Chalice",
+          "horseId": "1249443",
+          "trainerId": "113",
+          "trainer": "W Greatrex"
+        },
+        {
+          "horse": "Paddy Og",
+          "horseId": "1249444",
+          "trainerId": "30398",
+          "trainer": "T Bulgin"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T12:53:18.811Z",
+        "at": "2026-12-24T12:03:16.926Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -835,10 +1539,42 @@
         "Just Forty"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Touquet",
+          "horseId": "1125584",
+          "trainerId": "957",
+          "trainer": "N J Gifford"
+        },
+        {
+          "horse": "The Bellhop",
+          "horseId": "1186547",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore"
+        },
+        {
+          "horse": "Iskar D'airy",
+          "horseId": "1054861",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore"
+        },
+        {
+          "horse": "In Limbo",
+          "horseId": "1167983",
+          "trainerId": "5371",
+          "trainer": "C Honour"
+        },
+        {
+          "horse": "Just Forty",
+          "horseId": "1158081",
+          "trainerId": "1396",
+          "trainer": "M Madgwick"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:31.579Z",
+        "at": "2026-12-24T12:03:18.867Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -871,10 +1607,72 @@
         "Western Charm"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Dairylane Daisy",
+          "horseId": "1126141",
+          "trainerId": "28714",
+          "trainer": "C Poulton"
+        },
+        {
+          "horse": "Emerald Ocean",
+          "horseId": "1211799",
+          "trainerId": "39460",
+          "trainer": "Ryan Hatch"
+        },
+        {
+          "horse": "Kayleigh",
+          "horseId": "1177551",
+          "trainerId": "1660",
+          "trainer": "R Stephens"
+        },
+        {
+          "horse": "Madam To You",
+          "horseId": "1222739",
+          "trainerId": "125",
+          "trainer": "T Lacey"
+        },
+        {
+          "horse": "Miss Spec",
+          "horseId": "1243485",
+          "trainerId": "127",
+          "trainer": "F O'Brien"
+        },
+        {
+          "horse": "Queens Glance",
+          "horseId": "1227260",
+          "trainerId": "2175",
+          "trainer": "M G Rimell"
+        },
+        {
+          "horse": "Royale Navy",
+          "horseId": "1249441",
+          "trainerId": "437",
+          "trainer": "Jamie Snowden"
+        },
+        {
+          "horse": "Shallow Bowles",
+          "horseId": "1180368",
+          "trainerId": "38400",
+          "trainer": "Nick Scholfield"
+        },
+        {
+          "horse": "St Marys Wantage",
+          "horseId": "1218118",
+          "trainerId": "109",
+          "trainer": "N J Henderson"
+        },
+        {
+          "horse": "Western Charm",
+          "horseId": "1209107",
+          "trainerId": "131",
+          "trainer": "A J Honeyball"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:34.960Z",
+        "at": "2026-12-24T12:03:20.680Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -907,10 +1705,60 @@
         "Gold Clermont"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Dartmoor Pirate",
+          "horseId": "1088578",
+          "trainerId": "131",
+          "trainer": "A J Honeyball"
+        },
+        {
+          "horse": "Karnaval Point",
+          "horseId": "1150633",
+          "trainerId": "169",
+          "trainer": "D Pipe"
+        },
+        {
+          "horse": "Passing Well",
+          "horseId": "1045672",
+          "trainerId": "437",
+          "trainer": "Jamie Snowden"
+        },
+        {
+          "horse": "Ventura Highway",
+          "horseId": "1097567",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore"
+        },
+        {
+          "horse": "Jaccours",
+          "horseId": "1125820",
+          "trainerId": "31326",
+          "trainer": "R L Llewellyn"
+        },
+        {
+          "horse": "Miralago",
+          "horseId": "1031128",
+          "trainerId": "31413",
+          "trainer": "G Nicholls"
+        },
+        {
+          "horse": "Catch Catchfire",
+          "horseId": "1130159",
+          "trainerId": "405",
+          "trainer": "Ian Williams"
+        },
+        {
+          "horse": "Gold Clermont",
+          "horseId": "987275",
+          "trainerId": "31089",
+          "trainer": "A Irvine"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:39.168Z",
+        "at": "2026-12-24T12:03:21.761Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -943,10 +1791,72 @@
         "Engaging Sam"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Le Galli Bier",
+          "horseId": "1155954",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore"
+        },
+        {
+          "horse": "Cauvicourt",
+          "horseId": "1134769",
+          "trainerId": "328",
+          "trainer": "Mrs N S Evans"
+        },
+        {
+          "horse": "Camshaft",
+          "horseId": "1210767",
+          "trainerId": "118",
+          "trainer": "J & A O'Neill"
+        },
+        {
+          "horse": "Vicomte Le Brave",
+          "horseId": "1241677",
+          "trainerId": "24502",
+          "trainer": "Cynthia Woods"
+        },
+        {
+          "horse": "Pop's Folly",
+          "horseId": "1166052",
+          "trainerId": "31413",
+          "trainer": "G Nicholls"
+        },
+        {
+          "horse": "Jukebox Joker",
+          "horseId": "1144452",
+          "trainerId": "29689",
+          "trainer": "Mrs C Williams"
+        },
+        {
+          "horse": "Gorcombe And Wise",
+          "horseId": "1171934",
+          "trainerId": "28382",
+          "trainer": "M Comley"
+        },
+        {
+          "horse": "Wings Of Arion",
+          "horseId": "1213873",
+          "trainerId": "5812",
+          "trainer": "M Bowen"
+        },
+        {
+          "horse": "Lady Harriett",
+          "horseId": "1095333",
+          "trainerId": "5812",
+          "trainer": "M Bowen"
+        },
+        {
+          "horse": "Engaging Sam",
+          "horseId": "1046378",
+          "trainerId": "1845",
+          "trainer": "P Butler"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:44.104Z",
+        "at": "2026-12-24T12:03:23.078Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -975,10 +1885,48 @@
         "Ami Bondhu"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Stratton Oakmont",
+          "horseId": "966102",
+          "trainerId": "23026",
+          "trainer": "K Woollacott"
+        },
+        {
+          "horse": "Jukebox Fury",
+          "horseId": "1128811",
+          "trainerId": "109",
+          "trainer": "N J Henderson"
+        },
+        {
+          "horse": "Glance Of Glory",
+          "horseId": "1181796",
+          "trainerId": "114",
+          "trainer": "M Keighley"
+        },
+        {
+          "horse": "Presenting Milan",
+          "horseId": "1156432",
+          "trainerId": "28721",
+          "trainer": "Robert Hawker"
+        },
+        {
+          "horse": "Has Troke",
+          "horseId": "988577",
+          "trainerId": "1375",
+          "trainer": "A M Hales"
+        },
+        {
+          "horse": "Ami Bondhu",
+          "horseId": "1094942",
+          "trainerId": "957",
+          "trainer": "N J Gifford"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:46.177Z",
+        "at": "2026-12-24T12:03:24.058Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1009,10 +1957,48 @@
         "My Granny Lily"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Lipstick",
+          "horseId": "1171831",
+          "trainerId": "29689",
+          "trainer": "Mrs C Williams"
+        },
+        {
+          "horse": "Affinitive",
+          "horseId": "1218866",
+          "trainerId": "6274",
+          "trainer": "Miss H C Knight"
+        },
+        {
+          "horse": "Don't Rein Me In",
+          "horseId": "1203443",
+          "trainerId": "5371",
+          "trainer": "C Honour"
+        },
+        {
+          "horse": "Emerald Tir",
+          "horseId": "1211796",
+          "trainerId": "39460",
+          "trainer": "Ryan Hatch"
+        },
+        {
+          "horse": "Lucky Rose",
+          "horseId": "1086365",
+          "trainerId": "28714",
+          "trainer": "C Poulton"
+        },
+        {
+          "horse": "My Granny Lily",
+          "horseId": "1051017",
+          "trainerId": "443",
+          "trainer": "N J Hawke"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:50.109Z",
+        "at": "2026-12-24T12:03:26.329Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1046,10 +2032,66 @@
         "Provencal"
       ],
       "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Fridaysman",
+          "horseId": "1201871",
+          "trainerId": "336",
+          "trainer": "P A Kirby"
+        },
+        {
+          "horse": "Last Man Standing",
+          "horseId": "1178668",
+          "trainerId": "336",
+          "trainer": "P A Kirby"
+        },
+        {
+          "horse": "Micro Flame",
+          "horseId": "1246530",
+          "trainerId": "1035",
+          "trainer": "J Butler"
+        },
+        {
+          "horse": "Mohave Desert",
+          "horseId": "1245838",
+          "trainerId": "347",
+          "trainer": "I Furtado"
+        },
+        {
+          "horse": "Mt Rushmore",
+          "horseId": "1203250",
+          "trainerId": "1833",
+          "trainer": "D Donovan"
+        },
+        {
+          "horse": "Sergei Breeze",
+          "horseId": "1197513",
+          "trainerId": "38175",
+          "trainer": "Kathy Turner"
+        },
+        {
+          "horse": "Why Not Win",
+          "horseId": "1222069",
+          "trainerId": "33213",
+          "trainer": "C Johnston"
+        },
+        {
+          "horse": "Zaffiro",
+          "horseId": "1248687",
+          "trainerId": "28988",
+          "trainer": "G Boughey"
+        },
+        {
+          "horse": "Provencal",
+          "horseId": "1246933",
+          "trainerId": "193",
+          "trainer": "W J Haggas"
+        }
+      ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-22T17:56:52.067Z",
+        "at": "2026-12-24T12:03:28.364Z",
         "missing": [],
         "extra": [],
         "note": "",
