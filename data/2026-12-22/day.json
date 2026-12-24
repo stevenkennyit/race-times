@@ -299,61 +299,70 @@
           "horse": "Brasil Power",
           "horseId": "1029056",
           "trainerId": "28988",
-          "trainer": "G Boughey"
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Way Of Life",
           "horseId": "1002571",
           "trainerId": "406",
-          "trainer": "J G Portman"
+          "trainer": "J G Portman",
+          "jockey": "Olivia Tubb"
         },
         {
           "horse": "Rajapour",
           "horseId": "1072674",
           "trainerId": "380",
-          "trainer": "D O'Meara"
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         },
         {
           "horse": "Liam Mera Kai",
           "horseId": "1178906",
           "trainerId": "113",
-          "trainer": "W Greatrex"
+          "trainer": "W Greatrex",
+          "jockey": "Edward Greatrex"
         },
         {
           "horse": "Duc De Kent",
           "horseId": "1073785",
           "trainerId": "405",
-          "trainer": "Ian Williams"
+          "trainer": "Ian Williams",
+          "jockey": "Ryan Kavanagh"
         },
         {
           "horse": "The Resdev Tyke",
           "horseId": "1170601",
           "trainerId": "343",
-          "trainer": "M & D Easterby"
+          "trainer": "M & D Easterby",
+          "jockey": "Joanna Mason"
         },
         {
           "horse": "Barachiel",
           "horseId": "1174043",
           "trainerId": "1660",
-          "trainer": "R Stephens"
+          "trainer": "R Stephens",
+          "jockey": "L Morris"
         },
         {
           "horse": "Charlie's Choice",
           "horseId": "1095981",
           "trainerId": "333",
-          "trainer": "D M Simcock"
+          "trainer": "D M Simcock",
+          "jockey": "Jack Dace"
         },
         {
           "horse": "The Dark Baron",
           "horseId": "1151463",
           "trainerId": "38175",
-          "trainer": "Kathy Turner"
+          "trainer": "Kathy Turner",
+          "jockey": "K T O'Neill"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:37.922Z",
+        "at": "2026-12-24T13:00:36.967Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -386,37 +395,42 @@
           "horse": "Samra Green",
           "horseId": "1194712",
           "trainerId": "194",
-          "trainer": "K R Burke"
+          "trainer": "K R Burke",
+          "jockey": "Pierre-Louis Jamin"
         },
         {
           "horse": "Al Durry",
           "horseId": "1182735",
           "trainerId": "5907",
-          "trainer": "Owen Burrows"
+          "trainer": "Owen Burrows",
+          "jockey": "Callum Rodriguez"
         },
         {
           "horse": "Sibling Rivelry",
           "horseId": "1175938",
           "trainerId": "333",
-          "trainer": "D M Simcock"
+          "trainer": "D M Simcock",
+          "jockey": "Jack Dace"
         },
         {
           "horse": "Melody De Vega",
           "horseId": "1198737",
           "trainerId": "39788",
-          "trainer": "J Insole"
+          "trainer": "J Insole",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Lunella",
           "horseId": "1223315",
           "trainerId": "32842",
-          "trainer": "G Tutty"
+          "trainer": "G Tutty",
+          "jockey": "Joanna Mason"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:40.334Z",
+        "at": "2026-12-24T13:00:39.193Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -452,55 +466,63 @@
           "horse": "Noelies Dream",
           "horseId": "1183754",
           "trainerId": "32879",
-          "trainer": "Dylan Cunha"
+          "trainer": "Dylan Cunha",
+          "jockey": "Edward Greatrex"
         },
         {
           "horse": "Far Too Fizzy",
           "horseId": "1182056",
           "trainerId": "404",
-          "trainer": "D Loughnane"
+          "trainer": "D Loughnane",
+          "jockey": "Laura Pearson"
         },
         {
           "horse": "Macarone",
           "horseId": "1105129",
           "trainerId": "155",
-          "trainer": "G Harris"
+          "trainer": "G Harris",
+          "jockey": "K T O'Neill"
         },
         {
           "horse": "Monsieur Patat",
           "horseId": "976741",
           "trainerId": "1662",
-          "trainer": "A Wintle"
+          "trainer": "A Wintle",
+          "jockey": "D Egan"
         },
         {
           "horse": "Fuseboard",
           "horseId": "1205075",
           "trainerId": "28997",
-          "trainer": "C Banham"
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
         },
         {
           "horse": "Guernsey Angel",
           "horseId": "1190745",
           "trainerId": "183",
-          "trainer": "P D Evans"
+          "trainer": "P D Evans",
+          "jockey": "T Eaves"
         },
         {
           "horse": "Macanudo",
           "horseId": "1105711",
           "trainerId": "405",
-          "trainer": "Ian Williams"
+          "trainer": "Ian Williams",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "King Of Charm",
           "horseId": "1119324",
           "trainerId": "35293",
-          "trainer": "Martin Dunne"
+          "trainer": "Martin Dunne",
+          "jockey": "L Morris"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:41.139Z",
+        "at": "2026-12-24T13:00:40.251Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -536,55 +558,63 @@
           "horse": "Nzuri",
           "horseId": "1181707",
           "trainerId": "156",
-          "trainer": "F Brennan"
+          "trainer": "F Brennan",
+          "jockey": "K T O'Neill"
         },
         {
           "horse": "Present Times",
           "horseId": "1160709",
           "trainerId": "38585",
-          "trainer": "T Culhane & S Barclay"
+          "trainer": "T Culhane & S Barclay",
+          "jockey": "Callum Rodriguez"
         },
         {
           "horse": "Evocative Spark",
           "horseId": "1031618",
           "trainerId": "23243",
-          "trainer": "J Riches"
+          "trainer": "J Riches",
+          "jockey": "Ethan Tindall"
         },
         {
           "horse": "Night Mission",
           "horseId": "1191236",
           "trainerId": "401",
-          "trainer": "M Appleby"
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
         },
         {
           "horse": "Dark Mandate",
           "horseId": "1186906",
           "trainerId": "1186",
-          "trainer": "Eve Johnson Houghton"
+          "trainer": "Eve Johnson Houghton",
+          "jockey": "Callum Hutchinson"
         },
         {
           "horse": "Hk Fourteen",
           "horseId": "1147950",
           "trainerId": "132",
-          "trainer": "A W Carroll"
+          "trainer": "A W Carroll",
+          "jockey": "Darragh O'Sullivan"
         },
         {
           "horse": "Surgeon Commander",
           "horseId": "1186552",
           "trainerId": "1662",
-          "trainer": "A Wintle"
+          "trainer": "A Wintle",
+          "jockey": "Finley Marsh"
         },
         {
           "horse": "Red Walls",
           "horseId": "981385",
           "trainerId": "1181",
-          "trainer": "L Williamson"
+          "trainer": "L Williamson",
+          "jockey": "Isobelle Chalmers"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:42.159Z",
+        "at": "2026-12-24T13:00:41.343Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -620,55 +650,63 @@
           "horse": "American Style",
           "horseId": "1141957",
           "trainerId": "383",
-          "trainer": "K A Ryan"
+          "trainer": "K A Ryan",
+          "jockey": "T Eaves"
         },
         {
           "horse": "Archer Royal",
           "horseId": "1196826",
           "trainerId": "32842",
-          "trainer": "G Tutty"
+          "trainer": "G Tutty",
+          "jockey": "Conor Whiteley"
         },
         {
           "horse": "Tarkhan",
           "horseId": "1183426",
           "trainerId": "197",
-          "trainer": "J A Osborne"
+          "trainer": "J A Osborne",
+          "jockey": "William Carver"
         },
         {
           "horse": "Yes I'm Mali",
           "horseId": "1141923",
           "trainerId": "380",
-          "trainer": "D O'Meara"
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
         },
         {
           "horse": "Lipsink",
           "horseId": "950511",
           "trainerId": "401",
-          "trainer": "M Appleby"
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
         },
         {
           "horse": "Artagnan",
           "horseId": "1146770",
           "trainerId": "405",
-          "trainer": "Ian Williams"
+          "trainer": "Ian Williams",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Akirra",
           "horseId": "1190315",
           "trainerId": "1122",
-          "trainer": "C Allen"
+          "trainer": "C Allen",
+          "jockey": "George Wood"
         },
         {
           "horse": "Mumayaz",
           "horseId": "1021380",
           "trainerId": "132",
-          "trainer": "A W Carroll"
+          "trainer": "A W Carroll",
+          "jockey": "K T O'Neill"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:43.082Z",
+        "at": "2026-12-24T13:00:42.218Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -705,61 +743,70 @@
           "horse": "Stanage",
           "horseId": "1142474",
           "trainerId": "343",
-          "trainer": "M & D Easterby"
+          "trainer": "M & D Easterby",
+          "jockey": "Joanna Mason"
         },
         {
           "horse": "Giorgio M",
           "horseId": "1119520",
           "trainerId": "363",
-          "trainer": "D M Loughnane"
+          "trainer": "D M Loughnane",
+          "jockey": "Hope Regan"
         },
         {
           "horse": "Marlborough Place",
           "horseId": "1187247",
           "trainerId": "1662",
-          "trainer": "A Wintle"
+          "trainer": "A Wintle",
+          "jockey": "Taryn Langley"
         },
         {
           "horse": "Stratocracy",
           "horseId": "1111958",
           "trainerId": "1876",
-          "trainer": "K Frost"
+          "trainer": "K Frost",
+          "jockey": "D Egan"
         },
         {
           "horse": "Follow Your Heart",
           "horseId": "990412",
           "trainerId": "363",
-          "trainer": "D M Loughnane"
+          "trainer": "D M Loughnane",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "City Cyclone",
           "horseId": "1075877",
           "trainerId": "132",
-          "trainer": "A W Carroll"
+          "trainer": "A W Carroll",
+          "jockey": "William Carson"
         },
         {
           "horse": "Knowledge",
           "horseId": "1212602",
           "trainerId": "39788",
-          "trainer": "J Insole"
+          "trainer": "J Insole",
+          "jockey": "Isobelle Chalmers"
         },
         {
           "horse": "Variety Act",
           "horseId": "1207321",
           "trainerId": "2161",
-          "trainer": "G Hanmer"
+          "trainer": "G Hanmer",
+          "jockey": "L Morris"
         },
         {
           "horse": "Mighty Vega",
           "horseId": "1179128",
           "trainerId": "464",
-          "trainer": "S Dixon"
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:44.009Z",
+        "at": "2026-12-24T13:00:43.218Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -799,61 +846,70 @@
           "horse": "A Lott Of Kane",
           "horseId": "1198118",
           "trainerId": "28997",
-          "trainer": "C Banham"
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
         },
         {
           "horse": "Dontwaste A Moment",
           "horseId": "1194271",
           "trainerId": "38585",
-          "trainer": "T Culhane & S Barclay"
+          "trainer": "T Culhane & S Barclay",
+          "jockey": "T Eaves"
         },
         {
           "horse": "Little Jaybee",
           "horseId": "1182067",
           "trainerId": "183",
-          "trainer": "P D Evans"
+          "trainer": "P D Evans",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Showtime Mahomes",
           "horseId": "1017849",
           "trainerId": "356",
-          "trainer": "Grant Tuer"
+          "trainer": "Grant Tuer",
+          "jockey": "Oliver Stammers"
         },
         {
           "horse": "Midnight Call",
           "horseId": "1112725",
           "trainerId": "132",
-          "trainer": "A W Carroll"
+          "trainer": "A W Carroll",
+          "jockey": "Darragh O'Sullivan"
         },
         {
           "horse": "Mayflyer",
           "horseId": "1210842",
           "trainerId": "38585",
-          "trainer": "T Culhane & S Barclay"
+          "trainer": "T Culhane & S Barclay",
+          "jockey": "Zak Wheatley"
         },
         {
           "horse": "Enjoy The Night",
           "horseId": "1187219",
           "trainerId": "23844",
-          "trainer": "J Tickle"
+          "trainer": "J Tickle",
+          "jockey": "Cieren Fallon"
         },
         {
           "horse": "Kipp Kelly",
           "horseId": "1133167",
           "trainerId": "387",
-          "trainer": "D Shaw"
+          "trainer": "D Shaw",
+          "jockey": "Joanna Mason"
         },
         {
           "horse": "Harry Mole",
           "horseId": "1186406",
           "trainerId": "1883",
-          "trainer": "Steph Hollinshead"
+          "trainer": "Steph Hollinshead",
+          "jockey": "D Egan"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:45.035Z",
+        "at": "2026-12-24T13:00:44.279Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -890,61 +946,70 @@
           "horse": "Pappa Louis",
           "horseId": "1144768",
           "trainerId": "363",
-          "trainer": "D M Loughnane"
+          "trainer": "D M Loughnane",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Three Dons",
           "horseId": "1006260",
           "trainerId": "132",
-          "trainer": "A W Carroll"
+          "trainer": "A W Carroll",
+          "jockey": "Molly Gunn"
         },
         {
           "horse": "Fram Castle",
           "horseId": "1126658",
           "trainerId": "364",
-          "trainer": "M Wigham"
+          "trainer": "M Wigham",
+          "jockey": "Alexandra Egan"
         },
         {
           "horse": "Tassarolo",
           "horseId": "1162717",
           "trainerId": "434",
-          "trainer": "H Palmer"
+          "trainer": "H Palmer",
+          "jockey": "Cieren Fallon"
         },
         {
           "horse": "Spooky Wooky",
           "horseId": "1189352",
           "trainerId": "2014",
-          "trainer": "S G West"
+          "trainer": "S G West",
+          "jockey": "Aiden Brookes"
         },
         {
           "horse": "Stitching Wheel",
           "horseId": "1159371",
           "trainerId": "24161",
-          "trainer": "James Owen"
+          "trainer": "James Owen",
+          "jockey": "L Morris"
         },
         {
           "horse": "Sneaky Blinder",
           "horseId": "1118367",
           "trainerId": "1660",
-          "trainer": "R Stephens"
+          "trainer": "R Stephens",
+          "jockey": "William Carson"
         },
         {
           "horse": "Abila",
           "horseId": "1176588",
           "trainerId": "405",
-          "trainer": "Ian Williams"
+          "trainer": "Ian Williams",
+          "jockey": "K T O'Neill"
         },
         {
           "horse": "Stopherandgo",
           "horseId": "1088853",
           "trainerId": "1886",
-          "trainer": "D Flood"
+          "trainer": "D Flood",
+          "jockey": "Ethan Tindall"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:45.963Z",
+        "at": "2026-12-24T13:00:47.964Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -977,37 +1042,42 @@
           "horse": "Midday Rendezvous",
           "horseId": "1217833",
           "trainerId": "170",
-          "trainer": "J Candlish"
+          "trainer": "J Candlish",
+          "jockey": "Ian Power"
         },
         {
           "horse": "Mysterland",
           "horseId": "1223241",
           "trainerId": "429",
-          "trainer": "C E Longsdon"
+          "trainer": "C E Longsdon",
+          "jockey": "David Bass"
         },
         {
           "horse": "Doagh",
           "horseId": "1245441",
           "trainerId": "5812",
-          "trainer": "M Bowen"
+          "trainer": "M Bowen",
+          "jockey": "James Murray"
         },
         {
           "horse": "Mhordart",
           "horseId": "1208769",
           "trainerId": "946",
-          "trainer": "C Grant"
+          "trainer": "C Grant",
+          "jockey": "Danny McMenamin"
         },
         {
           "horse": "Myluckymaker",
           "horseId": "1209101",
           "trainerId": "28195",
-          "trainer": "D Bourke"
+          "trainer": "D Bourke",
+          "jockey": "B S Hughes"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:46.806Z",
+        "at": "2026-12-24T13:00:49.094Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1040,25 +1110,28 @@
           "horse": "Close House",
           "horseId": "1217422",
           "trainerId": "946",
-          "trainer": "C Grant"
+          "trainer": "C Grant",
+          "jockey": "Danny McMenamin"
         },
         {
           "horse": "Junior Minister",
           "horseId": "1242229",
           "trainerId": "462",
-          "trainer": "S England"
+          "trainer": "S England",
+          "jockey": "Jonathan England"
         },
         {
           "horse": "Popton Point",
           "horseId": "1207318",
           "trainerId": "170",
-          "trainer": "J Candlish"
+          "trainer": "J Candlish",
+          "jockey": "Sean Quinlan"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:47.742Z",
+        "at": "2026-12-24T13:00:50.259Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1093,37 +1166,42 @@
           "horse": "Doctor Blue",
           "horseId": "1138071",
           "trainerId": "943",
-          "trainer": "S Thomas"
+          "trainer": "S Thomas",
+          "jockey": "Dylan Johnston"
         },
         {
           "horse": "Lewisham Grove",
           "horseId": "1199070",
           "trainerId": "170",
-          "trainer": "J Candlish"
+          "trainer": "J Candlish",
+          "jockey": "Sean Quinlan"
         },
         {
           "horse": "Away For The Night",
           "horseId": "1167880",
           "trainerId": "1375",
-          "trainer": "A M Hales"
+          "trainer": "A M Hales",
+          "jockey": "Bryan Carver"
         },
         {
           "horse": "Rock Dj",
           "horseId": "1200394",
           "trainerId": "398",
-          "trainer": "M Walford"
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
         },
         {
           "horse": "Nevershedatear",
           "horseId": "1207019",
           "trainerId": "137",
-          "trainer": "O Greenall & J Guerriero"
+          "trainer": "O Greenall & J Guerriero",
+          "jockey": "Jack Tudor"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:48.602Z",
+        "at": "2026-12-24T13:00:51.105Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1162,55 +1240,63 @@
           "horse": "Ez Tiger",
           "horseId": "1012556",
           "trainerId": "1375",
-          "trainer": "A M Hales"
+          "trainer": "A M Hales",
+          "jockey": "Bryan Carver"
         },
         {
           "horse": "Bruce Banner",
           "horseId": "1155461",
           "trainerId": "339",
-          "trainer": "R Menzies"
+          "trainer": "R Menzies",
+          "jockey": "Shane Fitzgerald"
         },
         {
           "horse": "Zenato",
           "horseId": "1123785",
           "trainerId": "127",
-          "trainer": "F O'Brien"
+          "trainer": "F O'Brien",
+          "jockey": "Kielan Woods"
         },
         {
           "horse": "Character Testing",
           "horseId": "1101433",
           "trainerId": "398",
-          "trainer": "M Walford"
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
         },
         {
           "horse": "Fedneys Park",
           "horseId": "1203267",
           "trainerId": "435",
-          "trainer": "B Haslam"
+          "trainer": "B Haslam",
+          "jockey": "R P McLernon"
         },
         {
           "horse": "Langton Wold",
           "horseId": "1022451",
           "trainerId": "120",
-          "trainer": "B Ellison"
+          "trainer": "B Ellison",
+          "jockey": "B S Hughes"
         },
         {
           "horse": "Snapaudaciaheros",
           "horseId": "1144133",
           "trainerId": "339",
-          "trainer": "R Menzies"
+          "trainer": "R Menzies",
+          "jockey": "Charlie Maggs"
         },
         {
           "horse": "Shah",
           "horseId": "1240833",
           "trainerId": "462",
-          "trainer": "S England"
+          "trainer": "S England",
+          "jockey": "Jonathan England"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:49.679Z",
+        "at": "2026-12-24T13:00:52.032Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1245,37 +1331,42 @@
           "horse": "Yourcardismarked",
           "horseId": "1208538",
           "trainerId": "170",
-          "trainer": "J Candlish"
+          "trainer": "J Candlish",
+          "jockey": "Sean Quinlan"
         },
         {
           "horse": "Applejack Poet",
           "horseId": "1064633",
           "trainerId": "2808",
-          "trainer": "B J Murphy"
+          "trainer": "B J Murphy",
+          "jockey": "Callum Pritchard"
         },
         {
           "horse": "Huit Reflets",
           "horseId": "1017387",
           "trainerId": "398",
-          "trainer": "M Walford"
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
         },
         {
           "horse": "Zara's Universe",
           "horseId": "957824",
           "trainerId": "2732",
-          "trainer": "A Crook"
+          "trainer": "A Crook",
+          "jockey": "Danny McMenamin"
         },
         {
           "horse": "Red Trail",
           "horseId": "1055746",
           "trainerId": "2814",
-          "trainer": "M E Sowersby"
+          "trainer": "M E Sowersby",
+          "jockey": "Charlie Maggs"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:50.427Z",
+        "at": "2026-12-24T13:00:53.579Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1311,55 +1402,63 @@
           "horse": "T Or Coffey",
           "horseId": "1112305",
           "trainerId": "170",
-          "trainer": "J Candlish"
+          "trainer": "J Candlish",
+          "jockey": "Lewis Stones"
         },
         {
           "horse": "Dramatic License",
           "horseId": "1140096",
           "trainerId": "394",
-          "trainer": "J S Wainwright"
+          "trainer": "J S Wainwright",
+          "jockey": "Callum Bewley"
         },
         {
           "horse": "Farmer Jimmy",
           "horseId": "1138162",
           "trainerId": "398",
-          "trainer": "M Walford"
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
         },
         {
           "horse": "Natural Ability",
           "horseId": "139497",
           "trainerId": "946",
-          "trainer": "C Grant"
+          "trainer": "C Grant",
+          "jockey": "Danny McMenamin"
         },
         {
           "horse": "Luckie Devil",
           "horseId": "1172282",
           "trainerId": "1356",
-          "trainer": "N G Richards"
+          "trainer": "N G Richards",
+          "jockey": "Ella McGarry"
         },
         {
           "horse": "The Foreman",
           "horseId": "1060655",
           "trainerId": "142",
-          "trainer": "J Parkinson & S Smith"
+          "trainer": "J Parkinson & S Smith",
+          "jockey": "Oscar Palmer"
         },
         {
           "horse": "Rupert The Prince",
           "horseId": "1175097",
           "trainerId": "339",
-          "trainer": "R Menzies"
+          "trainer": "R Menzies",
+          "jockey": "Charlie Maggs"
         },
         {
           "horse": "Charles Morin",
           "horseId": "1122954",
           "trainerId": "2808",
-          "trainer": "B J Murphy"
+          "trainer": "B J Murphy",
+          "jockey": "Callum Pritchard"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:52.048Z",
+        "at": "2026-12-24T13:00:54.822Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1400,67 +1499,77 @@
           "horse": "Betsy Bluesky",
           "horseId": "1244775",
           "trainerId": "32107",
-          "trainer": "Ewan Whillans"
+          "trainer": "Ewan Whillans",
+          "jockey": "Craig Nichol"
         },
         {
           "horse": "Brown Eyes Falco",
           "horseId": "1246511",
           "trainerId": "398",
-          "trainer": "M Walford"
+          "trainer": "M Walford",
+          "jockey": "Jamie Hamilton"
         },
         {
           "horse": "Chiquita Milano",
           "horseId": "1223593",
           "trainerId": "6034",
-          "trainer": "T Ellis"
+          "trainer": "T Ellis",
+          "jockey": "Jack Andrews"
         },
         {
           "horse": "Fortuna Nova",
           "horseId": "1249434",
           "trainerId": "30338",
-          "trainer": "J Bedi"
+          "trainer": "J Bedi",
+          "jockey": "Nathan Moscrop"
         },
         {
           "horse": "Izzy Tin",
           "horseId": "1249435",
           "trainerId": "127",
-          "trainer": "F O'Brien"
+          "trainer": "F O'Brien",
+          "jockey": "Kielan Woods"
         },
         {
           "horse": "Lily's Wish",
           "horseId": "1249436",
           "trainerId": "142",
-          "trainer": "J Parkinson & S Smith"
+          "trainer": "J Parkinson & S Smith",
+          "jockey": "Jack Power"
         },
         {
           "horse": "Lucky Linda",
           "horseId": "1249437",
           "trainerId": "5812",
-          "trainer": "M Bowen"
+          "trainer": "M Bowen",
+          "jockey": "James Murray"
         },
         {
           "horse": "Mini Kate",
           "horseId": "1249438",
           "trainerId": "943",
-          "trainer": "S Thomas"
+          "trainer": "S Thomas",
+          "jockey": "Dylan Johnston"
         },
         {
           "horse": "Sarah's Sister",
           "horseId": "1245344",
           "trainerId": "38400",
-          "trainer": "Nick Scholfield"
+          "trainer": "Nick Scholfield",
+          "jockey": "Harry Reed"
         },
         {
           "horse": "Slainte Mo Chara",
           "horseId": "1245945",
           "trainerId": "946",
-          "trainer": "C Grant"
+          "trainer": "C Grant",
+          "jockey": "Danny McMenamin"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:52.902Z",
+        "at": "2026-12-24T13:00:55.729Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1491,25 +1600,28 @@
           "horse": "Backstabber",
           "horseId": "1249442",
           "trainerId": "39657",
-          "trainer": "Jamie & Josh Moore"
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Caoilin Quinn"
         },
         {
           "horse": "Golden Chalice",
           "horseId": "1249443",
           "trainerId": "113",
-          "trainer": "W Greatrex"
+          "trainer": "W Greatrex",
+          "jockey": "S Bowen"
         },
         {
           "horse": "Paddy Og",
           "horseId": "1249444",
           "trainerId": "30398",
-          "trainer": "T Bulgin"
+          "trainer": "T Bulgin",
+          "jockey": "Tom Cannon"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:54.169Z",
+        "at": "2026-12-24T13:00:56.625Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1544,37 +1656,42 @@
           "horse": "Touquet",
           "horseId": "1125584",
           "trainerId": "957",
-          "trainer": "N J Gifford"
+          "trainer": "N J Gifford",
+          "jockey": "Benjamin Macey"
         },
         {
           "horse": "The Bellhop",
           "horseId": "1186547",
           "trainerId": "39657",
-          "trainer": "Jamie & Josh Moore"
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Freddie Mitchell"
         },
         {
           "horse": "Iskar D'airy",
           "horseId": "1054861",
           "trainerId": "39657",
-          "trainer": "Jamie & Josh Moore"
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Cian Murphy"
         },
         {
           "horse": "In Limbo",
           "horseId": "1167983",
           "trainerId": "5371",
-          "trainer": "C Honour"
+          "trainer": "C Honour",
+          "jockey": "Jack Stenhouse"
         },
         {
           "horse": "Just Forty",
           "horseId": "1158081",
           "trainerId": "1396",
-          "trainer": "M Madgwick"
+          "trainer": "M Madgwick",
+          "jockey": "Chad Bament"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:55.090Z",
+        "at": "2026-12-24T13:00:57.330Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1612,67 +1729,77 @@
           "horse": "Dairylane Daisy",
           "horseId": "1126141",
           "trainerId": "28714",
-          "trainer": "C Poulton"
+          "trainer": "C Poulton",
+          "jockey": "Charlie Price"
         },
         {
           "horse": "Emerald Ocean",
           "horseId": "1211799",
           "trainerId": "39460",
-          "trainer": "Ryan Hatch"
+          "trainer": "Ryan Hatch",
+          "jockey": "Toby McCain-Mitchell"
         },
         {
           "horse": "Kayleigh",
           "horseId": "1177551",
           "trainerId": "1660",
-          "trainer": "R Stephens"
+          "trainer": "R Stephens",
+          "jockey": "C Gethings"
         },
         {
           "horse": "Madam To You",
           "horseId": "1222739",
           "trainerId": "125",
-          "trainer": "T Lacey"
+          "trainer": "T Lacey",
+          "jockey": "Stan Sheppard"
         },
         {
           "horse": "Miss Spec",
           "horseId": "1243485",
           "trainerId": "127",
-          "trainer": "F O'Brien"
+          "trainer": "F O'Brien",
+          "jockey": "Fern O'Brien"
         },
         {
           "horse": "Queens Glance",
           "horseId": "1227260",
           "trainerId": "2175",
-          "trainer": "M G Rimell"
+          "trainer": "M G Rimell",
+          "jockey": "Caoilin Quinn"
         },
         {
           "horse": "Royale Navy",
           "horseId": "1249441",
           "trainerId": "437",
-          "trainer": "Jamie Snowden"
+          "trainer": "Jamie Snowden",
+          "jockey": "G Sheehan"
         },
         {
           "horse": "Shallow Bowles",
           "horseId": "1180368",
           "trainerId": "38400",
-          "trainer": "Nick Scholfield"
+          "trainer": "Nick Scholfield",
+          "jockey": "Mr Daniel Williams"
         },
         {
           "horse": "St Marys Wantage",
           "horseId": "1218118",
           "trainerId": "109",
-          "trainer": "N J Henderson"
+          "trainer": "N J Henderson",
+          "jockey": "N de Boinville"
         },
         {
           "horse": "Western Charm",
           "horseId": "1209107",
           "trainerId": "131",
-          "trainer": "A J Honeyball"
+          "trainer": "A J Honeyball",
+          "jockey": "Chad Bament"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:55.962Z",
+        "at": "2026-12-24T13:00:58.111Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1710,55 +1837,63 @@
           "horse": "Dartmoor Pirate",
           "horseId": "1088578",
           "trainerId": "131",
-          "trainer": "A J Honeyball"
+          "trainer": "A J Honeyball",
+          "jockey": "Rex Dingle"
         },
         {
           "horse": "Karnaval Point",
           "horseId": "1150633",
           "trainerId": "169",
-          "trainer": "D Pipe"
+          "trainer": "D Pipe",
+          "jockey": "Mr Lucas Murphy"
         },
         {
           "horse": "Passing Well",
           "horseId": "1045672",
           "trainerId": "437",
-          "trainer": "Jamie Snowden"
+          "trainer": "Jamie Snowden",
+          "jockey": "G Sheehan"
         },
         {
           "horse": "Ventura Highway",
           "horseId": "1097567",
           "trainerId": "39657",
-          "trainer": "Jamie & Josh Moore"
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Caoilin Quinn"
         },
         {
           "horse": "Jaccours",
           "horseId": "1125820",
           "trainerId": "31326",
-          "trainer": "R L Llewellyn"
+          "trainer": "R L Llewellyn",
+          "jockey": "Charlie Price"
         },
         {
           "horse": "Miralago",
           "horseId": "1031128",
           "trainerId": "31413",
-          "trainer": "G Nicholls"
+          "trainer": "G Nicholls",
+          "jockey": "Lorcan Murtagh"
         },
         {
           "horse": "Catch Catchfire",
           "horseId": "1130159",
           "trainerId": "405",
-          "trainer": "Ian Williams"
+          "trainer": "Ian Williams",
+          "jockey": "S Bowen"
         },
         {
           "horse": "Gold Clermont",
           "horseId": "987275",
           "trainerId": "31089",
-          "trainer": "A Irvine"
+          "trainer": "A Irvine",
+          "jockey": "Chad Bament"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:56.877Z",
+        "at": "2026-12-24T13:00:58.988Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1796,67 +1931,77 @@
           "horse": "Le Galli Bier",
           "horseId": "1155954",
           "trainerId": "39657",
-          "trainer": "Jamie & Josh Moore"
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Caoilin Quinn"
         },
         {
           "horse": "Cauvicourt",
           "horseId": "1134769",
           "trainerId": "328",
-          "trainer": "Mrs N S Evans"
+          "trainer": "Mrs N S Evans",
+          "jockey": "Benjamin Poste"
         },
         {
           "horse": "Camshaft",
           "horseId": "1210767",
           "trainerId": "118",
-          "trainer": "J & A O'Neill"
+          "trainer": "J & A O'Neill",
+          "jockey": "Jonjo O'Neill Jr."
         },
         {
           "horse": "Vicomte Le Brave",
           "horseId": "1241677",
           "trainerId": "24502",
-          "trainer": "Cynthia Woods"
+          "trainer": "Cynthia Woods",
+          "jockey": "Tom Cannon"
         },
         {
           "horse": "Pop's Folly",
           "horseId": "1166052",
           "trainerId": "31413",
-          "trainer": "G Nicholls"
+          "trainer": "G Nicholls",
+          "jockey": "James Best"
         },
         {
           "horse": "Jukebox Joker",
           "horseId": "1144452",
           "trainerId": "29689",
-          "trainer": "Mrs C Williams"
+          "trainer": "Mrs C Williams",
+          "jockey": "Adam Wedge"
         },
         {
           "horse": "Gorcombe And Wise",
           "horseId": "1171934",
           "trainerId": "28382",
-          "trainer": "M Comley"
+          "trainer": "M Comley",
+          "jockey": "Harry Kimber"
         },
         {
           "horse": "Wings Of Arion",
           "horseId": "1213873",
           "trainerId": "5812",
-          "trainer": "M Bowen"
+          "trainer": "M Bowen",
+          "jockey": "Shane Fenelon"
         },
         {
           "horse": "Lady Harriett",
           "horseId": "1095333",
           "trainerId": "5812",
-          "trainer": "M Bowen"
+          "trainer": "M Bowen",
+          "jockey": "S Bowen"
         },
         {
           "horse": "Engaging Sam",
           "horseId": "1046378",
           "trainerId": "1845",
-          "trainer": "P Butler"
+          "trainer": "P Butler",
+          "jockey": "M Goldstein"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:57.752Z",
+        "at": "2026-12-24T13:00:59.936Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1890,43 +2035,49 @@
           "horse": "Stratton Oakmont",
           "horseId": "966102",
           "trainerId": "23026",
-          "trainer": "K Woollacott"
+          "trainer": "K Woollacott",
+          "jockey": "Harry Cobden"
         },
         {
           "horse": "Jukebox Fury",
           "horseId": "1128811",
           "trainerId": "109",
-          "trainer": "N J Henderson"
+          "trainer": "N J Henderson",
+          "jockey": "N de Boinville"
         },
         {
           "horse": "Glance Of Glory",
           "horseId": "1181796",
           "trainerId": "114",
-          "trainer": "M Keighley"
+          "trainer": "M Keighley",
+          "jockey": "Freddie Keighley"
         },
         {
           "horse": "Presenting Milan",
           "horseId": "1156432",
           "trainerId": "28721",
-          "trainer": "Robert Hawker"
+          "trainer": "Robert Hawker",
+          "jockey": "Jonjo O'Neill Jr."
         },
         {
           "horse": "Has Troke",
           "horseId": "988577",
           "trainerId": "1375",
-          "trainer": "A M Hales"
+          "trainer": "A M Hales",
+          "jockey": "Harry Bannister"
         },
         {
           "horse": "Ami Bondhu",
           "horseId": "1094942",
           "trainerId": "957",
-          "trainer": "N J Gifford"
+          "trainer": "N J Gifford",
+          "jockey": "Tabitha Worsley"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:58.524Z",
+        "at": "2026-12-24T13:01:00.887Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -1962,43 +2113,49 @@
           "horse": "Lipstick",
           "horseId": "1171831",
           "trainerId": "29689",
-          "trainer": "Mrs C Williams"
+          "trainer": "Mrs C Williams",
+          "jockey": "Adam Wedge"
         },
         {
           "horse": "Affinitive",
           "horseId": "1218866",
           "trainerId": "6274",
-          "trainer": "Miss H C Knight"
+          "trainer": "Miss H C Knight",
+          "jockey": "Brendan Powell"
         },
         {
           "horse": "Don't Rein Me In",
           "horseId": "1203443",
           "trainerId": "5371",
-          "trainer": "C Honour"
+          "trainer": "C Honour",
+          "jockey": "C Gethings"
         },
         {
           "horse": "Emerald Tir",
           "horseId": "1211796",
           "trainerId": "39460",
-          "trainer": "Ryan Hatch"
+          "trainer": "Ryan Hatch",
+          "jockey": "Toby McCain-Mitchell"
         },
         {
           "horse": "Lucky Rose",
           "horseId": "1086365",
           "trainerId": "28714",
-          "trainer": "C Poulton"
+          "trainer": "C Poulton",
+          "jockey": "Freddie Mitchell"
         },
         {
           "horse": "My Granny Lily",
           "horseId": "1051017",
           "trainerId": "443",
-          "trainer": "N J Hawke"
+          "trainer": "N J Hawke",
+          "jockey": "David Noonan"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:16:59.363Z",
+        "at": "2026-12-24T13:01:01.954Z",
         "missing": [],
         "extra": [],
         "note": "",
@@ -2037,61 +2194,70 @@
           "horse": "Fridaysman",
           "horseId": "1201871",
           "trainerId": "336",
-          "trainer": "P A Kirby"
+          "trainer": "P A Kirby",
+          "jockey": "Cam Hardie"
         },
         {
           "horse": "Last Man Standing",
           "horseId": "1178668",
           "trainerId": "336",
-          "trainer": "P A Kirby"
+          "trainer": "P A Kirby",
+          "jockey": "Aiden Brookes"
         },
         {
           "horse": "Micro Flame",
           "horseId": "1246530",
           "trainerId": "1035",
-          "trainer": "J Butler"
+          "trainer": "J Butler",
+          "jockey": "L Morris"
         },
         {
           "horse": "Mohave Desert",
           "horseId": "1245838",
           "trainerId": "347",
-          "trainer": "I Furtado"
+          "trainer": "I Furtado",
+          "jockey": "Elle-May Croot"
         },
         {
           "horse": "Mt Rushmore",
           "horseId": "1203250",
           "trainerId": "1833",
-          "trainer": "D Donovan"
+          "trainer": "D Donovan",
+          "jockey": "George Wood"
         },
         {
           "horse": "Sergei Breeze",
           "horseId": "1197513",
           "trainerId": "38175",
-          "trainer": "Kathy Turner"
+          "trainer": "Kathy Turner",
+          "jockey": "Charlie Tucker"
         },
         {
           "horse": "Why Not Win",
           "horseId": "1222069",
           "trainerId": "33213",
-          "trainer": "C Johnston"
+          "trainer": "C Johnston",
+          "jockey": "Oliver Stammers"
         },
         {
           "horse": "Zaffiro",
           "horseId": "1248687",
           "trainerId": "28988",
-          "trainer": "G Boughey"
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
         },
         {
           "horse": "Provencal",
           "horseId": "1246933",
           "trainerId": "193",
-          "trainer": "W J Haggas"
+          "trainer": "W J Haggas",
+          "jockey": "Cieren Fallon"
         }
       ],
       "verify": {
         "status": "confirmed",
         "source": "result",
-        "at": "2026-12-24T12:17:00.241Z",
+        "at": "2026-12-24T13:01:02.745Z",
         "missing": [],
         "extra": [],
         "note": "",

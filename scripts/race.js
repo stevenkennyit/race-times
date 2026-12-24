@@ -113,6 +113,7 @@ async function doRace(arg) {
   const entrants = (ctx.field || []).map((h) => ({
     horse: h.name, horseId: h.id,
     trainerId: h.trainer ? h.trainer.id : '', trainer: h.trainer ? h.trainer.name : '',
+    jockey: h.jockey || '',
   }));
 
   day.meetings[ctx.course] = { going: ctx.meetingGoing, races: ctx.meetingRaces };

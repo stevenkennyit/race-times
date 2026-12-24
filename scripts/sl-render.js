@@ -96,6 +96,7 @@ async function fetchRaceCtx(dateRaceId) {
     field: d.rides.filter((x) => x.ride_status === 'RUNNER').map((x) => ({
       id: String(x.horse.horse_reference.id), name: x.horse.name,
       trainer: x.trainer ? { id: String((x.trainer.business_reference && x.trainer.business_reference.id) || ''), name: x.trainer.name } : null,
+      jockey: x.jockey && x.jockey.name ? x.jockey.name : null,
     })),
     // Today's weight carried per horse id: card weight minus the jockey's
     // claim (SL's `handicap` is pre-claim). Overweight isn't known until
@@ -302,39 +303,46 @@ function meetingTrainerEntries(day, course) {
       const key = e.trainerId || 'name:' + e.trainer;
       let t = byTrainer.get(key);
       if (!t) byTrainer.set(key, (t = { name: e.trainer, runners: [] }));
-      t.runners.push({ horse: e.horse, raceId: String(raceId), time: times[String(raceId)] || '' });
+      t.runners.push({ horse: e.horse, jockey: e.jockey || '', raceId: String(raceId), time: times[String(raceId)] || '', file: p.file || '' });
     }
   }
+  // Each trainer's runners in race-time order.
+  for (const t of byTrainer.values()) t.runners.sort((a, b) => String(a.time).localeCompare(String(b.time)));
   return byTrainer;
 }
 const trainerKey = (tr) => (tr ? (tr.id || 'name:' + tr.name) : '');
 
 // "Trainer entries" panel for a race page: every trainer with a runner
-// anywhere on the day's card for this course, and how many runners each has
-// across the whole card — the same list on every race at the meeting, so you
-// can see who is mob-handed and who has a lone runner (likelier a sincere
-// try). A dot marks a trainer with a runner in the race being viewed.
+// anywhere on the day's card for this course, each trainer's runners listed
+// with horse, jockey and race time — the same list on every race at the
+// meeting, so you can see who is mob-handed and who has a lone runner
+// (likelier a sincere try). A dot marks the runners in the race being viewed.
 // ctx.meetingTrainers / ctx.meetingComplete are set by race.js from day.json;
 // shown only once the whole meeting is analysed, so a count is never a partial.
 function trainersPanel(ctx) {
   if (!ctx || !ctx.meetingComplete || !ctx.meetingTrainers || !ctx.meetingTrainers.size) return '';
-  const here = new Set((ctx.field || []).map((h) => trainerKey(h.trainer)).filter(Boolean));
-  const all = [...ctx.meetingTrainers.entries()]
-    .map(([key, t]) => ({ key, name: t.name, n: t.runners.length, runners: t.runners }))
+  const hereHorses = new Set((ctx.field || []).map((h) => h.id));
+  const all = [...ctx.meetingTrainers.values()]
+    .map((t) => ({ name: t.name, n: t.runners.length, runners: t.runners }))
     .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
   const runners = all.reduce((s, t) => s + t.n, 0);
   const singles = all.filter((t) => t.n === 1).length;
-  const rows = all.map((t) => {
-    const inRace = here.has(t.key);
-    const tip = t.runners.map((r) => r.horse + (r.time ? ` (${r.time})` : '')).join(', ');
+  const rows = all.map((t) => t.runners.map((r, i) => {
+    const inRace = (ctx.field || []).some((h) => h.name === r.horse);
+    const nameCell = i === 0
+      ? `<td rowspan="${t.n}" class="tr-name">${htmlEsc(t.name)}${t.n === 1 ? ' <span class="tr-flag">lone</span>' : ` <span class="tr-n">${t.n}</span>`}</td>`
+      : '';
+    const race = r.time ? (r.file ? `<a href="${htmlEsc(r.file)}">${htmlEsc(r.time)}</a>` : htmlEsc(r.time)) : '–';
     return `<tr class="${t.n === 1 ? 'tr-one' : ''}${inRace ? ' tr-here' : ''}">` +
-      `<td>${inRace ? '<span class="tr-dot" title="Runs in this race">●</span> ' : ''}${htmlEsc(t.name)}</td>` +
-      `<td class="n" title="${htmlEsc(tip)}">${t.n}${t.n === 1 ? ' <span class="tr-flag">lone</span>' : ''}</td></tr>`;
-  }).join('');
+      nameCell +
+      `<td>${inRace ? '<span class="tr-dot" title="Runs in this race">●</span> ' : ''}${htmlEsc(r.horse)}</td>` +
+      `<td>${htmlEsc(r.jockey || '–')}</td>` +
+      `<td class="n">${race}</td></tr>`;
+  }).join('')).join('');
   return `  <details class="insights trainers" open>
-    <summary><h2>Trainer entries</h2><span class="ins-sub">Every trainer on the ${htmlEsc(ctx.course)} card today and how many runners they have · ${singles} with a lone runner${here.size ? ' · ● runs in this race' : ''}</span></summary>
-    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Trainer</th><th class="n">Entries</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="ins-foot">${all.length} trainers, ${runners} runners across the whole ${htmlEsc(ctx.course)} card today. A lone runner has no stablemate to aim at instead, so is likelier a sincere try; hover a count to see that trainer's runners. ● marks a trainer with a runner in this race.</p>
+    <summary><h2>Trainer entries</h2><span class="ins-sub">Every trainer on the ${htmlEsc(ctx.course)} card today, with each runner's jockey and race time · ${singles} with a lone runner${hereHorses.size ? ' · ● runs in this race' : ''}</span></summary>
+    <div class="tablewrap"><table class="ins-t trainers-t"><thead><tr><th>Trainer</th><th>Horse</th><th>Jockey</th><th class="n">Race</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="ins-foot">${all.length} trainers, ${runners} runners across the whole ${htmlEsc(ctx.course)} card today. A lone runner has no stablemate to aim at instead, so is likelier a sincere try. ● marks a runner in this race.</p>
   </details>`;
 }
 
@@ -717,8 +725,10 @@ const STYLE = `<style>
   .ins-near { margin-top: 12px; }
   .ins-near-today { background: var(--row-hi, rgba(127,127,127,.12)); font-weight: 600; }
   .ins-near-today .fair { font-weight: 400; }
-  .trainers .tr-one { background: var(--surface-alt); }
-  .trainers .tr-here td { font-weight: 600; }
+  .trainers-t .tr-name { vertical-align: top; font-weight: 600; border-left: 3px solid transparent; white-space: nowrap; }
+  .trainers-t tr.tr-one .tr-name { background: var(--surface-alt); border-left-color: var(--accent); }
+  .trainers-t .tr-here td { font-weight: 600; }
+  .tr-n { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 600; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
   .tr-dot { color: var(--accent); font-size: 10px; vertical-align: middle; }
   .tr-flag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
     background: var(--accent-soft); color: var(--accent); vertical-align: middle; }
