@@ -309,29 +309,32 @@ function meetingTrainerEntries(day, course) {
 }
 const trainerKey = (tr) => (tr ? (tr.id || 'name:' + tr.name) : '');
 
-// "Trainer entries" panel for a race page: for each of today's runners, how
-// many runners its trainer has at the meeting, with a lone runner flagged as
-// the likelier sincere try. ctx.meetingTrainers / ctx.meetingComplete are set
-// by race.js from day.json; shown only once the whole meeting is analysed, so
-// a count is never a partial (it fills in when the card is complete).
+// "Trainer entries" panel for a race page: every trainer with a runner
+// anywhere on the day's card for this course, and how many runners each has
+// across the whole card — the same list on every race at the meeting, so you
+// can see who is mob-handed and who has a lone runner (likelier a sincere
+// try). A dot marks a trainer with a runner in the race being viewed.
+// ctx.meetingTrainers / ctx.meetingComplete are set by race.js from day.json;
+// shown only once the whole meeting is analysed, so a count is never a partial.
 function trainersPanel(ctx) {
-  if (!ctx || !ctx.meetingComplete || !ctx.meetingTrainers || !(ctx.field || []).length) return '';
-  const by = ctx.meetingTrainers;
-  const rows = ctx.field.map((h) => {
-    const t = by.get(trainerKey(h.trainer));
-    const n = t ? t.runners.length : 1;
-    const others = t ? t.runners.filter((r) => r.horse !== h.name) : [];
-    const tip = others.length
-      ? 'Also at ' + ctx.course + ' today: ' + others.map((r) => r.horse + (r.time ? ` (${r.time})` : '')).join(', ')
-      : 'Only runner at ' + ctx.course + ' today';
-    return `<tr class="${n === 1 ? 'tr-one' : ''}"><td>${htmlEsc(h.name)}</td>` +
-      `<td>${htmlEsc(h.trainer ? h.trainer.name : '–')}</td>` +
-      `<td class="n" title="${htmlEsc(tip)}">${n}${n === 1 ? ' <span class="tr-flag">lone runner</span>' : ''}</td></tr>`;
+  if (!ctx || !ctx.meetingComplete || !ctx.meetingTrainers || !ctx.meetingTrainers.size) return '';
+  const here = new Set((ctx.field || []).map((h) => trainerKey(h.trainer)).filter(Boolean));
+  const all = [...ctx.meetingTrainers.entries()]
+    .map(([key, t]) => ({ key, name: t.name, n: t.runners.length, runners: t.runners }))
+    .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+  const runners = all.reduce((s, t) => s + t.n, 0);
+  const singles = all.filter((t) => t.n === 1).length;
+  const rows = all.map((t) => {
+    const inRace = here.has(t.key);
+    const tip = t.runners.map((r) => r.horse + (r.time ? ` (${r.time})` : '')).join(', ');
+    return `<tr class="${t.n === 1 ? 'tr-one' : ''}${inRace ? ' tr-here' : ''}">` +
+      `<td>${inRace ? '<span class="tr-dot" title="Runs in this race">●</span> ' : ''}${htmlEsc(t.name)}</td>` +
+      `<td class="n" title="${htmlEsc(tip)}">${t.n}${t.n === 1 ? ' <span class="tr-flag">lone</span>' : ''}</td></tr>`;
   }).join('');
   return `  <details class="insights trainers" open>
-    <summary><h2>Trainer entries</h2><span class="ins-sub">How many runners each trainer has at ${htmlEsc(ctx.course)} today · a lone runner is likelier to be a sincere try</span></summary>
-    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Runner</th><th>Trainer</th><th class="n">At meeting</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="ins-foot">Counts today's declared runners at this meeting by trainer. A trainer saddling several can still be trying with each, but a single runner has no stablemate to aim at instead.</p>
+    <summary><h2>Trainer entries</h2><span class="ins-sub">Every trainer on the ${htmlEsc(ctx.course)} card today and how many runners they have · ${singles} with a lone runner${here.size ? ' · ● runs in this race' : ''}</span></summary>
+    <div class="tablewrap"><table class="ins-t"><thead><tr><th>Trainer</th><th class="n">Entries</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="ins-foot">${all.length} trainers, ${runners} runners across the whole ${htmlEsc(ctx.course)} card today. A lone runner has no stablemate to aim at instead, so is likelier a sincere try; hover a count to see that trainer's runners. ● marks a trainer with a runner in this race.</p>
   </details>`;
 }
 
@@ -715,6 +718,8 @@ const STYLE = `<style>
   .ins-near-today { background: var(--row-hi, rgba(127,127,127,.12)); font-weight: 600; }
   .ins-near-today .fair { font-weight: 400; }
   .trainers .tr-one { background: var(--surface-alt); }
+  .trainers .tr-here td { font-weight: 600; }
+  .tr-dot { color: var(--accent); font-size: 10px; vertical-align: middle; }
   .tr-flag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
     background: var(--accent-soft); color: var(--accent); vertical-align: middle; }
   .idx-trainers { margin: 2px 0 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }

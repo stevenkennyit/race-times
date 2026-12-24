@@ -269,9 +269,11 @@ The page has:
   fastest pace in the filtered view (≤0.25, 0.25-0.5, 0.5-1, 1-1.5, 1.5+),
   to show how often a horse ran fast with heat shading. Every horse
   in the field is listed, so horses with no matching runs show as 0
-- A **Trainer entries** panel: for each of today's runners, how many runners
-  its trainer has across the whole meeting, with a lone runner flagged (no
-  stablemate to aim at instead, so likelier a sincere try). Counts today's
+- A **Trainer entries** panel: every trainer with a runner anywhere on the
+  day's card for this course and how many runners each has across the whole
+  card — the same list on every race at the meeting, with a lone runner
+  flagged (no stablemate to aim at instead, so likelier a sincere try) and a
+  dot marking trainers with a runner in the race being viewed. Counts today's
   declared runners, keyed by trainer id, from the per-race entrants stored in
   `day.json`; shown only once every race at the meeting has been analysed, so
   a count is never a partial (in the parallel race-day jobs it appears on the
