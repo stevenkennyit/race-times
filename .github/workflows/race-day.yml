@@ -11,8 +11,9 @@
 # drops, scheduled runs at the start of the hour.
 #
 # Run it by hand from the Actions tab ("Run workflow") for another date or
-# only some meetings. Races that already have a page are skipped. Winning
-# times are filled in later by results.yml.
+# only some meetings. Races that already have a page are skipped, unless
+# "force" is ticked, which re-analyses them too (re-pull a card after field
+# changes). Winning times are filled in later by results.yml.
 
 name: Race day
 
@@ -31,6 +32,10 @@ on:
       max_races:
         description: 'At most this many races, flat first (blank = all); for testing'
         required: false
+      force:
+        description: 'Re-analyse races that already have a page (re-pull a card after field changes)'
+        type: boolean
+        default: false
       commit:
         description: 'Commit and publish the results (untick for a test run)'
         type: boolean
@@ -69,9 +74,11 @@ jobs:
           DAY: ${{ inputs.date }}
           COURSES: ${{ inputs.courses }}
           MAX: ${{ inputs.max_races }}
+          FORCE: ${{ inputs.force }}
         run: |
           set -- "${DAY:-today}" --json
           [ -n "$COURSES" ] && set -- "$@" --courses "$COURSES"
+          [ "$FORCE" = "true" ] && set -- "$@" --force
           node scripts/day.js "$@" > plan.json
           if [ -n "$MAX" ]; then
             jq --argjson n "$MAX" '.flat |= .[:$n] | (.flat | length) as $f | .jumps |= .[:([0, $n - $f] | max)]' plan.json > plan.tmp && mv plan.tmp plan.json

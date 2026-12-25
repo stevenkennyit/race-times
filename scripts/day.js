@@ -9,6 +9,10 @@
 // (sl.js meetings --uk for the race ids, then race.js for each). Races that
 // already have a page are skipped, so it is safe to run again.
 // --courses limits it to those meetings (comma-separated course names).
+// --force re-analyses races that already have a page too (a fresh fetch
+// that overwrites the CSV and page), for re-pulling a card after big field
+// changes. Without --refresh's 3-hours-before-the-off or twice-per-race
+// limits, so use it deliberately.
 //
 // --refresh: keep each analysed race's field checked (scripts/verify.js)
 // and fill in results. Races within 3 hours of the off, or already off and
@@ -90,6 +94,7 @@ function analyse() {
     return;
   }
   const only = opt('courses') ? opt('courses').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean) : null;
+  const force = flag('force');
   const done = readDay().pages || {};
   const meetings = [];
   for (const line of r.stdout.split('\n')) {
@@ -104,13 +109,13 @@ function analyse() {
     const flatRaces = mt.races.filter((x) => !JUMPS.test(x.name)).length;
     const code = /standard|slow/i.test(mt.going) || flatRaces * 2 > mt.races.length ? 'flat' : 'jumps';
     for (const x of mt.races) {
-      if (!done[x.id]) out[code].push({ id: x.id, course: mt.course, time: x.time, name: x.name, code });
+      if (force || !done[x.id]) out[code].push({ id: x.id, course: mt.course, time: x.time, name: x.name, code });
     }
   }
   if (flag('json')) { console.log(JSON.stringify(out)); return; }
   const ids = out.flat.concat(out.jumps).map((x) => x.id);
   console.log(`${date}: ${ids.length} race(s) to analyse, flat meetings first (${out.flat.length} flat, ${out.jumps.length} jumps)` +
-    (Object.keys(done).length ? `; ${Object.keys(done).length} already done` : ''));
+    (Object.keys(done).length ? `; ${Object.keys(done).length} already done${force ? ' (re-analysing them too: --force)' : ''}` : ''));
   if (ids.length) raceAll(ids, []);
 }
 

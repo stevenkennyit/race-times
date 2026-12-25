@@ -67,7 +67,7 @@ run by hand from the repo's Actions tab ("Run workflow").
 
 1. `plan`: lists today's UK & Irish races (`day.js --json`), split into flat
    and jumps meetings; the run's summary page shows them as a table. Races
-   that already have a page are skipped.
+   that already have a page are skipped (unless "force" is ticked).
 2. `flat`, then `jumps`: each runs `analyse-races.yml`, which has one job per
    race (`race.js`, three at a time, each uploading its CSV and page), then
    `publish`: merges them (`merge-races.js`), rebuilds the index pages and
@@ -84,7 +84,11 @@ they normally do nothing). If no run has appeared by about 09:30, start one
 from the Actions tab.
 Run by hand, it takes a date and/or a comma-separated list of courses. For a
 test run, set "max races" (e.g. 1) and untick "commit": everything runs,
-including the merge and site rebuild, but nothing is committed.
+including the merge and site rebuild, but nothing is committed. Tick "force"
+to re-analyse races that already have a page (a fresh fetch that overwrites
+the CSV and page) — use it to re-pull a card after big field changes, e.g.
+a card analysed the day before. Without it, already-analysed races are
+skipped.
 
 **Results** (`.github/workflows/results.yml`), every 30 min 11:07–22:37
 UTC: `day.js --refresh` re-checks the field of every race within 3 hours of
@@ -103,6 +107,7 @@ The same thing locally:
 node scripts/day.js today --dry-run                      # list what it would do
 node scripts/day.js today                                # all UK & IRE races, flat first
 node scripts/day.js 2026-11-29 --courses "Carlisle,Fairyhouse"
+node scripts/day.js 2026-12-26 --force                   # re-pull a card, overwriting done races
 node scripts/day.js today --refresh                      # field checks + winning times
 node scripts/verify.js 2026-11-29:950796                 # check one race's field
 ```
