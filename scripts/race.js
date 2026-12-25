@@ -24,7 +24,7 @@
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
-const { loadCsv, fetchRaceCtx, renderHtml, meetingTrainerEntries } = require('./sl-render.js');
+const { loadCsv, fetchRaceCtx, renderHtml, fillTrainers } = require('./sl-render.js');
 const { buildSite, DATA, DOCS, SITE_TITLE, longDate } = require('./sl-site.js');
 const { verifyRace, describe } = require('./verify.js');
 
@@ -42,18 +42,15 @@ const N = opt('n', '6');
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ukTime = (d) => d.toLocaleString('en-GB', { timeZone: 'Europe/London', dateStyle: 'medium', timeStyle: 'short' });
 
-// Attach the meeting-wide trainer tally to ctx for the page. Shown only once
-// every carded race at the meeting is analysed, so a count is never partial:
-// in a per-race CI job day.json holds just this race, so the panel is hidden
-// until the re-render (results.yml) runs with the merged, complete day.json.
-function attachMeetingTrainers(ctx, day) {
-  // Complete only when every carded race has entrants recorded — a page that
-  // merely exists (analysed before this feature, or not yet reprocessed in
-  // this run) would make the tally a partial, so it doesn't count.
-  const withEntrants = Object.values(day.pages || {}).filter((p) => p.course === ctx.course && Array.isArray(p.entrants)).length;
-  ctx.meetingRaceCount = (ctx.meetingRaces || []).length;
-  ctx.meetingComplete = ctx.meetingRaceCount > 0 && withEntrants >= ctx.meetingRaceCount;
-  ctx.meetingTrainers = meetingTrainerEntries(day, ctx.course);
+// Fill a just-written race page's trainer panel from day.json, if the meeting
+// is complete. In a per-race CI job day.json holds just this race, so the
+// panel's marker is left in place (an invisible comment) and the merge step —
+// or the results re-render — fills it once day.json is complete. No network.
+function fillPage(docsDir, base, day, course, raceId) {
+  const f = path.join(docsDir, base + '.html');
+  const html = fs.readFileSync(f, 'utf8');
+  const filled = fillTrainers(html, day, course, raceId);
+  if (filled !== html) fs.writeFileSync(f, filled);
 }
 
 async function doRace(arg) {
@@ -70,8 +67,8 @@ async function doRace(arg) {
   if (flag('render-only')) {
     if (!fs.existsSync(csv) || !prev.verify) throw new Error(`--render-only: ${base} has not been analysed`);
     const data = loadCsv(csv);
-    attachMeetingTrainers(ctx, day);
     writePage(ctx, date, docsDir, base, data, prev.generated || ukTime(fs.statSync(csv).mtime), prev.verify);
+    fillPage(docsDir, base, day, ctx.course, ctx.raceId);
     return;
   }
 
@@ -127,10 +124,11 @@ async function doRace(arg) {
     reanalysed: (prev.reanalysed || 0) + (flag('reanalyse') ? 1 : 0),
   };
 
-  // Count trainers from day.json now that this race's entrants are in it.
-  attachMeetingTrainers(ctx, day);
   writePage(ctx, date, docsDir, base, data, generated, verify);
   fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
+  // Fill the trainer panel from day.json now this race's entrants are in it
+  // (complete meetings only; otherwise the merge step fills it later).
+  fillPage(docsDir, base, day, ctx.course, ctx.raceId);
 }
 
 function writePage(ctx, date, docsDir, base, data, generated, verify) {

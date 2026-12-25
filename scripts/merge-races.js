@@ -13,6 +13,7 @@
 const fs = require('fs');
 const path = require('path');
 const { buildSite, DATA, DOCS } = require('./sl-site.js');
+const { fillTrainers } = require('./sl-render.js');
 
 const [date, ...dirs] = process.argv.slice(2);
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '') || !dirs.length) {
@@ -58,4 +59,19 @@ for (const dir of dirs) {
 fs.mkdirSync(path.dirname(dayFile), { recursive: true });
 fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
 console.log(`${date}: merged ${dirs.length} race output(s), ${added} new page(s), ${Object.keys(day.pages).length} total`);
+
+// Now day.json holds every analysed race, fill each race page's trainer panel
+// from it (the per-race jobs couldn't, having only their own race). No
+// network — fillTrainers reads day.json alone.
+let filled = 0;
+for (const [id, p] of Object.entries(day.pages)) {
+  if (!p.file) continue;
+  const f = path.join(DOCS, date, p.file);
+  if (!fs.existsSync(f)) continue;
+  const html = fs.readFileSync(f, 'utf8');
+  const out = fillTrainers(html, day, p.course, id);
+  if (out !== html) { fs.writeFileSync(f, out); filled++; }
+}
+console.log(`${date}: filled trainer panel on ${filled} race page(s)`);
+
 buildSite();

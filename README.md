@@ -281,10 +281,14 @@ The page has:
   instead, so likelier a sincere try) and a dot marking the runners in the
   race being viewed. Captures today's declared runners (horse, trainer,
   jockey), keyed by trainer id, as the per-race entrants stored in
-  `day.json`; shown only once every race at the meeting has been analysed, so
-  a count is never a partial (in the parallel race-day jobs it appears on the
-  later re-render, when the merged `day.json` is complete). Same for flat and
-  jumps. The race-day page carries a card-wide summary of the same data.
+  `day.json`. A page ships with a placeholder comment where the panel goes,
+  and `fillTrainers` (in `sl-render.js`) swaps in the panel once the whole
+  meeting is analysed — so a count is never a partial. In the parallel
+  race-day jobs each race is rendered with only its own race known, so the
+  merge step (`merge-races.js`), which assembles the complete `day.json`,
+  fills every race page's panel with no refetch; the results re-render and a
+  direct `race.js` run fill it the same way. Same for flat and jumps. The
+  race-day page carries a card-wide summary of the same data.
 - Light + dark theme via `prefers-color-scheme`
 - Optional mobile card view: a **Table / Cards** toggle in the filter bar.
   "Cards" lays each run out as a phone-friendly card (horse and inferred time

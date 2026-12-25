@@ -259,7 +259,12 @@ function renderHtml({ title, ctx, data, crumbs, generated, verify }) {
       (ctx && ctx.winningTime ? '<span>Won in ' + htmlEsc(ctx.winningTime) + '</span>' : '') + verifyBadge(verify) + '</div>',
     verify && verify.status === 'mismatch' ? '  <p class="vf-note">' + htmlEsc(verify.text || '') + '. Treat these times with care until the field is re-checked.</p>' : '',
     insightsPanel(ctx),
-    trainersPanel(ctx),
+    // Placeholder for the meeting-wide trainer panel. The whole meeting isn't
+    // known until every race is analysed and merged, so the page ships with
+    // this marker and fillTrainers() replaces it from the complete day.json
+    // (in the merge step, the results re-render, or race.js when day.json is
+    // already complete). An unfilled marker is just an invisible comment.
+    '  ' + TRAINERS_MARK,
     '  <p class="rotate-hint">Turn your phone sideways (landscape) to see more columns.</p>',
     filterBar(ctx),
     '  <div class="tablewrap runswrap"><table class="runs"><thead><tr id="hdr"></tr></thead><tbody id="tbody"></tbody></table></div>',
@@ -312,23 +317,32 @@ function meetingTrainerEntries(day, course) {
 }
 const trainerKey = (tr) => (tr ? (tr.id || 'name:' + tr.name) : '');
 
-// "Trainer entries" panel for a race page: every trainer with a runner
-// anywhere on the day's card for this course, each trainer's runners listed
-// with horse, jockey and race time — the same list on every race at the
-// meeting, so you can see who is mob-handed and who has a lone runner
-// (likelier a sincere try). A dot marks the runners in the race being viewed.
-// ctx.meetingTrainers / ctx.meetingComplete are set by race.js from day.json;
-// shown only once the whole meeting is analysed, so a count is never a partial.
-function trainersPanel(ctx) {
-  if (!ctx || !ctx.meetingComplete || !ctx.meetingTrainers || !ctx.meetingTrainers.size) return '';
-  const hereHorses = new Set((ctx.field || []).map((h) => h.id));
-  const all = [...ctx.meetingTrainers.values()]
+// Marker a freshly-rendered race page carries where its trainer panel goes;
+// fillTrainers() swaps it for the panel once the meeting is complete.
+const TRAINERS_MARK = '<!--trainers-panel-->';
+
+// "Trainer entries" panel for a race page, built straight from day.json: every
+// trainer with a runner anywhere on the day's card for this course, each
+// trainer's runners listed with horse, jockey and race time — the same list on
+// every race at the meeting, so you can see who is mob-handed and who has a
+// lone runner (likelier a sincere try). A dot marks the runners in the race
+// being viewed. Returns null when the meeting isn't fully analysed yet (so a
+// count is never a partial), or '' when no trainers are recorded.
+function buildTrainersPanel(day, course, raceId) {
+  const by = meetingTrainerEntries(day, course);
+  const carded = (((day && day.meetings) || {})[course] || {}).races || [];
+  const withEntrants = Object.values((day && day.pages) || {})
+    .filter((p) => p.course === course && Array.isArray(p.entrants)).length;
+  if (!carded.length || withEntrants < carded.length) return null; // not complete yet
+  if (!by.size) return '';
+  const thisRace = new Set(((((day.pages || {})[String(raceId)]) || {}).entrants || []).map((e) => e.horse));
+  const all = [...by.values()]
     .map((t) => ({ name: t.name, n: t.runners.length, runners: t.runners }))
     .sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
   const runners = all.reduce((s, t) => s + t.n, 0);
   const singles = all.filter((t) => t.n === 1).length;
   const rows = all.map((t) => t.runners.map((r, i) => {
-    const inRace = (ctx.field || []).some((h) => h.name === r.horse);
+    const inRace = thisRace.has(r.horse);
     const nameCell = i === 0
       ? `<td rowspan="${t.n}" class="tr-name">${htmlEsc(t.name)}${t.n === 1 ? ' <span class="tr-flag">lone</span>' : ` <span class="tr-n">${t.n}</span>`}</td>`
       : '';
@@ -340,10 +354,21 @@ function trainersPanel(ctx) {
       `<td class="n">${race}</td></tr>`;
   }).join('')).join('');
   return `  <details class="insights trainers" open>
-    <summary><h2>Trainer entries</h2><span class="ins-sub">Every trainer on the ${htmlEsc(ctx.course)} card today, with each runner's jockey and race time · ${singles} with a lone runner${hereHorses.size ? ' · ● runs in this race' : ''}</span></summary>
+    <summary><h2>Trainer entries</h2><span class="ins-sub">Every trainer on the ${htmlEsc(course)} card today, with each runner's jockey and race time · ${singles} with a lone runner${thisRace.size ? ' · ● runs in this race' : ''}</span></summary>
     <div class="tablewrap"><table class="ins-t trainers-t"><thead><tr><th>Trainer</th><th>Horse</th><th>Jockey</th><th class="n">Race</th></tr></thead><tbody>${rows}</tbody></table></div>
-    <p class="ins-foot">${all.length} trainers, ${runners} runners across the whole ${htmlEsc(ctx.course)} card today. A lone runner has no stablemate to aim at instead, so is likelier a sincere try. ● marks a runner in this race.</p>
+    <p class="ins-foot">${all.length} trainers, ${runners} runners across the whole ${htmlEsc(course)} card today. A lone runner has no stablemate to aim at instead, so is likelier a sincere try. ● marks a runner in this race.</p>
   </details>`;
+}
+
+// Swap a rendered race page's TRAINERS_MARK for the panel, using the complete
+// day.json. Leaves the (invisible) marker in place while the meeting is still
+// being analysed, so a later pass — the merge step or the results re-render —
+// fills it once day.json is complete. No network: it reads only day.json.
+function fillTrainers(html, day, course, raceId) {
+  if (!html || html.indexOf(TRAINERS_MARK) < 0) return html;
+  const panel = buildTrainersPanel(day, course, raceId);
+  if (panel == null) return html; // not complete yet; keep the marker for later
+  return html.replace(TRAINERS_MARK, panel);
 }
 
 // Going, fastest to slowest on turf, then all-weather. `rank` puts each one on
@@ -1269,7 +1294,7 @@ const CLIENT_JS = [
   "})();",
 ].join('\n');
 
-module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL, runParDelta, meetingTrainerEntries, trainerKey };
+module.exports = { parseCSV, loadCsv, fetchRaceCtx, renderHtml, htmlDoc, crumbsHtml, htmlEsc, yardsForDistance, verifyBadge, VERIFY_LABEL, runParDelta, meetingTrainerEntries, trainerKey, TRAINERS_MARK, buildTrainersPanel, fillTrainers };
 
 if (require.main === module) {
   main().catch((e) => { console.error('ERROR: ' + e.message); process.exit(1); });
