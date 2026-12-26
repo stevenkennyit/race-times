@@ -105,8 +105,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 36.60s"
         },
         {
           "id": 955244,
@@ -116,8 +116,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 12.14s"
         },
         {
           "id": 955245,
@@ -127,8 +127,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 8,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 11.57s"
         },
         {
           "id": 955246,
@@ -138,8 +138,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 4,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 13.05s"
         },
         {
           "id": 955247,
@@ -148,7 +148,7 @@
           "distance": "5f 6y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 8,
+          "declared": 7,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -159,7 +159,7 @@
           "distance": "1m 2f",
           "raceClass": "1",
           "handicap": false,
-          "declared": 9,
+          "declared": 7,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -181,7 +181,7 @@
           "distance": "6f 1y",
           "raceClass": "5",
           "handicap": true,
-          "declared": 7,
+          "declared": 6,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -8760,7 +8760,7 @@
       "runners": 7,
       "nonRunners": [],
       "rows": 40,
-      "generated": "25 Dec 2026, 11:23",
+      "generated": "26 Dec 2026, 13:01",
       "field": [
         "Appier",
         "Educator",
@@ -8825,7 +8825,7 @@
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-25T12:10:28.471Z",
+        "at": "2026-12-26T13:01:04.287Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
