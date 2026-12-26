@@ -105,8 +105,8 @@
           "raceClass": "5",
           "handicap": true,
           "declared": 11,
-          "stage": "WEIGHEDIN",
-          "winningTime": "1m 36.60s"
+          "stage": "DORMANT",
+          "winningTime": ""
         },
         {
           "id": 955244,
@@ -116,8 +116,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 8,
-          "stage": "WEIGHEDIN",
-          "winningTime": "1m 12.14s"
+          "stage": "DORMANT",
+          "winningTime": ""
         },
         {
           "id": 955245,
@@ -127,8 +127,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 8,
-          "stage": "WEIGHEDIN",
-          "winningTime": "1m 11.57s"
+          "stage": "DORMANT",
+          "winningTime": ""
         },
         {
           "id": 955246,
@@ -138,8 +138,8 @@
           "raceClass": "4",
           "handicap": false,
           "declared": 4,
-          "stage": "WEIGHEDIN",
-          "winningTime": "1m 13.05s"
+          "stage": "DORMANT",
+          "winningTime": ""
         },
         {
           "id": 955247,
@@ -148,7 +148,7 @@
           "distance": "5f 6y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 7,
+          "declared": 8,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -159,7 +159,7 @@
           "distance": "1m 2f",
           "raceClass": "1",
           "handicap": false,
-          "declared": 7,
+          "declared": 9,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -181,7 +181,7 @@
           "distance": "6f 1y",
           "raceClass": "5",
           "handicap": true,
-          "declared": 6,
+          "declared": 7,
           "stage": "DORMANT",
           "winningTime": ""
         },
@@ -361,9 +361,9 @@
           "distance": "2m 3f 154y",
           "raceClass": "4",
           "handicap": false,
-          "declared": 13,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 11,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 0.14s"
         },
         {
           "id": 955285,
@@ -372,9 +372,9 @@
           "distance": "2m 3f 85y",
           "raceClass": "5",
           "handicap": true,
-          "declared": 11,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 9,
+          "stage": "WEIGHEDIN",
+          "winningTime": "5m 8.28s"
         },
         {
           "id": 955286,
@@ -383,9 +383,9 @@
           "distance": "2m 3f 154y",
           "raceClass": "4",
           "handicap": true,
-          "declared": 12,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "declared": 8,
+          "stage": "RESULT",
+          "winningTime": "5m 2.44s"
         },
         {
           "id": 953223,
@@ -427,7 +427,7 @@
           "distance": "2m",
           "raceClass": "5",
           "handicap": true,
-          "declared": 14,
+          "declared": 10,
           "stage": "DORMANT",
           "winningTime": ""
         }
@@ -8623,21 +8623,21 @@
       "time": "15:17",
       "distance": "2m",
       "name": "Boyle Sports Back Yourself Handicap Hurdle",
-      "runners": 13,
+      "runners": 10,
       "nonRunners": [
-        "Nitty Gritty"
+        "Tuba",
+        "Nitty Gritty",
+        "Sattam",
+        "Ned Broy"
       ],
-      "rows": 77,
-      "generated": "25 Dec 2026, 11:35",
+      "rows": 59,
+      "generated": "26 Dec 2026, 13:11",
       "field": [
         "Stroll On By",
-        "Tuba",
         "Lights Go Down",
         "Jolyjump",
         "Bunker Bay",
-        "Sattam",
         "Fourofakind",
-        "Ned Broy",
         "Dilrisk",
         "National Question",
         "Bannister",
@@ -8652,13 +8652,6 @@
           "trainerId": "429",
           "trainer": "C E Longsdon",
           "jockey": "Daire James McConville"
-        },
-        {
-          "horse": "Tuba",
-          "horseId": "1151122",
-          "trainerId": "127",
-          "trainer": "F O'Brien",
-          "jockey": "Nick Slatter"
         },
         {
           "horse": "Lights Go Down",
@@ -8682,25 +8675,11 @@
           "jockey": "Alice Stevens"
         },
         {
-          "horse": "Sattam",
-          "horseId": "1087846",
-          "trainerId": "1376",
-          "trainer": "Mrs Dianne Sayer",
-          "jockey": "P W Wadge"
-        },
-        {
           "horse": "Fourofakind",
           "horseId": "1039612",
           "trainerId": "33485",
           "trainer": "Lizzie Quinlan",
           "jockey": "Sean Quinlan"
-        },
-        {
-          "horse": "Ned Broy",
-          "horseId": "1206496",
-          "trainerId": "346",
-          "trainer": "I Jardine",
-          "jockey": "Nathan Moscrop"
         },
         {
           "horse": "Dilrisk",
@@ -8714,7 +8693,7 @@
           "horseId": "1055740",
           "trainerId": "30965",
           "trainer": "A Nicol",
-          "jockey": "Joshua Thompson"
+          "jockey": "G Sheehan"
         },
         {
           "horse": "Bannister",
@@ -8741,7 +8720,7 @@
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-25T12:10:28.070Z",
+        "at": "2026-12-26T13:11:17.072Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
@@ -8760,7 +8739,7 @@
       "runners": 7,
       "nonRunners": [],
       "rows": 40,
-      "generated": "26 Dec 2026, 13:01",
+      "generated": "25 Dec 2026, 11:23",
       "field": [
         "Appier",
         "Educator",
@@ -8825,7 +8804,7 @@
       "verify": {
         "status": "unchecked",
         "source": "",
-        "at": "2026-12-26T13:01:04.287Z",
+        "at": "2026-12-25T12:10:28.471Z",
         "missing": [],
         "extra": [],
         "note": "IrishRacing blocked automated access",
