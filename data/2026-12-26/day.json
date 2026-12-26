@@ -89,8 +89,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 12,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 58.77s"
         }
       ]
     },
@@ -4872,14 +4872,14 @@
         }
       ],
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-25T12:10:06.260Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-26T20:44:10.086Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -4996,14 +4996,14 @@
         }
       ],
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-25T12:10:06.794Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-26T20:44:11.732Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
