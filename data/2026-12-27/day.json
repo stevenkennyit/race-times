@@ -89,8 +89,8 @@
           "raceClass": "6",
           "handicap": true,
           "declared": 9,
-          "stage": "DORMANT",
-          "winningTime": ""
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 13.13s"
         }
       ]
     },
@@ -5148,14 +5148,14 @@
         }
       ],
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-27T09:07:23.729Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-27T21:33:39.153Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     },
@@ -5223,7 +5223,7 @@
           "horseId": "1206619",
           "trainerId": "1252",
           "trainer": "Joey Ramsden",
-          "jockey": "Taryn Langley"
+          "jockey": "Cieren Fallon"
         },
         {
           "horse": "Ahead Of Fashion",
@@ -5248,14 +5248,14 @@
         }
       ],
       "verify": {
-        "status": "unchecked",
-        "source": "",
-        "at": "2026-12-27T09:08:25.921Z",
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-27T21:33:40.415Z",
         "missing": [],
         "extra": [],
-        "note": "IrishRacing blocked automated access",
+        "note": "",
         "fieldChanged": false,
-        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+        "text": "Field confirmed by the official result"
       },
       "reanalysed": 0
     }
