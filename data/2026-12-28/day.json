@@ -1,0 +1,1059 @@
+{
+  "date": "2026-12-28",
+  "meetings": {
+    "Southwell": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 955860,
+          "time": "13:38",
+          "name": "Midnite: Built For 2026 Not 2006 Handicap",
+          "distance": "1m 3f 23y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 13,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955407,
+          "time": "14:15",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "4f 214y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955408,
+          "time": "14:50",
+          "name": "AWC Finals Day At Newcastle 26th March Nursery (GBBPlus Race)",
+          "distance": "1m 13y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955409,
+          "time": "15:25",
+          "name": "AWC Season 14 Novice Stakes (GBB Race)",
+          "distance": "1m 13y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955410,
+          "time": "16:00",
+          "name": "AW Trials Day At Newcastle 13th Feb Fillies' Restricted Novice Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955411,
+          "time": "16:30",
+          "name": "ARC All Weather Bonus Handicap",
+          "distance": "7f 14y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955412,
+          "time": "17:00",
+          "name": "Midnite Are Upping The Betting Game Handicap (GBBPlus Race)",
+          "distance": "2m 102y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955413,
+          "time": "17:30",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 1)",
+          "distance": "6f 16y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955414,
+          "time": "18:00",
+          "name": "Midnite A Next Generation Betting App Handicap (Div 2)",
+          "distance": "6f 16y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "955407": {
+      "file": "southwell-1415.html",
+      "csv": "southwell-1415.csv",
+      "course": "Southwell",
+      "time": "14:15",
+      "distance": "4f 214y",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "28 Dec 2026, 11:02",
+      "field": [
+        "Alvin",
+        "Kylian",
+        "Bassenthwaite",
+        "Toolatetonegotiate",
+        "Tees Spirit",
+        "Alligator Alley",
+        "Ay Up Duck"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Alvin",
+          "horseId": "1183535",
+          "trainerId": "435",
+          "trainer": "B Haslam",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "Kylian",
+          "horseId": "1099214",
+          "trainerId": "377",
+          "trainer": "R M H Cowell",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Bassenthwaite",
+          "horseId": "1184424",
+          "trainerId": "1389",
+          "trainer": "M Murphy",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Toolatetonegotiate",
+          "horseId": "1143418",
+          "trainerId": "36483",
+          "trainer": "Daisy Hitchins",
+          "jockey": "Millie Wonnacott"
+        },
+        {
+          "horse": "Tees Spirit",
+          "horseId": "986871",
+          "trainerId": "25893",
+          "trainer": "Adrian Nicholls",
+          "jockey": "Jack Nicholls"
+        },
+        {
+          "horse": "Alligator Alley",
+          "horseId": "934343",
+          "trainerId": "467",
+          "trainer": "Mrs R Carr",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Ay Up Duck",
+          "horseId": "1181675",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "David Probert"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:02:02.115Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955408": {
+      "file": "southwell-1450.html",
+      "csv": "southwell-1450.csv",
+      "course": "Southwell",
+      "time": "14:50",
+      "distance": "1m 13y",
+      "name": "AWC Finals Day At Newcastle 26th March Nursery (GBBPlus Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "28 Dec 2026, 11:01",
+      "field": [
+        "Splintered",
+        "National Pride",
+        "Happy Love",
+        "Odegaard",
+        "Bella Lucia",
+        "El Waabil",
+        "Afif",
+        "Arlecchino's Moon",
+        "Classic Bellini"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Splintered",
+          "horseId": "1240923",
+          "trainerId": "406",
+          "trainer": "J G Portman",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "National Pride",
+          "horseId": "1226193",
+          "trainerId": "193",
+          "trainer": "W J Haggas",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Happy Love",
+          "horseId": "1230115",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Jason Hart"
+        },
+        {
+          "horse": "Odegaard",
+          "horseId": "1226568",
+          "trainerId": "1363",
+          "trainer": "Micky Hammond",
+          "jockey": "Aiden Brookes"
+        },
+        {
+          "horse": "Bella Lucia",
+          "horseId": "1222859",
+          "trainerId": "32842",
+          "trainer": "G Tutty",
+          "jockey": "Conor Whiteley"
+        },
+        {
+          "horse": "El Waabil",
+          "horseId": "1239681",
+          "trainerId": "31667",
+          "trainer": "Harry Eustace",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Afif",
+          "horseId": "1240813",
+          "trainerId": "330",
+          "trainer": "J & T Gosden",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Arlecchino's Moon",
+          "horseId": "1228716",
+          "trainerId": "392",
+          "trainer": "M D I Usher",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Classic Bellini",
+          "horseId": "1221299",
+          "trainerId": "2012",
+          "trainer": "T D Easterby",
+          "jockey": "D Fentiman"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:01:47.536Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955409": {
+      "file": "southwell-1525.html",
+      "csv": "southwell-1525.csv",
+      "course": "Southwell",
+      "time": "15:25",
+      "distance": "1m 13y",
+      "name": "AWC Season 14 Novice Stakes (GBB Race)",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 20,
+      "generated": "28 Dec 2026, 11:02",
+      "field": [
+        "Pearl",
+        "Noble Way",
+        "Midyan",
+        "Mohave Desert",
+        "Little Mayhem",
+        "La Cible",
+        "Lady Blitzle",
+        "Moonlight Romance",
+        "Zeriya"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Pearl",
+          "horseId": "1224174",
+          "trainerId": "374",
+          "trainer": "R M Beckett",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Noble Way",
+          "horseId": "1215541",
+          "trainerId": "380",
+          "trainer": "D O'Meara",
+          "jockey": "Mark Winn"
+        },
+        {
+          "horse": "Midyan",
+          "horseId": "1219531",
+          "trainerId": "1355",
+          "trainer": "S Waugh",
+          "jockey": "Amie Waugh"
+        },
+        {
+          "horse": "Mohave Desert",
+          "horseId": "1245838",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "Elle-May Croot"
+        },
+        {
+          "horse": "Little Mayhem",
+          "horseId": "1207317",
+          "trainerId": "461",
+          "trainer": "D Thompson",
+          "jockey": "Barry McHugh"
+        },
+        {
+          "horse": "La Cible",
+          "horseId": "1199409",
+          "trainerId": "1186",
+          "trainer": "Eve Johnson Houghton",
+          "jockey": "Charles Bishop"
+        },
+        {
+          "horse": "Lady Blitzle",
+          "horseId": "1233680",
+          "trainerId": "33973",
+          "trainer": "J Channon",
+          "jockey": "Rose Dawes"
+        },
+        {
+          "horse": "Moonlight Romance",
+          "horseId": "1247785",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Zeriya",
+          "horseId": "1219493",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:02:34.974Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955410": {
+      "file": "southwell-1600.html",
+      "csv": "southwell-1600.csv",
+      "course": "Southwell",
+      "time": "16:00",
+      "distance": "7f 14y",
+      "name": "AW Trials Day At Newcastle 13th Feb Fillies' Restricted Novice Stakes (GBB Race)",
+      "runners": 12,
+      "nonRunners": [
+        "Fortuna Saxa"
+      ],
+      "rows": 14,
+      "generated": "28 Dec 2026, 11:02",
+      "field": [
+        "Good Bye Girl",
+        "Jalapeno Gal",
+        "Payback Time",
+        "Ruby Punch",
+        "Tansy",
+        "East Mouse",
+        "Gilded Lily",
+        "Kiss Of Life",
+        "Miss Mmmmm",
+        "Monk Fryston",
+        "Saxy Lass",
+        "The Final Comeback"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Good Bye Girl",
+          "horseId": "1245705",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Jalapeno Gal",
+          "horseId": "1246521",
+          "trainerId": "202",
+          "trainer": "E Walker",
+          "jockey": "George Downing"
+        },
+        {
+          "horse": "Payback Time",
+          "horseId": "1247006",
+          "trainerId": "31667",
+          "trainer": "Harry Eustace",
+          "jockey": "Kaiya Fraser"
+        },
+        {
+          "horse": "Ruby Punch",
+          "horseId": "1245448",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Tansy",
+          "horseId": "1246526",
+          "trainerId": "202",
+          "trainer": "E Walker",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "East Mouse",
+          "horseId": "1247000",
+          "trainerId": "33973",
+          "trainer": "J Channon",
+          "jockey": "Rose Dawes"
+        },
+        {
+          "horse": "Gilded Lily",
+          "horseId": "1248688",
+          "trainerId": "39788",
+          "trainer": "J Insole",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Kiss Of Life",
+          "horseId": "1230456",
+          "trainerId": "33973",
+          "trainer": "J Channon",
+          "jockey": "George Bass"
+        },
+        {
+          "horse": "Miss Mmmmm",
+          "horseId": "1250055",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "Jack Nicholls"
+        },
+        {
+          "horse": "Monk Fryston",
+          "horseId": "1247859",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Saxy Lass",
+          "horseId": "1224042",
+          "trainerId": "343",
+          "trainer": "M & D Easterby",
+          "jockey": "Joanna Mason"
+        },
+        {
+          "horse": "The Final Comeback",
+          "horseId": "1250056",
+          "trainerId": "1096",
+          "trainer": "W Stone",
+          "jockey": "Shay Farmer"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:02:43.074Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955411": {
+      "file": "southwell-1630.html",
+      "csv": "southwell-1630.csv",
+      "course": "Southwell",
+      "time": "16:30",
+      "distance": "7f 14y",
+      "name": "ARC All Weather Bonus Handicap",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 66,
+      "generated": "28 Dec 2026, 11:03",
+      "field": [
+        "Abduction",
+        "Espona Bay",
+        "Al Muqdad",
+        "King Of Ithaca",
+        "Spy Kingdom",
+        "Finn Ironside",
+        "King Of York",
+        "Shaw Park",
+        "Eduardo Calderon",
+        "Shahik",
+        "Santiago Boy"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Abduction",
+          "horseId": "978207",
+          "trainerId": "382",
+          "trainer": "C Wallis",
+          "jockey": "Conor Whiteley"
+        },
+        {
+          "horse": "Espona Bay",
+          "horseId": "1183170",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Al Muqdad",
+          "horseId": "1068419",
+          "trainerId": "2792",
+          "trainer": "P Neville",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "King Of Ithaca",
+          "horseId": "1061211",
+          "trainerId": "1848",
+          "trainer": "J Tate",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Spy Kingdom",
+          "horseId": "1178887",
+          "trainerId": "38900",
+          "trainer": "Adam Kirby",
+          "jockey": "Shay Farmer"
+        },
+        {
+          "horse": "Finn Ironside",
+          "horseId": "1114495",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "Elle-May Croot"
+        },
+        {
+          "horse": "King Of York",
+          "horseId": "1018681",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Shaw Park",
+          "horseId": "1084878",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Eduardo Calderon",
+          "horseId": "1181638",
+          "trainerId": "31667",
+          "trainer": "Harry Eustace",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Shahik",
+          "horseId": "1191880",
+          "trainerId": "381",
+          "trainer": "P T Midgley",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "Santiago Boy",
+          "horseId": "1220751",
+          "trainerId": "31338",
+          "trainer": "S Hanlon",
+          "jockey": "Jason Hart"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:03:50.245Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955412": {
+      "file": "southwell-1700.html",
+      "csv": "southwell-1700.csv",
+      "course": "Southwell",
+      "time": "17:00",
+      "distance": "2m 102y",
+      "name": "Midnite Are Upping The Betting Game Handicap (GBBPlus Race)",
+      "runners": 5,
+      "nonRunners": [
+        "Sheradann"
+      ],
+      "rows": 30,
+      "generated": "28 Dec 2026, 11:03",
+      "field": [
+        "Codiak",
+        "Charging Thunder",
+        "Senor Cortez",
+        "Tarbat Ness",
+        "Fleurman"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Codiak",
+          "horseId": "1190942",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Charging Thunder",
+          "horseId": "1018971",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Senor Cortez",
+          "horseId": "1172452",
+          "trainerId": "1833",
+          "trainer": "D Donovan",
+          "jockey": "David Probert"
+        },
+        {
+          "horse": "Tarbat Ness",
+          "horseId": "1054048",
+          "trainerId": "2722",
+          "trainer": "John Berry",
+          "jockey": "Gina Mangan"
+        },
+        {
+          "horse": "Fleurman",
+          "horseId": "1001784",
+          "trainerId": "2011",
+          "trainer": "P Morris",
+          "jockey": "Dylan Hogan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:03:31.105Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955413": {
+      "file": "southwell-1730.html",
+      "csv": "southwell-1730.csv",
+      "course": "Southwell",
+      "time": "17:30",
+      "distance": "6f 16y",
+      "name": "Midnite A Next Generation Betting App Handicap (Div 1)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 64,
+      "generated": "28 Dec 2026, 11:04",
+      "field": [
+        "Noelies Dream",
+        "Dashing Donkey",
+        "Woolridge",
+        "Edmond Halley",
+        "Jesse Luc",
+        "Piscean Star",
+        "Triple P",
+        "Rambuso Creek",
+        "Cosmic Bond",
+        "Thanks Dad",
+        "Harry Whodeanie"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Noelies Dream",
+          "horseId": "1183754",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "Dashing Donkey",
+          "horseId": "1136771",
+          "trainerId": "1096",
+          "trainer": "W Stone",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Woolridge",
+          "horseId": "1192014",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Edmond Halley",
+          "horseId": "1143516",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Jesse Luc",
+          "horseId": "1118529",
+          "trainerId": "1389",
+          "trainer": "M Murphy",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Piscean Star",
+          "horseId": "1184420",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Triple P",
+          "horseId": "1231604",
+          "trainerId": "2012",
+          "trainer": "T D Easterby",
+          "jockey": "D Fentiman"
+        },
+        {
+          "horse": "Rambuso Creek",
+          "horseId": "1030487",
+          "trainerId": "1654",
+          "trainer": "M Herrington",
+          "jockey": "Jason Hart"
+        },
+        {
+          "horse": "Cosmic Bond",
+          "horseId": "1230325",
+          "trainerId": "387",
+          "trainer": "D Shaw",
+          "jockey": "Faye McManoman"
+        },
+        {
+          "horse": "Thanks Dad",
+          "horseId": "1133387",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Harry Whodeanie",
+          "horseId": "1192553",
+          "trainerId": "398",
+          "trainer": "M Walford",
+          "jockey": "Rhys Elliott"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:04:16.137Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955414": {
+      "file": "southwell-1800.html",
+      "csv": "southwell-1800.csv",
+      "course": "Southwell",
+      "time": "18:00",
+      "distance": "6f 16y",
+      "name": "Midnite A Next Generation Betting App Handicap (Div 2)",
+      "runners": 9,
+      "nonRunners": [
+        "Son Of Astar"
+      ],
+      "rows": 54,
+      "generated": "28 Dec 2026, 11:04",
+      "field": [
+        "Blue Deveron",
+        "Skewsby",
+        "Komorkis",
+        "Overbudget",
+        "Delagate This Lord",
+        "Chasing Gold",
+        "On Key",
+        "Beach Partee",
+        "Contorno"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Blue Deveron",
+          "horseId": "1213875",
+          "trainerId": "387",
+          "trainer": "D Shaw",
+          "jockey": "Joanna Mason"
+        },
+        {
+          "horse": "Skewsby",
+          "horseId": "1210479",
+          "trainerId": "343",
+          "trainer": "M & D Easterby",
+          "jockey": "Billy Garritty"
+        },
+        {
+          "horse": "Komorkis",
+          "horseId": "1141912",
+          "trainerId": "1881",
+          "trainer": "L A Mullaney",
+          "jockey": "Sean Kirrane"
+        },
+        {
+          "horse": "Overbudget",
+          "horseId": "1181731",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "Delagate This Lord",
+          "horseId": "427100",
+          "trainerId": "31338",
+          "trainer": "S Hanlon",
+          "jockey": "Conor Whiteley"
+        },
+        {
+          "horse": "Chasing Gold",
+          "horseId": "1143313",
+          "trainerId": "1389",
+          "trainer": "M Murphy",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "On Key",
+          "horseId": "1157019",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Beach Partee",
+          "horseId": "1181759",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Contorno",
+          "horseId": "1193040",
+          "trainerId": "6333",
+          "trainer": "T P Tate",
+          "jockey": "L Morris"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:04:43.109Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955860": {
+      "file": "southwell-1338.html",
+      "csv": "southwell-1338.csv",
+      "course": "Southwell",
+      "time": "13:38",
+      "distance": "1m 3f 23y",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "runners": 13,
+      "nonRunners": [
+        "Late Claim"
+      ],
+      "rows": 78,
+      "generated": "28 Dec 2026, 11:02",
+      "field": [
+        "Arth's Gold",
+        "Crimson Rambler",
+        "Jack Andrea",
+        "Director's Cut",
+        "Bint Al Daar",
+        "Deep Sleep",
+        "Saahir",
+        "Trumph",
+        "Far Far Out",
+        "Imola",
+        "Eighty Eight",
+        "Concert Party",
+        "Pop The Question"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Arth's Gold",
+          "horseId": "1151219",
+          "trainerId": "1363",
+          "trainer": "Micky Hammond",
+          "jockey": "Aiden Brookes"
+        },
+        {
+          "horse": "Crimson Rambler",
+          "horseId": "1196312",
+          "trainerId": "32097",
+          "trainer": "M Crawley",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Jack Andrea",
+          "horseId": "1148519",
+          "trainerId": "1833",
+          "trainer": "D Donovan",
+          "jockey": "David Probert"
+        },
+        {
+          "horse": "Director's Cut",
+          "horseId": "1203474",
+          "trainerId": "37791",
+          "trainer": "R Burdon",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Bint Al Daar",
+          "horseId": "1073077",
+          "trainerId": "1876",
+          "trainer": "K Frost",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Deep Sleep",
+          "horseId": "1194500",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Saahir",
+          "horseId": "1196580",
+          "trainerId": "39139",
+          "trainer": "Gihan Arnolda",
+          "jockey": "Oliver Hoodless"
+        },
+        {
+          "horse": "Trumph",
+          "horseId": "1202830",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "Elle-May Croot"
+        },
+        {
+          "horse": "Far Far Out",
+          "horseId": "1199479",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Imola",
+          "horseId": "1114921",
+          "trainerId": "1252",
+          "trainer": "Joey Ramsden",
+          "jockey": "Daniel Muscutt"
+        },
+        {
+          "horse": "Eighty Eight",
+          "horseId": "1029380",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Concert Party",
+          "horseId": "1143546",
+          "trainerId": "434",
+          "trainer": "H Palmer",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Pop The Question",
+          "horseId": "1149323",
+          "trainerId": "463",
+          "trainer": "Samantha & Jacqueline Coward",
+          "jockey": "Joanna Mason"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-28T11:02:20.093Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    }
+  }
+}
