@@ -1,0 +1,1001 @@
+{
+  "date": "2026-12-31",
+  "meetings": {
+    "Lingfield": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 956219,
+          "time": "11:10",
+          "name": "Midnite, Building The Future Of Betting Handicap",
+          "distance": "1m 1y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "WEIGHEDIN",
+          "winningTime": "1m 38.72s"
+        },
+        {
+          "id": 955907,
+          "time": "11:40",
+          "name": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
+          "distance": "6f 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955908,
+          "time": "12:15",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "6f 1y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955909,
+          "time": "12:50",
+          "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Nursery",
+          "distance": "5f 6y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955910,
+          "time": "13:25",
+          "name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (GBB Race) (Div 1)",
+          "distance": "7f 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955911,
+          "time": "14:00",
+          "name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (GBB Race) (Div 2)",
+          "distance": "7f 1y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955912,
+          "time": "14:35",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "distance": "7f 1y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955913,
+          "time": "15:10",
+          "name": "ARC All Weather Bonus Is Back Handicap (GBBPlus Race)",
+          "distance": "1m 2f",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 955914,
+          "time": "15:40",
+          "name": "Midnite It's Actually Pretty Good Handicap",
+          "distance": "1m 2f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "955907": {
+      "file": "lingfield-1140.html",
+      "csv": "lingfield-1140.csv",
+      "course": "Lingfield",
+      "time": "11:40",
+      "distance": "6f 1y",
+      "name": "AWC Season 14 Has Begun EBF Novice Stakes (GBB Race)",
+      "runners": 8,
+      "nonRunners": [
+        "Gilded Outlaw"
+      ],
+      "rows": 18,
+      "generated": "31 Dec 2026, 11:21",
+      "field": [
+        "At My Expense",
+        "Monee Talks",
+        "Moto Toto",
+        "Paddy Cool",
+        "Potters Liberty",
+        "Tribe",
+        "On The Queue Tee",
+        "Sand On The Run"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "At My Expense",
+          "horseId": "1241530",
+          "trainerId": "1880",
+          "trainer": "R A Teal",
+          "jockey": "William Cox"
+        },
+        {
+          "horse": "Monee Talks",
+          "horseId": "1246149",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Kieren Fox"
+        },
+        {
+          "horse": "Moto Toto",
+          "horseId": "1250348",
+          "trainerId": "38900",
+          "trainer": "Adam Kirby",
+          "jockey": "Shay Farmer"
+        },
+        {
+          "horse": "Paddy Cool",
+          "horseId": "1241640",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Potters Liberty",
+          "horseId": "1222562",
+          "trainerId": "173",
+          "trainer": "S Dow",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Tribe",
+          "horseId": "1216531",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "On The Queue Tee",
+          "horseId": "1224031",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Sand On The Run",
+          "horseId": "1246359",
+          "trainerId": "345",
+          "trainer": "Jane Chapple-Hyam",
+          "jockey": "Marco Ghiani"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:21:13.816Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955908": {
+      "file": "lingfield-1215.html",
+      "csv": "lingfield-1215.csv",
+      "course": "Lingfield",
+      "time": "12:15",
+      "distance": "6f 1y",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "31 Dec 2026, 11:21",
+      "field": [
+        "Seven Questions",
+        "Tyger Bay",
+        "Methgal",
+        "Star Chorus",
+        "Combustion",
+        "Ribchestina"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Seven Questions",
+          "horseId": "1101394",
+          "trainerId": "377",
+          "trainer": "R M H Cowell",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Tyger Bay",
+          "horseId": "951392",
+          "trainerId": "1122",
+          "trainer": "C Allen",
+          "jockey": "Joe Leavy"
+        },
+        {
+          "horse": "Methgal",
+          "horseId": "1141867",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "Star Chorus",
+          "horseId": "1161977",
+          "trainerId": "1389",
+          "trainer": "M Murphy",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Combustion",
+          "horseId": "1121661",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "Ribchestina",
+          "horseId": "1099444",
+          "trainerId": "26127",
+          "trainer": "J & S Best",
+          "jockey": "George Wood"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:21:24.740Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955909": {
+      "file": "lingfield-1250.html",
+      "csv": "lingfield-1250.csv",
+      "course": "Lingfield",
+      "time": "12:50",
+      "distance": "5f 6y",
+      "name": "AWC Trials Day - Lingfield 2nd Jan 2027 Nursery",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 51,
+      "generated": "31 Dec 2026, 11:22",
+      "field": [
+        "Bacha",
+        "Urumita",
+        "Birkacre Brow",
+        "Enamored",
+        "Bellatina",
+        "Wopbopaloomop",
+        "Madeleine",
+        "Naval Cop",
+        "Ventura Power"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Bacha",
+          "horseId": "1229191",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Urumita",
+          "horseId": "1236191",
+          "trainerId": "216",
+          "trainer": "R Hannon",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Birkacre Brow",
+          "horseId": "1225221",
+          "trainerId": "1848",
+          "trainer": "J Tate",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Enamored",
+          "horseId": "1228033",
+          "trainerId": "433",
+          "trainer": "E A L Dunlop",
+          "jockey": "Kaiya Fraser"
+        },
+        {
+          "horse": "Bellatina",
+          "horseId": "1219887",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Wopbopaloomop",
+          "horseId": "1212897",
+          "trainerId": "218",
+          "trainer": "R Spencer",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Madeleine",
+          "horseId": "1212884",
+          "trainerId": "1394",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Naval Cop",
+          "horseId": "1216579",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Ventura Power",
+          "horseId": "1225164",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Tyler Heard"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:22:17.546Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955910": {
+      "file": "lingfield-1325.html",
+      "csv": "lingfield-1325.csv",
+      "course": "Lingfield",
+      "time": "13:25",
+      "distance": "7f 1y",
+      "name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (GBB Race) (Div 1)",
+      "runners": 9,
+      "nonRunners": [
+        "Dresscode"
+      ],
+      "rows": 8,
+      "generated": "31 Dec 2026, 11:22",
+      "field": [
+        "Always Something",
+        "Glimmer",
+        "Abrahamsen",
+        "Itsallaboutcharlie",
+        "Leo Cee",
+        "Pitcairn Island",
+        "Prince Lucifer",
+        "D Day Szabo",
+        "Holy Roman Star"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Always Something",
+          "horseId": "1250350",
+          "trainerId": "193",
+          "trainer": "W J Haggas",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Glimmer",
+          "horseId": "1242878",
+          "trainerId": "128",
+          "trainer": "Miss E C Lavelle",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Abrahamsen",
+          "horseId": "1216551",
+          "trainerId": "1394",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Itsallaboutcharlie",
+          "horseId": "1250353",
+          "trainerId": "333",
+          "trainer": "D M Simcock",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Leo Cee",
+          "horseId": "1238965",
+          "trainerId": "373",
+          "trainer": "P S McEntee",
+          "jockey": "Tyler Heard"
+        },
+        {
+          "horse": "Pitcairn Island",
+          "horseId": "1248035",
+          "trainerId": "3331",
+          "trainer": "M P Tregoning",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Prince Lucifer",
+          "horseId": "1216461",
+          "trainerId": "406",
+          "trainer": "J G Portman",
+          "jockey": "Olivia Tubb"
+        },
+        {
+          "horse": "D Day Szabo",
+          "horseId": "1250352",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Holy Roman Star",
+          "horseId": "1248689",
+          "trainerId": "33973",
+          "trainer": "J Channon",
+          "jockey": "Billy Loughnane"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:22:05.436Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955911": {
+      "file": "lingfield-1400.html",
+      "csv": "lingfield-1400.csv",
+      "course": "Lingfield",
+      "time": "14:00",
+      "distance": "7f 1y",
+      "name": "All-Weather Championship Is Back EBF Restricted Novice Stakes (GBB Race) (Div 2)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 20,
+      "generated": "31 Dec 2026, 11:22",
+      "field": [
+        "Bizzo Flavin",
+        "Blue Russian",
+        "Macau",
+        "Southbound Again",
+        "Speed Basilica",
+        "Glory Bound",
+        "Heart of Glass",
+        "Quai Louis",
+        "Danebury Rose",
+        "Tizeye"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Bizzo Flavin",
+          "horseId": "1239703",
+          "trainerId": "1880",
+          "trainer": "R A Teal",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Blue Russian",
+          "horseId": "1250351",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "Macau",
+          "horseId": "1216438",
+          "trainerId": "1394",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Southbound Again",
+          "horseId": "1246150",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Rhys Clutterbuck"
+        },
+        {
+          "horse": "Speed Basilica",
+          "horseId": "1221583",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Glory Bound",
+          "horseId": "1226958",
+          "trainerId": "3331",
+          "trainer": "M P Tregoning",
+          "jockey": "Ashley Lewis"
+        },
+        {
+          "horse": "Heart of Glass",
+          "horseId": "1212919",
+          "trainerId": "218",
+          "trainer": "R Spencer",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Quai Louis",
+          "horseId": "1237870",
+          "trainerId": "202",
+          "trainer": "E Walker",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "Danebury Rose",
+          "horseId": "1246518",
+          "trainerId": "38563",
+          "trainer": "Charlie Pike",
+          "jockey": "Kieren Fox"
+        },
+        {
+          "horse": "Tizeye",
+          "horseId": "1239153",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "William Cox"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:22:56.860Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955912": {
+      "file": "lingfield-1435.html",
+      "csv": "lingfield-1435.csv",
+      "course": "Lingfield",
+      "time": "14:35",
+      "distance": "7f 1y",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 36,
+      "generated": "31 Dec 2026, 11:22",
+      "field": [
+        "On The Inlet",
+        "Night Storm",
+        "Brosay",
+        "One More",
+        "Reciprocated",
+        "Giorgio M"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "On The Inlet",
+          "horseId": "1186558",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Night Storm",
+          "horseId": "1152648",
+          "trainerId": "1848",
+          "trainer": "J Tate",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Brosay",
+          "horseId": "1138298",
+          "trainerId": "38563",
+          "trainer": "Charlie Pike",
+          "jockey": "Joe Leavy"
+        },
+        {
+          "horse": "One More",
+          "horseId": "1157536",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "Reciprocated",
+          "horseId": "1181929",
+          "trainerId": "404",
+          "trainer": "D Loughnane",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Giorgio M",
+          "horseId": "1119520",
+          "trainerId": "363",
+          "trainer": "D M Loughnane",
+          "jockey": "Hope Regan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:22:57.191Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955913": {
+      "file": "lingfield-1510.html",
+      "csv": "lingfield-1510.csv",
+      "course": "Lingfield",
+      "time": "15:10",
+      "distance": "1m 2f",
+      "name": "ARC All Weather Bonus Is Back Handicap (GBBPlus Race)",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 35,
+      "generated": "31 Dec 2026, 11:23",
+      "field": [
+        "Shah",
+        "El Ra'ady",
+        "Velvet Vega",
+        "Suddenly I See",
+        "All You Can Be",
+        "Colonnade",
+        "Birthday Angel"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Shah",
+          "horseId": "1155386",
+          "trainerId": "111",
+          "trainer": "A King",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "El Ra'ady",
+          "horseId": "1245830",
+          "trainerId": "193",
+          "trainer": "W J Haggas",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Velvet Vega",
+          "horseId": "1222085",
+          "trainerId": "404",
+          "trainer": "D Loughnane",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "Suddenly I See",
+          "horseId": "1186551",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Oliver Stammers"
+        },
+        {
+          "horse": "All You Can Be",
+          "horseId": "1212599",
+          "trainerId": "378",
+          "trainer": "C Hills",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Colonnade",
+          "horseId": "1230958",
+          "trainerId": "1187",
+          "trainer": "S Crisford",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Birthday Angel",
+          "horseId": "1053295",
+          "trainerId": "1388",
+          "trainer": "Mrs L Richards",
+          "jockey": "Tyler Heard"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:23:21.049Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "955914": {
+      "file": "lingfield-1540.html",
+      "csv": "lingfield-1540.csv",
+      "course": "Lingfield",
+      "time": "15:40",
+      "distance": "1m 2f",
+      "name": "Midnite It's Actually Pretty Good Handicap",
+      "runners": 12,
+      "nonRunners": [
+        "Gallant Pioneer"
+      ],
+      "rows": 68,
+      "generated": "31 Dec 2026, 11:24",
+      "field": [
+        "Hexagonal",
+        "Kurios Lady",
+        "Kathleen Mary",
+        "Upsomdowns",
+        "Enough Already",
+        "Paniolo Creek",
+        "Wind Summer",
+        "Lady Mcc",
+        "Pitney",
+        "Knight Of Storms",
+        "Thundering Breeze",
+        "Circle Of Secrets"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Hexagonal",
+          "horseId": "1200142",
+          "trainerId": "26127",
+          "trainer": "J & S Best",
+          "jockey": "William Cox"
+        },
+        {
+          "horse": "Kurios Lady",
+          "horseId": "1203669",
+          "trainerId": "1396",
+          "trainer": "M Madgwick",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Kathleen Mary",
+          "horseId": "1157839",
+          "trainerId": "39139",
+          "trainer": "Gihan Arnolda",
+          "jockey": "Rhys Clutterbuck"
+        },
+        {
+          "horse": "Upsomdowns",
+          "horseId": "1198124",
+          "trainerId": "1393",
+          "trainer": "P Phelan",
+          "jockey": "Paddy Bradley"
+        },
+        {
+          "horse": "Enough Already",
+          "horseId": "891228",
+          "trainerId": "26127",
+          "trainer": "J & S Best",
+          "jockey": "Finley Marsh"
+        },
+        {
+          "horse": "Paniolo Creek",
+          "horseId": "1228715",
+          "trainerId": "20251",
+          "trainer": "Kieran Burke",
+          "jockey": "Josephine Gordon"
+        },
+        {
+          "horse": "Wind Summer",
+          "horseId": "1200158",
+          "trainerId": "3328",
+          "trainer": "L A Dace",
+          "jockey": "Jack Dace"
+        },
+        {
+          "horse": "Lady Mcc",
+          "horseId": "1178890",
+          "trainerId": "1095",
+          "trainer": "D Steele",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Pitney",
+          "horseId": "1109705",
+          "trainerId": "180",
+          "trainer": "M J Attwater",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Knight Of Storms",
+          "horseId": "1221274",
+          "trainerId": "333",
+          "trainer": "D M Simcock",
+          "jockey": "Jonny Peate"
+        },
+        {
+          "horse": "Thundering Breeze",
+          "horseId": "1144352",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Circle Of Secrets",
+          "horseId": "1199296",
+          "trainerId": "127",
+          "trainer": "F O'Brien",
+          "jockey": "Gina Mangan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2026-12-31T11:24:17.777Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956219": {
+      "file": "lingfield-1110.html",
+      "csv": "lingfield-1110.csv",
+      "course": "Lingfield",
+      "time": "11:10",
+      "distance": "1m 1y",
+      "name": "Midnite, Building The Future Of Betting Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 70,
+      "generated": "31 Dec 2026, 11:21",
+      "field": [
+        "Rey De La Batalla",
+        "Pints In Peace",
+        "Yehudi",
+        "Chapman's Peak",
+        "Penfolds Grange",
+        "Thiscouldbefun",
+        "Cephalus",
+        "Dark Brunette",
+        "Ernie Mccrew",
+        "Viviana",
+        "Pimentel",
+        "Amber Honey"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Rey De La Batalla",
+          "horseId": "1104156",
+          "trainerId": "173",
+          "trainer": "S Dow",
+          "jockey": "Paddy Bradley"
+        },
+        {
+          "horse": "Pints In Peace",
+          "horseId": "1179220",
+          "trainerId": "26127",
+          "trainer": "J & S Best",
+          "jockey": "Finley Marsh"
+        },
+        {
+          "horse": "Yehudi",
+          "horseId": "1146548",
+          "trainerId": "363",
+          "trainer": "D M Loughnane",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Chapman's Peak",
+          "horseId": "1196575",
+          "trainerId": "433",
+          "trainer": "E A L Dunlop",
+          "jockey": "K Shoemark"
+        },
+        {
+          "horse": "Penfolds Grange",
+          "horseId": "1162382",
+          "trainerId": "1194",
+          "trainer": "M Pattinson",
+          "jockey": "Alfie Redman"
+        },
+        {
+          "horse": "Thiscouldbefun",
+          "horseId": "1151667",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "Millie Wonnacott"
+        },
+        {
+          "horse": "Cephalus",
+          "horseId": "1027655",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "Dark Brunette",
+          "horseId": "1233404",
+          "trainerId": "345",
+          "trainer": "Jane Chapple-Hyam",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Ernie Mccrew",
+          "horseId": "1222205",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "S C Cronin"
+        },
+        {
+          "horse": "Viviana",
+          "horseId": "1221587",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Pimentel",
+          "horseId": "1195952",
+          "trainerId": "3331",
+          "trainer": "M P Tregoning",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Amber Honey",
+          "horseId": "1164639",
+          "trainerId": "1393",
+          "trainer": "P Phelan",
+          "jockey": "Nicola Currie"
+        }
+      ],
+      "verify": {
+        "status": "confirmed",
+        "source": "result",
+        "at": "2026-12-31T11:21:56.898Z",
+        "missing": [],
+        "extra": [],
+        "note": "",
+        "fieldChanged": false,
+        "text": "Field confirmed by the official result"
+      },
+      "reanalysed": 0
+    }
+  }
+}
