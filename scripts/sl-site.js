@@ -13,7 +13,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const { htmlDoc, crumbsHtml, htmlEsc, meetingTrainerEntries } = require('./sl-render.js');
+const { htmlDoc, crumbsHtml, htmlEsc, meetingTrainerEntries, buildTrainersPanel } = require('./sl-render.js');
 
 // Per-meeting trainer entries line: trainers with a lone runner (the "trying"
 // signal) and those with several. Empty when no entrants are recorded yet
@@ -119,7 +119,8 @@ ${trainerSummary(day, course)}
     <tbody>
 ${rows}
     </tbody>
-  </table></div>`;
+  </table></div>
+${buildTrainersPanel(day, course)}`;
   }).join('\n');
 
   const title = longDate(day.date);

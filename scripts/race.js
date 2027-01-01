@@ -24,7 +24,7 @@
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
-const { loadCsv, fetchRaceCtx, renderHtml, fillTrainers } = require('./sl-render.js');
+const { loadCsv, fetchRaceCtx, renderHtml } = require('./sl-render.js');
 const { buildSite, DATA, DOCS, SITE_TITLE, longDate } = require('./sl-site.js');
 const { verifyRace, describe } = require('./verify.js');
 
@@ -42,17 +42,6 @@ const N = opt('n', '6');
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const ukTime = (d) => d.toLocaleString('en-GB', { timeZone: 'Europe/London', dateStyle: 'medium', timeStyle: 'short' });
 
-// Fill a just-written race page's trainer panel from day.json, if the meeting
-// is complete. In a per-race CI job day.json holds just this race, so the
-// panel's marker is left in place (an invisible comment) and the merge step —
-// or the results re-render — fills it once day.json is complete. No network.
-function fillPage(docsDir, base, day, course, raceId) {
-  const f = path.join(docsDir, base + '.html');
-  const html = fs.readFileSync(f, 'utf8');
-  const filled = fillTrainers(html, day, course, raceId);
-  if (filled !== html) fs.writeFileSync(f, filled);
-}
-
 async function doRace(arg) {
   const [date] = arg.split(':');
   const ctx = await fetchRaceCtx(arg);
@@ -68,7 +57,6 @@ async function doRace(arg) {
     if (!fs.existsSync(csv) || !prev.verify) throw new Error(`--render-only: ${base} has not been analysed`);
     const data = loadCsv(csv);
     writePage(ctx, date, docsDir, base, data, prev.generated || ukTime(fs.statSync(csv).mtime), prev.verify);
-    fillPage(docsDir, base, day, ctx.course, ctx.raceId);
     return;
   }
 
@@ -106,7 +94,7 @@ async function doRace(arg) {
   console.log(`[field] ${describe(verify)}`);
 
   // Today's declared runners with their trainer, for the meeting-wide trainer
-  // tally (shown on the race page and the race-day page).
+  // entries on the race-day page.
   const entrants = (ctx.field || []).map((h) => ({
     horse: h.name, horseId: h.id,
     trainerId: h.trainer ? h.trainer.id : '', trainer: h.trainer ? h.trainer.name : '',
@@ -126,9 +114,6 @@ async function doRace(arg) {
 
   writePage(ctx, date, docsDir, base, data, generated, verify);
   fs.writeFileSync(dayFile, JSON.stringify(day, null, 2) + '\n');
-  // Fill the trainer panel from day.json now this race's entrants are in it
-  // (complete meetings only; otherwise the merge step fills it later).
-  fillPage(docsDir, base, day, ctx.course, ctx.raceId);
 }
 
 function writePage(ctx, date, docsDir, base, data, generated, verify) {
