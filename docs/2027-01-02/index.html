@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saturday, 2 January 2027 · Race times</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+  /* Paper-ground + racing green. Light/dark via :root tokens. */
+  :root {
+    --bg: #F7F4EC;
+    --fg: #1C2321;
+    --fg-muted: #5F685F;
+    --line: #E1DBCC;
+    --surface: #FFFFFF;
+    --surface-alt: #F1ECDE;
+    --accent: #1E5631;
+    --accent-soft: #D6E4D9;
+    --fast: #A8C6AE;
+    --gold: #C8A95C;
+    --silver: #B8B7B1;
+    --bronze: #B3824E;
+    --warn: #B23A48;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #10130E;
+      --fg: #EDE7D4;
+      --fg-muted: #90938A;
+      --line: #262A1F;
+      --surface: #171A14;
+      --surface-alt: #1E221A;
+      --accent: #7BC18D;
+      --accent-soft: #223126;
+      --fast: #2E4530;
+      --gold: #DDBB6D;
+      --silver: #BFBEB7;
+      --bronze: #C58D58;
+      --warn: #E07784;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #10130E;
+    --fg: #EDE7D4;
+    --fg-muted: #90938A;
+    --line: #262A1F;
+    --surface: #171A14;
+    --surface-alt: #1E221A;
+    --accent: #7BC18D;
+    --accent-soft: #223126;
+    --fast: #2E4530;
+    --gold: #DDBB6D;
+    --silver: #BFBEB7;
+    --bronze: #C58D58;
+    --warn: #E07784;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); margin: 0;
+    font: 14px/1.5 Inter, system-ui, -apple-system, sans-serif;
+  }
+  main { padding-block: 24px; max-width: 1400px; margin: 0 auto; }
+  h1 {
+    font: 600 26px/1.15 "Space Grotesk", Inter, system-ui, sans-serif;
+    letter-spacing: -0.015em;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--fg-muted); font-size: 13px;
+    display: flex; gap: 16px; flex-wrap: wrap; align-items: baseline;
+    margin-bottom: 18px; padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .meta strong { color: var(--fg); font-weight: 600; }
+  .meta .race-name { font-style: italic; }
+  .meta .nr { color: var(--warn); }
+  .vf { font-weight: 600; white-space: nowrap; }
+  .vf-confirmed, .vf-checked { color: var(--accent); }
+  .vf-mismatch { color: var(--warn); }
+  .vf-unchecked { color: var(--fg-muted); }
+  .vf-note {
+    margin: -6px 0 14px; padding: 8px 12px; font-size: 13px; border-radius: 8px;
+    background: color-mix(in srgb, var(--warn) 14%, transparent); color: var(--fg);
+  }
+  .filters {
+    display: flex; flex-direction: column; gap: 8px;
+    margin-bottom: 14px; padding: 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .filters-top { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .filters input[type="search"] {
+    padding: 7px 12px; min-width: 0; flex: 1 1 220px; max-width: 360px;
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--surface); color: var(--fg);
+    font: inherit;
+  }
+  .filters input[type="search"]:focus {
+    outline: 2px solid var(--accent); outline-offset: -1px;
+    border-color: var(--accent);
+  }
+  .chip-group { display: flex; gap: 8px; align-items: baseline; min-width: 0; }
+  .chip-group .chips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
+  .chip { white-space: nowrap; }
+  .chip-group-label { flex: 0 0 64px; font-size: 11px; color: var(--fg-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .chip .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 2px; }
+  .chip.none { opacity: 0.45; }
+  .chip[hidden], .chip-group[hidden] { display: none; }
+  #reset { color: var(--fg); }
+  .chip {
+    padding: 5px 11px; font-size: 12px; font-weight: 500;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: var(--surface); color: var(--fg-muted);
+    cursor: pointer; user-select: none;
+    transition: background 120ms, color 120ms, border-color 120ms;
+  }
+  .chip:hover { color: var(--fg); }
+  .chip.on {
+    background: var(--accent); color: #FFFFFF; border-color: var(--accent);
+  }
+  .count { font-size: 12px; color: var(--fg-muted); margin-left: auto; }
+  .tablewrap {
+    overflow-x: auto;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: var(--surface);
+  }
+  table {
+    width: 100%; border-collapse: separate; border-spacing: 0;
+    font-variant-numeric: tabular-nums;
+  }
+  th, td {
+    padding: 7px 11px; font-size: 13px;
+    border-bottom: 1px solid var(--line);
+    white-space: nowrap; text-align: left;
+  }
+  thead th {
+    background: var(--surface); position: sticky; top: 0;
+    font-weight: 500; color: var(--fg-muted); cursor: pointer;
+    user-select: none;
+    border-bottom: 2px solid var(--line);
+  }
+  thead th:hover { color: var(--fg); }
+  thead th.sorted { color: var(--fg); }
+  thead th.sorted::after { content: " ↓"; font-weight: 400; opacity: 0.6; }
+  thead th.sorted.asc::after { content: " ↑"; font-weight: 400; opacity: 0.6; }
+  tbody tr:nth-child(even) { background: var(--surface-alt); }
+  td.num { text-align: right; }
+  td.pos-1 { background: color-mix(in srgb, var(--gold) 30%, transparent); font-weight: 600; }
+  td.pos-2 { background: color-mix(in srgb, var(--silver) 30%, transparent); font-weight: 500; }
+  td.pos-3 { background: color-mix(in srgb, var(--bronze) 25%, transparent); font-weight: 500; }
+  td.inferred { position: relative; }
+  td.inferred .bar {
+    position: absolute; inset: 0 auto 0 0;
+    background: color-mix(in srgb, var(--fast) 55%, transparent);
+    z-index: 0;
+  }
+  td.inferred span { position: relative; z-index: 1; }
+  .horse { font-weight: 600; color: var(--fg); }
+  td.wt-more { color: var(--warn); font-weight: 600; }
+  td.wt-less { color: var(--accent); font-weight: 600; }
+  td.wt-same { color: var(--fg-muted); }
+  a { color: var(--accent); }
+  .crumbs { font-size: 13px; color: var(--fg-muted); margin-bottom: 10px; }
+  .crumbs a { text-decoration: none; font-weight: 500; }
+  .crumbs a:hover { text-decoration: underline; }
+  .crumbs .sep { margin: 0 4px; opacity: 0.6; }
+  .foot { margin-top: 14px; font-size: 12px; color: var(--fg-muted); }
+  /* Index pages (home, race day) */
+  .lede { color: var(--fg-muted); margin: 0 0 20px; max-width: 70ch; }
+  h2 { font: 600 18px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 26px 0 8px; }
+  h2 .sub { font: 400 13px Inter, system-ui, sans-serif; color: var(--fg-muted); margin-left: 8px; }
+  table.idx thead th { cursor: default; }
+  table.idx tr.off td { color: var(--fg-muted); }
+  table.idx td.go a { font-weight: 600; text-decoration: none; }
+  table.idx td.go a:hover { text-decoration: underline; }
+  table.idx td.wrap { white-space: normal; min-width: 220px; }
+  /* Shown only on a phone held upright. */
+  .rotate-hint { display: none; }
+  @media (orientation: portrait) and (max-width: 640px) {
+    .rotate-hint {
+      display: block; margin: 0 0 12px; padding: 8px 12px; font-size: 13px;
+      background: var(--accent-soft); color: var(--fg); border-radius: 8px;
+    }
+    .rotate-hint::before { content: "\21BB  "; color: var(--accent); font-weight: 600; }
+  }
+  .empty { color: var(--fg-muted); font-size: 13px; margin: 4px 0 0; }
+  [hidden] { display: none !important; }
+  .daylist:empty { display: none; }
+  .daylist { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+  .daycard {
+    display: block; padding: 14px 16px; text-decoration: none; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  }
+  .daycard:hover { border-color: var(--accent); }
+  .daycard .d { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; }
+  .daycard .m { font-size: 13px; color: var(--fg-muted); margin-top: 4px; }
+  .colmenu { position: relative; }
+  .colmenu > summary { list-style: none; display: inline-block; }
+  .colmenu > summary::-webkit-details-marker { display: none; }
+  .colmenu[open] > summary { color: var(--fg); border-color: var(--fg-muted); }
+  .colpanel {
+    position: absolute; z-index: 5; top: calc(100% + 6px); left: 0;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 12px; box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    min-width: 180px; max-height: 60vh; overflow-y: auto;
+  }
+  #colpanel { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; }
+  #colpanel label { font-size: 13px; display: flex; gap: 6px; align-items: center; cursor: pointer; white-space: nowrap; }
+  #colpanel input { accent-color: var(--accent); }
+  .colpanel-actions { display: flex; gap: 6px; margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  .pivot { margin-top: 28px; }
+  .pivot-head { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; margin-bottom: 10px; }
+  .pivot-head h2 { margin: 0; }
+  .pivot-head label { font-size: 12px; color: var(--fg-muted); display: inline-flex; gap: 6px; align-items: center; }
+  .pivot-head select {
+    padding: 5px 8px; font: inherit; font-size: 13px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  table.pv tfoot td { font-weight: 600; border-top: 2px solid var(--line); border-bottom: 0; }
+  table.pv td.zero { color: var(--fg-muted); opacity: 0.5; }
+  table.pv tr.none td { color: var(--fg-muted); }
+  @media (max-width: 640px) {
+    h1 { font-size: 22px; }
+    .meta { font-size: 12px; gap: 10px; }
+    .filters { padding: 10px; }
+    .chip-group { align-items: center; gap: 6px; }
+    .chip-group-label { flex-basis: 52px; font-size: 10px; letter-spacing: 0.04em; }
+    .chip-group .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 1px 0; }
+    .chip-group .chips::-webkit-scrollbar { display: none; }
+  }
+
+  /* Course insights panel */
+  .insights { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); padding: 12px 14px; }
+  .insights > summary { cursor: pointer; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; list-style: none; }
+  .insights > summary::-webkit-details-marker { display: none; }
+  .insights > summary::before { content: '▸'; color: var(--fg-muted); }
+  .insights[open] > summary::before { content: '▾'; }
+  .insights h2 { font: 600 17px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0; }
+  .insights h3 { font: 600 14px/1.2 "Space Grotesk", Inter, system-ui, sans-serif; margin: 0 0 8px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--fg-muted); }
+  .ins-sub { color: var(--fg-muted); font-size: 13px; }
+  .ins-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 12px; margin-top: 12px; }
+  .ins-card { border: 1px solid var(--line); border-radius: 8px; padding: 12px; background: var(--bg); min-width: 0; }
+  .ins-verdict { display: flex; flex-direction: column; gap: 2px; padding: 8px 10px; border-radius: 6px; margin-bottom: 10px; background: var(--surface-alt); border-left: 4px solid var(--line); }
+  .ins-verdict strong { font-size: 15px; }
+  .ins-verdict .ins-detail { font-size: 13px; color: var(--fg-muted); }
+  .ins-badge { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--fg-muted); font-weight: 600; }
+  .ins-strong, .ins-clear { border-left-color: var(--accent); }
+  .ins-strong .ins-badge, .ins-clear .ins-badge { color: var(--accent); }
+  .ins-slight { border-left-color: var(--gold); }
+  .ins-t { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .ins-t th, .ins-t td { padding: 4px 6px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+  .ins-t th { font-weight: 600; font-size: 12px; color: var(--fg-muted); }
+  .ins-t .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .fair { color: var(--fg-muted); font-weight: 400; }
+  .eplus { color: var(--accent); font-weight: 600; }
+  .eminus { color: var(--warn); font-weight: 600; }
+  .e0 { color: var(--fg-muted); }
+  .ins-today { font-size: 13px; margin: 10px 0 0; }
+  .ins-today > span { color: var(--fg-muted); }
+  .ins-strip-head { font-size: 12px; color: var(--fg-muted); margin: 12px 0 4px; }
+  .ins-strip { display: flex; gap: 3px; overflow-x: auto; padding-bottom: 4px; }
+  .ins-stall { flex: 1 0 34px; display: flex; flex-direction: column; align-items: stretch; }
+  .ins-bar-up, .ins-bar-dn { height: 34px; display: flex; justify-content: center; }
+  .ins-bar-up { align-items: flex-end; border-bottom: 1px solid var(--fg-muted); }
+  .ins-bar-dn { align-items: flex-start; }
+  .ins-stall i { display: block; width: 70%; border-radius: 2px; background: var(--fg-muted); opacity: 0.5; }
+  .ins-stall i.eplus { background: var(--accent); opacity: 1; }
+  .ins-stall i.eminus { background: var(--warn); opacity: 1; }
+  .ins-stall-n { text-align: center; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .ins-stall-who { text-align: center; font-size: 10px; line-height: 1.2; color: var(--fg-muted); overflow-wrap: break-word; hyphens: auto; }
+  .ins-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 0; font-size: 13px; }
+  .ins-dl dt { color: var(--fg-muted); }
+  .ins-dl dd { margin: 0; }
+  .ins-near { margin-top: 12px; }
+  .ins-near-today { background: var(--row-hi, rgba(127,127,127,.12)); font-weight: 600; }
+  .ins-near-today .fair { font-weight: 400; }
+  .idxwrap + .trainers { margin-top: 12px; }
+  .trainers-t .tr-name { vertical-align: top; font-weight: 600; border-left: 3px solid transparent; white-space: nowrap; }
+  .trainers-t tr.tr-one .tr-name { background: var(--surface-alt); border-left-color: var(--accent); }
+  .tr-n { display: inline-block; margin-left: 4px; font-size: 11px; font-weight: 600; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+  .tr-flag { display: inline-block; margin-left: 6px; padding: 0 7px; border-radius: 999px; font-size: 11px; font-weight: 600;
+    background: var(--accent-soft); color: var(--accent); vertical-align: middle; }
+  .idx-trainers { margin: 2px 0 16px; font-size: 13px; color: var(--fg-muted); line-height: 1.5; }
+  .idx-trainers b { color: var(--fg); font-weight: 600; }
+  .idx-trainers .tr-flag { margin-left: 0; }
+  .ins-cd { margin: 0; padding: 0; list-style: none; font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  .ins-cd span[title] { font-variant-numeric: tabular-nums; }
+  .ins-foot { font-size: 12px; color: var(--fg-muted); margin: 8px 0 0; }
+  @media (max-width: 560px) {
+    .insights { padding: 10px; }
+    .ins-card { padding: 10px; }
+    .ins-t { font-size: 12px; }
+    .ins-t th, .ins-t td { padding: 4px 4px; }
+    .trainers-t td, .trainers-t .tr-name { white-space: normal; }
+    .ins-stall { flex-basis: 22px; }
+    .ins-stall-who, .ins-t .sm-hide { display: none; }
+  }
+
+  /* View toggle + mobile card view. The card view is an optional,
+     phone-friendly layout over the same filtered + sorted runs as the table;
+     it is the default on narrow screens and the choice is remembered. */
+  .viewtoggle { display: inline-flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+  .viewtoggle button {
+    font: inherit; font-size: 12px; font-weight: 500; line-height: 1;
+    padding: 6px 13px; border: 0; background: var(--surface); color: var(--fg-muted); cursor: pointer;
+  }
+  .viewtoggle button + button { border-left: 1px solid var(--line); }
+  .viewtoggle button:hover { color: var(--fg); }
+  .viewtoggle button.on { background: var(--accent); color: #FFFFFF; }
+  .cardsort { display: none; font-size: 12px; color: var(--fg-muted); align-items: center; gap: 6px; }
+  .cardsort select {
+    padding: 5px 8px; font: inherit; font-size: 12px; color: var(--fg);
+    background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  }
+  .cards { display: none; flex-direction: column; gap: 8px; }
+  .card {
+    position: relative; overflow: hidden; padding: 10px 12px 12px;
+    border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+  }
+  .card .chead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .card .chead .horse { font-size: 15px; }
+  .card .ctimewrap { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; white-space: nowrap; }
+  .card .ctime {
+    font: 600 16px/1 "Space Grotesk", Inter, system-ui, sans-serif;
+    font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--fg);
+  }
+  .card .cpar { font-size: 11px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .card .cpar-fast { color: var(--accent); }
+  .card .cpar-slow { color: var(--warn); }
+  .card .cpar-par { color: var(--fg-muted); font-weight: 500; }
+  .card .cmeta { color: var(--fg-muted); font-size: 12px; margin-top: 3px; }
+  .card .ctags { display: flex; flex-wrap: wrap; gap: 6px 10px; margin-top: 8px; align-items: baseline; }
+  .card .cpos {
+    font-weight: 600; font-size: 12px; padding: 2px 7px; border-radius: 6px;
+    background: var(--surface-alt); font-variant-numeric: tabular-nums;
+  }
+  .card .cpos.pos-1 { background: color-mix(in srgb, var(--gold) 36%, transparent); }
+  .card .cpos.pos-2 { background: color-mix(in srgb, var(--silver) 36%, transparent); }
+  .card .cpos.pos-3 { background: color-mix(in srgb, var(--bronze) 32%, transparent); }
+  .card .ctag { font-size: 12px; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+  .card .ctag.cjock { color: var(--fg); }
+  .card .vsmore { color: var(--warn); font-weight: 600; }
+  .card .vsless { color: var(--accent); font-weight: 600; }
+  .card .vssame { color: var(--fg-muted); }
+  .card .cbar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; }
+  .card .cbar i { display: block; height: 100%; background: var(--accent); opacity: 0.85; }
+  .card .ch2h { margin-top: 8px; padding-top: 7px; border-top: 1px dashed var(--line); font-size: 12px; color: var(--fg-muted); line-height: 1.5; }
+  .card .ch2h .h2h-lbl {
+    font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--fg-muted); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; margin-right: 5px;
+  }
+  .card .ch2h .h2h-o { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .card .ch2h .h2h-o + .h2h-o::before { content: ", "; color: var(--fg-muted); }
+  .card .ch2h .h2h-won { color: var(--accent); font-weight: 600; }
+  .card .ch2h .h2h-lost { color: var(--warn); font-weight: 600; }
+  .card .ch2h .h2h-unk { color: var(--fg-muted); }
+  body.view-cards .runswrap { display: none; }
+  body.view-cards .cards { display: flex; }
+  body.view-cards #colmenu { display: none; }
+  body.view-cards .cardsort { display: inline-flex; }
+  body.view-cards .rotate-hint { display: none !important; }
+
+  /* Race-day page: prev/next day nav, sticky meeting jump-nav, and a race
+     table that becomes a stack of cards on a phone (no horizontal scroll). */
+  .daynav { display: flex; align-items: center; gap: 8px; margin: 0 0 14px; font-size: 13px; }
+  .daynav a, .daynav .nolink {
+    text-decoration: none; padding: 6px 12px; border: 1px solid var(--line);
+    border-radius: 999px; background: var(--surface); color: var(--fg); white-space: nowrap;
+  }
+  .daynav a:hover { border-color: var(--accent); }
+  .daynav .nolink { color: var(--fg-muted); opacity: 0.5; border-style: dashed; }
+  .daynav .home { font-weight: 600; }
+  .daynav .spacer { flex: 1 1 auto; }
+  .meetnav {
+    position: sticky; top: 0; z-index: 4; display: flex; flex-wrap: wrap; gap: 6px;
+    padding: 10px 0; margin: 0 0 6px; background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .meetnav a {
+    text-decoration: none; font-size: 12px; font-weight: 500; white-space: nowrap;
+    padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px;
+    color: var(--fg-muted); background: var(--surface);
+  }
+  .meetnav a:hover { color: var(--fg); border-color: var(--accent); }
+  .meetnav a .n { font-size: 10px; font-variant-numeric: tabular-nums; opacity: 0.7; margin-left: 3px; }
+  h2.meeting { scroll-margin-top: 54px; }
+  table.idx td.rc a { color: var(--fg); text-decoration: none; font-weight: 500; }
+  table.idx td.rc a:hover { color: var(--accent); text-decoration: underline; }
+  table.idx td.go a { white-space: nowrap; font-weight: 600; }
+  table.idx td.go .notyet { color: var(--fg-muted); font-size: 12px; }
+  @media (max-width: 640px) {
+    .idxwrap { overflow: visible; border: 0; background: transparent; border-radius: 0; }
+    table.idx, table.idx tbody, table.idx tr, table.idx td { display: block; }
+    table.idx thead { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+    table.idx tr, table.idx tr:nth-child(even) {
+      position: relative; margin: 0 0 8px; padding: 10px 12px;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--surface);
+    }
+    table.idx tr.off { opacity: 0.62; }
+    table.idx td { border: 0; padding: 1px 0; white-space: normal; text-align: left; }
+    table.idx td:empty { display: none; }
+    table.idx td.num { text-align: left; }
+    table.idx td.tm { position: absolute; top: 10px; right: 12px; font-weight: 600; color: var(--fg-muted); font-size: 13px; }
+    table.idx td.rc { font-size: 15px; padding-right: 60px; padding-bottom: 3px; }
+    table.idx td.rc a { font-weight: 600; }
+    table.idx td[data-label]:not(.rc):not(.tm):not(.go)::before { content: attr(data-label) ": "; color: var(--fg-muted); }
+    table.idx td.go { margin-top: 8px; }
+    table.idx td.go a { display: inline-block; padding: 5px 13px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); }
+  }
+</style>
+
+</head>
+<body>
+<main>
+  <nav class="crumbs"><a href="../index.html">Race times</a> <span class="sep">›</span> <span>Saturday, 2 January 2027</span></nav>
+  <h1>Saturday, 2 January 2027</h1>
+  <p class="lede">Races with an analysis page show each runner's recent runs ranked by finishing time. Greyed-out races haven't been run through the script.</p>
+  <nav class="daynav"><a class="prev" href="../2027-01-01/index.html" rel="prev">← Fri 1 Jan</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><span class="nolink">Later →</span></nav>
+  <nav class="meetnav"><a href="#m-lingfield">Lingfield <span class="n" title="8 of 8 analysed">8</span></a><a href="#m-southwell">Southwell <span class="n" title="8 of 8 analysed">8</span></a><a href="#m-wolverhampton">Wolverhampton <span class="n" title="7 of 7 analysed">7</span></a></nav>
+  <h2 id="m-lingfield" class="meeting">Lingfield<span class="sub">Standard · 8 of 8 races analysed</span></h2>
+  <p class="idx-trainers"><b>Lone runner</b> <span title="One runner at the meeting — likelier a sincere try">(39)</span>: A King, B J Murphy, C Fellowes, C Hills, C Johnston, D Flood, D Loughnane, E A L Dunlop, E Walker, Gihan Arnolda, H J Evans, H Palmer, I Mohammed &amp; J Santos, J A Osborne, J Butler, J Channon, J R Fanshawe, James Owen, Jamie &amp; Josh Moore, K P De Foy, L Wadham, M Appleby, M Crawley, M L W Bell, M Madgwick, Miss A Murphy, N B King, N P Littmoden, Oli Rix, P Crate, P R Chamings, P S McEntee, Peter Fahey, R Hughes, R M H Cowell, R Varian, S C Williams, Stephanie Cassidy, Tom Dascombe · <b>Several</b>: Ian Williams (6), A M Balding (4), G Boughey (4), S Crisford (4), A W Carroll (3), M Botti (3), J G Portman (2), K R Burke (2), P Butler (2), R A Teal (2), R M Beckett (2), S Hodgson (2)</p>
+  <div class="tablewrap idxwrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td class="tm" data-label="Time">11:35</td><td class="rc wrap" data-label="Race"><a href="lingfield-1135.html">All-Weather Championships Season XIV Apprentice Handicap (Div 1)</a></td><td data-label="Dist">1m 4f</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">11</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1135.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:05</td><td class="rc wrap" data-label="Race"><a href="lingfield-1205.html">All-Weather Championships Season XIV Apprentice Handicap (Div 2)</a></td><td data-label="Dist">1m 4f</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">11</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1205.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">12:35</td><td class="rc wrap" data-label="Race"><a href="lingfield-1235.html">Midnite AWC Marathon Trial Handicap (GBBPlus Race)</a></td><td data-label="Dist">1m 7f 169y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">10 <span title="Atherstone Warrior">(1 NR)</span></td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1235.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:05</td><td class="rc wrap" data-label="Race"><a href="lingfield-1305.html">All-Weather Championships Season XIV 3 Year Old Trial Handicap</a></td><td data-label="Dist">6f 1y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">5</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1305.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">13:40</td><td class="rc wrap" data-label="Race"><a href="lingfield-1340.html">Midnite AWC Sprint Trial Handicap</a></td><td data-label="Dist">6f 1y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">11 <span title="Ancient State">(1 NR)</span></td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1340.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:15</td><td class="rc wrap" data-label="Race"><a href="lingfield-1415.html">All-Weather Championships Season XIV Mile Trial Handicap</a></td><td data-label="Dist">1m 1y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">9</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1415.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:45</td><td class="rc wrap" data-label="Race"><a href="lingfield-1445.html">All-Weather Championships Season XIV Fillies And Mares Trial Handicap</a></td><td data-label="Dist">7f 1y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1445.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:22</td><td class="rc wrap" data-label="Race"><a href="lingfield-1522.html">Midnite AWC Middle Distance Trial Handicap (GBBPlus Race)</a></td><td data-label="Dist">1m 2f 1y</td><td data-label="Type">C2 Hcp</td><td class="num" data-label="Runners">10</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="lingfield-1522.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+  <details class="insights trainers">
+    <summary><h2>Trainer entries</h2><span class="ins-sub">51 trainers, 75 runners · 39 with a lone runner</span></summary>
+    <div class="tablewrap"><table class="ins-t trainers-t"><thead><tr><th>Trainer</th><th>Horse</th><th>Jockey</th><th class="n">Race</th></tr></thead><tbody><tr><td rowspan="6" class="tr-name">Ian Williams <span class="tr-n">6</span></td><td>Abila</td><td>Oliver Carmichael</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr><td>Shielas Well</td><td>Shay Farmer</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr><td>Akrivos</td><td>Christian Howarth</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr><td>Sheradann</td><td>S D Bowen</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr><td>Watch The King</td><td>S D Bowen</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr><td>Parlando</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="4" class="tr-name">A M Balding <span class="tr-n">4</span></td><td>Belgravian</td><td>Charlie Tucker</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr><td>Level Look</td><td>Jason Watson</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr><td>Cool Hoof Luke</td><td>Jason Watson</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr><td>Bellum Justum</td><td>Charlie Tucker</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="4" class="tr-name">G Boughey <span class="tr-n">4</span></td><td>Dowman</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1305.html">13:05</a></td></tr><tr><td>Arthur Carrot</td><td>Isobelle Chalmers</td><td class="n"><a href="lingfield-1305.html">13:05</a></td></tr><tr><td>Um Wadi</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr><td>McMurray</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="4" class="tr-name">S Crisford <span class="tr-n">4</span></td><td>Boatswain</td><td>Harry Davies</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr><td>Manxman</td><td>H Crouch</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr><td>Dandana</td><td>Harry Davies</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr><td>War Hawk</td><td>Harry Davies</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="3" class="tr-name">A W Carroll <span class="tr-n">3</span></td><td>Letmebetheboss</td><td>Darragh O&#39;Sullivan</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr><td>Upepo</td><td>Darragh O&#39;Sullivan</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr><td>Londoner</td><td>Pierre-Louis Jamin</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="3" class="tr-name">M Botti <span class="tr-n">3</span></td><td>Advancing</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr><td>Handle With Care</td><td>Marco Ghiani</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr><td>Roi De Coeur</td><td>Marco Ghiani</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="2" class="tr-name">J G Portman <span class="tr-n">2</span></td><td>Champagne Beau</td><td>Olivia Tubb</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr><td>Two Tempting</td><td>H Crouch</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr><td rowspan="2" class="tr-name">K R Burke <span class="tr-n">2</span></td><td>Queen Of Christmas</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1305.html">13:05</a></td></tr><tr><td>Flight Plan</td><td>Pierre-Louis Jamin</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr><td rowspan="2" class="tr-name">P Butler <span class="tr-n">2</span></td><td>Saga Des Aigles</td><td>Ben Pollard</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr><td>Le Fleur Princess</td><td>Finlay Bassett</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr><td rowspan="2" class="tr-name">R A Teal <span class="tr-n">2</span></td><td>Electric Bass</td><td>Owen Lewis</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr><td>Hucklesbrook</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr><td rowspan="2" class="tr-name">R M Beckett <span class="tr-n">2</span></td><td>Valvano</td><td>H Crouch</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr><td>Zooella</td><td>H Crouch</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr><td rowspan="2" class="tr-name">S Hodgson <span class="tr-n">2</span></td><td>Glamerous</td><td>Charlie Tucker</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr><td>Clearpoint</td><td>Charlie Tucker</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A King <span class="tr-flag">lone</span></td><td>Believitanducan</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">B J Murphy <span class="tr-flag">lone</span></td><td>Charles Morin</td><td>Ashley Lewis</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">C Fellowes <span class="tr-flag">lone</span></td><td>Ghisa</td><td>Paddy Bradley</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">C Hills <span class="tr-flag">lone</span></td><td>Mitbaahy</td><td>H Crouch</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">C Johnston <span class="tr-flag">lone</span></td><td>Align The Stars</td><td>Daniel Muscutt</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">D Flood <span class="tr-flag">lone</span></td><td>A Daughters Love</td><td>Molly Gunn</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">D Loughnane <span class="tr-flag">lone</span></td><td>Partisan Hero</td><td>Billy Loughnane</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">E A L Dunlop <span class="tr-flag">lone</span></td><td>Superposition</td><td>Jason Watson</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">E Walker <span class="tr-flag">lone</span></td><td>Dream Vega</td><td>Ashley Lewis</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Gihan Arnolda <span class="tr-flag">lone</span></td><td>Wyld Bill</td><td>Laura Pearson</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">H J Evans <span class="tr-flag">lone</span></td><td>Boogie Inthejungle</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">H Palmer <span class="tr-flag">lone</span></td><td>Concert Party</td><td>Ashley Lewis</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">I Mohammed &amp; J Santos <span class="tr-flag">lone</span></td><td>King&#39;s Charter</td><td>Paddy Bradley</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J A Osborne <span class="tr-flag">lone</span></td><td>Room Service</td><td>William Carver</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J Butler <span class="tr-flag">lone</span></td><td>Indigo Dream</td><td>Cieren Fallon</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J Channon <span class="tr-flag">lone</span></td><td>Ferrous</td><td>Daniel Muscutt</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J R Fanshawe <span class="tr-flag">lone</span></td><td>Archer&#39;s Grace</td><td>Daniel Muscutt</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">James Owen <span class="tr-flag">lone</span></td><td>Blue Samuna</td><td>Christian Howarth</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Jamie &amp; Josh Moore <span class="tr-flag">lone</span></td><td>Back At One</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">K P De Foy <span class="tr-flag">lone</span></td><td>So Darn Hot</td><td>Laura Pearson</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">L Wadham <span class="tr-flag">lone</span></td><td>The Glen Rovers</td><td>S D Bowen</td><td class="n"><a href="lingfield-1522.html">15:22</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Appleby <span class="tr-flag">lone</span></td><td>Royal Zabeel</td><td>Cieren Fallon</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Crawley <span class="tr-flag">lone</span></td><td>Shabu Shabu</td><td>Rose Dawes</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M L W Bell <span class="tr-flag">lone</span></td><td>Spaceage Love Song</td><td>Hugh Horgan</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Madgwick <span class="tr-flag">lone</span></td><td>Fravanco</td><td>Charlie Tucker</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Miss A Murphy <span class="tr-flag">lone</span></td><td>Night Moon</td><td>Jack Nicholls</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">N B King <span class="tr-flag">lone</span></td><td>Arc Zoosve</td><td>Olivia Haines</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">N P Littmoden <span class="tr-flag">lone</span></td><td>Ramli</td><td>Olivia Haines</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Oli Rix <span class="tr-flag">lone</span></td><td>Broadway Act</td><td>Laura Pearson</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P Crate <span class="tr-flag">lone</span></td><td>Lakers</td><td>Isobelle Chalmers</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P R Chamings <span class="tr-flag">lone</span></td><td>Perzaaneh</td><td>Alfie Redman</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P S McEntee <span class="tr-flag">lone</span></td><td>Expound</td><td>Shay Farmer</td><td class="n"><a href="lingfield-1135.html">11:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Peter Fahey <span class="tr-flag">lone</span></td><td>Ziggy&#39;s Queen</td><td>Ethan Tindall</td><td class="n"><a href="lingfield-1445.html">14:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R Hughes <span class="tr-flag">lone</span></td><td>Agamemnon</td><td>Finley Marsh</td><td class="n"><a href="lingfield-1305.html">13:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R M H Cowell <span class="tr-flag">lone</span></td><td>Uncle Don</td><td>S D Bowen</td><td class="n"><a href="lingfield-1340.html">13:40</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R Varian <span class="tr-flag">lone</span></td><td>Hayate</td><td>S D Bowen</td><td class="n"><a href="lingfield-1305.html">13:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">S C Williams <span class="tr-flag">lone</span></td><td>Elan D&#39;or</td><td>Marco Ghiani</td><td class="n"><a href="lingfield-1415.html">14:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Stephanie Cassidy <span class="tr-flag">lone</span></td><td>Pure Theory</td><td>Oliver Carmichael</td><td class="n"><a href="lingfield-1205.html">12:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Tom Dascombe <span class="tr-flag">lone</span></td><td>Hot Fuss</td><td>Pierre-Louis Jamin</td><td class="n"><a href="lingfield-1235.html">12:35</a></td></tr></tbody></table></div>
+    <p class="ins-foot">Every trainer on the Lingfield card, with each runner's jockey and race time. A lone runner has no stablemate to aim at instead, so is likelier a sincere try.</p>
+  </details>
+  <h2 id="m-southwell" class="meeting">Southwell<span class="sub">Standard · 8 of 8 races analysed</span></h2>
+  <p class="idx-trainers"><b>Lone runner</b> <span title="One runner at the meeting — likelier a sincere try">(30)</span>: A M Balding, A Watson, Adam Kirby, B Ellison, B Rothwell, C Hills, D Carroll, D O&#39;Meara, E A L Dunlop, E Walker, Faye Bramley, G Boughey, George Scott, J &amp; A O&#39;Neill, Jedd O&#39;Keeffe, M &amp; D Easterby, M D I Usher, M Dods, M Wigham, Michael Keady, N P Mulholland, Ollie Pears, Ollie Sangster, P T Midgley, Peter Fahey, Phillip Makin, R Hannon, S Dixon, S Woods, T D Barron · <b>Several</b>: Ian Williams (3), M Appleby (3), M Herrington (3), Miss J A Camacho (3), B Smart (2), D M Simcock (2), Dr R Newland (2), Dylan Cunha (2), E Bethell (2), I Furtado (2), J R Fanshawe (2), K R Burke (2), M Botti (2), S C Williams (2)</p>
+  <div class="tablewrap idxwrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td class="tm" data-label="Time">17:00</td><td class="rc wrap" data-label="Race"><a href="southwell-1700.html">All-Weather Championships Fillies&#39; Handicap</a></td><td data-label="Dist">1m 13y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">6</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1700.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">17:30</td><td class="rc wrap" data-label="Race"><a href="southwell-1730.html">Chelmsford Now Included In ARC 1M Bonus Handicap</a></td><td data-label="Dist">1m 13y</td><td data-label="Type">C4 Hcp</td><td class="num" data-label="Runners">7</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1730.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">18:00</td><td class="rc wrap" data-label="Race"><a href="southwell-1800.html">ARC AW Horse Of The Month Bonus Maiden Stakes (GBB Race)</a></td><td data-label="Dist">7f 14y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">8</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1800.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">18:30</td><td class="rc wrap" data-label="Race"><a href="southwell-1830.html">ARC 1M Bonus Handicap (Div 1)</a></td><td data-label="Dist">7f 14y</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1830.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">19:00</td><td class="rc wrap" data-label="Race"><a href="southwell-1900.html">ARC 1M Bonus Handicap (Div 2)</a></td><td data-label="Dist">7f 14y</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1900.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">19:30</td><td class="rc wrap" data-label="Race"><a href="southwell-1930.html">AWC Finals Day At Newcastle 26th March Handicap</a></td><td data-label="Dist">6f 16y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">6</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-1930.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">20:00</td><td class="rc wrap" data-label="Race"><a href="southwell-2000.html">Midnite A Next Generation Betting App Handicap</a></td><td data-label="Dist">6f 16y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">12</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-2000.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">20:30</td><td class="rc wrap" data-label="Race"><a href="southwell-2030.html">Midnite: Built For 2027 Not 2007 Handicap</a></td><td data-label="Dist">1m 4f 14y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">7</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="southwell-2030.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+  <details class="insights trainers">
+    <summary><h2>Trainer entries</h2><span class="ins-sub">44 trainers, 62 runners · 30 with a lone runner</span></summary>
+    <div class="tablewrap"><table class="ins-t trainers-t"><thead><tr><th>Trainer</th><th>Horse</th><th>Jockey</th><th class="n">Race</th></tr></thead><tbody><tr><td rowspan="3" class="tr-name">Ian Williams <span class="tr-n">3</span></td><td>Al Ghariya</td><td>Conor Whiteley</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Tonal</td><td>Edward Greatrex</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr><td>Ganodin</td><td>Edward Greatrex</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr><td rowspan="3" class="tr-name">M Appleby <span class="tr-n">3</span></td><td>Red Caberneigh</td><td>Alistair Rawlinson</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr><td>Intervention</td><td>Alistair Rawlinson</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td>Decem Starr</td><td>Joanna Mason</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td rowspan="3" class="tr-name">M Herrington <span class="tr-n">3</span></td><td>Dream Illusion</td><td>Dylan Hogan</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Anthropologist</td><td>Dylan Hogan</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr><td>Toastmaster</td><td>S M Levey</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr><td rowspan="3" class="tr-name">Miss J A Camacho <span class="tr-n">3</span></td><td>Jr&#39;s Dream</td><td>Ryan Sexton</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr><td>Veydari</td><td>Tom Kiely-Marshall</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td>Mayo County</td><td>Ryan Sexton</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td rowspan="2" class="tr-name">B Smart <span class="tr-n">2</span></td><td>Cyberspace</td><td>P Mulrennan</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr><td>Secret Guest</td><td>P Mulrennan</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td rowspan="2" class="tr-name">D M Simcock <span class="tr-n">2</span></td><td>Sahana</td><td>S M Levey</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Charlie&#39;s Choice</td><td>Taryn Langley</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr><td rowspan="2" class="tr-name">Dr R Newland <span class="tr-n">2</span></td><td>The Anthony Gover</td><td>Gina Mangan</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr><td>Lady Skipworth</td><td>Gina Mangan</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr><td rowspan="2" class="tr-name">Dylan Cunha <span class="tr-n">2</span></td><td>Dancingonthestars</td><td>Connor Planas</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr><td>Tina Fromtransport</td><td>S M Levey</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr><td rowspan="2" class="tr-name">E Bethell <span class="tr-n">2</span></td><td>Orangesandlemons</td><td>Jack Callan</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Havana Cohiba</td><td>Jack Callan</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr><td rowspan="2" class="tr-name">I Furtado <span class="tr-n">2</span></td><td>Nepal</td><td>Jack Callan</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr><td>Turbo Shandy</td><td>A Mullen</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr><td rowspan="2" class="tr-name">J R Fanshawe <span class="tr-n">2</span></td><td>Bexley</td><td>Jonny Peate</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr><td>Obsidian Verse</td><td>Jonny Peate</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr><td rowspan="2" class="tr-name">K R Burke <span class="tr-n">2</span></td><td>Aloisi Star</td><td>Cam Hardie</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr><td>Lady Blanche</td><td>Rowan Scott</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr><td rowspan="2" class="tr-name">M Botti <span class="tr-n">2</span></td><td>Lexington Express</td><td>Luke Catton</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Alpha Legend</td><td>P J McDonald</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr><td rowspan="2" class="tr-name">S C Williams <span class="tr-n">2</span></td><td>Zupa Trupa</td><td>Jack Dace</td><td class="n"><a href="southwell-1700.html">17:00</a></td></tr><tr><td>Champagne Charlee</td><td>Jack Dace</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A M Balding <span class="tr-flag">lone</span></td><td>State Of War</td><td>P J McDonald</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A Watson <span class="tr-flag">lone</span></td><td>Celestial Fire</td><td>A Mullen</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Adam Kirby <span class="tr-flag">lone</span></td><td>Sovereign Dawn</td><td>P Mulrennan</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">B Ellison <span class="tr-flag">lone</span></td><td>Justice Time</td><td>Joanna Mason</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">B Rothwell <span class="tr-flag">lone</span></td><td>Opal Storm</td><td>Faye McManoman</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">C Hills <span class="tr-flag">lone</span></td><td>Coatimundi</td><td>P Mulrennan</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">D Carroll <span class="tr-flag">lone</span></td><td>Project Wallace</td><td>Rowan Scott</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">D O&#39;Meara <span class="tr-flag">lone</span></td><td>Zryan</td><td>Conor Whiteley</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">E A L Dunlop <span class="tr-flag">lone</span></td><td>Serenity Bay</td><td>Rowan Scott</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">E Walker <span class="tr-flag">lone</span></td><td>Salvezza</td><td>George Downing</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Faye Bramley <span class="tr-flag">lone</span></td><td>Price Tag</td><td>Edward Greatrex</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">G Boughey <span class="tr-flag">lone</span></td><td>Duchess Of Immatin</td><td>Jack Callan</td><td class="n"><a href="southwell-1930.html">19:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">George Scott <span class="tr-flag">lone</span></td><td>Gombey Rhythm</td><td>S M Levey</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J &amp; A O&#39;Neill <span class="tr-flag">lone</span></td><td>Michaeleen</td><td>Edward Greatrex</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Jedd O&#39;Keeffe <span class="tr-flag">lone</span></td><td>Omedalinclementine</td><td>A Mullen</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M &amp; D Easterby <span class="tr-flag">lone</span></td><td>Persian Lady</td><td>Joanna Mason</td><td class="n"><a href="southwell-1800.html">18:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M D I Usher <span class="tr-flag">lone</span></td><td>Leading Raya</td><td>Alicia Perkins</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Dods <span class="tr-flag">lone</span></td><td>Hale End</td><td>Sean Kirrane</td><td class="n"><a href="southwell-1730.html">17:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Wigham <span class="tr-flag">lone</span></td><td>Dion Baker</td><td>Gina Mangan</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Michael Keady <span class="tr-flag">lone</span></td><td>Currumbin</td><td>Lewis Edmunds</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">N P Mulholland <span class="tr-flag">lone</span></td><td>Narragansett</td><td>Taylor Fisher</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Ollie Pears <span class="tr-flag">lone</span></td><td>Baila Morena</td><td>Tom Kiely-Marshall</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Ollie Sangster <span class="tr-flag">lone</span></td><td>Amrum</td><td>P J McDonald</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P T Midgley <span class="tr-flag">lone</span></td><td>Fierce</td><td>Edward Greatrex</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Peter Fahey <span class="tr-flag">lone</span></td><td>Harry Who</td><td>Warren Fentiman</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Phillip Makin <span class="tr-flag">lone</span></td><td>Aurora Valkyrie</td><td>S H James</td><td class="n"><a href="southwell-1900.html">19:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R Hannon <span class="tr-flag">lone</span></td><td>Gemmari</td><td>S M Levey</td><td class="n"><a href="southwell-2030.html">20:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">S Dixon <span class="tr-flag">lone</span></td><td>Glamour Show</td><td>Taryn Langley</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">S Woods <span class="tr-flag">lone</span></td><td>Windmill</td><td>S M Levey</td><td class="n"><a href="southwell-1830.html">18:30</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">T D Barron <span class="tr-flag">lone</span></td><td>Cargin Bhui</td><td>Lewis Edmunds</td><td class="n"><a href="southwell-2000.html">20:00</a></td></tr></tbody></table></div>
+    <p class="ins-foot">Every trainer on the Southwell card, with each runner's jockey and race time. A lone runner has no stablemate to aim at instead, so is likelier a sincere try.</p>
+  </details>
+  <h2 id="m-wolverhampton" class="meeting">Wolverhampton<span class="sub">Standard · 7 of 7 races analysed</span></h2>
+  <p class="idx-trainers"><b>Lone runner</b> <span title="One runner at the meeting — likelier a sincere try">(29)</span>: A D Brown, A Keatley, A M Balding, A Watson, A Wintle, Andrew Martin, D O&#39;Meara, Dr R Newland, H Morrison, Harry Eustace, I Furtado, J &amp; A O&#39;Neill, J G M O&#39;Shea, J Gallagher, J Insole, J R Fanshawe, Jack Jones, K R Burke, M &amp; D Easterby, M Murphy, Mrs A C Hamilton, Mrs R Carr, Owen Burrows, P D Evans, P Morris, R Craggs, R M Beckett, Steph Hollinshead, W Muir &amp; C Grassick · <b>Several</b>: A W Carroll (7), S Dixon (4), C Banham (3), K Frost (3), M Appleby (3), C G Cox (2), C Hobson (2), D Loughnane (2), E Bethell (2), G Boughey (2), H Palmer (2), Ian Williams (2), J S Moore (2), J Tate (2), James Owen (2)</p>
+  <div class="tablewrap idxwrap"><table class="idx">
+    <thead><tr><th>Time</th><th>Race</th><th>Dist</th><th>Type</th><th class="num">Runners</th><th>Winning time</th><th title="Is the analysed field the one that runs?">Field</th><th></th></tr></thead>
+    <tbody>
+<tr class=""><td class="tm" data-label="Time">13:55</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1355.html">Make The Move To Midnite Handicap</a></td><td data-label="Dist">1m 1f 104y</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">8</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1355.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">14:27</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1427.html">All Weather Championships Handicap</a></td><td data-label="Dist">1m 142y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">11</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1427.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:05</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1505.html">AWC Season 14 Fillies&#39; Novice Stakes (GBB Race)</a></td><td data-label="Dist">1m 142y</td><td data-label="Type">C4</td><td class="num" data-label="Runners">11</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1505.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">15:35</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1535.html">AWC Finals Day - Newcastle 26th March Handicap</a></td><td data-label="Dist">7f 36y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">12</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1535.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">16:10</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1610.html">Midnite It&#39;s Actually Pretty Good Classified Stakes</a></td><td data-label="Dist">5f 21y</td><td data-label="Type">C6</td><td class="num" data-label="Runners">10 <span title="Basholo">(1 NR)</span></td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1610.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">16:45</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1645.html">Midnite A Next Generation Betting App Handicap</a></td><td data-label="Dist">5f 21y</td><td data-label="Type">C5 Hcp</td><td class="num" data-label="Runners">7</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1645.html">Analysis →</a></td></tr>
+<tr class=""><td class="tm" data-label="Time">17:15</td><td class="rc wrap" data-label="Race"><a href="wolverhampton-1715.html">Midnite Ain&#39;t Your Grandad&#39;s Bookie Handicap</a></td><td data-label="Dist">6f 20y</td><td data-label="Type">C6 Hcp</td><td class="num" data-label="Runners">10</td><td data-label="Winning time"></td><td class="vf vf-unchecked" data-label="Field" title="Field not cross-checked against an independent source (IrishRacing blocked automated access)">? Not cross-checked</td><td class="go"><a href="wolverhampton-1715.html">Analysis →</a></td></tr>
+    </tbody>
+  </table></div>
+  <details class="insights trainers">
+    <summary><h2>Trainer entries</h2><span class="ins-sub">44 trainers, 69 runners · 29 with a lone runner</span></summary>
+    <div class="tablewrap"><table class="ins-t trainers-t"><thead><tr><th>Trainer</th><th>Horse</th><th>Jockey</th><th class="n">Race</th></tr></thead><tbody><tr><td rowspan="7" class="tr-name">A W Carroll <span class="tr-n">7</span></td><td>Tea Sea</td><td>William Carson</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>Banner Beauty</td><td>Myla Coppins</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>Pop Dancer</td><td>L Morris</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr><td>Teardrops</td><td>Myla Coppins</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr><td>Hint Of Humour</td><td>William Carson</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr><td>Midnight Call</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr><td>Act Of Violence</td><td>L Morris</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr><td rowspan="4" class="tr-name">S Dixon <span class="tr-n">4</span></td><td>Mighty Vega</td><td>K T O&#39;Neill</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>Shaw Park</td><td>Callum Hutchinson</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>Mister Moet</td><td>K T O&#39;Neill</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr><td>Cosmic Clarets</td><td>K T O&#39;Neill</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr><td rowspan="3" class="tr-name">C Banham <span class="tr-n">3</span></td><td>Fuseboard</td><td>Joey Haynes</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr><td>A Lott Of Kane</td><td>Joey Haynes</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr><td>Walking On Clouds</td><td>William Carson</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr><td rowspan="3" class="tr-name">K Frost <span class="tr-n">3</span></td><td>Phone Tag</td><td>Joe Leavy</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>Documenting</td><td>Matthew Slater</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>Papa Don&#39;t Preach</td><td>Joe Leavy</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr><td rowspan="3" class="tr-name">M Appleby <span class="tr-n">3</span></td><td>Red Hat Eagle</td><td>K Stott</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>R P Mcmurphy</td><td>Mikey Sheehy</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>Not That Guy</td><td>K Stott</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td rowspan="2" class="tr-name">C G Cox <span class="tr-n">2</span></td><td>Lunar Night</td><td>Georgia Dobie</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td>Mythical Composer</td><td>Joe Leavy</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td rowspan="2" class="tr-name">C Hobson <span class="tr-n">2</span></td><td>Slack Bob</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td>General Assembly</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr><td rowspan="2" class="tr-name">D Loughnane <span class="tr-n">2</span></td><td>Oratorical</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>Moonlight Mirage</td><td>Callum Shepherd</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr><td rowspan="2" class="tr-name">E Bethell <span class="tr-n">2</span></td><td>Leopards Rock</td><td>L Morris</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>Sea Of Serenity</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td rowspan="2" class="tr-name">G Boughey <span class="tr-n">2</span></td><td>Carpe Portus</td><td>Mikey Sheehy</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td>Star Of Malibu</td><td>Grace McEntee</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td rowspan="2" class="tr-name">H Palmer <span class="tr-n">2</span></td><td>He&#39;s A Gentleman</td><td>T Eaves</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td>Little Roy</td><td>K Stott</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr><td rowspan="2" class="tr-name">Ian Williams <span class="tr-n">2</span></td><td>Law Of Design</td><td>Ryan Kavanagh</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr><td>Law Supreme</td><td>Ryan Kavanagh</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr><td rowspan="2" class="tr-name">J S Moore <span class="tr-n">2</span></td><td>Dusk Damsel</td><td>S C Cronin</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr><td>Carefree Dream</td><td>S C Cronin</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr><td rowspan="2" class="tr-name">J Tate <span class="tr-n">2</span></td><td>Choir Of Angels</td><td>L Morris</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td>Rose Deer</td><td>Callum Shepherd</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr><td rowspan="2" class="tr-name">James Owen <span class="tr-n">2</span></td><td>Oxford Circus</td><td>T Eaves</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr><td>Mini Mac</td><td>George Wood</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A D Brown <span class="tr-flag">lone</span></td><td>Blackjack</td><td>T Eaves</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A Keatley <span class="tr-flag">lone</span></td><td>Tommy McJohn</td><td>Mikey Sheehy</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A M Balding <span class="tr-flag">lone</span></td><td>Almanueva</td><td>Callum Hutchinson</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A Watson <span class="tr-flag">lone</span></td><td>Prosewriter</td><td>L Morris</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">A Wintle <span class="tr-flag">lone</span></td><td>Luna Beaux</td><td>George Wood</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Andrew Martin <span class="tr-flag">lone</span></td><td>Lion Ring</td><td>Ryan Kavanagh</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">D O&#39;Meara <span class="tr-flag">lone</span></td><td>Kinnalargy</td><td>K Stott</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Dr R Newland <span class="tr-flag">lone</span></td><td>Masterofperfection</td><td>Jack Doughty</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">H Morrison <span class="tr-flag">lone</span></td><td>Betty Lemon</td><td>Callum Hutchinson</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Harry Eustace <span class="tr-flag">lone</span></td><td>El Kahlaa</td><td>Kaiya Fraser</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">I Furtado <span class="tr-flag">lone</span></td><td>Chesneys Charm</td><td>Elle-May Croot</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J &amp; A O&#39;Neill <span class="tr-flag">lone</span></td><td>Princess Aurelia</td><td>George Wood</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J G M O&#39;Shea <span class="tr-flag">lone</span></td><td>Punchbowl Flyer</td><td>Alexandra Egan</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J Gallagher <span class="tr-flag">lone</span></td><td>Just Dreaming</td><td>C Lee</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J Insole <span class="tr-flag">lone</span></td><td>Lieutenant Kije</td><td>L Morris</td><td class="n"><a href="wolverhampton-1645.html">16:45</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">J R Fanshawe <span class="tr-flag">lone</span></td><td>Roy Lane</td><td>Kaiya Fraser</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Jack Jones <span class="tr-flag">lone</span></td><td>Mehmar</td><td>Callum Shepherd</td><td class="n"><a href="wolverhampton-1715.html">17:15</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">K R Burke <span class="tr-flag">lone</span></td><td>Estella Havisham</td><td>C Lee</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M &amp; D Easterby <span class="tr-flag">lone</span></td><td>Stanage</td><td>C Lee</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">M Murphy <span class="tr-flag">lone</span></td><td>San Juanito</td><td>Callum Shepherd</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Mrs A C Hamilton <span class="tr-flag">lone</span></td><td>Black Cab</td><td>T Eaves</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Mrs R Carr <span class="tr-flag">lone</span></td><td>Light Speed</td><td>J P Sullivan</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Owen Burrows <span class="tr-flag">lone</span></td><td>Moonlit Surf</td><td>Callum Rodriguez</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P D Evans <span class="tr-flag">lone</span></td><td>Meet Me In Meraki</td><td>William Carson</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">P Morris <span class="tr-flag">lone</span></td><td>Lessay</td><td>Kaiya Fraser</td><td class="n"><a href="wolverhampton-1535.html">15:35</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R Craggs <span class="tr-flag">lone</span></td><td>Khabib</td><td>Callum Hutchinson</td><td class="n"><a href="wolverhampton-1610.html">16:10</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">R M Beckett <span class="tr-flag">lone</span></td><td>Song Of Aya</td><td>Rhys Clutterbuck</td><td class="n"><a href="wolverhampton-1505.html">15:05</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">Steph Hollinshead <span class="tr-flag">lone</span></td><td>Naples</td><td>C Lee</td><td class="n"><a href="wolverhampton-1355.html">13:55</a></td></tr><tr class="tr-one"><td rowspan="1" class="tr-name">W Muir &amp; C Grassick <span class="tr-flag">lone</span></td><td>Enricher</td><td>C Lee</td><td class="n"><a href="wolverhampton-1427.html">14:27</a></td></tr></tbody></table></div>
+    <p class="ins-foot">Every trainer on the Wolverhampton card, with each runner's jockey and race time. A lone runner has no stablemate to aim at instead, so is likelier a sincere try.</p>
+  </details>
+  <nav class="daynav"><a class="prev" href="../2027-01-01/index.html" rel="prev">← Fri 1 Jan</a><span class="spacer"></span><a class="home" href="../index.html">All days</a><span class="spacer"></span><span class="nolink">Later →</span></nav>
+</main>
+</body>
+</html>

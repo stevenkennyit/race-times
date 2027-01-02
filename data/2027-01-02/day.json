@@ -1,0 +1,2573 @@
+{
+  "date": "2027-01-02",
+  "meetings": {
+    "Southwell": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 956457,
+          "time": "17:00",
+          "name": "All-Weather Championships Fillies' Handicap",
+          "distance": "1m 13y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956091,
+          "time": "17:30",
+          "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+          "distance": "1m 13y",
+          "raceClass": "4",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956092,
+          "time": "18:00",
+          "name": "ARC AW Horse Of The Month Bonus Maiden Stakes (GBB Race)",
+          "distance": "7f 14y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956093,
+          "time": "18:30",
+          "name": "ARC 1M Bonus Handicap (Div 1)",
+          "distance": "7f 14y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956094,
+          "time": "19:00",
+          "name": "ARC 1M Bonus Handicap (Div 2)",
+          "distance": "7f 14y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956095,
+          "time": "19:30",
+          "name": "AWC Finals Day At Newcastle 26th March Handicap",
+          "distance": "6f 16y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 6,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956096,
+          "time": "20:00",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "6f 16y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956097,
+          "time": "20:30",
+          "name": "Midnite: Built For 2027 Not 2007 Handicap",
+          "distance": "1m 4f 14y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Wolverhampton": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 956098,
+          "time": "13:55",
+          "name": "Make The Move To Midnite Handicap",
+          "distance": "1m 1f 104y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956099,
+          "time": "14:27",
+          "name": "All Weather Championships Handicap",
+          "distance": "1m 142y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956100,
+          "time": "15:05",
+          "name": "AWC Season 14 Fillies' Novice Stakes (GBB Race)",
+          "distance": "1m 142y",
+          "raceClass": "4",
+          "handicap": false,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956458,
+          "time": "15:35",
+          "name": "AWC Finals Day - Newcastle 26th March Handicap",
+          "distance": "7f 36y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 12,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956459,
+          "time": "16:10",
+          "name": "Midnite It's Actually Pretty Good Classified Stakes",
+          "distance": "5f 21y",
+          "raceClass": "6",
+          "handicap": false,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956103,
+          "time": "16:45",
+          "name": "Midnite A Next Generation Betting App Handicap",
+          "distance": "5f 21y",
+          "raceClass": "5",
+          "handicap": true,
+          "declared": 7,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956104,
+          "time": "17:15",
+          "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+          "distance": "6f 20y",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    },
+    "Lingfield": {
+      "going": "Standard",
+      "races": [
+        {
+          "id": 956461,
+          "time": "11:35",
+          "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 1)",
+          "distance": "1m 4f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956119,
+          "time": "12:05",
+          "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 2)",
+          "distance": "1m 4f",
+          "raceClass": "6",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956120,
+          "time": "12:35",
+          "name": "Midnite AWC Marathon Trial Handicap (GBBPlus Race)",
+          "distance": "1m 7f 169y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956121,
+          "time": "13:05",
+          "name": "All-Weather Championships Season XIV 3 Year Old Trial Handicap",
+          "distance": "6f 1y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 5,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956122,
+          "time": "13:40",
+          "name": "Midnite AWC Sprint Trial Handicap",
+          "distance": "6f 1y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 11,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956123,
+          "time": "14:15",
+          "name": "All-Weather Championships Season XIV Mile Trial Handicap",
+          "distance": "1m 1y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 9,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956124,
+          "time": "14:45",
+          "name": "All-Weather Championships Season XIV Fillies And Mares Trial Handicap",
+          "distance": "7f 1y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 8,
+          "stage": "DORMANT",
+          "winningTime": ""
+        },
+        {
+          "id": 956125,
+          "time": "15:22",
+          "name": "Midnite AWC Middle Distance Trial Handicap (GBBPlus Race)",
+          "distance": "1m 2f 1y",
+          "raceClass": "2",
+          "handicap": true,
+          "declared": 10,
+          "stage": "DORMANT",
+          "winningTime": ""
+        }
+      ]
+    }
+  },
+  "pages": {
+    "956091": {
+      "file": "southwell-1730.html",
+      "csv": "southwell-1730.csv",
+      "course": "Southwell",
+      "time": "17:30",
+      "distance": "1m 13y",
+      "name": "Chelmsford Now Included In ARC 1M Bonus Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "2 Jan 2027, 09:52",
+      "field": [
+        "Nepal",
+        "Anthropologist",
+        "Toastmaster",
+        "Zryan",
+        "Tonal",
+        "Hale End",
+        "The Anthony Gover"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Nepal",
+          "horseId": "1168432",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Anthropologist",
+          "horseId": "1139234",
+          "trainerId": "1654",
+          "trainer": "M Herrington",
+          "jockey": "Dylan Hogan"
+        },
+        {
+          "horse": "Toastmaster",
+          "horseId": "1190429",
+          "trainerId": "1654",
+          "trainer": "M Herrington",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Zryan",
+          "horseId": "1105808",
+          "trainerId": "380",
+          "trainer": "D O'Meara",
+          "jockey": "Conor Whiteley"
+        },
+        {
+          "horse": "Tonal",
+          "horseId": "1094208",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "Hale End",
+          "horseId": "1060004",
+          "trainerId": "3741",
+          "trainer": "M Dods",
+          "jockey": "Sean Kirrane"
+        },
+        {
+          "horse": "The Anthony Gover",
+          "horseId": "1218001",
+          "trainerId": "36045",
+          "trainer": "Dr R Newland",
+          "jockey": "Gina Mangan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:52:55.617Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956092": {
+      "file": "southwell-1800.html",
+      "csv": "southwell-1800.csv",
+      "course": "Southwell",
+      "time": "18:00",
+      "distance": "7f 14y",
+      "name": "ARC AW Horse Of The Month Bonus Maiden Stakes (GBB Race)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 11,
+      "generated": "2 Jan 2027, 09:53",
+      "field": [
+        "Gombey Rhythm",
+        "Bexley",
+        "Jr's Dream",
+        "Michaeleen",
+        "State Of War",
+        "Aloisi Star",
+        "Omedalinclementine",
+        "Persian Lady"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Gombey Rhythm",
+          "horseId": "1246363",
+          "trainerId": "177",
+          "trainer": "George Scott",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Bexley",
+          "horseId": "1247211",
+          "trainerId": "1849",
+          "trainer": "J R Fanshawe",
+          "jockey": "Jonny Peate"
+        },
+        {
+          "horse": "Jr's Dream",
+          "horseId": "1231728",
+          "trainerId": "436",
+          "trainer": "Miss J A Camacho",
+          "jockey": "Ryan Sexton"
+        },
+        {
+          "horse": "Michaeleen",
+          "horseId": "1244304",
+          "trainerId": "118",
+          "trainer": "J & A O'Neill",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "State Of War",
+          "horseId": "1224159",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "P J McDonald"
+        },
+        {
+          "horse": "Aloisi Star",
+          "horseId": "1245442",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "Cam Hardie"
+        },
+        {
+          "horse": "Omedalinclementine",
+          "horseId": "1250442",
+          "trainerId": "3149",
+          "trainer": "Jedd O'Keeffe",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "Persian Lady",
+          "horseId": "1250443",
+          "trainerId": "343",
+          "trainer": "M & D Easterby",
+          "jockey": "Joanna Mason"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:53:20.697Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956093": {
+      "file": "southwell-1830.html",
+      "csv": "southwell-1830.csv",
+      "course": "Southwell",
+      "time": "18:30",
+      "distance": "7f 14y",
+      "name": "ARC 1M Bonus Handicap (Div 1)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 41,
+      "generated": "2 Jan 2027, 09:53",
+      "field": [
+        "Harry Who",
+        "Sovereign Dawn",
+        "Lady Skipworth",
+        "Baila Morena",
+        "Justice Time",
+        "Windmill",
+        "Serenity Bay",
+        "Dancingonthestars"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Harry Who",
+          "horseId": "1229649",
+          "trainerId": "40",
+          "trainer": "Peter Fahey",
+          "jockey": "Warren Fentiman"
+        },
+        {
+          "horse": "Sovereign Dawn",
+          "horseId": "1226083",
+          "trainerId": "38900",
+          "trainer": "Adam Kirby",
+          "jockey": "P Mulrennan"
+        },
+        {
+          "horse": "Lady Skipworth",
+          "horseId": "1212892",
+          "trainerId": "36045",
+          "trainer": "Dr R Newland",
+          "jockey": "Gina Mangan"
+        },
+        {
+          "horse": "Baila Morena",
+          "horseId": "1220878",
+          "trainerId": "1037",
+          "trainer": "Ollie Pears",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "horse": "Justice Time",
+          "horseId": "1225710",
+          "trainerId": "120",
+          "trainer": "B Ellison",
+          "jockey": "Joanna Mason"
+        },
+        {
+          "horse": "Windmill",
+          "horseId": "1231247",
+          "trainerId": "31192",
+          "trainer": "S Woods",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Serenity Bay",
+          "horseId": "1223466",
+          "trainerId": "433",
+          "trainer": "E A L Dunlop",
+          "jockey": "Rowan Scott"
+        },
+        {
+          "horse": "Dancingonthestars",
+          "horseId": "1212853",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha",
+          "jockey": "Connor Planas"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:53:53.045Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956094": {
+      "file": "southwell-1900.html",
+      "csv": "southwell-1900.csv",
+      "course": "Southwell",
+      "time": "19:00",
+      "distance": "7f 14y",
+      "name": "ARC 1M Bonus Handicap (Div 2)",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 33,
+      "generated": "2 Jan 2027, 09:53",
+      "field": [
+        "Coatimundi",
+        "Havana Cohiba",
+        "Turbo Shandy",
+        "Aurora Valkyrie",
+        "Champagne Charlee",
+        "Alpha Legend",
+        "Price Tag",
+        "Leading Raya"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Coatimundi",
+          "horseId": "1229850",
+          "trainerId": "378",
+          "trainer": "C Hills",
+          "jockey": "P Mulrennan"
+        },
+        {
+          "horse": "Havana Cohiba",
+          "horseId": "1230694",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Turbo Shandy",
+          "horseId": "1227500",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "Aurora Valkyrie",
+          "horseId": "1224313",
+          "trainerId": "28581",
+          "trainer": "Phillip Makin",
+          "jockey": "S H James"
+        },
+        {
+          "horse": "Champagne Charlee",
+          "horseId": "1230134",
+          "trainerId": "205",
+          "trainer": "S C Williams",
+          "jockey": "Jack Dace"
+        },
+        {
+          "horse": "Alpha Legend",
+          "horseId": "1222096",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "P J McDonald"
+        },
+        {
+          "horse": "Price Tag",
+          "horseId": "1239421",
+          "trainerId": "37693",
+          "trainer": "Faye Bramley",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "Leading Raya",
+          "horseId": "1226865",
+          "trainerId": "392",
+          "trainer": "M D I Usher",
+          "jockey": "Alicia Perkins"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:53:39.622Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956095": {
+      "file": "southwell-1930.html",
+      "csv": "southwell-1930.csv",
+      "course": "Southwell",
+      "time": "19:30",
+      "distance": "6f 16y",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 24,
+      "generated": "2 Jan 2027, 09:54",
+      "field": [
+        "Duchess Of Immatin",
+        "Red Caberneigh",
+        "Lady Blanche",
+        "Celestial Fire",
+        "Tina Fromtransport",
+        "Cyberspace"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Duchess Of Immatin",
+          "horseId": "1224300",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Red Caberneigh",
+          "horseId": "1241051",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
+        },
+        {
+          "horse": "Lady Blanche",
+          "horseId": "1220872",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "Rowan Scott"
+        },
+        {
+          "horse": "Celestial Fire",
+          "horseId": "1225222",
+          "trainerId": "1394",
+          "trainer": "A Watson",
+          "jockey": "A Mullen"
+        },
+        {
+          "horse": "Tina Fromtransport",
+          "horseId": "1222436",
+          "trainerId": "32879",
+          "trainer": "Dylan Cunha",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Cyberspace",
+          "horseId": "1237321",
+          "trainerId": "369",
+          "trainer": "B Smart",
+          "jockey": "P Mulrennan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:54:01.092Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956096": {
+      "file": "southwell-2000.html",
+      "csv": "southwell-2000.csv",
+      "course": "Southwell",
+      "time": "20:00",
+      "distance": "6f 16y",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 71,
+      "generated": "2 Jan 2027, 09:54",
+      "field": [
+        "Cargin Bhui",
+        "Glamour Show",
+        "Project Wallace",
+        "Veydari",
+        "Secret Guest",
+        "Dion Baker",
+        "Obsidian Verse",
+        "Intervention",
+        "Decem Starr",
+        "Opal Storm",
+        "Fierce",
+        "Mayo County"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Cargin Bhui",
+          "horseId": "1119005",
+          "trainerId": "334",
+          "trainer": "T D Barron",
+          "jockey": "Lewis Edmunds"
+        },
+        {
+          "horse": "Glamour Show",
+          "horseId": "1150756",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Taryn Langley"
+        },
+        {
+          "horse": "Project Wallace",
+          "horseId": "1189361",
+          "trainerId": "1874",
+          "trainer": "D Carroll",
+          "jockey": "Rowan Scott"
+        },
+        {
+          "horse": "Veydari",
+          "horseId": "1146897",
+          "trainerId": "436",
+          "trainer": "Miss J A Camacho",
+          "jockey": "Tom Kiely-Marshall"
+        },
+        {
+          "horse": "Secret Guest",
+          "horseId": "1066464",
+          "trainerId": "369",
+          "trainer": "B Smart",
+          "jockey": "P Mulrennan"
+        },
+        {
+          "horse": "Dion Baker",
+          "horseId": "1040243",
+          "trainerId": "364",
+          "trainer": "M Wigham",
+          "jockey": "Gina Mangan"
+        },
+        {
+          "horse": "Obsidian Verse",
+          "horseId": "1197560",
+          "trainerId": "1849",
+          "trainer": "J R Fanshawe",
+          "jockey": "Jonny Peate"
+        },
+        {
+          "horse": "Intervention",
+          "horseId": "955258",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "Alistair Rawlinson"
+        },
+        {
+          "horse": "Decem Starr",
+          "horseId": "1181727",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "Joanna Mason"
+        },
+        {
+          "horse": "Opal Storm",
+          "horseId": "1106855",
+          "trainerId": "332",
+          "trainer": "B Rothwell",
+          "jockey": "Faye McManoman"
+        },
+        {
+          "horse": "Fierce",
+          "horseId": "1068582",
+          "trainerId": "381",
+          "trainer": "P T Midgley",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "Mayo County",
+          "horseId": "1131185",
+          "trainerId": "436",
+          "trainer": "Miss J A Camacho",
+          "jockey": "Ryan Sexton"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:54:48.662Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956097": {
+      "file": "southwell-2030.html",
+      "csv": "southwell-2030.csv",
+      "course": "Southwell",
+      "time": "20:30",
+      "distance": "1m 4f 14y",
+      "name": "Midnite: Built For 2027 Not 2007 Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 41,
+      "generated": "2 Jan 2027, 09:54",
+      "field": [
+        "Gemmari",
+        "Charlie's Choice",
+        "Ganodin",
+        "Narragansett",
+        "Currumbin",
+        "Salvezza",
+        "Amrum"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Gemmari",
+          "horseId": "1160706",
+          "trainerId": "216",
+          "trainer": "R Hannon",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Charlie's Choice",
+          "horseId": "1095981",
+          "trainerId": "333",
+          "trainer": "D M Simcock",
+          "jockey": "Taryn Langley"
+        },
+        {
+          "horse": "Ganodin",
+          "horseId": "1217118",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Edward Greatrex"
+        },
+        {
+          "horse": "Narragansett",
+          "horseId": "1143810",
+          "trainerId": "126",
+          "trainer": "N P Mulholland",
+          "jockey": "Taylor Fisher"
+        },
+        {
+          "horse": "Currumbin",
+          "horseId": "1132437",
+          "trainerId": "37270",
+          "trainer": "Michael Keady",
+          "jockey": "Lewis Edmunds"
+        },
+        {
+          "horse": "Salvezza",
+          "horseId": "1232988",
+          "trainerId": "202",
+          "trainer": "E Walker",
+          "jockey": "George Downing"
+        },
+        {
+          "horse": "Amrum",
+          "horseId": "1220523",
+          "trainerId": "34705",
+          "trainer": "Ollie Sangster",
+          "jockey": "P J McDonald"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:54:58.421Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956098": {
+      "file": "wolverhampton-1355.html",
+      "csv": "wolverhampton-1355.csv",
+      "course": "Wolverhampton",
+      "time": "13:55",
+      "distance": "1m 1f 104y",
+      "name": "Make The Move To Midnite Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "2 Jan 2027, 09:50",
+      "field": [
+        "Oxford Circus",
+        "Meet Me In Meraki",
+        "Law Of Design",
+        "Light Speed",
+        "Naples",
+        "Chesneys Charm",
+        "Masterofperfection",
+        "Betty Lemon"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Oxford Circus",
+          "horseId": "1162756",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "T Eaves"
+        },
+        {
+          "horse": "Meet Me In Meraki",
+          "horseId": "1111288",
+          "trainerId": "183",
+          "trainer": "P D Evans",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Law Of Design",
+          "horseId": "1154504",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Ryan Kavanagh"
+        },
+        {
+          "horse": "Light Speed",
+          "horseId": "1100143",
+          "trainerId": "467",
+          "trainer": "Mrs R Carr",
+          "jockey": "J P Sullivan"
+        },
+        {
+          "horse": "Naples",
+          "horseId": "1188043",
+          "trainerId": "1883",
+          "trainer": "Steph Hollinshead",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Chesneys Charm",
+          "horseId": "1148517",
+          "trainerId": "347",
+          "trainer": "I Furtado",
+          "jockey": "Elle-May Croot"
+        },
+        {
+          "horse": "Masterofperfection",
+          "horseId": "1154493",
+          "trainerId": "36045",
+          "trainer": "Dr R Newland",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Betty Lemon",
+          "horseId": "1197100",
+          "trainerId": "174",
+          "trainer": "H Morrison",
+          "jockey": "Callum Hutchinson"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:50:30.693Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956099": {
+      "file": "wolverhampton-1427.html",
+      "csv": "wolverhampton-1427.csv",
+      "course": "Wolverhampton",
+      "time": "14:27",
+      "distance": "1m 142y",
+      "name": "All Weather Championships Handicap",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 66,
+      "generated": "2 Jan 2027, 09:50",
+      "field": [
+        "Moonlit Surf",
+        "Red Hat Eagle",
+        "Mini Mac",
+        "Enricher",
+        "Phone Tag",
+        "San Juanito",
+        "Leopards Rock",
+        "Oratorical",
+        "R P Mcmurphy",
+        "Law Supreme",
+        "He's A Gentleman"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Moonlit Surf",
+          "horseId": "1202808",
+          "trainerId": "5907",
+          "trainer": "Owen Burrows",
+          "jockey": "Callum Rodriguez"
+        },
+        {
+          "horse": "Red Hat Eagle",
+          "horseId": "1081116",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "K Stott"
+        },
+        {
+          "horse": "Mini Mac",
+          "horseId": "1159547",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Enricher",
+          "horseId": "1188371",
+          "trainerId": "31775",
+          "trainer": "W Muir & C Grassick",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Phone Tag",
+          "horseId": "1102355",
+          "trainerId": "1876",
+          "trainer": "K Frost",
+          "jockey": "Joe Leavy"
+        },
+        {
+          "horse": "San Juanito",
+          "horseId": "1166366",
+          "trainerId": "1389",
+          "trainer": "M Murphy",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Leopards Rock",
+          "horseId": "1224423",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Oratorical",
+          "horseId": "1191742",
+          "trainerId": "404",
+          "trainer": "D Loughnane",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "R P Mcmurphy",
+          "horseId": "1183314",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "Mikey Sheehy"
+        },
+        {
+          "horse": "Law Supreme",
+          "horseId": "1052921",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Ryan Kavanagh"
+        },
+        {
+          "horse": "He's A Gentleman",
+          "horseId": "1020443",
+          "trainerId": "434",
+          "trainer": "H Palmer",
+          "jockey": "T Eaves"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:50:34.920Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956100": {
+      "file": "wolverhampton-1505.html",
+      "csv": "wolverhampton-1505.csv",
+      "course": "Wolverhampton",
+      "time": "15:05",
+      "distance": "1m 142y",
+      "name": "AWC Season 14 Fillies' Novice Stakes (GBB Race)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 14,
+      "generated": "2 Jan 2027, 09:51",
+      "field": [
+        "Estella Havisham",
+        "Almanueva",
+        "Carpe Portus",
+        "Choir Of Angels",
+        "El Kahlaa",
+        "Lunar Night",
+        "Princess Aurelia",
+        "Rose Deer",
+        "Sea Of Serenity",
+        "Song Of Aya",
+        "Star Of Malibu"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Estella Havisham",
+          "horseId": "1234113",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Almanueva",
+          "horseId": "1242468",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Carpe Portus",
+          "horseId": "1226745",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Mikey Sheehy"
+        },
+        {
+          "horse": "Choir Of Angels",
+          "horseId": "1243046",
+          "trainerId": "1848",
+          "trainer": "J Tate",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "El Kahlaa",
+          "horseId": "1245972",
+          "trainerId": "31667",
+          "trainer": "Harry Eustace",
+          "jockey": "Kaiya Fraser"
+        },
+        {
+          "horse": "Lunar Night",
+          "horseId": "1245976",
+          "trainerId": "1851",
+          "trainer": "C G Cox",
+          "jockey": "Georgia Dobie"
+        },
+        {
+          "horse": "Princess Aurelia",
+          "horseId": "1244292",
+          "trainerId": "118",
+          "trainer": "J & A O'Neill",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Rose Deer",
+          "horseId": "1245978",
+          "trainerId": "1848",
+          "trainer": "J Tate",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Sea Of Serenity",
+          "horseId": "1246279",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Song Of Aya",
+          "horseId": "1250444",
+          "trainerId": "374",
+          "trainer": "R M Beckett",
+          "jockey": "Rhys Clutterbuck"
+        },
+        {
+          "horse": "Star Of Malibu",
+          "horseId": "1250445",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Grace McEntee"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:51:09.736Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956103": {
+      "file": "wolverhampton-1645.html",
+      "csv": "wolverhampton-1645.csv",
+      "course": "Wolverhampton",
+      "time": "16:45",
+      "distance": "5f 21y",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "runners": 7,
+      "nonRunners": [],
+      "rows": 42,
+      "generated": "2 Jan 2027, 09:51",
+      "field": [
+        "Lieutenant Kije",
+        "Kinnalargy",
+        "Teardrops",
+        "Hint Of Humour",
+        "Carefree Dream",
+        "Fuseboard",
+        "General Assembly"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Lieutenant Kije",
+          "horseId": "1186912",
+          "trainerId": "39788",
+          "trainer": "J Insole",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Kinnalargy",
+          "horseId": "1184977",
+          "trainerId": "380",
+          "trainer": "D O'Meara",
+          "jockey": "K Stott"
+        },
+        {
+          "horse": "Teardrops",
+          "horseId": "1151228",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Myla Coppins"
+        },
+        {
+          "horse": "Hint Of Humour",
+          "horseId": "1156262",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Carefree Dream",
+          "horseId": "1187549",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "S C Cronin"
+        },
+        {
+          "horse": "Fuseboard",
+          "horseId": "1205075",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "General Assembly",
+          "horseId": "1101457",
+          "trainerId": "5993",
+          "trainer": "C Hobson",
+          "jockey": "Jack Doughty"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:51:56.700Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956104": {
+      "file": "wolverhampton-1715.html",
+      "csv": "wolverhampton-1715.csv",
+      "course": "Wolverhampton",
+      "time": "17:15",
+      "distance": "6f 20y",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "2 Jan 2027, 09:52",
+      "field": [
+        "Cosmic Clarets",
+        "A Lott Of Kane",
+        "Roy Lane",
+        "Mehmar",
+        "Blackjack",
+        "Midnight Call",
+        "Act Of Violence",
+        "Punchbowl Flyer",
+        "Luna Beaux",
+        "Walking On Clouds"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Cosmic Clarets",
+          "horseId": "1183721",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "A Lott Of Kane",
+          "horseId": "1198118",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "Joey Haynes"
+        },
+        {
+          "horse": "Roy Lane",
+          "horseId": "1181930",
+          "trainerId": "1849",
+          "trainer": "J R Fanshawe",
+          "jockey": "Kaiya Fraser"
+        },
+        {
+          "horse": "Mehmar",
+          "horseId": "1061970",
+          "trainerId": "14544",
+          "trainer": "Jack Jones",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Blackjack",
+          "horseId": "1044363",
+          "trainerId": "370",
+          "trainer": "A D Brown",
+          "jockey": "T Eaves"
+        },
+        {
+          "horse": "Midnight Call",
+          "horseId": "1112725",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Act Of Violence",
+          "horseId": "1112127",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Punchbowl Flyer",
+          "horseId": "940433",
+          "trainerId": "1658",
+          "trainer": "J G M O'Shea",
+          "jockey": "Alexandra Egan"
+        },
+        {
+          "horse": "Luna Beaux",
+          "horseId": "1179105",
+          "trainerId": "1662",
+          "trainer": "A Wintle",
+          "jockey": "George Wood"
+        },
+        {
+          "horse": "Walking On Clouds",
+          "horseId": "1023479",
+          "trainerId": "28997",
+          "trainer": "C Banham",
+          "jockey": "William Carson"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:52:54.886Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956119": {
+      "file": "lingfield-1205.html",
+      "csv": "lingfield-1205.csv",
+      "course": "Lingfield",
+      "time": "12:05",
+      "distance": "1m 4f",
+      "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 2)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 65,
+      "generated": "2 Jan 2027, 09:48",
+      "field": [
+        "Perzaaneh",
+        "Fravanco",
+        "Boogie Inthejungle",
+        "Electric Bass",
+        "Upepo",
+        "Charles Morin",
+        "Shabu Shabu",
+        "Shielas Well",
+        "Pure Theory",
+        "Le Fleur Princess",
+        "Akrivos"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Perzaaneh",
+          "horseId": "1206786",
+          "trainerId": "455",
+          "trainer": "P R Chamings",
+          "jockey": "Alfie Redman"
+        },
+        {
+          "horse": "Fravanco",
+          "horseId": "1075703",
+          "trainerId": "1396",
+          "trainer": "M Madgwick",
+          "jockey": "Charlie Tucker"
+        },
+        {
+          "horse": "Boogie Inthejungle",
+          "horseId": "1161732",
+          "trainerId": "2156",
+          "trainer": "H J Evans",
+          "jockey": "Jack Nicholls"
+        },
+        {
+          "horse": "Electric Bass",
+          "horseId": "1168457",
+          "trainerId": "1880",
+          "trainer": "R A Teal",
+          "jockey": "Owen Lewis"
+        },
+        {
+          "horse": "Upepo",
+          "horseId": "1070748",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Darragh O'Sullivan"
+        },
+        {
+          "horse": "Charles Morin",
+          "horseId": "1122954",
+          "trainerId": "2808",
+          "trainer": "B J Murphy",
+          "jockey": "Ashley Lewis"
+        },
+        {
+          "horse": "Shabu Shabu",
+          "horseId": "1159354",
+          "trainerId": "32097",
+          "trainer": "M Crawley",
+          "jockey": "Rose Dawes"
+        },
+        {
+          "horse": "Shielas Well",
+          "horseId": "1148358",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Shay Farmer"
+        },
+        {
+          "horse": "Pure Theory",
+          "horseId": "1153268",
+          "trainerId": "37080",
+          "trainer": "Stephanie Cassidy",
+          "jockey": "Oliver Carmichael"
+        },
+        {
+          "horse": "Le Fleur Princess",
+          "horseId": "1186065",
+          "trainerId": "1845",
+          "trainer": "P Butler",
+          "jockey": "Finlay Bassett"
+        },
+        {
+          "horse": "Akrivos",
+          "horseId": "1192022",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Christian Howarth"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:48:13.051Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956120": {
+      "file": "lingfield-1235.html",
+      "csv": "lingfield-1235.csv",
+      "course": "Lingfield",
+      "time": "12:35",
+      "distance": "1m 7f 169y",
+      "name": "Midnite AWC Marathon Trial Handicap (GBBPlus Race)",
+      "runners": 10,
+      "nonRunners": [
+        "Atherstone Warrior"
+      ],
+      "rows": 60,
+      "generated": "2 Jan 2027, 09:48",
+      "field": [
+        "Align The Stars",
+        "Boatswain",
+        "Hot Fuss",
+        "Belgravian",
+        "Manxman",
+        "Believitanducan",
+        "Level Look",
+        "Sheradann",
+        "Night Moon",
+        "Arc Zoosve"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Align The Stars",
+          "horseId": "1113849",
+          "trainerId": "33213",
+          "trainer": "C Johnston",
+          "jockey": "Daniel Muscutt"
+        },
+        {
+          "horse": "Boatswain",
+          "horseId": "1170341",
+          "trainerId": "1187",
+          "trainer": "S Crisford",
+          "jockey": "Harry Davies"
+        },
+        {
+          "horse": "Hot Fuss",
+          "horseId": "1105438",
+          "trainerId": "375",
+          "trainer": "Tom Dascombe",
+          "jockey": "Pierre-Louis Jamin"
+        },
+        {
+          "horse": "Belgravian",
+          "horseId": "1159357",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Charlie Tucker"
+        },
+        {
+          "horse": "Manxman",
+          "horseId": "1083033",
+          "trainerId": "1187",
+          "trainer": "S Crisford",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Believitanducan",
+          "horseId": "1117450",
+          "trainerId": "111",
+          "trainer": "A King",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Level Look",
+          "horseId": "1207954",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Jason Watson"
+        },
+        {
+          "horse": "Sheradann",
+          "horseId": "1103942",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "S D Bowen"
+        },
+        {
+          "horse": "Night Moon",
+          "horseId": "1098879",
+          "trainerId": "1381",
+          "trainer": "Miss A Murphy",
+          "jockey": "Jack Nicholls"
+        },
+        {
+          "horse": "Arc Zoosve",
+          "horseId": "1158068",
+          "trainerId": "139",
+          "trainer": "N B King",
+          "jockey": "Olivia Haines"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:48:03.975Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956121": {
+      "file": "lingfield-1305.html",
+      "csv": "lingfield-1305.csv",
+      "course": "Lingfield",
+      "time": "13:05",
+      "distance": "6f 1y",
+      "name": "All-Weather Championships Season XIV 3 Year Old Trial Handicap",
+      "runners": 5,
+      "nonRunners": [],
+      "rows": 25,
+      "generated": "2 Jan 2027, 09:48",
+      "field": [
+        "Agamemnon",
+        "Hayate",
+        "Dowman",
+        "Arthur Carrot",
+        "Queen Of Christmas"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Agamemnon",
+          "horseId": "1222665",
+          "trainerId": "176",
+          "trainer": "R Hughes",
+          "jockey": "Finley Marsh"
+        },
+        {
+          "horse": "Hayate",
+          "horseId": "1232655",
+          "trainerId": "335",
+          "trainer": "R Varian",
+          "jockey": "S D Bowen"
+        },
+        {
+          "horse": "Dowman",
+          "horseId": "1219744",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Arthur Carrot",
+          "horseId": "1235103",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Isobelle Chalmers"
+        },
+        {
+          "horse": "Queen Of Christmas",
+          "horseId": "1226310",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "Jack Nicholls"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:48:36.084Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956122": {
+      "file": "lingfield-1340.html",
+      "csv": "lingfield-1340.csv",
+      "course": "Lingfield",
+      "time": "13:40",
+      "distance": "6f 1y",
+      "name": "Midnite AWC Sprint Trial Handicap",
+      "runners": 11,
+      "nonRunners": [
+        "Ancient State"
+      ],
+      "rows": 66,
+      "generated": "2 Jan 2027, 09:49",
+      "field": [
+        "Royal Zabeel",
+        "Mitbaahy",
+        "Partisan Hero",
+        "Cool Hoof Luke",
+        "Ferrous",
+        "Clearpoint",
+        "Dandana",
+        "So Darn Hot",
+        "Lakers",
+        "Uncle Don",
+        "Hucklesbrook"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Royal Zabeel",
+          "horseId": "1111181",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Mitbaahy",
+          "horseId": "1025749",
+          "trainerId": "378",
+          "trainer": "C Hills",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Partisan Hero",
+          "horseId": "1080046",
+          "trainerId": "404",
+          "trainer": "D Loughnane",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Cool Hoof Luke",
+          "horseId": "1147009",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Jason Watson"
+        },
+        {
+          "horse": "Ferrous",
+          "horseId": "1053309",
+          "trainerId": "33973",
+          "trainer": "J Channon",
+          "jockey": "Daniel Muscutt"
+        },
+        {
+          "horse": "Clearpoint",
+          "horseId": "1059132",
+          "trainerId": "385",
+          "trainer": "S Hodgson",
+          "jockey": "Charlie Tucker"
+        },
+        {
+          "horse": "Dandana",
+          "horseId": "1191507",
+          "trainerId": "1187",
+          "trainer": "S Crisford",
+          "jockey": "Harry Davies"
+        },
+        {
+          "horse": "So Darn Hot",
+          "horseId": "1145482",
+          "trainerId": "30811",
+          "trainer": "K P De Foy",
+          "jockey": "Laura Pearson"
+        },
+        {
+          "horse": "Lakers",
+          "horseId": "1150733",
+          "trainerId": "209",
+          "trainer": "P Crate",
+          "jockey": "Isobelle Chalmers"
+        },
+        {
+          "horse": "Uncle Don",
+          "horseId": "1149067",
+          "trainerId": "377",
+          "trainer": "R M H Cowell",
+          "jockey": "S D Bowen"
+        },
+        {
+          "horse": "Hucklesbrook",
+          "horseId": "1145735",
+          "trainerId": "1880",
+          "trainer": "R A Teal",
+          "jockey": "Jack Nicholls"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:49:07.408Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956123": {
+      "file": "lingfield-1415.html",
+      "csv": "lingfield-1415.csv",
+      "course": "Lingfield",
+      "time": "14:15",
+      "distance": "1m 1y",
+      "name": "All-Weather Championships Season XIV Mile Trial Handicap",
+      "runners": 9,
+      "nonRunners": [],
+      "rows": 53,
+      "generated": "2 Jan 2027, 09:49",
+      "field": [
+        "Room Service",
+        "Valvano",
+        "Advancing",
+        "Flight Plan",
+        "Elan D'or",
+        "Superposition",
+        "Broadway Act",
+        "Ramli",
+        "Watch The King"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Room Service",
+          "horseId": "1102358",
+          "trainerId": "197",
+          "trainer": "J A Osborne",
+          "jockey": "William Carver"
+        },
+        {
+          "horse": "Valvano",
+          "horseId": "1122135",
+          "trainerId": "374",
+          "trainer": "R M Beckett",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Advancing",
+          "horseId": "1174354",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Flight Plan",
+          "horseId": "1076547",
+          "trainerId": "194",
+          "trainer": "K R Burke",
+          "jockey": "Pierre-Louis Jamin"
+        },
+        {
+          "horse": "Elan D'or",
+          "horseId": "1192023",
+          "trainerId": "205",
+          "trainer": "S C Williams",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Superposition",
+          "horseId": "1112679",
+          "trainerId": "433",
+          "trainer": "E A L Dunlop",
+          "jockey": "Jason Watson"
+        },
+        {
+          "horse": "Broadway Act",
+          "horseId": "1112462",
+          "trainerId": "38510",
+          "trainer": "Oli Rix",
+          "jockey": "Laura Pearson"
+        },
+        {
+          "horse": "Ramli",
+          "horseId": "1199891",
+          "trainerId": "6118",
+          "trainer": "N P Littmoden",
+          "jockey": "Olivia Haines"
+        },
+        {
+          "horse": "Watch The King",
+          "horseId": "1218347",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "S D Bowen"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:49:21.484Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956124": {
+      "file": "lingfield-1445.html",
+      "csv": "lingfield-1445.csv",
+      "course": "Lingfield",
+      "time": "14:45",
+      "distance": "7f 1y",
+      "name": "All-Weather Championships Season XIV Fillies And Mares Trial Handicap",
+      "runners": 8,
+      "nonRunners": [],
+      "rows": 48,
+      "generated": "2 Jan 2027, 09:49",
+      "field": [
+        "Zooella",
+        "Indigo Dream",
+        "Ghisa",
+        "Um Wadi",
+        "Dream Vega",
+        "Archer's Grace",
+        "Handle With Care",
+        "Ziggy's Queen"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Zooella",
+          "horseId": "1186891",
+          "trainerId": "374",
+          "trainer": "R M Beckett",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Indigo Dream",
+          "horseId": "1147206",
+          "trainerId": "1035",
+          "trainer": "J Butler",
+          "jockey": "Cieren Fallon"
+        },
+        {
+          "horse": "Ghisa",
+          "horseId": "1199485",
+          "trainerId": "338",
+          "trainer": "C Fellowes",
+          "jockey": "Paddy Bradley"
+        },
+        {
+          "horse": "Um Wadi",
+          "horseId": "1131337",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Dream Vega",
+          "horseId": "1222075",
+          "trainerId": "202",
+          "trainer": "E Walker",
+          "jockey": "Ashley Lewis"
+        },
+        {
+          "horse": "Archer's Grace",
+          "horseId": "1182059",
+          "trainerId": "1849",
+          "trainer": "J R Fanshawe",
+          "jockey": "Daniel Muscutt"
+        },
+        {
+          "horse": "Handle With Care",
+          "horseId": "1151514",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "Ziggy's Queen",
+          "horseId": "1105449",
+          "trainerId": "40",
+          "trainer": "Peter Fahey",
+          "jockey": "Ethan Tindall"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:49:25.315Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956125": {
+      "file": "lingfield-1522.html",
+      "csv": "lingfield-1522.csv",
+      "course": "Lingfield",
+      "time": "15:22",
+      "distance": "1m 2f 1y",
+      "name": "Midnite AWC Middle Distance Trial Handicap (GBBPlus Race)",
+      "runners": 10,
+      "nonRunners": [],
+      "rows": 60,
+      "generated": "2 Jan 2027, 09:50",
+      "field": [
+        "Bellum Justum",
+        "King's Charter",
+        "War Hawk",
+        "McMurray",
+        "Two Tempting",
+        "Wyld Bill",
+        "Roi De Coeur",
+        "The Glen Rovers",
+        "Londoner",
+        "Parlando"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Bellum Justum",
+          "horseId": "1112319",
+          "trainerId": "3209",
+          "trainer": "A M Balding",
+          "jockey": "Charlie Tucker"
+        },
+        {
+          "horse": "King's Charter",
+          "horseId": "1153978",
+          "trainerId": "178",
+          "trainer": "I Mohammed & J Santos",
+          "jockey": "Paddy Bradley"
+        },
+        {
+          "horse": "War Hawk",
+          "horseId": "1162579",
+          "trainerId": "1187",
+          "trainer": "S Crisford",
+          "jockey": "Harry Davies"
+        },
+        {
+          "horse": "McMurray",
+          "horseId": "1183538",
+          "trainerId": "28988",
+          "trainer": "G Boughey",
+          "jockey": "Billy Loughnane"
+        },
+        {
+          "horse": "Two Tempting",
+          "horseId": "1046323",
+          "trainerId": "406",
+          "trainer": "J G Portman",
+          "jockey": "H Crouch"
+        },
+        {
+          "horse": "Wyld Bill",
+          "horseId": "1139658",
+          "trainerId": "39139",
+          "trainer": "Gihan Arnolda",
+          "jockey": "Laura Pearson"
+        },
+        {
+          "horse": "Roi De Coeur",
+          "horseId": "1222291",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "Marco Ghiani"
+        },
+        {
+          "horse": "The Glen Rovers",
+          "horseId": "1124341",
+          "trainerId": "271",
+          "trainer": "L Wadham",
+          "jockey": "S D Bowen"
+        },
+        {
+          "horse": "Londoner",
+          "horseId": "1070743",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Pierre-Louis Jamin"
+        },
+        {
+          "horse": "Parlando",
+          "horseId": "1038115",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Jack Nicholls"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:50:37.030Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956457": {
+      "file": "southwell-1700.html",
+      "csv": "southwell-1700.csv",
+      "course": "Southwell",
+      "time": "17:00",
+      "distance": "1m 13y",
+      "name": "All-Weather Championships Fillies' Handicap",
+      "runners": 6,
+      "nonRunners": [],
+      "rows": 34,
+      "generated": "2 Jan 2027, 09:52",
+      "field": [
+        "Lexington Express",
+        "Al Ghariya",
+        "Zupa Trupa",
+        "Sahana",
+        "Orangesandlemons",
+        "Dream Illusion"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Lexington Express",
+          "horseId": "1183714",
+          "trainerId": "198",
+          "trainer": "M Botti",
+          "jockey": "Luke Catton"
+        },
+        {
+          "horse": "Al Ghariya",
+          "horseId": "1219172",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Conor Whiteley"
+        },
+        {
+          "horse": "Zupa Trupa",
+          "horseId": "1207554",
+          "trainerId": "205",
+          "trainer": "S C Williams",
+          "jockey": "Jack Dace"
+        },
+        {
+          "horse": "Sahana",
+          "horseId": "1161723",
+          "trainerId": "333",
+          "trainer": "D M Simcock",
+          "jockey": "S M Levey"
+        },
+        {
+          "horse": "Orangesandlemons",
+          "horseId": "1166721",
+          "trainerId": "31073",
+          "trainer": "E Bethell",
+          "jockey": "Jack Callan"
+        },
+        {
+          "horse": "Dream Illusion",
+          "horseId": "1151481",
+          "trainerId": "1654",
+          "trainer": "M Herrington",
+          "jockey": "Dylan Hogan"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:52:49.391Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956458": {
+      "file": "wolverhampton-1535.html",
+      "csv": "wolverhampton-1535.csv",
+      "course": "Wolverhampton",
+      "time": "15:35",
+      "distance": "7f 36y",
+      "name": "AWC Finals Day - Newcastle 26th March Handicap",
+      "runners": 12,
+      "nonRunners": [],
+      "rows": 67,
+      "generated": "2 Jan 2027, 09:51",
+      "field": [
+        "Mythical Composer",
+        "Documenting",
+        "Stanage",
+        "Prosewriter",
+        "Moonlight Mirage",
+        "Slack Bob",
+        "Not That Guy",
+        "Mighty Vega",
+        "Tea Sea",
+        "Shaw Park",
+        "Lessay",
+        "Banner Beauty"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Mythical Composer",
+          "horseId": "1142637",
+          "trainerId": "1851",
+          "trainer": "C G Cox",
+          "jockey": "Joe Leavy"
+        },
+        {
+          "horse": "Documenting",
+          "horseId": "893686",
+          "trainerId": "1876",
+          "trainer": "K Frost",
+          "jockey": "Matthew Slater"
+        },
+        {
+          "horse": "Stanage",
+          "horseId": "1142474",
+          "trainerId": "343",
+          "trainer": "M & D Easterby",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Prosewriter",
+          "horseId": "1243203",
+          "trainerId": "1394",
+          "trainer": "A Watson",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Moonlight Mirage",
+          "horseId": "1195955",
+          "trainerId": "404",
+          "trainer": "D Loughnane",
+          "jockey": "Callum Shepherd"
+        },
+        {
+          "horse": "Slack Bob",
+          "horseId": "1195437",
+          "trainerId": "5993",
+          "trainer": "C Hobson",
+          "jockey": "Jack Doughty"
+        },
+        {
+          "horse": "Not That Guy",
+          "horseId": "1200806",
+          "trainerId": "401",
+          "trainer": "M Appleby",
+          "jockey": "K Stott"
+        },
+        {
+          "horse": "Mighty Vega",
+          "horseId": "1179128",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Tea Sea",
+          "horseId": "1078485",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "William Carson"
+        },
+        {
+          "horse": "Shaw Park",
+          "horseId": "1084878",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Lessay",
+          "horseId": "1108363",
+          "trainerId": "2011",
+          "trainer": "P Morris",
+          "jockey": "Kaiya Fraser"
+        },
+        {
+          "horse": "Banner Beauty",
+          "horseId": "1161731",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Myla Coppins"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:51:36.705Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956459": {
+      "file": "wolverhampton-1610.html",
+      "csv": "wolverhampton-1610.csv",
+      "course": "Wolverhampton",
+      "time": "16:10",
+      "distance": "5f 21y",
+      "name": "Midnite It's Actually Pretty Good Classified Stakes",
+      "runners": 10,
+      "nonRunners": [
+        "Basholo"
+      ],
+      "rows": 60,
+      "generated": "2 Jan 2027, 09:51",
+      "field": [
+        "Black Cab",
+        "Dusk Damsel",
+        "Just Dreaming",
+        "Khabib",
+        "Lion Ring",
+        "Little Roy",
+        "Mister Moet",
+        "Papa Don't Preach",
+        "Pop Dancer",
+        "Tommy McJohn"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Black Cab",
+          "horseId": "1174358",
+          "trainerId": "1861",
+          "trainer": "Mrs A C Hamilton",
+          "jockey": "T Eaves"
+        },
+        {
+          "horse": "Dusk Damsel",
+          "horseId": "1215380",
+          "trainerId": "371",
+          "trainer": "J S Moore",
+          "jockey": "S C Cronin"
+        },
+        {
+          "horse": "Just Dreaming",
+          "horseId": "1180342",
+          "trainerId": "3647",
+          "trainer": "J Gallagher",
+          "jockey": "C Lee"
+        },
+        {
+          "horse": "Khabib",
+          "horseId": "983229",
+          "trainerId": "2723",
+          "trainer": "R Craggs",
+          "jockey": "Callum Hutchinson"
+        },
+        {
+          "horse": "Lion Ring",
+          "horseId": "991440",
+          "trainerId": "481",
+          "trainer": "Andrew Martin",
+          "jockey": "Ryan Kavanagh"
+        },
+        {
+          "horse": "Little Roy",
+          "horseId": "1222180",
+          "trainerId": "434",
+          "trainer": "H Palmer",
+          "jockey": "K Stott"
+        },
+        {
+          "horse": "Mister Moet",
+          "horseId": "1182560",
+          "trainerId": "464",
+          "trainer": "S Dixon",
+          "jockey": "K T O'Neill"
+        },
+        {
+          "horse": "Papa Don't Preach",
+          "horseId": "1023534",
+          "trainerId": "1876",
+          "trainer": "K Frost",
+          "jockey": "Joe Leavy"
+        },
+        {
+          "horse": "Pop Dancer",
+          "horseId": "942473",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "L Morris"
+        },
+        {
+          "horse": "Tommy McJohn",
+          "horseId": "1144540",
+          "trainerId": "39",
+          "trainer": "A Keatley",
+          "jockey": "Mikey Sheehy"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:51:52.249Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    },
+    "956461": {
+      "file": "lingfield-1135.html",
+      "csv": "lingfield-1135.csv",
+      "course": "Lingfield",
+      "time": "11:35",
+      "distance": "1m 4f",
+      "name": "All-Weather Championships Season XIV Apprentice Handicap (Div 1)",
+      "runners": 11,
+      "nonRunners": [],
+      "rows": 65,
+      "generated": "2 Jan 2027, 09:48",
+      "field": [
+        "Concert Party",
+        "Expound",
+        "Back At One",
+        "Saga Des Aigles",
+        "Letmebetheboss",
+        "Champagne Beau",
+        "Blue Samuna",
+        "A Daughters Love",
+        "Spaceage Love Song",
+        "Abila",
+        "Glamerous"
+      ],
+      "fieldRecorded": true,
+      "entrants": [
+        {
+          "horse": "Concert Party",
+          "horseId": "1143546",
+          "trainerId": "434",
+          "trainer": "H Palmer",
+          "jockey": "Ashley Lewis"
+        },
+        {
+          "horse": "Expound",
+          "horseId": "1078271",
+          "trainerId": "373",
+          "trainer": "P S McEntee",
+          "jockey": "Shay Farmer"
+        },
+        {
+          "horse": "Back At One",
+          "horseId": "1225474",
+          "trainerId": "39657",
+          "trainer": "Jamie & Josh Moore",
+          "jockey": "Jack Nicholls"
+        },
+        {
+          "horse": "Saga Des Aigles",
+          "horseId": "1148535",
+          "trainerId": "1845",
+          "trainer": "P Butler",
+          "jockey": "Ben Pollard"
+        },
+        {
+          "horse": "Letmebetheboss",
+          "horseId": "1108086",
+          "trainerId": "132",
+          "trainer": "A W Carroll",
+          "jockey": "Darragh O'Sullivan"
+        },
+        {
+          "horse": "Champagne Beau",
+          "horseId": "1226870",
+          "trainerId": "406",
+          "trainer": "J G Portman",
+          "jockey": "Olivia Tubb"
+        },
+        {
+          "horse": "Blue Samuna",
+          "horseId": "1196819",
+          "trainerId": "24161",
+          "trainer": "James Owen",
+          "jockey": "Christian Howarth"
+        },
+        {
+          "horse": "A Daughters Love",
+          "horseId": "1179102",
+          "trainerId": "1886",
+          "trainer": "D Flood",
+          "jockey": "Molly Gunn"
+        },
+        {
+          "horse": "Spaceage Love Song",
+          "horseId": "1152799",
+          "trainerId": "200",
+          "trainer": "M L W Bell",
+          "jockey": "Hugh Horgan"
+        },
+        {
+          "horse": "Abila",
+          "horseId": "1176588",
+          "trainerId": "405",
+          "trainer": "Ian Williams",
+          "jockey": "Oliver Carmichael"
+        },
+        {
+          "horse": "Glamerous",
+          "horseId": "1212656",
+          "trainerId": "385",
+          "trainer": "S Hodgson",
+          "jockey": "Charlie Tucker"
+        }
+      ],
+      "verify": {
+        "status": "unchecked",
+        "source": "",
+        "at": "2027-01-02T09:48:01.963Z",
+        "missing": [],
+        "extra": [],
+        "note": "IrishRacing blocked automated access",
+        "fieldChanged": false,
+        "text": "Field not cross-checked against an independent source (IrishRacing blocked automated access)"
+      },
+      "reanalysed": 0
+    }
+  }
+}
